@@ -125,7 +125,7 @@ complete the level	完成本关
 thank you for playing	感谢游玩
 #a5e8d6697ca4b590493cc03165d0dabe933ac47a1f258afc633b3315b7767d55	谨以此作献给\n每一位日复一日\n与不公和腐败抗争的\n追梦人。
 defeat all the enemies	击败所有敌人
-use or to sprint	按        或       冲刺
+use or to sprint	<pos=80>按<pos=280>或<pos=445>冲刺
 show framerate	显示帧率
 show shadows?	显示阴影
 sprint toggle	切换式冲刺
@@ -286,3 +286,8 @@ pause/options	暂停／设置
 art, code, sound, design	美术、编程、音效、设计
 #e675d616f84e0db7b1f57d401e04dcd8fa54a0fdee6de27e5b69f60035f51972	片头怪物主题曲\n糖果国王的忧郁（一、二）\n落雪沙漠主题曲
 #ecbfb28950e0f281b1e3229f89acb93d044bc8af0ec64c9af44193345759be37	© 2021 Raptorsoft Studios & Ralf Corella\n保留所有权利。
+save	保存
+saving	存档中
+saving...	存档中……
+saving…	存档中……
+game saved	已存档

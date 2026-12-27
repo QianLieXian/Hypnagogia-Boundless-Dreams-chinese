@@ -70,12 +70,24 @@ public static class DreamCN {
   Debug.Log("[DreamCN] "+cn.faceInfo.familyName+" glyphs="+chars.Count+" missing="+missing);
   return cn;
  }
+ public static string LocalizeHUD(TMP_Text x,string s){
+  if(x.transform.parent && x.transform.parent.name=="SaveLettersCanvas"){
+   switch(x.name){
+    case "s":return "存";
+    case "v":return "档";
+    case "n":return "中";
+    case "a":case "i":case "g":return " ";
+   }
+  }
+  return s;
+ }
  public static void Setup(TMP_Text x){
   if(busy||string.IsNullOrEmpty(x.text))return;
   busy=true;
   try{
    DreamOverlay.StartOnce();
-   string s=DreamOverlay.Translate(x.text);
+   string s=LocalizeHUD(x,DreamOverlay.Translate(x.text));
+   if(s.StartsWith("<pos=80>按")){x.richText=true;x.alignment=TextAlignmentOptions.MidlineLeft;x.enableWordWrapping=false;}
    if(s!=x.text)x.text=s;
    bool zh=s=="???" || s.StartsWith("©");
    foreach(char c in s)if(c>=0x3000){zh=true;break;}

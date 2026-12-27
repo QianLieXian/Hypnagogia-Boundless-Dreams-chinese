@@ -52,7 +52,7 @@ if($valid -and $hasFiles -and !$original){
  try{
   $hooks=$helper.GetType('DreamCN').Methods.Name
   if($hooks -notcontains 'Setup' -or $hooks -notcontains 'Read'){throw '无法识别旧汉化，请保留备份。'}
-  $upgrade=$hooks -notcontains 'BindCanvas'
+  $upgrade=$hooks -notcontains 'LocalizeHUD'
  }finally{$helper.Dispose()}
  if($upgrade){
   Write-Host '检测到旧版汉化。原版备份与安装记录校验通过，可直接升级。'
@@ -67,7 +67,7 @@ if($valid -and $hasFiles -and !$original){
   }
  }
  if((Test-Path "$backup\DreamCN.dll.sha") -and (Get-FileHash "$managed\DreamCN.dll").Hash -ne ([IO.File]::ReadAllText("$backup\DreamCN.dll.sha")).Trim()){throw '汉化 DLL 已发生变化，请先用 Restore.bat 还原。'}
- Write-Host 'Already installed. 已安装小赖字体与字幕修复，无需重复安装。请直接从 Steam 启动游戏。'
+ Write-Host 'Already installed. 已安装冲刺提示与存档动画汉化，无需重复安装。请直接从 Steam 启动游戏。'
  return
 }
 }elseif($anyFiles){throw '发现汉化残留或备份与当前 DLL 不一致。已停止写入，请保留 DreamCN-backup，核对目录并提供上方两个 SHA256。'}
@@ -122,3 +122,4 @@ try{
 }
 if($upgrade){Write-Host "升级成功。旧汉化已保留在 $old"}
 Write-Host 'DreamCN installed.'
+
