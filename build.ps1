@@ -1,7 +1,7 @@
 $ErrorActionPreference='Stop'
 $m=Join-Path $d Managed
-$refs=@('mscorlib','System','System.Core','netstandard','UnityEngine.CoreModule','UnityEngine.UI','UnityEngine.UIModule','UnityEngine.TextRenderingModule','UnityEngine.TextCoreModule','Unity.TextMeshPro') | ForEach-Object {"/reference:$m\$_.dll"}
-& $csc /nologo /target:library /nostdlib /noconfig $refs "/out:$m\DreamCN.dll" DreamCN.cs
+$refs=@('mscorlib','System','System.Core','netstandard','UnityEngine.CoreModule','UnityEngine.AudioModule','UnityEngine.IMGUIModule','UnityEngine.InputLegacyModule','UnityEngine.UI','UnityEngine.UIModule','UnityEngine.TextRenderingModule','UnityEngine.TextCoreModule','Unity.TextMeshPro') | ForEach-Object {"/reference:$m\$_.dll"}
+& $csc /nologo /codepage:65001 /target:library /nostdlib /noconfig $refs "/out:$m\DreamCN.dll" DreamCN.cs DreamOverlay.cs
 if($LASTEXITCODE){throw 'Compilation failed'}
 [void][Reflection.Assembly]::LoadFrom("$PWD\Mono.Cecil.dll")
 $helper=[Mono.Cecil.ModuleDefinition]::ReadModule("$m\DreamCN.dll")
@@ -54,6 +54,8 @@ $module.Dispose()
 }
 $helper.Dispose()
 [void][IO.Directory]::CreateDirectory("$d\DreamCN")
-Copy-Item .\TextAsset\*.txt "$d\DreamCN" -Force
+Copy-Item .\Interface.tsv,.\TextAsset\*.txt "$d\DreamCN" -Force
+
+
 
 

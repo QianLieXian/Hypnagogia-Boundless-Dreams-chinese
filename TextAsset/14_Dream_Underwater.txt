@@ -137,26 +137,26 @@
 [title=eel_quiz_yes_end]
 鳗鱼问答
 [title=eel_quiz0_begin]
-伊登: [question=8]好了，告诉我吧——你的世界是什么样的? 你人生的<i>抱负</i>是什么?
-[choice]知足常乐。[newtalk start=eden_content_begin break=eden_content_end]
-[choice]被人所爱。[newtalk start=eden_loved_begin break=eden_loved_end]
-[choice]受人赞誉。[newtalk start=eden_praised_begin break=eden_praised_end]
+伊登: [question=8]跟我说说你那边的事吧。过日子，你心里最<i>盼着</i>的是什么？
+[choice]能过得知足自在。[newtalk start=eden_content_begin break=eden_content_end]
+[choice]有人真心爱我。[newtalk start=eden_loved_begin break=eden_loved_end]
+[choice]能得到别人的认可。[newtalk start=eden_praised_begin break=eden_praised_end]
 [choice]我该走了。[newtalk start=eel_leave0_begin break=eel_leave0_end]
 [title=eel_quiz0_end]
 [title=eden_content_begin]
-伊登: 想要<b>知足常乐</b>吗? 是啊，要是这样安逸的状态唾手可得，那该有多好。
+伊登: 想过得<b>知足自在</b>呀。要是伸手就能捞到这样的日子，该多好。
 伊登: 脚下暗流涌动、漩涡不断，还能保持知足，是难得的幸事。不过要我说，没了这些波澜，生活也就没那么精彩了。[newtalk start=eel_right0_begin break=eel_right0_end]
 [title=eden_content_end]
 [title=eden_loved_begin]
-伊登: 想要<b>被人所爱</b>吗? 哦，上帝保佑你这颗易碎的美好心灵。别让自己陷入这么脆弱的状态，对身体不好，对吧?
-伊登: 我们都被爱着，你更是如此。但你爱你自己吗? 只有你自己能回答这个问题。[newtalk start=eel_right0_begin break=eel_right0_end]
+伊登: 盼着<b>有人爱你</b>啊。孩子，你有颗柔软的心，可别光顾着等别人来疼你，把自己给忘了。
+伊登: 我们都有人爱，你尤其如此。可你自己呢？你爱惜自己吗？这就得问你了。[newtalk start=eel_right0_begin break=eel_right0_end]
 [title=eden_loved_end]
 [title=eden_praised_begin]
-伊登: 想要<b>受人赞誉</b>吗? 哎——这不就是如今人们的通病吗? 总觉得自己得不到认可。
+伊登: 想<b>得到认可</b>呀。唉，如今有多少人做了那么多事，就盼着能听见一句“你做得真好”。
 伊登: 与其执着于赞誉本身，不如专注于赢得赞誉的过程。等你做到了，会为自己感到骄傲的。[newtalk start=eel_right0_begin break=eel_right0_end]
 [title=eden_praised_end]
 [title=eel_right0_begin]
-伊登: [question=9]再问你一个问题，孩子。你人生中最信奉的是什么? 最<i>珍视</i>的是什么?
+伊登: [question=9]再问你一句，孩子。什么让你一直走到今天，值得你<i>好好珍惜</i>？
 [choice]我的梦想。[newtalk start=eden_faith_begin break=eden_faith_end]
 [choice]我的朋友。[newtalk start=eden_friends_begin break=eden_friends_end]
 [choice]我的爱好。[newtalk start=eden_hobbies_begin break=eden_hobbies_end]
@@ -171,14 +171,14 @@
 伊登: 你以诚待人，人便以诚待你，危难之时你们会成为彼此的依靠。[newtalk start=eel_right1_begin break=eel_right1_end]
 [title=eden_friends_end]
 [title=eden_hobbies_begin]
-伊登: 是你的<b>爱好</b>吗? 哎，能听到有人坚守自己的人生热爱，真是让人耳目一新。
+伊登: 是你的<b>爱好</b>啊。难得有人忙着忙着，还记得自己喜欢做什么。
 伊登: 哪怕身处最黑暗的水域，一点小小的消遣也能安定思绪，让心神保持专注。[newtalk start=eel_right1_begin break=eel_right1_end]
 [title=eden_hobbies_end]
 [title=eel_right1_begin]
-伊登: [question=10]好，最后一个问题。恕我冒昧，你最<i>害怕</i>的是什么?
-[choice]未知之物。[newtalk start=eden_unknown_begin break=eden_unknown_end]
-[choice]世间万象。[newtalk start=eden_world_begin break=eden_world_end]
-[choice]残酷真相。[newtalk start=eden_truth_begin break=eden_truth_end]
+伊登: [question=10]最后一问了。容我多嘴，你最<i>怕</i>什么？
+[choice]不知道前面有什么。[newtalk start=eden_unknown_begin break=eden_unknown_end]
+[choice]这个说变就变的世界。[newtalk start=eden_world_begin break=eden_world_end]
+[choice]得知真相。[newtalk start=eden_truth_begin break=eden_truth_end]
 [choice]我该走了。[newtalk start=eel_leave0_begin break=eel_leave0_end]
 [title=eel_right1_end]
 [title=eden_unknown_begin]
@@ -456,16 +456,16 @@
 凯尔德拉丝: 不...不会的，那些声音早就预言了，我听了那么久的声音，它们不会骗我的。求求你...[event=1]
 [title=squid_no_end]
 [title=squid_1_begin]
-凯尔德拉丝: [question=89]待在这地狱般的巨鲸腹中，你的精神会比身体先崩溃。你有什么事吗?
+凯尔德拉丝: [question=89]在这巨兽肚子里待久了，身子还撑得住，人先疯了。找我有事？
 [choice]没事。[newtalk start=squid_yes1_begin break=squid_yes1_end]
-[choice]我要走了。[newtalk start=squid_no_begin break=squid_no_begin]
+[choice]我要走了。[newtalk start=squid_no1_begin break=squid_no1_end]
 [title=squid_1_end]
 [title=squid_yes1_begin]
-凯尔德拉丝: 很好...很好。仔细聆听巨兽舒缓的低吼...它会是洪水来临前你寻找避难所的信号。
+凯尔德拉丝: 好……那就好。仔细听，巨兽一发出低沉悠长的吼声，就赶紧找地方躲。洪水马上就到。
 [title=squid_yes1_end]
 [title=squid_no1_begin]
-凯尔德拉丝: 我现在明白了...你和其他人没什么两样。这就是他们当初全都被吞噬的原因。
-凯尔德拉丝: 这个世界已经被淘汰了——在大鱼吃小鱼的竞赛中落败。而现在，那条大鱼<i>就是</i>我们的世界。
+凯尔德拉丝: 我算是明白了……你跟他们没两样。难怪当年他们一个不剩，全被吞了。
+凯尔德拉丝: 大鱼吃小鱼，咱们的世界也没逃过这一口。如今，那条大鱼<i>就是</i>咱们的整个世界。
 凯尔德拉丝: 哼。滚吧。回到你的梦境里去，但愿你想起我时，心中只剩嫉妒。
 [title=squid_no1_end]
 [title=pillar_0_begin]

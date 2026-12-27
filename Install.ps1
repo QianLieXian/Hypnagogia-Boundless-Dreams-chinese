@@ -1,6 +1,6 @@
 param([string]$Game,[switch]$Restore)
 $ErrorActionPreference="Stop"
-Set-Location $PSScriptRoot
+Set-Location -LiteralPath $PSScriptRoot
 if(!$Game){
  Add-Type -AssemblyName System.Windows.Forms
  $dlg=New-Object System.Windows.Forms.FolderBrowserDialog
@@ -8,6 +8,7 @@ if(!$Game){
  if($dlg.ShowDialog() -ne "OK"){exit}
  $Game=$dlg.SelectedPath
 }
+$Game=(Resolve-Path -LiteralPath $Game).Path
 $root=Join-Path $Game 'Hypnagogia Boundless Dreams_Data'
 $managed=Join-Path $root Managed
 if(!(Test-Path "$Game\Hypnagogia Boundless Dreams.exe")){throw 'Wrong folder'}
@@ -29,6 +30,7 @@ if($Restore){
 foreach($file in $expected.Keys){if((Get-FileHash "$managed\$file").Hash -ne $expected[$file]){throw 'Unsupported build or already patched'}}
 foreach($path in @($backup,"$root\DreamCN","$managed\DreamCN.dll")){if(Test-Path $path){throw "Already exists: $path"}}
 if(!(Test-Path "$env:windir\Fonts\msyh.ttc")){throw 'Microsoft YaHei required'}
+if(!(Test-Path .\Interface.tsv) -or @(Get-ChildItem .\TextAsset\*.txt).Count -ne 26){throw "Incomplete ZIP. Extract all files first."}
 if(!(Test-Path .\Mono.Cecil.dll)){
  [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
  Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -40,7 +42,7 @@ if(!(Test-Path .\Mono.Cecil.dll)){
 if((Get-FileHash .\Mono.Cecil.dll).Hash -ne 'C41BDB9FFD3C5F6E17D2382C1012D73703E035E3F1100245FDD4E08C8DC6EB5B'){throw 'Cecil checksum mismatch'}
 $d=Join-Path $env:TEMP ([guid]::NewGuid().ToString())
 [void][IO.Directory]::CreateDirectory("$d\Managed")
-Copy-Item "$managed\*.dll" "$d\Managed"
+foreach($lib in (Get-ChildItem -LiteralPath $managed -Filter *.dll)){Copy-Item -LiteralPath $lib.FullName "$d\Managed"}
 $csc="$env:windir\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
 . .\build.ps1
 [void][IO.Directory]::CreateDirectory($backup)
@@ -51,6 +53,10 @@ foreach($file in $expected.Keys){
 try{
  Copy-Item "$d\DreamCN" $root -Recurse
  Copy-Item "$d\Managed\DreamCN.dll" $managed
- foreach($file in $expected.Keys){Copy-Item "$d\Managed\$file" "$managed\$file" -Force}
+ foreach($file in $expected.Keys){
+  Copy-Item "$d\Managed\$file" "$managed\$file" -Force
+  if((Get-FileHash "$managed\$file").Hash -ne (Get-Content "$backup\$file.sha")){throw "Write verification failed"}
+ }
 }catch{foreach($file in $expected.Keys){Copy-Item "$backup\$file" "$managed\$file" -Force};throw}
 Write-Host 'DreamCN installed.'
+

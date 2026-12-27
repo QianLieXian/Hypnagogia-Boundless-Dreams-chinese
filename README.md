@@ -1,20 +1,38 @@
-# Hypnagogia 中文补丁 v0.4 测试版
+# Hypnagogia: Boundless Dreams｜无限之梦 · 简体中文补丁
 
-适用于 Windows 64 位 Steam 版《Hypnagogia: Boundless Dreams》。测试环境为 Unity 2020.1.10f1，系统已安装微软雅黑。建议先在游戏副本测试。该版本保留现有资源包，只替换对白读取和字体加载逻辑。原版英文资源包内的菜单、贴图和场景文字仍可能显示英文。
+适用于 Steam Windows 64 位版。**[下载 DreamCN-v0.4.1-beta.zip](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases/download/Chinese-v0.4.1-beta/DreamCN-v0.4.1-beta.zip)**　·　[版本记录](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases)　·　[反馈问题](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/issues)
+
+压缩包只包含安装脚本、补丁源码、中文文本和编译依赖。无需下载整包或替换 data.unity3d。首次安装可以直接用 Steam 游戏目录，不必先装旧版汉化。
 
 ## 安装与还原
 
-1. 下载本分支 ZIP，完整解压。关闭游戏。
-2. 双击 DreamCN.bat，选择包含 Hypnagogia Boundless Dreams.exe 的目录。路径可以包含空格。
-3. 出现 DreamCN installed 后通过 Steam 启动。需要还原时，关闭游戏，双击 Restore.bat，选择同一目录。
+1. 退出游戏。把 ZIP **完整解压到游戏目录外**，不要直接在压缩软件里运行。
+2. 双击 **DreamCN.bat**，选择含有 Hypnagogia Boundless Dreams.exe 的目录。不要选择名称以 _Data 结尾的子目录。
+3. 出现 DreamCN installed 后，从 Steam 启动。按 **F8** 开关环境声音提示。
+4. 需要卸载时，退出游戏，双击 **Restore.bat**，选择同一目录。已安装 v0.4 测试版的玩家，请先用旧版 Restore.bat 还原，再装新版。
 
-安装时核对两个游戏 DLL 的 SHA-256，版本不符立即退出。游戏更新后请勿强行覆盖。补丁在本机编译并备份两个 DLL，原始 data.unity3d、存档和游戏设置不在安装脚本的写入范围内。还原后，备份和外置译文保留在带时间戳的目录中。如安装前已使用 v0.3，执行还原将回到 v0.3。
+脚本会核对两个 DLL 的 SHA-256，备份到游戏数据目录的 DreamCN-backup，再在本机编译并写入补丁。若游戏版本不同或已装其他修改这两个 DLL 的模组，安装会中止。请勿强制覆盖。还原会保留带日期的备份和停用文件。旧版资源包会保持原状。
 
-## 改动与验证范围
+## 这版改了什么
 
-- 为中文文本新建独立字形图集，直接读取系统 msyh.ttc，避免旧动态图集写入时的原生崩溃。中文文本允许缩至原字号的 67%。太空关角色名仅在显示时移除五种叠加符。
-- 普通对话、时间轴跳过和本地化读取共用 TextAsset 译文。调整开场、选关、竹林、森林和过场字幕的 75 行文本。保留分支标签、事件和题目编号。
-- 在本机副本完成启动和模拟片头空格分支测试。已检查文本跳转目标。Unity 字形压力测试成功加载 2191 个非 ASCII 字符，无缺字。尚未完成全流程实玩、所有分辨率的排版、图片汉化和无字幕音频补录。旧字体的动态加字已限制，少数特殊符号仍需实测。
-- 本分支不包含游戏资源、游戏 DLL 或存档。Mono.Cecil 0.11.6 的授权见 Mono.Cecil.LICENSE.txt。安装使用 Windows PowerShell 和 .NET Framework 自带编译器。若缺少 Mono.Cecil.dll，脚本会从 NuGet 下载并核对哈希。
+- **对白与任务**　校订 12 份文本中的 196 行，重写学校的物品交互、冰雪世界孩子们的对话和部分水下问答。修复水下第二次告别跳错分支、幽宅两组进门选择重名的问题。过场播放和跳过共用同一套外置对白。
+- **菜单与图鉴**　补入 288 条显示映射，涵盖片头提醒、设置、章节标题、拾取提示、角色名称、图鉴、梦境日记与开发手记。操作图保留原手柄和键位，运行时叠加八个中文标签。
+- **字体**　独立生成中文字形图集，避开旧资源包动态写入时的崩溃。正文使用微软雅黑，手写风格优先用楷体，像素界面用低分辨率黑体配合点采样。缺少可选字体时回退到微软雅黑。仅在显示时去掉太空关角色名上五种不受支持的组合符号。
+- **声音提示**　为 17 个声音资源匹配中文提示，包括孩子哭声、低语和无线电交谈声。这里只标识声音来源，未补写无法辨认的台词。短音效或一次性播放的声音可能不会触发。
 
-反馈请附场景名、触发操作、分辨率及截图。崩溃请附 Player.log 中的报错段落。
+## 兼容性与验证
+
+需要 Windows PowerShell 5.1、系统自带的 .NET Framework 4.x 编译器和微软雅黑。依赖 Mono.Cecil 0.11.6 已随包附带，许可见 [Mono.Cecil.LICENSE.txt](Mono.Cecil.LICENSE.txt)。补丁不分发游戏程序、系统字体或存档。
+
+测试使用本机已装旧汉化资源的 Steam 版副本（Unity 2020.1.10f1）。检查了 26 个文本资源、573 个选择项和 640 个跳转的目标与顺序。进行了游戏启动、模拟片头空格分支、三套字体加字、BAT 安装和还原测试。片头和主菜单测试未报告文本溢出。压力测试和窗口化测试日志有 Unity JobTempAlloc 临时内存超时警告，尚未确认是否影响长时间运行。全新英文资源、全剧情分支、所有分辨率及声音触发尚未逐一实玩。部分场景贴图和视频内文字保留原文，旧动态字体的特殊字符也可能需要进一步适配。
+
+遇到问题时，请附上关卡、触发动作、游戏分辨率和截图。闪退请附上日志中出现异常的位置。日志通常在以下目录。
+
+    %USERPROFILE%\AppData\LocalLow\Raptorsoft\Hypnagogia_ Boundless Dreams\Player.log
+
+## 译文维护
+
+- [TextAsset](TextAsset) 中的方括号指令、事件编号、换行标记及角色脚本名参与剧情逻辑，编辑时请保留。修改后可将对应 TXT 复制到已安装的 DreamCN 文件夹，重新启动游戏。
+- [Interface.tsv](Interface.tsv) 每行由匹配键和译文组成，以制表符分隔。较长的原文使用规范化后的 SHA-256 作为匹配键。手写换行使用 \n。
+- [历史版本 v0.3](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases/tag/Chinese-v0.3) 使用不同的资源包方案。旧版曾使用 [小赖字体](https://github.com/lxgw/kose-font)，感谢 lxgw。tools 里的 v0.2 重建脚本仅供维护旧版。
+
