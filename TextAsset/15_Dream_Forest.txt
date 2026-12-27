@@ -151,12 +151,12 @@ ROUND 2
 
 [title=golem_map0_yes_begin]
 塞拉: 哎哎哎- 别急啊, 急性子. 先答我一道小谜语再说.
-塞拉: 答对了, 我二话不说就给你. 可要是答错了...
-塞拉: ...这东西就归我了![newtalk start=golem_map1_begin break=golem_map1_end]
+塞拉: 你要是猜对了，我立马就给你。可要是猜错了……
+塞拉: ……这东西可就归我了！[newtalk start=golem_map1_begin break=golem_map1_end]
 [title=golem_map0_yes_end]
 
 [title=golem_map1_begin]
-塞拉: 行, 听好了. 对你来说应该很简单吧?
+塞拉: 听好了。这题应该难不倒你吧？
 塞拉: [question=03]如果<b>POST</b>对应1234... \n...<b>FLIRT</b>对应56784... \n...那<b>FROST</b>对应什么?
 [choice]58243[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
 [choice]58234[newtalk start=map_answer_correct_begin break=map_answer_correct_end]
@@ -172,8 +172,8 @@ ROUND 2
 
 [title=map_answer_correct_begin]
 塞拉: 嗯...[event=7]
-塞拉: 哇! 还真答对了! 切, 真是的, 看来我果然不是出谜语的料.
-塞拉: 行吧算你厉害, 我说到做到, 这就给你.
+塞拉: 哇，你还真猜对了！啧，看来我真不会出谜语。
+塞拉: 算你厉害。我说话算话，拿去吧。
 塞拉: 东西就在那边的大宝箱里. 加油哦, 怪人.[event=6]
 [title=map_answer_correct_end]
 
@@ -425,7 +425,7 @@ FAIRY FOUNTAIN
 [title=fairy_0_begin]
 ???: 你好呀! 来了个疲惫的小家伙, 看起来迷路了呢!
 ???: [question=00]喂, 你迷路了吗? 是不是呀?
-[choice]是.[newtalk start=fairy_yes0_begin break=fairy_yes0_end]
+[choice]进去。[newtalk start=fairy_yes0_begin break=fairy_yes0_end]
 [choice]不是.[newtalk start=fairy_no0_begin break=fairy_no0_end]
 [title=fairy_0_end]
 

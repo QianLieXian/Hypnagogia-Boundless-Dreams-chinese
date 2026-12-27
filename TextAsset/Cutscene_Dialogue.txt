@@ -20,7 +20,7 @@ Angel intro
 [title=angel_5_end]
 Cutscene hub intro
 [title=avatar_0_begin]
-看来我有位访客啊...
+哦？有客人来了……
 [title=avatar_0_end]
 Cutscene Gogi Outro
 [title=demon_0_begin]
@@ -34,19 +34,19 @@ Cutscene Final part 0
 你的戏份结束了。滚开。
 [title=hypno_00_end]
 [title=hypno_0_begin]
-终于...梦境之地的力量归我了。
+梦境之地的力量……终于归我了。
 [title=hypno_0_end]
 [title=hypno_1_begin]
 什么？！这是什么？！
 [title=hypno_1_end]
 [title=hypno_2_begin]
-这...这不可能！你明明被封印了！
+这……这不可能！你明明被封印了！
 [title=hypno_2_end]
 [title=gogi_0_begin]
 你的腐化之力永远伤不到梦境水晶。
 [title=gogi_0_end]
 [title=hypno_3_begin]
-哈哈哈...蠢货。你们不过是在拖延必然的结局。
+哈哈哈……蠢货。你们再怎么拖，也改变不了结局。
 [title=hypno_3_end]
 [title=hypno_33_begin]
 现在...你们都得 [jitter=4 angle=0]死。[/jitter]
@@ -56,7 +56,7 @@ Cutscene Final part 1
 早知道，当初就该把你彻底碾碎。
 [title=hypno_4_end]
 [title=hypno_5_begin]
-等我解决掉你，就继续把这片梦境之地打造成噩梦的天堂。
+等收拾了你，我就让噩梦占领整片梦境之地。
 [title=hypno_5_end]
 [title=mimic_0_begin]
 嘻嘻！把你们困在这儿简直易如反掌！现在你们俩都得-
@@ -68,7 +68,7 @@ Cutscene Final part 1
 你这个没用的废物！我让你把碎片带来给我！
 [title=hypno_7_end]
 [title=mimic_1_begin]
-可...可是，我...我以为您说只要-
+可、可是……我以为您说，只要——
 [title=mimic_1_end]
 [title=hypno_77_begin]
 <b>蠢货。</b>
@@ -77,7 +77,7 @@ Cutscene Final part 1
 你让我失望透顶，一无是处的模仿者！
 [title=hypno_8_end]
 [title=mimic_2_begin]
-等...等等——不————！
+等、等等——不！
 [title=mimic_2_end]
 [title=gogi_1_begin]
 你管这叫天堂？！

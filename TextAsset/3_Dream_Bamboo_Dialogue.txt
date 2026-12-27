@@ -151,12 +151,12 @@ PYRAMID EYE
 [title=pyramid_0_end]
 [title=answer_pyramid_question_0_begin]
 怪门: 咳咳...好了, 你终于准备好认真答题了? 行吧, 听好了.
-怪门: [question=3]我有城市, 却没有房屋. 我有高山, 却没有树木. 我有河水, 却没有鱼儿. <b>我是什么?</b>
-[choice]一座花园?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+怪门: [question=3]有城没有房，有山没有树，有河没有鱼。 <b>我是什么？</b>
+[choice]一座花园？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
 [choice]一个人?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
-[choice]一场梦?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]一场梦？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
 [choice]不知道.[newtalk start=answer_pyramid_leave_0_begin break=answer_pyramid_leave_0_end]
-[choice]你很可爱.[newtalk start=answer_pyramid_leave_00_begin break=answer_pyramid_leave_00_end]
+[choice]我觉得你挺可爱的。[newtalk start=answer_pyramid_leave_00_begin break=answer_pyramid_leave_00_end]
 [title=answer_pyramid_question_0_end]
 [title=answer_pyramid_leave_0_begin]
 怪门: 我就知道. 要不你去找个更懂谜语的人问问...
@@ -181,7 +181,7 @@ PYRAMID FLIRT OPTIONS
 [title=answer_pyramid_flirt_0_begin]
 怪门: 又是你...是想再猜一次谜语, 还是打算接着跟我瞎调情?
 怪门: 咳咳...行了. 谜语再给你说一遍, 听好了.
-怪门: [question=03]我有城市, 却没有房屋. 我有高山, 却没有树木. 我有河水, 却没有鱼儿. <b>我是什么?</b>
+怪门: [question=03]有城没有房，有山没有树，有河没有鱼。 <b>我是什么？</b>
 [choice]你...很可爱?[newtalk start=answer_flirt_00_begin break=answer_flirt_00_end]
 [choice](继续调情)[newtalk start=answer_flirt_01_begin break=answer_flirt_01_end]
 [choice]我不知道.[newtalk start=answer_pyramid_leave_flirt_begin break=answer_pyramid_leave_flirt_end]
@@ -231,15 +231,15 @@ MUSHROOM ADVISOR
 顾问芒格: 呀, 就知道咱们会在这儿遇上, 朋友! 路挺远的, 我就停下来歇会儿看会儿书.
 顾问芒格: 我最近疯狂迷上镇长的<i>谜语书</i>了, 看得停不下来. 太有意思了.
 顾问芒格: 给你说一个听听...
-顾问芒格: "我有城市, 却没有房屋. 我有高山, 却没有树木. 我有河水, 却没有鱼儿. \n我是什么?"
-顾问芒格: <b>...是地图!</b> 敢信吗? 答案多明显啊! 想听更多谜语就来找我, 朋友.
+顾问芒格: "有城没有房，有山没有树，有河没有鱼。 \n我是什么？"
+顾问芒格: 猜到了吗？<b>是地图！</b>你看，摊开一张，山河城镇全在上头。还想听谜语就来找我吧！
 [title=advisor_2_end]
 [title=advisor_22_begin]
 顾问芒格: 呀, 又见面了, 老伙计. 探险进行得怎么样? 遇上什么稀奇事了吗?
 顾问芒格: 我自己都有点喘了. 打算看完这几页谜语书就回村子去.
 顾问芒格: 再给你说一个, 你肯定喜欢...
-顾问芒格: 什么东西的英文是 T 开头、T 结尾，肚子里还装满了茶？
-顾问芒格: 是<b>茶壶</b>（teapot）！茶（tea）念起来也像 T。说到茶，我都渴了，回去喝一杯吧。
+顾问芒格: 猜个英文单词。开头是 T，结尾是 T，里面也装满了 T。是什么？
+顾问芒格: <b>茶壶</b>，teapot！壶里装的是茶，tea 和字母 T 念起来一模一样。哎，说得我都渴了。
 [title=advisor_22_end]
 [title=advisor_23_begin]
 顾问芒格: 再来一个谜语? 听好了朋友, 保准你笑出声...
@@ -266,11 +266,11 @@ MUSHROOM ADVISOR
 PYRAMID EYE (question after knowledge)
 [title=answer_pyramid_question_1_begin]
 怪门: 啧, 你又回来了? 这么快. 可真粘人. 还想进去的话, 规矩没变, 先答对谜语.
-怪门: [question=4]行吧, 听好了. 我有城市, 却没有房屋. 我有高山, 却没有树木. 我有河水, 却没有鱼儿. 我是什么?
-[choice]一座花园?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+怪门: [question=4]行吧, 听好了. 有城没有房，有山没有树，有河没有鱼。 我是什么？
+[choice]一座花园？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
 [choice]一个人?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
-[choice]一场梦?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
-[choice]是地图![newtalk start=answer_pyramid_correct_0_begin break=answer_pyramid_correct_0_end]
+[choice]一场梦？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]是地图！[newtalk start=answer_pyramid_correct_0_begin break=answer_pyramid_correct_0_end]
 [title=answer_pyramid_question_1_end]
 PYRAMID EYE ANSWER RIGHT
 [title=answer_pyramid_correct_0_begin]
