@@ -29,7 +29,7 @@ if($Restore){
 }
 foreach($file in $expected.Keys){if((Get-FileHash "$managed\$file").Hash -ne $expected[$file]){throw 'Unsupported build or already patched'}}
 foreach($path in @($backup,"$root\DreamCN","$managed\DreamCN.dll")){if(Test-Path $path){throw "Already exists: $path"}}
-if(!(Test-Path "$env:windir\Fonts\msyh.ttc")){throw 'Microsoft YaHei required'}
+if((Get-FileHash .\Xiaolai-Regular.ttf).Hash -ne "E2F68DAF0E72777A8CF58BC83DE1B98634B251E537DDBFCA24B0AE50D1802DA2"){throw "Xiaolai font missing or damaged"}
 if(!(Test-Path .\Interface.tsv) -or @(Get-ChildItem .\TextAsset\*.txt).Count -ne 26){throw "Incomplete ZIP. Extract all files first."}
 if(!(Test-Path .\Mono.Cecil.dll)){
  [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12

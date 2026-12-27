@@ -26,9 +26,9 @@ Hypno: [question=2]珍贵的<color=#42f5e6><b>梦境水晶</b></color>出了点�
 [title=hypno_choice_2_end]
 HYPNO CHOICE 2-1 CRYSTAL
 [title=hypno_choice_2_1_begin]
-Hypno: 没错，就是<color=#42f5e6><b>梦境水晶</b></color>. 你可以把它看作一颗跳动的心脏，承载着你想象过的一切，也承载着你还未曾想象的事物。看，就悬在我们头顶。
+Hypno: 瞧，就悬在咱们头顶。<color=#42f5e6><b>梦境水晶</b></color>就像一颗跳动的心脏。你想象过的一切，甚至还没来得及想象的，都藏在里面。
 Hypno: [question=3]它完好时，意识和潜意识都在它的调节下运转。一旦碎裂，一切就会失去约束，任意生长。
-[choice]碎片?[newtalk start=hypno_choice_2_2_begin break=hypno_choice_2_2_end]
+[choice]碎片呢？[newtalk start=hypno_choice_2_2_begin break=hypno_choice_2_2_end]
 [choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
 [choice]我没别的要问了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
 [title=hypno_choice_2_1_end]
@@ -36,13 +36,13 @@ HYPNO CHOICE 2-2 REMNANTS
 [title=hypno_choice_2_2_begin]
 Hypno: 没错...有了你的帮助，我们就能把<color=#42f5e6><b>梦境水晶</b></color>的碎片带回枢纽，让这个世界恢复<i>平衡</i>。
 Hypno: [question=4]穿过传送门，到各个梦境里找回水晶碎片。这就是我要托付给你的事。
-[choice]再说一遍.[newtalk start=hypno_choice_2_3_begin break=hypno_choice_2_3_end]
+[choice]能再说一遍吗？[newtalk start=hypno_choice_2_3_begin break=hypno_choice_2_3_end]
 [choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
-[choice]我准备好了.[newtalk start=hypno_choice_33_begin break=hypno_choice_33_end]
+[choice]我准备好了。[newtalk start=hypno_choice_33_begin break=hypno_choice_33_end]
 [title=hypno_choice_2_2_end]
 HYPNO CHOICE 2-3 REPEAT
 [title=hypno_choice_2_3_begin]
-Hypno: 嗯? 你刚才没在听吗? 我再解释一次. 但当心，这片梦境空间维持不了多久. 就像我之前说的...
+Hypno: 嗯？刚才走神了？我可以再讲一次，可这地方撑不了多久。听好了……
 Hypno: [question=5]珍贵的<color=#42f5e6><b>梦境水晶</b></color>出了点意外……它碎了。碎片散落在意识各处。没了它，一切都乱了套。
 [choice]梦境……水晶？[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
 [choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
@@ -50,120 +50,120 @@ Hypno: [question=5]珍贵的<color=#42f5e6><b>梦境水晶</b></color>出了点�
 [title=hypno_choice_2_3_end]
 HYPNO CHOICE 3 PASS
 [title=hypno_choice_3_begin]
-Hypno: 好，好，当然. 没人想在这耽搁太久. 你还有很多地方要去，很多人要见，还有些东西要...取回.
-Hypno: 最后提醒一句. 虽说你只需要进入指定的梦境，但还有一些梦境，可以说...<color=#fffc36><b>隐藏</b></color>在更阴暗的角落.
-Hypno: 换句话说，别让你的探索欲消退得<i>太快</i>. 去吧. 我们都在看着你...[event=0]
+Hypno: 好，好，谁也不愿在这儿久留。你有不少地方要去，不少人要见，还有些东西……得替我取回来。
+Hypno: 还有件事。去我指给你的那几个梦境就够了。不过，某些光照不到的角落……还<color=#fffc36><b>藏着</b></color>别的梦。
+Hypno: 所以嘛，别<i>太早</i>收起你的好奇心。去吧，我们都看着呢……[event=0]
 [title=hypno_choice_3_end]
 [title=hypno_choice_33_begin]
-Hypno: 看来你不想浪费时间，很好. 学得很快. 接下来就看你能否在旅途中保持这份劲头了...[event=2]
-Hypno: 最后提醒一句. 虽说你只需要进入指定的梦境，但还有一些梦境，可以说...<color=#fffc36><b>隐藏</b></color>在更阴暗的角落.
-Hypno: 换句话说，别让你的探索欲消退得<i>太快</i>. 去吧. 我们都在看着你...[event=0]
+Hypno: 一点时间都不肯浪费，很好。你学得很快。但愿上了路，还有这股劲头……[event=2]
+Hypno: 还有件事。去我指给你的那几个梦境就够了。不过，某些光照不到的角落……还<color=#fffc36><b>藏着</b></color>别的梦。
+Hypno: 所以嘛，别<i>太早</i>收起你的好奇心。去吧，我们都看着呢……[event=0]
 [title=hypno_choice_33_end]
 HYPNO CHOICE 3 PASS AGAIN
 [title=hypno_choice_3_1_begin]
-Hypno: 很好. 带着碎片尽快回来. 这个世界的力量每分每秒都在衰弱.
+Hypno: 很好。找到碎片就赶紧回来。每耽搁一秒，这个世界就虚弱一分。
 [title=hypno_choice_3_1_end]
 HYPNO TALK AGAIN
 [title=hypno_0_repeat_begin]
-Hypno: [question=6]嗯...看来你还有疑问? 我已经迫不及待等你踏上旅程了.
+Hypno: [question=6]嗯？还有什么想问的？我可是巴不得你早点动身呢。
 [choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
 [choice]出什么事了？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
-[choice]没什么.[newtalk start=hypno_choice_3_1_begin break=hypno_choice_3_1_end]
+[choice]没事了。[newtalk start=hypno_choice_3_1_begin break=hypno_choice_3_1_end]
 [title=hypno_0_repeat_end]
 ----------------
 [title=hypno_choice_no_begin]
-Hypno: 哼. 抱歉，年纪大了，差点忘了你和我们相处的时间有限. 小心行事...
+Hypno: 哎，瞧我这记性。年纪大了，竟忘了你能在这儿待的时间有限。路上当心……
 [title=hypno_choice_no_end]
 MAIN HUB 02
 [title=hypno_mist_begin]
-Hypno: 看来你收集到了第一块碎片，不错...非常好. 看来这事难不倒你。
-Hypno: 不过我看得出来，你还没仔细想过自己身处怎样的地方。你和其他人一样，只是待在这儿。
-Hypno: [question=7]既然说到他们，你觉得其他人怎么样？
-[choice]他们很友善.[newtalk start=hypno_mist_choice0_begin break=hypno_mist_choice0_end]
-[choice]他们很讨厌.[newtalk start=hypno_mist_choice1_begin break=hypno_mist_choice1_end]
-[choice]他们很霸道.[newtalk start=hypno_mist_choice2_begin break=hypno_mist_choice2_end]
-[choice]我得走了.[newtalk start=hypno_choice_no_begin break=hypno_choice_no_end]
+Hypno: 第一块碎片到手了？不错……很好。看来我没挑错人。
+Hypno: 不过，你恐怕还没想过，自己究竟到了个什么地方。跟这里的其他人一样，来了，也就待下了。
+Hypno: [question=7]说起来，你觉得这一路碰见的人怎么样？
+[choice]挺友善的。[newtalk start=hypno_mist_choice0_begin break=hypno_mist_choice0_end]
+[choice]挺招人烦的。[newtalk start=hypno_mist_choice1_begin break=hypno_mist_choice1_end]
+[choice]总爱管别人。[newtalk start=hypno_mist_choice2_begin break=hypno_mist_choice2_end]
+[choice]我得走了。[newtalk start=hypno_choice_no_begin break=hypno_choice_no_end]
 [title=hypno_mist_end]
 [title=hypno_mist_choice0_begin]
-Hypno: 哼. <b>友善</b>是吗? 用这么简单的词形容这么简单的物种，也不管事实是否如此.
-Hypno: 有人会说这么想太天真了. 那些生物展露的恶意往往比善意更多.
-Hypno: 至于你，你帮忙回收碎片的举动倒是印证了善意的一面. 或许现在下定论还为时过早...?
-Hypno: 闲话少说. 保持警惕. 我会注视着你.
+Hypno: 哼，<b>友善</b>？这么简单的生灵，配这么简单的评语，倒也合适。至于准不准嘛……
+Hypno: 有人会笑你天真。毕竟他们使起坏来，可比行善勤快多了。
+Hypno: 你倒是肯帮我找回碎片，算得上好心。还是说……我也下结论下早了？
+Hypno: 好了，路上多留个心眼。我会看着你的。
 [title=hypno_mist_choice0_end]
 [title=hypno_mist_choice1_begin]
-Hypno: <b>讨厌?</b> 哈哈. 你在开玩笑吧，但对周遭世界如此漠视又无礼的物种，这话倒也有几分道理.
-Hypno: 抱歉——没必要跟你讲这么宽泛又敏感的话题. 你肯定有自己的看法.
+Hypno: <b>招人烦？</b>哈哈，你可真敢说。不过他们对身边的事漠不关心，待人也没什么礼数。倒也不冤。
+Hypno: 抱歉，扯远了。说到这些，想必你心里早有一杆秤。
 Hypno: 纠结太久也没什么意义，不过...我也只是听别人这么说罢了.
-Hypno: 闲话少说. 保持警惕. 我会注视着你.
+Hypno: 好了，路上多留个心眼。我会看着你的。
 [title=hypno_mist_choice1_end]
 [title=hypno_mist_choice2_begin]
-Hypno: 你觉得<b>霸道</b>? 有意思的想法. 我觉得很多人都想摆脱他人的烦扰，自在生活.
-Hypno: 讽刺的是，他们自己却在不知不觉中对他人施压. 不得不说，这是个奇怪又愚昧的循环.
-Hypno: 别让这种无关紧要的间接束缚左右你的决定，这才是明智之举. 我也只是听别人这么说罢了.
-Hypno: 闲话少说. 保持警惕. 我会注视着你.
+Hypno: 你说他们<b>爱管闲事</b>？有意思。依我看，他们个个都巴不得别人少管自己，好落个清静。
+Hypno: 可一转身，自己又忍不住对旁人指手画脚。你管我，我管你，谁也不得清静。真够傻的。
+Hypno: 真要聪明，就别让旁人的闲话替你拿主意。当然，这话也是别人教我的。
+Hypno: 好了，路上多留个心眼。我会看着你的。
 [title=hypno_mist_choice2_end]
 MAIN HUB 03
 [title=hypno_bamboo_begin]
-Hypno: 已经收集到第二块碎片了? 你的速度很快，能撑过这场艰苦考验的耐心也同样难得.
-Hypno: 要是我没被束缚在这个所谓的"梦境枢纽"里，我会出手帮你的. 它现在只剩一副衰败的躯壳，虚弱又不堪一击...
-Hypno: 它和我的力量都在持续衰退. 很快就会只剩下无尽的虚空与空洞的梦境. 你必须加快速度.
-Hypno: 闲话少说. 保持警惕. 我会注视着你.
+Hypno: 第二块也找到了？手脚够快的。能耐着性子熬过那一关，更不容易。
+Hypno: 要不是被困在这所谓的“梦境枢纽”里，我也能帮上忙。你瞧，这地方如今只剩个空壳，一碰就碎……
+Hypno: 枢纽越来越虚弱，我也一样。再拖下去，就只剩一片虚空，连梦里都空无一物了。你得快点。
+Hypno: 好了，路上多留个心眼。我会看着你的。
 [title=hypno_bamboo_end]
 MAIN HUB 05
 [title=hypno_space_begin]
-Hypno: 动作真快...我一直在这边密切关注. 看来你已经走到一半了，很棒.
-Hypno: 梦境是转瞬即逝的东西. 即便你从一个梦境前往下一个，你的一部分也会永远留在原地. 但要当心...
-Hypno: [question=8]很多生物都表里不一. 无论在什么地方，信任都是珍贵的东西. 你信任谁?
-[choice]你.[newtalk start=hypno_space_choice0_begin break=hypno_space_choice0_end]
-[choice]Gogi.[newtalk start=hypno_space_choice1_begin break=hypno_space_choice1_end]
-[choice]我自己.[newtalk start=hypno_space_choice2_begin break=hypno_space_choice2_end]
-[choice]谁都不信.[newtalk start=hypno_space_choice3_begin break=hypno_space_choice3_end]
+Hypno: 这么快就回来了？我一直看着呢。走完一半了，干得漂亮。
+Hypno: 梦一眨眼就散了。可每当你离开一个梦，去往下一个，总有一部分的你会留在那里。还有件事，你得当心……
+Hypno: [question=8]许多家伙都藏着另一副面孔。信任这东西，在哪儿都金贵。你信得过谁？
+[choice]你。[newtalk start=hypno_space_choice0_begin break=hypno_space_choice0_end]
+[choice]戈吉。[newtalk start=hypno_space_choice1_begin break=hypno_space_choice1_end]
+[choice]我自己。[newtalk start=hypno_space_choice2_begin break=hypno_space_choice2_end]
+[choice]谁都不信。[newtalk start=hypno_space_choice3_begin break=hypno_space_choice3_end]
 [title=hypno_space_end]
 [title=hypno_space_choice0_begin]
-Hypno: <b>我?</b> 很感谢你有这份心意，但信任一个刚认识的人实在太过鲁莽.
-Hypno: 不过我也清楚，我对大多数生物都有这种吸引力. 有人说，和气场最有压迫感的人交朋友是件好事.
-Hypno: 话就说到这. 保持警惕. 我会注视着你.
+Hypno: <b>我？</b>承蒙厚爱。可咱们才认识多久，你就敢把身家性命交给我了？
+Hypno: 不过，也难怪。我走到哪儿都讨人喜欢。毕竟，谁不想跟在场最不好惹的那个交个朋友呢？
+Hypno: 今天就聊到这儿。多留个心眼，我会看着你的。
 [title=hypno_space_choice0_end]
 [title=hypno_space_choice1_begin]
 Hypno: <b>戈吉？</b>最需要他的时候，他倒一走了之。这样的守护者，你还信得过？
-Hypno: 相信这么一个粗心又不负责任的家伙说的话，是很不明智的. 不过...我不会干涉你的选择.
-Hypno: 话就说到这. 保持警惕. 我会注视着你.
+Hypno: 他做事马虎，又不肯担责任。我劝你别把他的话当真。不过……信谁随你。
+Hypno: 今天就聊到这儿。多留个心眼，我会看着你的。
 [title=hypno_space_choice1_end]
 [title=hypno_space_choice2_begin]
-Hypno: 这是把双刃剑. 只信任<b>你自己</b>，依然有很多路可走……可有些路，走上去就可能后悔。
-Hypno: 提醒一句...到头来，你会落入怎样的困境，又能不能走出来，到头来都得由你自己负责。
-Hypno: 话就说到这. 保持警惕. 我会注视着你.
+Hypno: 只信<b>自己</b>？这样也能走出不少路来。只是有些路，走上去可就来不及后悔了。
+Hypno: 记住，真要把自己逼进了死胡同，到时候还得靠你自己走出来。
+Hypno: 今天就聊到这儿。多留个心眼，我会看着你的。
 [title=hypno_space_choice2_end]
 [title=hypno_space_choice3_begin]
-Hypno: 洞察力不错，但或许并不明智. 谁都不信就永远不会失望，可把心封得太死...
-Hypno: ...你迟早会遇到独自无法解决的难题. 所以信任要花在刀刃上.
-Hypno: 话就说到这. 保持警惕. 我会注视着你.
+Hypno: 看得倒是透彻。可谁都不信，真就聪明吗？你是不会失望了，可要是把谁都挡在门外……
+Hypno: ……迟早有一天，你会遇上独自应付不了的事。到时候，可得看准了再把后背交出去。
+Hypno: 今天就聊到这儿。多留个心眼，我会看着你的。
 [title=hypno_space_choice3_end]
 MAIN HUB 06
 [title=hypno_mansion_begin]
-Hypno: 这股力量的涌动...这股强烈的能量...我能感受到<color=#42f5e6><b>碎片</b></color>正一点点把力量还给水晶。
-Hypno: [question=9]水晶破碎得越久……局势就越不稳定。 梦境也会变得越发恐怖.
-[choice]我害怕.[newtalk start=hypno_mansion_afraid_begin break=hypno_mansion_afraid_end]
-[choice]我能做到.[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
-[choice]帽子不错.[newtalk start=hypno_mansion_hat_begin break=hypno_mansion_hat_end]
+Hypno: 感觉到了吗？好强的波动……<color=#42f5e6><b>碎片</b></color>正一点点把力量还给水晶。
+Hypno: [question=9]水晶迟迟拼不回去，梦境就越发不稳。接下来你要见到的东西，恐怕会越来越吓人。
+[choice]我有点怕。[newtalk start=hypno_mansion_afraid_begin break=hypno_mansion_afraid_end]
+[choice]我能应付。[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[choice]你这帽子挺好看。[newtalk start=hypno_mansion_hat_begin break=hypno_mansion_hat_end]
 [title=hypno_mansion_end]
 [title=hypno_mansion_afraid_begin]
-Hypno: 恐惧是很自然的感受. 越深入梦境世界，恐惧就会越深. 克服恐惧是你成功的关键...[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+Hypno: 怕是人之常情。越往梦境深处走，你就越害怕。能不能走到最后，就看你敢不敢接着往前了……[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
 [title=hypno_mansion_afraid_end]
 [title=hypno_mansion_hat_begin]
-Hypno: 多谢夸奖，但现在不是说这种轻松幼稚话的时候. 正好提醒你一句，别分心...[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+Hypno: 谢谢。都这时候了，你还有心思看我的帽子？……正好，提醒你一句，别分心。[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
 [title=hypno_mansion_hat_end]
 [title=hypno_mansion0_begin]
-Hypno: 前方的道路绝非胆小者能走的. 你的耐力...毅力...决心...都会受到考验.
-Hypno: 不过梦境空间里或许还有一些受控的区域<color=#fffc36><b>隐藏</b></color>在某些地方.
-Hypno: 祝你好运... 
+Hypno: 接下来的路，光有胆量还不够。你能撑多久，能不能咬牙走到底，很快就知道了。
+Hypno: 不过，梦境里或许还<color=#fffc36><b>藏着</b></color>几处局势尚在掌控之中的地方。
+Hypno: 祝你好运……
 [title=hypno_mansion0_end]
 MAIN HUB 08
 [title=hypno_tower_begin]
-Hypno: 差不多到时候了. <color=#42f5e6><b>水晶</b></color>即将复原，催眠梦境空间即将落幕，力量也将恢复，这一切都要归功于你.
-Hypno: 你一路坚持下来的表现远超预期，为此我要称赞你. 不过旅程还没结束，记住...
-Hypno: 那些卑微的生物会编谎话骗你，他们只想把梦境据为己有. 听信他们是很愚蠢的.
-Hypno: 在最后的时刻直面真实的自己. 克服软弱. 迎接救赎. 直面终局.
+Hypno: 时候快到了。<color=#42f5e6><b>水晶</b></color>就要复原，这场入睡前的幻梦也将落幕。力量终将归来……这一切都得感谢你。
+Hypno: 没想到你真能坚持到这一步。了不起。可还差最后一程，记住……
+Hypno: 那些卑微的家伙只想独占梦境。为了骗你，他们什么谎都编得出来。可别傻到信了他们。
+Hypno: 到了最后一刻，看清你自己。克服软弱，接受救赎，迎接终局。
 [title=hypno_tower_end]
 [title=guide_0_begin]
 ???: 哇，你通关了<b>整个游戏</b>是吗? 至少是通关了主线关卡. 不管怎样，欢迎来到<i>梦境选择枢纽！</i>

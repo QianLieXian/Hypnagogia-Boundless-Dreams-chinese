@@ -1,22 +1,22 @@
 CUTSCENE DIALOGUE HYPNAGOGIA 2
 Angel intro
 [title=angel_0_begin]
-你终于来了
+你终于来了。
 [title=angel_0_end]
 [title=angel_1_begin]
-我们已经等了太久太久
+我们等了好久。
 [title=angel_1_end]
 [title=angel_2_begin]
-但我们还得再等一小会儿
+还得请你再等一会儿。
 [title=angel_2_end]
 [title=angel_3_begin]
-我们比你想象的更需要你
+我们比你想的更需要你。
 [title=angel_3_end]
 [title=angel_4_begin]
-你只需做一件事
+你只需做一件事——
 [title=angel_4_end]
 [title=angel_5_begin]
-那就是<b>入梦</b>
+<b>入梦。</b>
 [title=angel_5_end]
 Cutscene hub intro
 [title=avatar_0_begin]

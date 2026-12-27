@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Text;
@@ -24,7 +24,7 @@ public sealed class DreamOverlay : MonoBehaviour {
    var obj=new GameObject("DreamCN captions");
    DontDestroyOnLoad(obj);
    live=obj.AddComponent<DreamOverlay>();
-   face=Font.CreateDynamicFontFromOSFont(new string[]{"Microsoft YaHei","SimHei"},32);
+   face=new Font(DreamCN.FontPath);
    face.hideFlags=HideFlags.HideAndDontSave;
    Debug.Log("[DreamCN] UI entries: "+map.Count);
   }catch(Exception e){Debug.LogWarning("[DreamCN] "+e.Message);}

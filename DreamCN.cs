@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using TMPro;
 using System;
 using System.IO;
@@ -6,17 +6,32 @@ using System.Collections.Generic;
 using UnityEngine.TextCore.LowLevel;
 
 public static class DreamCN {
- static readonly string[] files={"msyh.ttc","simhei.ttf","simkai.ttf"};
- static readonly string[] names={"Microsoft YaHei","SimHei","KaiTi"};
- static readonly TMP_FontAsset[] faces=new TMP_FontAsset[3];
- static readonly Font[] sources=new Font[3];
- static readonly string fontDir=Environment.GetFolderPath(Environment.SpecialFolder.Fonts);
+ static TMP_FontAsset cn;
+ static Font source;
+ public static string FontPath { get {return Path.Combine(Application.dataPath,"DreamCN/Xiaolai-Regular.ttf");} }
  static bool busy;
+ static readonly List<TextMeshProUGUI> active=new List<TextMeshProUGUI>();
+ static bool subscribed;
+ static void BindCanvas(){
+  if(!cn)return;
+  for(int i=active.Count-1;i>=0;i--){
+   var ui=active[i];
+   if(!ui){active.RemoveAt(i);continue;}
+   if(!ui.isActiveAndEnabled||ui.font!=cn)continue;
+   var cr=ui.canvasRenderer;
+   if(!cr||cr.materialCount<1)continue;
+   var mat=cr.GetMaterial(0);
+   if(!mat||mat.mainTexture!=cn.atlasTexture){
+    var correct=ui.materialForRendering;
+    cr.SetMaterial(correct && correct.mainTexture==cn.atlasTexture?correct:cn.material,0);
+   }
+   cr.SetTexture(cn.atlasTexture);
+  }
+ }
  static readonly Dictionary<string,string> lines=new Dictionary<string,string>();
 
  public static FontEngineError Load(Font f,int size){
-  for(int k=0;k<sources.Length;k++)
-   if(sources[k] && f==sources[k])return FontEngine.LoadFontFace(Path.Combine(fontDir,files[k]),size);
+  if(source && f==source)return FontEngine.LoadFontFace(FontPath,size);
   return FontEngine.LoadFontFace(f,size);
  }
  public static string Read(TextAsset asset){
@@ -33,28 +48,26 @@ public static class DreamCN {
  }
  // Keep the old serialized atlases readable, but never let the legacy engine write into them.
  public static bool Allow(TMP_FontAsset f){
-  if(!f)return false;
-  foreach(var a in faces)if(object.ReferenceEquals(f,a))return true;
-  return false;
+  return cn && f==cn;
  }
- static TMP_FontAsset Create(int k){
-  if(faces[k])return faces[k];
-  if(k!=0 && !File.Exists(Path.Combine(fontDir,files[k])))return Create(0);
-  int size=k==1?20:48;
-  Font source=Font.CreateDynamicFontFromOSFont(names[k],size);
-  if(!source)return k==0?null:Create(0);
-  sources[k]=source;
+ static TMP_FontAsset Create(){
+  if(cn)return cn;
+  source=new Font(FontPath);
   source.hideFlags=HideFlags.HideAndDontSave;
-  TMP_FontAsset cn=TMP_FontAsset.CreateFontAsset(source,size,k==1?2:5,GlyphRenderMode.SDFAA,2048,2048,AtlasPopulationMode.Dynamic,true);
-  if(!cn)return k==0?null:Create(0);
-  faces[k]=cn;
-  if(k==1)cn.atlasTexture.filterMode=FilterMode.Point;
-  cn.name="DreamCN-"+names[k];
-  cn.hideFlags=HideFlags.HideAndDontSave;
-  cn.material.hideFlags=HideFlags.HideAndDontSave;
-  cn.atlasTexture.hideFlags=HideFlags.HideAndDontSave;
-  if(k!=0)cn.fallbackFontAssetTable=new List<TMP_FontAsset>{Create(0)};
-  Debug.Log("[DreamCN] Created "+source.name);
+  cn=TMP_FontAsset.CreateFontAsset(source,48,5,GlyphRenderMode.SDFAA,4096,4096,AtlasPopulationMode.Dynamic,true);
+  if(!cn)throw new InvalidOperationException("Cannot load Xiaolai-Regular.ttf");
+  cn.name="DreamCN-Xiaolai";
+  cn.hideFlags=cn.material.hideFlags=cn.atlasTexture.hideFlags=HideFlags.HideAndDontSave;
+  var chars=new HashSet<char>();
+  for(int i=32;i<127;i++)chars.Add((char)i);
+  foreach(string path in Directory.GetFiles(Path.Combine(Application.dataPath,"DreamCN"))){
+   if(!path.EndsWith(".txt")&&!path.EndsWith(".tsv"))continue;
+   foreach(char c in File.ReadAllText(path))if(c>=128&&(c<0x334||c>0x338))chars.Add(c);
+  }
+  var arr=new char[chars.Count];chars.CopyTo(arr);
+  string missing;
+  cn.TryAddCharacters(new string(arr),out missing,false);
+  Debug.Log("[DreamCN] "+cn.faceInfo.familyName+" glyphs="+chars.Count+" missing="+missing);
   return cn;
  }
  public static void Setup(TMP_Text x){
@@ -64,15 +77,23 @@ public static class DreamCN {
    DreamOverlay.StartOnce();
    string s=DreamOverlay.Translate(x.text);
    if(s!=x.text)x.text=s;
-   bool zh=false;
-   foreach(char c in s)if((c>=0x3000 && c<=0x9fff)||c>=0xff01){zh=true;break;}
-   if(!zh||Allow(x.font))return;
-   string n=x.font?x.font.name.ToLowerInvariant():"";
-   int k=(n.Contains("pixel")||n.Contains("gameboy")||n.Contains("visitor")||n.Contains("pressstart"))?1:
-    (n.Contains("sanafon")||n.Contains("rune")||n.Contains("umeboshi"))?2:0;
-   var cn=Create(k);
-   if(!cn)return;
-   x.font=cn;
+   bool zh=s=="???" || s.StartsWith("©");
+   foreach(char c in s)if(c>=0x3000){zh=true;break;}
+   if(!zh && !Allow(x.font))return;
+   var face=Create();
+   bool change=x.font!=face;
+   if(change)x.font=face;
+   if(!x.fontSharedMaterial || x.fontSharedMaterial.mainTexture!=face.atlasTexture){
+    x.fontSharedMaterial=face.material;
+    x.UpdateMeshPadding();
+   }
+   var ui=x as TextMeshProUGUI;
+   if(ui){
+    if(!subscribed){Canvas.willRenderCanvases+=BindCanvas;subscribed=true;}
+    if(!active.Contains(ui))active.Add(ui);
+    if(change)ui.SetMaterialDirty();
+   }
+   if(!change)return;
    if(s.StartsWith("© 2022 RAPTORSOFT",StringComparison.Ordinal)){
     x.enableWordWrapping=false;
     x.fontSizeMax=Mathf.Max(1,x.fontSize*0.85f);x.fontSizeMin=x.fontSizeMax*0.35f;
