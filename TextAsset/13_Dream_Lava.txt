@@ -2,10 +2,10 @@
 第一幕
 细雨 开场
 [title=devil_0_begin]
-Drizzle: 喂? 喂?! 真是服了, 这底下信号从来都没个准.
+Drizzle: 喂？喂？！服了，这底下的信号就没靠谱过。
 Drizzle: 嗯, 你到底想干嘛? 就这么闯进来? 是来应聘的吧？
 Drizzle: 我得偷偷溜到这儿来, 才能勉强搜到点信号, 马上有个很重要的线上会议要开.
-Drizzle: 我老板<color=#fcbe2b><b>切特</b></color>催了我一整天, 要我写一份详细的社交媒体新股复盘报告.
+Drizzle: 我老板<color=#fcbe2b><b>切特</b></color>催了我一整天，非要我把那几只社交平台新股的走势挨个儿写出份报告来。
 Drizzle: 你要是想找他, 他就在上面办公室里, 跟个疯子似的踱来踱去. 行了别挡着我, 行不?
 [title=devil_0_end]
 [title=devil_0_repeat_begin]

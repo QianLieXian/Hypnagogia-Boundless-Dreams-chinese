@@ -105,7 +105,7 @@ GOGI 介绍
 
 栅栏处的人
 [title=guy_fence_0_begin]
-小 Ollie: [question=08]哇, 你不冷吗? 你几乎什么都没穿.
+小 Ollie: [question=08]哇，你就穿这么点儿？不冷吗？
 如果你没注意到的话, 我们现在可是在暴风雪里.
 [choice]怎么了?[newtalk start=guy_fence_01_begin break=guy_fence_01_end]
 [choice]我没事.[newtalk start=guy_fence_bye_begin break=guy_fence_bye_end]
@@ -117,9 +117,9 @@ GOGI 介绍
 [title=guy_fence_bye_end]
 
 [title=guy_fence_01_begin]
-小 Ollie: 这个广告牌很久以前就倒了... 这条路被所有这些扭曲生锈的金属弄得乱七八糟.
-小 Ollie: 我父母告诉我离远点, 但你知道那只意味着那边肯定有什么有趣的东西.
-小 Ollie: 哪怕这是我做的最后一件事, 我也要找到穿过去的方法![event=8]
+小 Ollie: 这广告牌早就倒啦。你瞧，锈铁皮全拧成一团了，把路堵得死死的。
+小 Ollie: 爸妈说离这儿远点。嘿，他们越这么说，后头就越有好玩的！
+小 Ollie: 我还就不信了，今天非钻过去不可！[event=8]
 [title=guy_fence_01_end]
 
 人 2
@@ -188,15 +188,15 @@ GOGI 介绍
 
 湖边小孩 1
 [title=guy_fence_11_begin]
-小 Ollie: 我正在试图撬开这些板子.
+小 Ollie: 我正撬这几块板子呢。
 它们锈得很厉害所以应该不会花太长时间.
-小 Ollie: 过一会儿再来看看, 到那时我可能已经把它们弄下来了.
+小 Ollie: 过会儿再来呗，说不定那会儿我就撬开啦。
 [title=guy_fence_11_end]
 
 湖边小孩 2
 [title=guy_fence_1_begin]
-小 Ollie: 我早些时候设法从广告牌下面扯下了一块栅栏.
-小 Ollie: 我们小时候常听说这里是某种探险队经过的地方.
+小 Ollie: 我刚从广告牌底下拆掉了一截栅栏。
+小 Ollie: 打小就听大人说，有支探险队从这里经过。
 小 Ollie: 不过那是很久以前的事了, 在我出生之前.
 我想他们从来没有找到那个失踪的家伙.
 小 Ollie: 无论如何, 小心点.
@@ -432,19 +432,19 @@ GOGI 介绍
 [title=guy_ghost_final1_end]
 
 [title=guy0_snowball0_begin]
-小 Tilly: 在外面看来这可能只是一片冰冻的废土, 但对我们来说它就是一个大游乐场.
-小 Tilly: 许多成年人总是满腹牢骚地在这里走来走去, 所以我们试图在我们能做的一切事情中找到乐趣, 以此来抵消这种情绪.
-小 Tilly: 哎哟! 嘿, 这不公平 Lucas!
+小 Tilly: 你们看这儿，八成觉得除了冰还是冰。我们可有一整座游乐场呢！
+小 Tilly: 大人们走到哪儿都在唉声叹气。咱们得多找点乐子，把那些叹气声盖过去！
+小 Tilly: 哎哟！卢卡斯，你耍赖！
 [title=guy0_snowball0_end]
 
 [title=guy0_snowball1_begin]
-小 Tilly: 我想知道 Ollie 到底有没有把旧广告牌旁边的那道栅栏拆掉.
-小 Tilly: 他错过了所有这些激烈的雪地活动. 哎好吧.
+小 Tilly: 也不知道奥利把旧广告牌旁边那截栅栏拆下来没有。
+小 Tilly: 这么热闹的雪仗他都赶不上。唉，随他吧。
 [title=guy0_snowball1_end]
 
 [title=guy0_snowball2_begin]
-小 Tilly: 糟糕, 我还以为我们能真正踏上 Ollie 发现的那条小径, 最终看看上面有什么.
-小 Tilly: 等等, 什么? 你在那场大雪崩之后上去了?!
+小 Tilly: 啊？我还盼着能顺着奥利发现的小路爬上去，看看顶上有啥呢。
+小 Tilly: 等会儿！那么大的雪崩过后，你居然爬上去了？！
 你比我们三个加起来还要勇敢!
 [title=guy0_snowball2_end]
 
@@ -452,11 +452,11 @@ GOGI 介绍
 小 Lucas: 哈哈! 嘿, 小心点!
 这是一场重要的战斗, 我必须保住我雪球冠军的头衔!
 小 Lucas: 我不需要任何增援, 但还是谢谢. 此外, 我的堡垒掩护不了两个人, 所以快走开!
-小 Lucas: 也许去旧广告牌那边和那个不合群的 Ollie 一起玩.
+小 Lucas: 要不去旧广告牌那儿找奥利玩？他又一个人躲那儿去了。
 [title=guy1_snowball0_end]
 
 [title=guy1_snowball1_begin]
-小 Lucas: Ollie 一直在炒作那道破栅栏的另一边可能有什么.
+小 Lucas: 奥利整天念叨那道破栅栏，说后头准藏着什么好东西。
 小 Lucas: 弄得我自己都有点好奇了... 我可能会去看看.
 我打赌肯定超级无聊, 不管那是什么.
 [title=guy1_snowball1_end]
@@ -464,7 +464,7 @@ GOGI 介绍
 [title=guy1_snowball2_begin]
 小 Lucas: 我就知道那条旧小径没戏!
 不过我得说那场雪崩真是太棒了.
-小 Lucas: Ollie 就是喋喋不休地说着什么疯狂的残影或微风或者不管是什么从他身边经过的东西.
+小 Lucas: 奥利一直嚷嚷，说有东西从他身边嗖地过去了。一会儿说是个影子，一会儿又说是阵风。谁知道呢。
 我可是什么都没看到...
 [title=guy1_snowball2_end]
 

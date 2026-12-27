@@ -2,51 +2,51 @@ Main Hub Dialogue
 MAIN HUB 00
 HYPNO INTRO
 [title=hypno_0_intro_begin]
-???: 嗯...你似乎误闯入了一场奇妙的梦境. 有意思. 真是...凑巧.[event=1]
-???: 欢迎来到你已知一切的枢纽。只可惜，你现在知道的还很少。
+???: 嗯……你一头撞进了个不得了的梦里。真有意思。怎么偏偏……这么巧呢？[event=1]
+???: 欢迎来到梦境枢纽。你所熟悉的一切都在这里交汇。可惜嘛……眼下你熟悉的东西还真不多。
 ???: 眼下出了点乱子。等你弄清来龙去脉，也许能帮上忙。
-Hypno: 抱歉，是我失礼了. 我名叫<color=#b642f5><b>Hypno</b></color>... 是此地的<i>守护者</i>.
-Hypno: [question=0]你大概有很多问题。也许一个也不想问。
-[choice]我们在哪?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
-[choice]发生什么事了?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
-[choice]够了.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+Hypno: 瞧我，都忘了自我介绍。我叫<color=#b642f5><b>希普诺</b></color>，是这里的<i>守护者</i>。
+Hypno: [question=0]想问什么就问吧。要是没什么想问的，咱们就往下说。
+[choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]出什么事了？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]我没别的要问了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
 [title=hypno_0_intro_end]
 HYPNO CHOICE 1 WHERE
 [title=hypno_choice_1_begin]
-Hypno: 我们当然是在<color=#fffc36><b>梦境枢纽</b></color>里. 它打哪儿来的并不重要。对你来说，这里就是个过路的地方。
-Hypno: [question=1]这是一片临时空间，用来在不同世界之间穿梭. 打个比方，就像一套相互连通的管道与隧道.
-[choice]发生什么事了?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
-[choice]够了.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+Hypno: 这里当然是<color=#fffc36><b>梦境枢纽</b></color>。它是怎么来的，你暂时不用操心。你会经常从这儿经过。
+Hypno: [question=1]打个比方，每个世界都伸出一条隧道，而这些隧道恰好在你脚下交汇。想去别处，得先从这儿中转。
+[choice]出什么事了？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]我没别的要问了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
 [title=hypno_choice_1_end]
 [title=hypno_choice_2_begin]
 Hypno: [question=2]珍贵的<color=#42f5e6><b>梦境水晶</b></color>出了点意外……它碎了。碎片散落在意识各处。没了它，一切都乱了套。
-[choice]梦境...水晶?[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
-[choice]我们在哪?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
-[choice]够了.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[choice]梦境……水晶？[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]我没别的要问了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
 [title=hypno_choice_2_end]
 HYPNO CHOICE 2-1 CRYSTAL
 [title=hypno_choice_2_1_begin]
 Hypno: 没错，就是<color=#42f5e6><b>梦境水晶</b></color>. 你可以把它看作一颗跳动的心脏，承载着你想象过的一切，也承载着你还未曾想象的事物。看，就悬在我们头顶。
 Hypno: [question=3]它完好时，意识和潜意识都在它的调节下运转。一旦碎裂，一切就会失去约束，任意生长。
 [choice]碎片?[newtalk start=hypno_choice_2_2_begin break=hypno_choice_2_2_end]
-[choice]我们在哪?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
-[choice]够了.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]我没别的要问了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
 [title=hypno_choice_2_1_end]
 HYPNO CHOICE 2-2 REMNANTS
 [title=hypno_choice_2_2_begin]
 Hypno: 没错...有了你的帮助，我们就能把<color=#42f5e6><b>梦境水晶</b></color>的碎片带回枢纽，让这个世界恢复<i>平衡</i>。
-Hypno: [question=4]穿过传送门前往各个梦境，寻找水晶的碎块. 这就是你的任务，你的使命.
+Hypno: [question=4]穿过传送门，到各个梦境里找回水晶碎片。这就是我要托付给你的事。
 [choice]再说一遍.[newtalk start=hypno_choice_2_3_begin break=hypno_choice_2_3_end]
-[choice]我们在哪?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
 [choice]我准备好了.[newtalk start=hypno_choice_33_begin break=hypno_choice_33_end]
 [title=hypno_choice_2_2_end]
 HYPNO CHOICE 2-3 REPEAT
 [title=hypno_choice_2_3_begin]
 Hypno: 嗯? 你刚才没在听吗? 我再解释一次. 但当心，这片梦境空间维持不了多久. 就像我之前说的...
 Hypno: [question=5]珍贵的<color=#42f5e6><b>梦境水晶</b></color>出了点意外……它碎了。碎片散落在意识各处。没了它，一切都乱了套。
-[choice]梦境...水晶?[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
-[choice]我们在哪?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
-[choice]够了.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[choice]梦境……水晶？[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]我没别的要问了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
 [title=hypno_choice_2_3_end]
 HYPNO CHOICE 3 PASS
 [title=hypno_choice_3_begin]
@@ -66,8 +66,8 @@ Hypno: 很好. 带着碎片尽快回来. 这个世界的力量每分每秒都在
 HYPNO TALK AGAIN
 [title=hypno_0_repeat_begin]
 Hypno: [question=6]嗯...看来你还有疑问? 我已经迫不及待等你踏上旅程了.
-[choice]我们在哪?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
-[choice]发生什么事了?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]这是哪儿？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]出什么事了？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
 [choice]没什么.[newtalk start=hypno_choice_3_1_begin break=hypno_choice_3_1_end]
 [title=hypno_0_repeat_end]
 ----------------
@@ -125,7 +125,7 @@ Hypno: 不过我也清楚，我对大多数生物都有这种吸引力. 有人�
 Hypno: 话就说到这. 保持警惕. 我会注视着你.
 [title=hypno_space_choice0_end]
 [title=hypno_space_choice1_begin]
-Hypno: <b>Gogi?</b> 你真觉得这个玩忽职守的梦境守护者值得信任? 最需要他的时候，他直接抛下了自己的职责.
+Hypno: <b>戈吉？</b>最需要他的时候，他倒一走了之。这样的守护者，你还信得过？
 Hypno: 相信这么一个粗心又不负责任的家伙说的话，是很不明智的. 不过...我不会干涉你的选择.
 Hypno: 话就说到这. 保持警惕. 我会注视着你.
 [title=hypno_space_choice1_end]

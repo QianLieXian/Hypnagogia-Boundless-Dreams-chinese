@@ -167,7 +167,7 @@
 ???: [question=4]如果你想得到答案, 我可以解答你所有的疑问.
 [choice]你是什么?[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
 [choice]我在追寻什么?[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
-[choice]Gogi在哪里?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]戈吉在哪儿？[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
 [choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
 [title=angel_big_0_end]
 天使选项1
@@ -176,7 +176,7 @@
 ???: 时至今日发生的一切, 都是仅凭我的意志预先定下的进程.
 ???: [question=5]你的行动、你的选择、你触动过的生命, 共同将你引向了这里. 无论好坏, 皆是宿命.
 [choice]我在追寻什么?[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
-[choice]Gogi在哪里?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]戈吉在哪儿？[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
 [choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
 [title=answer_angel_1_end]
 天使选项2
@@ -184,7 +184,7 @@
 ???: 你在追寻虚空梦之水晶的完整形态. 这段追寻的时间, 远比你能想象的更漫长. 重聚水晶是解开一切的关键.
 ???: [question=6]最后一块碎片完好无损, 自被带到这里起便从未被动过. 但追寻它的人, 不止你一个.
 [choice]你是什么?[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
-[choice]Gogi在哪里?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]戈吉在哪儿？[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
 [choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
 [title=answer_angel_2_end]
 天使选项3
