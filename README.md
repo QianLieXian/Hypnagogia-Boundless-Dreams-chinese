@@ -1,6 +1,6 @@
 # Hypnagogia: Boundless Dreams｜无限之梦 · 简体中文补丁
 
-适用于 Steam Windows 64 位版。**[下载 DreamCN-v0.4.1-beta.zip](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases/download/Chinese-v0.4.1-beta/DreamCN-v0.4.1-beta.zip)**　·　[版本记录](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases)　·　[反馈问题](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/issues)
+适用于 Steam Windows 64 位版。**[下载 DreamCN-v0.4.1-beta.zip](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/raw/refs/heads/dreamcn-v0.4-beta/DreamCN-v0.4.1-beta.zip)**　·　[版本记录](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases)　·　[反馈问题](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/issues)
 
 压缩包只包含安装脚本、补丁源码、中文文本和编译依赖。无需下载整包或替换 data.unity3d。首次安装可以直接用 Steam 游戏目录，不必先装旧版汉化。
 
@@ -35,4 +35,3 @@
 - [TextAsset](TextAsset) 中的方括号指令、事件编号、换行标记及角色脚本名参与剧情逻辑，编辑时请保留。修改后可将对应 TXT 复制到已安装的 DreamCN 文件夹，重新启动游戏。
 - [Interface.tsv](Interface.tsv) 每行由匹配键和译文组成，以制表符分隔。较长的原文使用规范化后的 SHA-256 作为匹配键。手写换行使用 \n。
 - [历史版本 v0.3](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases/tag/Chinese-v0.3) 使用不同的资源包方案。旧版曾使用 [小赖字体](https://github.com/lxgw/kose-font)，感谢 lxgw。tools 里的 v0.2 重建脚本仅供维护旧版。
-
