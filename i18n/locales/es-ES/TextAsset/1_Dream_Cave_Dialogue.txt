@@ -1,0 +1,263 @@
+Diálogos de la cueva · Historia principal
+Gogi
+[title=Gogi_0_begin]
+???: ¡Je, je, hola! ¡Me hace <i>tantísima</i> ilusión volver a verte! ¿No te acuerdas de mí? Soy tu viejo amigo, <color=#fcbe2b><b>¡Gogi!</b></color>
+"戈吉": ¡Cuánto tiempo! A todo esto, parece que los dos hemos acabado en este agujero húmedo y apestoso.
+"戈吉": ¡Aunque esos cristales son bonitos! Y me parece que un poco más allá he visto otro <color=#03cffc><b>todavía más brillante</b></color>.
+"戈吉": ¡Deberías ir a verlo! Seguro que te quedaría genial de recuerdo.
+"戈吉": ¡Pues que te [jitter=5 angle=0]diviertas![/jitter]
+[title=Gogi_0_end]
+Cartel
+[title=signpost_0_begin]
+En el suelo hay clavado un cartel que apenas se tiene en pie. Tiene un aviso escrito deprisa.
+<b><color=#ff0000>¡Peligro!</color> Galería derrumbada. Podría ceder de nuevo en cualquier momento. ¡Cuidado con los desprendimientos!</b>
+[title=signpost_0_end]
+Antes del encargo
+[title=Scroblin_0_begin]
+工人斯科罗布林: ¿Eh? ¿Quién eres? ¿Otra cara nueva? Bah. La <color=#fcbe2b><b>capataz Fran</b></color> habrá pillado a otro pringado.
+工人斯科罗布林: No te pares a hablar. Si nos pilla, nos pone de patitas en la calle. Y capaz es de quitarnos parte de la paga.
+工人斯科罗布林: Si quieres trabajo, habla con la capataz. Andará por aquí cerca.
+[title=Scroblin_0_end]
+[title=pickaxe_0_begin]
+Hay un <color=yellow><b>pico</b></color> viejo. En el hierro lleva grabado «Gib».
+Mejor no coger lo que no es tuyo. Lo dejas donde está.
+[title=pickaxe_0_end]
+[title=pickaxe_00_begin]
+Parece el <color=yellow>pico</color> de Gib. A lo mejor te sirve.
+Si se lo pides, quizá te lo preste.
+[title=pickaxe_00_end]
+[title=Stegz_0_begin]
+工人斯泰格兹: Dicen que uno de nuestros sabios bajó y se ha quedado atrapado.
+工人斯泰格兹: ¡Qué idiota! Seguro que movió una piedra y acabó enterrado ahí abajo.
+工人斯泰格兹: ¡Necesito a alguien que sepa picar, ya! ¡Mierda, ¿dónde se ha metido <color=#fcbe2b>Gib</color>?!
+[title=Stegz_0_end]
+[title=rockwall_0_begin]
+Un montón de peñascos irregulares y mal asentados. No sabes si van a ceder, así que de momento no los tocas.
+[title=rockwall_0_end]
+[title=Og_0_begin]
+监工奥格: <i>¡Eh! ¡Eh!</i> ¡Nada de cháchara en horario de trabajo! ¡Volved al tajo o habrá consecuencias!
+监工奥格: La capataz Fran me ha puesto a vigilaros, pandilla de vagos. ¡Y no pienso pasaros ni una!
+监工奥格: ¡Me voy a comer en media hora, así que dadle caña! Como pille a alguno escaqueándose…
+[title=Og_0_end]
+[title=worker0_0_begin]
+工人: ¿No ves que estoy ocupado? ¡Vete a incordiar a otro!
+[title=worker0_0_end]
+[title=worker1_0_begin]
+工人: Llevo once horas picando sin parar. Dos minutos de descanso serían la gloria.
+[title=worker1_0_end]
+[title=worker2_0_begin]
+工人: La capataz dice que ha visto una <color=#03cffc><b>reliquia</b></color> rara encima de esa plataforma. No llegamos, así que qué más da.
+[title=worker2_0_end]
+[title=worker3_0_begin]
+工人: Este trabajo es una mierda, pero mi familia lleva generaciones aquí. No sé hacer otra cosa.
+[title=worker3_0_end]
+[title=Gibb_0_begin]
+懒鬼吉布: Mmm… ¿Eh? ¿Hay alguien?
+懒鬼吉布: Vale, vale, ya estoy despierto. ¿Qué quieres?
+[title=Gibb_0_end]
+[title=Gibb_1_begin]
+懒鬼吉布: Joder, ¿vienes a decirme que vuelva al tajo? No hay quien se eche una cabezada en paz.
+懒鬼吉布: ¿Qué más da? No doy palo al agua más de quince minutos al día.
+懒鬼吉布: No es que sea vago… ¡es que me da igual! Piensa lo que te dé la gana.
+懒鬼吉布: Desde que apareció esa <color=#03cffc><b>reliquia</b></color>, la puñetera capataz no piensa en otra cosa. Ya ni mira cuántos cristales sacamos.
+懒鬼吉布: Si la buscas, está en la cresta de ahí delante. Suerte, colega. A ver si la pillas de buen humor.
+[title=Gibb_1_end]
+[title=Gibb_11_begin]
+懒鬼吉布: ¿Sigues dando vueltas por aquí? Y yo que pensaba que el vago con fama era yo.
+懒鬼吉布: ¿A qué esperas? ¡Sube a ver a la <color=#fcbe2b><b>capataz</b></color>!
+[title=Gibb_11_end]
+[title=Fran_0_begin]
+工头弗兰: ¿Eh? Oye, te hablo a ti. ¡Sí, a <b>ti</b>!
+工头弗兰: ¡Eres el inútil más vago que he visto! Debes de haber salido de la cadena de montaje de obreros inservibles.
+工头弗兰: Me dejo de cortesías y voy al grano. Escucha, renacuajo: tengo un trabajo importante para ti.
+工头弗兰: ¿Ves esa plataforma tan mona que flota ahí? ¿Y el <color=#03cffc><b>fragmento</b></color> que brilla encima?
+工头弗兰: Es <b>mío</b>. Lo encontré yo. ¡Desde ahora me pertenece y no hay más que hablar!
+工头弗兰: [question=00]Y tú… Hoy estoy de buen humor. Adivina qué quiero que hagas.
+[choice]¿Tomarme un descanso?[newtalk start=answer0_Fran_begin break=answer0_Fran_end]
+[choice]¿Irme a casa?[newtalk start=answer1_Fran_begin break=answer1_Fran_end]
+[choice]Traértelo…[newtalk start=answer2_Fran_begin break=answer2_Fran_end]
+[title=Fran_0_end]
+[title=Fran_01_begin]
+工头弗兰: [question=01]¡Vuelve a intentarlo, chaval!
+[choice]¿Tomarme un descanso?[newtalk start=answer0_Fran_begin break=answer0_Fran_end]
+[choice]¿Irme a casa?[newtalk start=answer1_Fran_begin break=answer1_Fran_end]
+[choice]Traértelo…[newtalk start=answer2_Fran_begin break=answer2_Fran_end]
+[title=Fran_01_end]
+[title=answer0_Fran_begin]
+工头弗兰: ¡Ja, ja! ¡Qué <b>gracia</b>! ¿Descansar? ¡Puedo dejarte tumbado con la cara hinchada![newtalk start=Fran_01_begin break=Fran_01_end]
+[title=answer0_Fran_end]
+[title=answer1_Fran_begin]
+工头弗兰: ¿A casa? ¡Esta es tu casa, desagradecido! Es la mejor que vas a tener. ¡Hazte a la idea![newtalk start=Fran_01_begin break=Fran_01_end]
+[title=answer1_Fran_end]
+[title=answer2_Fran_begin]
+工头弗兰: ¡Has acertado! Hay un problema… Para llegar hasta ahí hace falta la antigua magia de la cueva.
+工头弗兰: Pero mi sabio de pacotilla, <color=#fcbe2b><b>Bernard</b></color>, no aparece. Estará echando la siesta en lo hondo de la mina, como siempre.
+工头弗兰: ¡Encuéntralo y dile que venga corriendo a tender un puente hasta la <color=#03cffc><b>reliquia</b></color>!
+工头弗兰: ¿A qué esperas? ¡<b>Muévete</b>!
+[title=answer2_Fran_end]
+--------------------
+Después del encargo
+[title=Fran_1_begin]
+工头弗兰: ¡¿Y tú qué haces aquí?! ¡Largo, a buscar al sabio!
+工头弗兰: ¿Te esperas una recompensa? ¡A lo mejor se lo sabe alguno de esos <b>vagos</b>!
+[title=Fran_1_end]
+[title=Gibb_2_begin]
+懒鬼吉布: ¿Qué te ha mandado hacer? Típico de Fran: encargar a otro lo más inútil que se le ocurra.
+懒鬼吉布: Hazme caso, la vida es demasiado corta para pasársela arrastrándose de un recado a otro. Pero tú verás.
+懒鬼吉布: Yo no pienso seguir haciendo el ridículo aquí. Dejo la mina para siempre.
+懒鬼吉布: Si te empeñas en hacerle caso a la capataz, quédate con mi pico. Lo dejé… por aquí en algún sitio.
+懒鬼吉布: Suerte, pringado.
+[title=Gibb_2_end]
+[title=Stegz_Pickaxe_begin]
+工人斯泰格兹: ¡Maldito <color=#fcbe2b><b>Gib</b></color>! Tendría que haber venido a limpiar los escombros. ¡¿Dónde se ha metido ese vago?!
+[title=Stegz_Pickaxe_end]
+[title=pickaxe_1_begin]
+Seguro que es el <color=yellow><b>pico</b></color> de Gib. Ya no le hará falta.
+Está encajado bajo las rocas, pero consigues sacarlo y llevártelo. Ojalá todavía sirva de algo este hierro oxidado…
+[title=pickaxe_1_end]
+[title=Busy_1_begin]
+(Están trabajando a destajo).
+[title=Busy_1_end]
+[title=Og_1_begin]
+监工奥格: Haría lo que fuera por una parte de esa misteriosa <color=#03cffc><b>reliquia</b></color> de la que tanto habla la capataz.
+监工奥格: Yo curro más en un día que ella en una semana. ¿Y a cambio? Nada de nada.
+监工奥格: [question=01]Bah, qué más da. En cuanto la tenga la va a vender. Menuda potra tiene la muy… Digo, qué lista es.
+[choice]Tú vales más que ella.[newtalk start=answer_1_og_begin break=answer_1_og_end]
+[choice]Te toca aguantar.[newtalk start=answer_2_og_begin break=answer_2_og_end]
+[title=Og_1_end]
+[title=answer_1_og_begin]
+监工奥格: <i>Eso es…</i> ¡Eso mismo! ¡Tienes razón! Yo valgo más que ella. A esa gorda le llegará su hora…
+监工奥格: ¡Y entonces me pondré al mando! Arreglaré esto y sacaremos más cristales. ¡Ya lo tengo todo pensado![event=9]
+[title=answer_1_og_end]
+[title=answer_2_og_begin]
+监工奥格: ¿Q-qué has dicho? No tienes ni puta idea. Eres un don nadie. Si no tuviera tanto trabajo, te daba una buena lección.
+监工奥格: ¡Piérdete, chaval! Ahora todo el mundo tiene algo que decir… Ni respirar le dejan a uno.[event=8]
+[title=answer_2_og_end]
+[title=og_bad_begin]
+监工奥格: ¡Quítate de en medio, chaval! No tengo tiempo para tus tonterías.
+[title=og_bad_end]
+[title=og_good_begin]
+监工奥格: No estás mal, chaval. Me acordaré la próxima vez. Vuelve a trabajar antes de que cambie de idea.
+[title=og_good_end]
+[title=Scroblin_1_begin]
+工人斯科罗布林: Uf. Luego me escaqueo un rato. Estos picos pesan más de lo que parece.
+工人斯科罗布林: [question=00]¿Qué tal una copa al salir del trabajo?
+[choice]Suena bien.[newtalk start=answer_1_scroblin_begin break=answer_1_scroblin_end]
+[choice]Suena aburrido.[newtalk start=answer_2_scroblin_begin break=answer_2_scroblin_end]
+[title=Scroblin_1_end]
+[title=answer_1_scroblin_begin]
+工人斯科罗布林: Eso me gusta oír. Se lo digo a alguien todos los días y eres la primera persona que acepta.
+工人斯科罗布林: Diga lo que diga la capataz, a mí me caes bien, chaval.[event=11]
+[title=answer_1_scroblin_end]
+[title=answer_2_scroblin_begin]
+工人斯科罗布林: Bah, tampoco hacía falta ponerse así. Con esos aires no vas a durar mucho por aquí.
+工人斯科罗布林: Que paguen mal lo aguanto, pero no soporto que los compañeros sean unos bordes. Da igual, le pregunto a otro.[event=10]
+[title=answer_2_scroblin_end]
+[title=scroblin_bad_begin]
+工人斯科罗布林: !@#$%&' Cabrones avariciosos…
+[title=scroblin_bad_end]
+[title=scroblin_good_begin]
+工人斯科罗布林: ¡Eso! Unas horitas más y nos vamos a casa.
+[title=scroblin_good_end]
+[title=Stegz_1_begin]
+工人斯泰格兹: Oye, ¿de dónde has sacado ese pico? Se parece al de Gib. Él tenía que picar los escombros, pero tú también sirves.
+工人斯泰格兹: Vale… A ver si revientas ese montón de una buena. Yo me quedo aquí atrás…
+[title=Stegz_1_end]
+[title=rockwall_1_begin]
+Alzas el pico hasta el hombro y te preparas para darle. Pesa bastante más de lo que parece.[event=2]
+…y descargas un <i>golpe tremendo</i>.
+La pared no aguanta nada. Y, como era de esperar, el pico oxidado tampoco. Estupendo…
+Da igual. Al menos ya puedes bajar a la mina en vagoneta.
+[title=rockwall_1_end]
+[title=Stegz_2_begin]
+工人斯泰格兹: Bueno, tampoco ha sido para tanto. Podrías haberla picado un poco más. En fin, aviso a la capataz.
+工人斯泰格兹: No te entretengas en la mina profunda. El de ahí abajo no merece que te preocupes.
+[title=Stegz_2_end]
+[title=minecart_go_begin]
+[question=1]Aquí hay una vagoneta vieja. ¿Bajas en ella a la mina?
+[choice]Parece divertido.[newtalk start=answer_yes_minecart_0_begin break=answer_yes_minecart_0_end]
+[choice]Es una locura.[newtalk start=answer_no_minecart_begin break=answer_no_minecart_end]
+[title=minecart_go_end]
+[title=answer_yes_minecart_0_begin]
+Las ruedas viejas y endebles empiezan a girar. ¡Agárrate![event=0]
+[title=answer_yes_minecart_0_end]
+[title=minecart_back_begin]
+[question=1]¿Volver en la vagoneta?
+[choice]Claro.[newtalk start=answer_yes_minecart_1_begin break=answer_yes_minecart_1_end]
+[choice]Mejor no.[newtalk start=answer_no_minecart_begin break=answer_no_minecart_end]
+[title=minecart_back_end]
+[title=answer_yes_minecart_1_begin]
+La vagoneta se pone en marcha con un chirrido. Parece que se va a desarmar en cualquier momento…[event=1]
+[title=answer_yes_minecart_1_end]
+[title=answer_no_minecart_begin]
+No tocas la vagoneta.
+[title=answer_no_minecart_end]
+[title=minecart_broken_begin]
+Esta vagoneta herrumbrosa y destartalada no va a moverse más. Buen trabajo, vieja amiga.
+[title=minecart_broken_end]
+[title=Bernard_1_begin]
+贤者伯纳德: ¡Ah, hola! ¿No es precioso cómo brillan estos cristales? A veces me quedo embobado mirándolos.
+贤者伯纳德: [question=2]¿A qué has bajado? ¿También huyes de esa desquiciada de la capataz?
+[choice]A mirar las piedras.[newtalk start=answer_sage_1_begin break=answer_sage_1_end]
+[choice]¡Necesito tu magia![newtalk start=answer_sage_0_begin break=answer_sage_0_end]
+[title=Bernard_1_end]
+[title=answer_sage_1_begin]
+贤者伯纳德: Ya ves, brillan más a estas alturas del año. No tanto como esa <color=#03cffc><b>reliquia</b></color> rara de arriba, pero tampoco están mal.
+贤者伯纳德: Quédate a mirarlos conmigo. Ya verás cómo se te derriten las preocupaciones. Hay lava, ¿lo pillas?[event=4]
+[title=answer_sage_1_end]
+[title=Bernard_repeat_begin]
+贤者伯纳德: [question=3]¿Eh? ¿Algo más? De la capataz no quiero ni hablar, claro.
+[choice]¡Qué bonitas son las piedras![newtalk start=answer_sage_1_begin break=answer_sage_1_end]
+[choice]La capataz…[newtalk start=answer_sage_0_begin break=answer_sage_0_end]
+[title=Bernard_repeat_end]
+[title=answer_sage_0_begin]
+贤者伯纳德: Ay. Fran quiere que suba, ¿verdad? Seguro que es por ese fragmento que tanto le atrae.
+贤者伯纳德: Te aseguro que dárselo a Fran sería un desastre. No soy sabio en vano: esa piedra solo traerá desgracias.
+贤者伯纳德: [question=4]Soy viejo y estoy cansado. No voy a trabajar más para esa loca maleducada. A menos que…
+[choice]¿A menos que…?[newtalk start=answer_sage_yes_begin break=answer_sage_yes_end]
+[choice]Como quieras.[newtalk start=answer_sage_no_begin break=answer_sage_no_end]
+[title=answer_sage_0_end]
+[title=answer_sage_0_repeat_begin]
+贤者伯纳德: [question=4]Soy viejo y estoy cansado. No voy a trabajar más para esa loca maleducada. A menos que…
+[choice]¿A menos que…?[newtalk start=answer_sage_yes_begin break=answer_sage_yes_end]
+[choice]Como quieras.[newtalk start=answer_sage_no_begin break=answer_sage_no_end]
+[title=answer_sage_0_repeat_end]
+[title=answer_sage_yes_begin]
+贤者伯纳德: A menos que… ¡te lleves el fragmento antes que ella! Sácalo de esta cueva húmeda y asquerosa y no vuelvas jamás.
+贤者伯纳德: ¿Trato hecho? ¡Bien! Voy a darle una lección a Fran. No todo cuanto se le antoje tiene que ser suyo.
+贤者伯纳德: En tantos años he aprendido una cosa: ¡si quieres algo, te lo tienes que ganar!
+贤者伯纳德: Estoy harto de que Fran se crea con derecho a todo. A ver si así aprende.
+贤者伯纳德: ¡Vale! Así quedamos. Nos vemos arriba. No te acerques demasiado a lo que quema detrás de mí al volver, ¿me oyes?[event=3]
+[title=answer_sage_yes_end]
+[title=answer_sage_no_begin]
+贤者伯纳德: Así sí, así sí… ¡Justo lo que quería! Qué paz se queda aquí abajo sin el tintineo de los picos.[event=5]
+[title=answer_sage_no_end]
+--------------------
+Encargo final: (los mineros y el sabio rodean a Fran; el vago de Gib se ha marchado)
+[title=Workers_0_begin]
+(Todos esperan impacientes).
+[title=Workers_0_end]
+[title=Fran_2_begin]
+工头弗兰: <b>¡Por fin!</b> Voy a echarle mano a ese precioso <color=#03cffc><b>fragmento</b></color> flotante.
+工头弗兰: Desde que apareció me atraía, como por arte de magia. Ya es mío.
+工头弗兰: ¡Sabio! ¡Usa tu magia y tiéndeme un puente!
+[title=Fran_2_end]
+[title=Bernard_2_begin]
+(El sabio parece concentrado en el hechizo).
+贤者伯纳德: <i>Chist, chist</i> (¡No me creo que haya subido para esto! Menudo suplicio de oficio me ha tocado).
+贤者伯纳德:(Oye, en cuanto aparezca el puente, salta y llévate el <color=#03cffc><b>fragmento</b></color>).
+贤者伯纳德:(Haz lo que quieras con él. Pero acuérdate: dárselo a la capataz sería una idea pésima).
+贤者伯纳德:(Bah. Cuando acabe todo este lío, me voy a jubilar. Estos huesos se merecen un descanso).[event=6]
+工头弗兰: ¡Haz el maldito puente de una vez, Bernard! ¡No tengo todo el día, viejo![event=7]
+贤者伯纳德: Ah, ejem… ¡S-sí! ¡Plataformas mágicas, apareced! ¡<b>Alakazam</b>!
+[title=Bernard_2_end]
+[title=Fran_03_begin]
+工头弗兰: ¡Eh, alto! ¡Ese <color=#03cffc><b>artefacto</b></color> es mío! ¡Detenedlo! [jitter=5 angle=0]¡Nooooo![/jitter]
+[title=Fran_03_end]
+Regreso del nivel oculto
+[title=bernard_quit_begin]
+贤者伯纳德: ¡Cielos! ¿Estás bien? ¡Te he visto saltar a la lava y creía que te ibas a fundir al instante!
+贤者伯纳德: Y no te ha pasado nada de milagro. Qué persona más rara eres. En fin… a lo que íbamos…
+贤者伯纳德: Fran todavía espera que suba a por la dichosa <color=#03cffc><b>reliquia</b></color>. Te acuerdas del trato, ¿no?
+贤者伯纳德: Bien. Pues queda dicho. Nos vemos arriba. Y no vuelvas a caerte a la lava, ¿me oyes?[event=3]
+[title=bernard_quit_end]

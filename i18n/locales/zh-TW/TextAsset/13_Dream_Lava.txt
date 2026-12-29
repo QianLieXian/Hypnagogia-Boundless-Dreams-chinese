@@ -1,0 +1,321 @@
+熔岩秘夢 NPC 對話
+第一幕
+細雨 開場
+[title=devil_0_begin]
+Drizzle: 喂？喂？！服了，這底下的信號就沒可靠過。
+Drizzle: 嗯，你到底想幹嘛？ 就這麼闖進來？ 是來應徵的吧？
+Drizzle: 我得偷偷溜到這裡來，才能勉強搜到點信號，馬上有個很重要的線上會議要開。
+Drizzle: 我老闆<color=#fcbe2b><b>切特</b></color>催了我一整天，非要我把那幾只社交平台新股的走勢挨個兒寫出份報告來。
+Drizzle: 你要是想找他，他就在上面辦公室裡，跟個瘋子似的踱來踱去。 行了別擋著我，行不？
+[title=devil_0_end]
+[title=devil_0_repeat_begin]
+Drizzle: 這些NFT區塊鏈股票的價格真是要了我的命。 要是搞不定這事，那個催命鬼<color=#fcbe2b><b>切特</b></color>就得讓我回去打推銷電話了……
+[title=devil_0_repeat_end]
+細雨 過渡對話
+[title=devil_00_begin]
+Drizzle: 你有沒有過那種日子，就是被某件事氣到完全失去理智？
+Drizzle: [question=00]氣到連社交面具都撕了，直接衝動發作大鬧一場？
+[choice]那當然。[newtalk start=drizzle_answer00_begin break=drizzle_answer00_end]
+[choice]呵，從來沒有。[newtalk start=drizzle_answer01_begin break=drizzle_answer01_end]
+[title=devil_00_end]
+[title=drizzle_answer00_begin]
+Drizzle: 聽你說的還挺有感觸的嘛。 呵，我懂，我不評判。 人嘛，總得有發火的時候。
+Drizzle: 真正難的是知道什麼時候該閉嘴。 看你這樣子應該挺喜歡挑戰的。 繼續往前走吧。
+[title=drizzle_answer00_end]
+[title=drizzle_answer01_begin]
+Drizzle: 是啊，我也沒有。 憤怒這種情緒真的被高估了。 氣半天，到頭來什麼也得不到。
+Drizzle: 呵。 把憤怒換成冷靜縝密的心機…… 那你才能成點事。 繼續走吧。
+[title=drizzle_answer01_end]
+[title=devil_001_begin]
+Drizzle: 我看<color=#fcbe2b><b>切特</b></color>馬上就要跌進失業的第七層地…… 咳，煉獄了。
+Drizzle: 你這是要上去跟保全主管<color=#fcbe2b><b>赫克勒</b></color>彙報這事？ 要是他不小心從那老破高臺上摔下去，那可就太可惜了。 呵。
+Drizzle: 我就在這裡看熱鬧好了。 真期待你會怎麼收拾斯坦。 繼續走吧。
+[title=devil_001_end]
+惡魔切特
+[title=chet_0_begin]
+主管切特: 好了好了，你又想幹嘛？ 為什麼不接電話?! 我們的業績和錢都在嘩嘩流失，真是見鬼了。
+主管切特: 啊，等等，你肯定就是<color=#f74940><b>CEO</b></color>說的那個新員工吧。 面試遲到了兩分鐘。 老樣子。
+主管切特: 我們這個職位可是非常重要，是泰星電話銷售部的首席實習生，別浪費我時間！
+主管切特: 你要是真想要這份工作，就去山頂跟<color=#f74940><b>CEO</b></color>說一聲。 不過你得先拿到通行許可。
+主管切特: 去找我們的保全主管<color=#fcbe2b><b>赫克勒</b></color>. 他應該就在西邊那小高臺上摸魚呢。 他脾氣有點臭，祝你好運吧，笨蛋。
+[title=chet_0_end]
+[title=chet_0_repeat_begin]
+主管切特: 怎麼辦……?! 我還沒收到<color=#f74940><b>CEO</b></color>的通知，不能開始你的面試。 
+主管切特: 過去找<color=#fcbe2b><b>赫克勒</b></color>給你開許可。 他的閘門應該開著。 別浪費我時間，廢物。
+[title=chet_0_repeat_end]
+赫克勒
+[title=heckler_0_begin]
+赫克勒: 呼…… 呼…… 呼……
+(他…… 睡著了？)
+[question=0]你可沒時間耗著。 你打算怎麼做？
+[choice]大喊。[newtalk start=heckler_answer1_begin break=heckler_answer1_end]
+[choice]戳一下。[newtalk start=heckler_answer2_begin break=heckler_answer2_end]
+[choice]離開。[newtalk start=heckler_answer3_begin break=heckler_answer3_end]
+[title=heckler_0_end]
+[title=heckler_answer1_begin]
+你卯足勁衝赫克勒大喊。 但他好像完全沒醒。
+赫克勒: 呼……
+[title=heckler_answer1_end]
+[title=heckler_answer2_begin]
+你輕輕拍了拍赫克勒想叫醒他。 好像沒什麼用。
+赫克勒: [question=1]嗯…… 呼…… 呼……
+[choice]用力推一把[newtalk start=heckler_answer4_begin break=heckler_answer4_end]
+[choice]離開。[newtalk start=heckler_answer3_begin break=heckler_answer3_end]
+[title=heckler_answer2_end]
+[title=heckler_answer3_begin]
+你決定不去打擾這個睡大覺的大塊頭。
+[title=heckler_answer3_end]
+[title=heckler_answer4_begin]
+你用力推了赫克勒一把。[event=2]
+赫克勒: 嗯…… <i>哈?!</i> 什麼?! 你好大的膽子！ 簡直放肆！ 你想幹嘛，小討厭鬼?!
+赫克勒: 居然敢吵醒我。 我現在就該碾扁你！ 再不然，我就用眼睛射出的激光把你轟飛！
+赫克勒: 等等，你想上去見我們<color=#f74940><b>CEO</b></color>? 你覺得我會放你這種煩人的小蟲子去見他?!
+赫克勒: 呃啊…… 算你走運，我已經因為捏死新員工被記三次大過了。 行吧你上去吧，橋會出現的！
+赫克勒: 在我改主意之前趕緊滾。 再敢煩我，馬上就讓你嚐嚐激光眼的厲害……[event=1]
+[title=heckler_answer4_end]
+[title=heckler_0_repeat_begin]
+赫克勒: 呼…… 呼…… 呼……
+(他還在睡…… 最好別再打擾他了，直接去見<b>CEO</b>吧.)
+[title=heckler_0_repeat_end]
+細雨 山道
+[title=devil_1_begin]
+Drizzle: 又見面了…… 還在到處瞎晃摸魚呢，啊？ 樓上那位<color=#f74940><b>大人物</b></color>可盯著我們的一舉一動呢，新人。
+Drizzle: 我可是本分人，讓幹嘛幹嘛，所以你怎麼折騰都跟我沒關係。 你在這裡幹不長的，呵。
+Drizzle: 嗯，做個交易怎麼樣。 我知道你急著往上爬，我可以幫你。 前面的路可繞得很。
+Drizzle: 要是你願意，我能瞬間把你送到山頂，無附加條件。 嗯，除了要你一丟丟靈魂之外。
+Drizzle: [question=2]怎麼樣？ 用一點點靈魂換直達山頂的捷徑？ <b>我可只給你一次機會哦，呵。</b>
+[choice]當然願意。[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]才不要。[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_1_end]
+[title=devil_1_repeat_begin]
+Drizzle: [question=3]用一點點靈魂換直達山頂的捷徑？
+[choice]當然願意。[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]才不要。[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_1_repeat_end]
+[title=devil_1_answer_no_begin]
+Drizzle: 行吧，隨你便，小不點。 上山路上的風景還不賴。 別掉進那些燙乎乎的玩意裡就行，呵。
+[title=devil_1_answer_no_end]
+[title=devil_1_answer_yes_begin]
+Drizzle: 選得好。 啊…… 沒錯沒錯，新鮮的靈魂就是棒。 在這裡等著，我馬上把你這懶鬼送上去。[event=0]
+[title=devil_1_answer_yes_end]
+[title=satan_0_begin]
+???: 誰敢打擾我泡熔岩澡……
+CEO斯坦: 喲，你好啊！ 怎麼樣？ 你肯定就是從下面來的那個新人菜鳥吧。 兄弟，看著滿頭大汗的，要不給你拿條毛巾？
+CEO斯坦: 歡迎歡迎。 你看到的一切都是我的，包括底下那些哭哭啼啼盼著升遷的傢伙。 這都是我繼承來的…… 咳，不對，都是我打拼出來的。
+CEO斯坦: 我聽手下說，我們要招個新的泰星實習生。 你覺得自己夠格嗎？ 我對這職位期望可不小。
+CEO斯坦: 我得看看你值不值得投資，所以給你安排個小任務。 是這樣，我手下這幫人最近有點……摸魚。
+CEO斯坦: <color=#fcbe2b><b>主管切特</b></color>總覺得自己手伸得很長，管得特別寬。 最近他老是惹我不爽，這可不行。
+CEO斯坦: 我的保全主管<color=#fcbe2b><b>赫克勒</b></color>一有機會就上班摸魚睡覺。 簡直就是浪費資源的廢物。
+CEO斯坦: 我要他們倆都滾蛋。 完蛋。 消失。 <color=#f52a2a>開除</color>. 我現在授予你臨時解僱權。 下去收拾掉這兩個蠢貨。
+CEO斯坦: 搞定了再回來。 懂了嗎？
+[title=satan_0_end]
+第二幕
+[title=satan_0_repeat_begin]
+CEO斯坦: 嘿兄弟…… 你光站在那裡都讓氣氛變壓抑了，知道不？ 還是往壞了變的那種。
+CEO斯坦: 看來我那兩個廢物員工還活蹦亂跳的，在我超棒的地獄裡佔著寶貴的位置。
+CEO斯坦: 你要是搞不定他們，我就找能搞定的人來。 趕緊滾下去證明你自己的價值。 懂了嗎？
+[title=satan_0_repeat_end]
+[title=heckler_00_begin]
+赫克勒: 呼…… 呼……
+(他睡得死沉死沉的，根本叫不醒。 要不還是晚點再來吧……)
+(看來在他閘門邊上蹦躂也沒什麼用……)
+[title=heckler_00_end]
+切特的測試
+[title=chet_1_begin]
+主管切特: 可算來了。 就我們說話這功夫，股票又跌了.001%. 行了，我收到CEO的通知了，可以進行下一步了。
+主管切特: 不過…… 他剛才怪怪的。 跟我說什麼"希望你會游泳", 鬼知道什麼意思。 白痴。
+主管切特: [question=4]哼。 呃…… 行了，準備好開始這該死的入職測試了嗎？
+[choice]準備好了。[newtalk start=chet_1_answer1_begin break=chet_1_answer1_end]
+[choice]沒有。[newtalk start=chet_1_answer2_begin break=chet_1_answer2_end]
+[title=chet_1_end]
+[title=chet_1_answer1_begin]
+主管切特: 行吧，那就開始，別等我們的待接電話越堆越多了……[newtalk start=chet_quiz_0_begin break=chet_quiz_0_end]
+[title=chet_1_answer1_end]
+[title=chet_quiz_0_begin]
+主管切特: [question=5]你為什麼想來我們這裡工作？
+[choice]熱愛。[newtalk start=chet_love_begin break=chet_love_end]
+[choice]較勁。[newtalk start=chet_spite_begin break=chet_spite_end]
+[choice]金錢。[newtalk start=chet_money_begin break=chet_money_end]
+[title=chet_quiz_0_end]
+[title=chet_wrong_begin]
+主管切特: 不出所料，你<b>沒通過</b>測試。 還想要這份工作？ 下次別跟個沒頭蒼蠅似的，說不定還有戲。 滾吧。[event=6]
+[title=chet_wrong_end]
+[title=chet_win_begin]
+主管切特: 行吧，也不知道走了什麼狗屎運，你居然<b>通過</b>測試了。 恭喜，你現在正式成為我們泰星電話銷售部的實習生了！[newtalk start=chet_final_begin break=chet_final_end]
+[title=chet_win_end]
+[title=chet_final_begin]
+老板切特: [question=8]愣著幹嘛？ 找個空座位幹活去！ 順便給我帶杯咖啡。 多糖。 麻溜的。
+[choice]馬、馬上就去，老闆！[newtalk start=chet_work_begin break=chet_work_end]
+[choice]你被<color=#f52a2a>開除</color>了。[newtalk start=chet_1_answer3_begin break=chet_1_answer3_end]
+[title=chet_final_end]
+[title=chet_work_begin]
+老板切特: 你怎麼還不幹活？ 還有我的咖啡呢?![event=7]
+[title=chet_work_end]
+[title=chet_love_begin]
+主管切特: <b>熱愛？</b> 我們這地方容不下熱愛這種東西，你個蠢貨。 我們幹活是因為不得不幹，不是因為喜歡幹。 你是腦子不好使嗎？[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_love_end]
+[title=chet_spite_begin]
+主管切特: <b>較勁！</b> 沒錯！ 帶著較勁的衝勁幹活，精力和效率永遠是最高的。 為了懟身邊的人而工作，然後碾壓他們！[event=4][newtalk start=chet_right0_begin break=chet_right0_end]
+[title=chet_spite_end]
+[title=chet_money_begin]
+主管切特: <b>金錢？</b> 只有倒黴蛋才會為了這種沒用的俗物幹活。 我們這裡是大家庭，把工作做好就是最大的回報。[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_money_end]
+[title=chet_right0_begin]
+主管切特: [question=6]你理想的工作環境是什麼樣的？
+[choice]整潔。[newtalk start=chet_clean_begin break=chet_clean_end]
+[choice]輕鬆。[newtalk start=chet_relaxed_begin break=chet_relaxed_end]
+[choice]忙碌。[newtalk start=chet_hectic_begin break=chet_hectic_end]
+[title=chet_right0_end]
+[title=chet_clean_begin]
+主管切特: <b>整潔？</b> 來這裡幹活，就得學會跟煤煙、灰塵和各種髒東西打交道。 身上不沾點亂七八糟的，也叫幹活？[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_clean_end]
+[title=chet_relaxed_begin]
+主管切特: <b>輕鬆？</b> 我們每天都得繃得緊緊的，端足架子。 你一放鬆，就會被懶鬼鑽空子。 絕對不行！[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_relaxed_end]
+[title=chet_hectic_begin]
+主管切特: <b>忙碌！</b> 沒錯！ 只有徹底的混亂和高強度的多工處理，才能完成股東給我們定的一堆目標。 好好享受吧！[event=4][newtalk start=chet_right1_begin break=chet_right1_end]
+[title=chet_hectic_end]
+[title=chet_right1_begin]
+主管切特: [question=7]最後一個問題，你覺得五年後你會在做什麼？
+[choice]退休。[newtalk start=chet_retire_begin break=chet_retire_end]
+[choice]死掉。[newtalk start=chet_dead_begin break=chet_dead_end]
+[choice]坐你的位置。[newtalk start=chet_job_begin break=chet_job_end]
+[title=chet_right1_end]
+[title=chet_retire_begin]
+主管切特: <b>退休？</b> 那是什麼玩意？ 不幹活，下半輩子什麼都不用做？ 想得美！ 想都別想，白痴。[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_retire_end]
+[title=chet_dead_begin]
+主管切特: <b>死掉？</b> 哈哈，還挺有幽默感的嘛。 算你走運，我們這裡為數不多的福利就是永生。 不過得永遠幹活低頭哈腰！[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_dead_end]
+[title=chet_job_begin]
+主管切特: <b>坐我的位置?!</b> 行啊，能說出這話，算你有膽量。 你要是覺得能爬到我頭上那真是做夢，不過我欣賞你這股勁！[event=4][newtalk start=chet_win_begin break=chet_win_end]
+[title=chet_job_end]
+[title=chet_1_answer2_begin]
+主管切特: 真是服了，你可真是個甩不掉的麻煩。 算你走運，這職位沒什麼人應徵。 準備好了再回來。
+[title=chet_1_answer2_end]
+[title=chet_1_answer3_begin]
+老板切特: 等等，什、什麼？ 我被開除了？ 別逗了！ 你不能開除我！ 你沒這個權力！ 你憑什麼這麼說?!
+老板切特: 我在這裡幹了幾百年了，天天管著你們這群數不清的蠢貨笨蛋！ 時時刻刻盯著這幫沒腦子的員工！
+老板切特: 要是我活該被開除，那就讓絕望的熔岩深淵現在就把我吞沒，沉進這該死的岩漿湖裡去！
+老板切特: 看到沒？ 你在這裡說了不算，廢物。 等我取代了CEO, 第一個就讓你永遠打推銷電話、堆公文！ 哈哈哈!!![event=3]
+[title=chet_1_answer3_end]
+[title=chet_final_2_begin]
+切特本人: 啊……? 等、等等！ 不可能，怎麼會?! 你不能這麼對我！ 我是公司的支柱！ 啊啊啊啊啊..........
+[title=chet_final_2_end]
+第二幕 赫克勒對決
+[title=heckler_1_begin]
+赫克勒: 喂, <i>就是你！</i> 你個小<i>混球！</i> 我剛午覺睡醒，就聽見轟隆一聲，轉頭就看見一間辦公室掉進岩漿裡了！ [event=10]
+赫克勒: 怎麼就沒人明白我有多需要美容覺?! 啊，我氣得都快<b>吐了！</b>
+赫克勒: [question=000]作為泰星公司兢兢業業的保全主管，我現在要扣押你！ 你還有什麼好說的?!
+[choice]對、對不起。[newtalk start=heckler_sorry_begin break=heckler_sorry_end]
+[choice]你被<color=#f52a2a>開除</color>了。[newtalk start=heckler_fired_begin break=heckler_fired_end]
+[title=heckler_1_end]
+[title=heckler_sorry_begin]
+赫克勒: 哦，你對不起??? 那行啊，沒事了。 你可以走了，朋友！ 才怪。 你個十足的白痴！
+赫克勒: 我們這裡可不接受道歉贖罪！ 我只接受給你好好上一堂禮貌課！
+赫克勒: 你以為你能隨便欺負我們公司的主管?! 現在你得對付<b>我了！</b> 我要用眼神<b>瞪</b>到你屈服！
+[title=heckler_sorry_end]
+[title=heckler_fired_begin]
+赫克勒: <b>開除?!</b> 你不能開除我！ 我是公司有史以來最棒也是唯一的保全主管！ 我受夠你的胡鬧了，蠢貨！
+赫克勒: 等我收拾了你, <color=#f74940><b>CEO</b></color>肯定會直接給我升遷。 就當是你吵醒我睡午覺的報應！
+[title=heckler_fired_end]
+[title=heckler_2_begin]
+赫克勒: <i>啊啊啊!!!</i> 你…… 你…… 這事沒完！ 我會盯著你的……
+[title=heckler_2_end]
+第三幕
+細雨 山道2
+[title=devil_01_begin]
+Drizzle: 我們還真是總能碰上啊，是吧？ 我看你最近效率挺高啊，呵。
+Drizzle: 聽說山頂那位<color=#f74940><b>大人物</b></color>想跟你聊聊。 不知道他打的什麼主意，不過你這麼會拍馬屁，肯定能討他歡心。
+Drizzle: 總之，你要是急著上去或者單純懶得爬，我還能送你。 條件和上次一樣。
+Drizzle: [question=2]怎麼樣？ 用一點點靈魂換直達山頂的捷徑？ <b>最後一次機會哦，呵。</b>
+[choice]當然願意。[newtalk start=devil_01_answer_yes_begin break=devil_01_answer_yes_end]
+[choice]才不要。[newtalk start=devil_01_answer_no_begin break=devil_01_answer_no_end]
+[title=devil_01_end]
+[title=devil_01_repeat_begin]
+Drizzle: [question=3]用一點點靈魂換直達山頂的捷徑？
+[choice]當然願意。[newtalk start=devil_01_answer_yes_begin break=devil_01_answer_yes_end]
+[choice]才不要。[newtalk start=devil_01_answer_no_begin break=devil_01_answer_no_end]
+[title=devil_01_repeat_end]
+[title=devil_01_answer_no_begin]
+Drizzle: 我永遠搞不懂，為什麼大家都拒絕這麼划算的交易。 靈魂<i>本來</i>就會再長出來的，你知道吧？
+Drizzle: 算了，可惜了。 反正還有下次機會，呵。
+[title=devil_01_answer_no_end]
+[title=devil_01_answer_yes_begin]
+Drizzle: 選得好。 啊…… 沒錯沒錯，新鮮的靈魂就是棒。 在這裡等著，我馬上把你這懶鬼送上去。[event=0]
+[title=devil_01_answer_yes_end]
+撒旦結局
+[title=satan_1_begin]
+CEO斯坦: 耶~ 來了來了！ 又見面了。
+CEO斯坦: 喲喲喲…… 這不是我最得力的新員工嘛。 你最近可幫了我大忙了。
+CEO斯坦: 你知道嗎，要是<color=#fcbe2b><b>切特</b></color>和<color=#fcbe2b><b>赫克勒</b></color>有你一半能幹，也不至於落得個被岩漿炸成焦炭的下場。
+CEO斯坦: 我給你安排了好多計劃，朋友。 廣闊天地等著你，就當我的光榮苦力吧。
+CEO斯坦: 只要你努力幹、拼命幹、專心幹，總有一天你也能給我再買座山，讓我好好享受享受。[event=8]
+CEO斯坦: [question=9]所以我這裡有個你無法拒絕的提議。 怎麼樣？ 你是答應呢，還是答應呢？
+[choice]拒絕。[newtalk start=satan_refuse_begin break=satan_refuse_end]
+[choice]你被<color=#f52a2a>開除</color>了。[newtalk start=satan_fired_begin break=satan_fired_end]
+[title=satan_1_end]
+[title=satan_refuse_begin]
+CEO斯坦: 你是不是耳朵裡進煤灰了？ 我剛說了，你無法拒絕。 我再問一遍……
+CEO斯坦: [question=09]你要不要加入我狂妄自大、自戀爆棚的征服世界之旅？
+[choice]拒絕。[newtalk start=satan_refuse_begin break=satan_refuse_end]
+[choice]你被<color=#f52a2a>開除</color>了。[newtalk start=satan_fired_begin break=satan_fired_end]
+[title=satan_refuse_end]
+[title=satan_fired_begin]
+CEO斯坦: <i>啊哦。</i> 看來你比看起來要聰明嘛。 我好像從沒收回你的臨時解僱權……
+CEO斯坦: 我已經能感覺到我積攢的勢力在消散了。 我這輩子踩著底下人爬上來獲得的所有權力。
+CEO斯坦: 掌控一千個世界、十億人的力量，全都源於我永不滿足的貪慾。 現在就要從雲端摔下來了。
+凡人斯坦: 算了，至少風光過。 現在我奪走的一切都歸你了。 看來我們也沒那麼不一樣嘛，是吧？ 哈哈哈。
+凡人斯坦: 好好幹，你前途無量啊，小子……
+[title=satan_fired_end]
+[title=satan_dead_begin]
+凡人斯坦: 呃啊……
+[title=satan_dead_end]
+細雨 關卡結局
+[title=drizzle_ending0_begin]
+主管细雨: 嗯，哈哈哈。 幹得漂亮，幹得漂亮。 他肯定早知道自己的統治要到頭了。 沒有永遠的王者。 可惜了。
+主管细雨: 不過嘛，多虧了你，這裡總算能消停點了。 幹得一如既往的好。
+主管细雨: 你還挺擅長收拾爛攤子的，而且手段還挺高明。 沒人跟你說過嗎？ 呵。
+主管细雨: 行了，我知道你忙得很，就不耽誤你時間了。 要是需要順路送你回去就說一聲。
+[title=drizzle_ending0_end]
+[title=drizzle_ending1_begin]
+主管细雨: [question=10]返回<b>人間</b>嗎？
+[choice]嗯。[newtalk start=drizzle_ending_yes_begin break=drizzle_ending_yes_end]
+[choice]等等……[newtalk start=drizzle_ending_no_begin break=drizzle_ending_no_end]
+[title=drizzle_ending1_end]
+[title=drizzle_ending_yes_begin]
+主管细雨: 再見……[event=9]
+[title=drizzle_ending_yes_end]
+[title=drizzle_ending_no_begin]
+主管细雨: 我就在這裡等著……
+[title=drizzle_ending_no_end]
+路標
+[title=signpost_begin]
+這裡有個路標，上面有三個不同方向的箭頭。 被燒焦的字跡勉強能辨認出來。 上面寫著 -
+"<b>西側道路</b> - 保全主管赫克勒辦公室" \n"<b>北側道路</b> - 泰星CEO山頂辦公室" \n"<b>東側道路</b> - 泰星電話銷售中心"
+[title=signpost_end]
+赫克勒的閘門
+[title=gate_0_begin]
+這裡有一扇光滑的金屬閘門。 表面摸起來滾燙。 上面貼著一張小紙條……
+"正在午睡，滾開。 緊急事務請聯繫電話銷售部的主管切特."
+要不還是晚點再來吧。
+[title=gate_0_end]
+[title=gate_1_begin]
+赫克勒的金屬閘門又關上了。 上面貼了張新紙條……
+"還在午睡。 要是剛才那小矮子在看 - <b>去旁邊涼快。</b> 謝謝."
+脾氣真臭。 要不還是晚點再來吧。
+[title=gate_1_end]
+[title=devil_mountain_0_begin]
+米尔顿: 是、是的，有什麼事嗎？ <color=#f74940><b>斯坦先生</b></color>說我可以在山這邊有自己的座位，所以應該沒問題的。
+米尔顿: 他說只要我守在自己座位上，就會給我升遷。 我已經在這裡待了6年了，應該快了。
+米尔顿: 再等下去的話，我就去跟他說我要辭職。 我也跟電話部的切特說過了。
+米尔顿: 我昨天看見他拿了我的訂書機…… 要是再讓我看見有人碰我的訂書機，我就把整座山燒了。
+[title=devil_mountain_0_end]
+[title=devil_mountain_1_begin]
+米尔顿: 別碰我的訂書機！
+[title=devil_mountain_1_end]
+[title=devil_mountain_2_begin]
+米尔顿: 我看見大家都辭職了。 我跟<color=#f74940><b>斯坦先生</b></color>說我等太久了，很快也要辭職了。
+米尔顿: 他說明天就給我升遷，所以我再等一天。
+米尔顿: 要是還升不了職，我就把整座山燒了……
+[title=devil_mountain_2_end]

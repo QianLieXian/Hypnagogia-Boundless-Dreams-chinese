@@ -1,0 +1,365 @@
+3_Dream_Bamboo Dialogue
+NOTES:
+- 設定為一座荒廢金字塔中出現了一件遺物 (一枚毫無力量的空白夢之碎片)
+- 長老會交給你任務，讓你前去尋找碎片並為其注入魔力
+- 長老還會提及金字塔中失蹤的冒險者，你進入金字塔後可以和他對話 (他最終會死去), 之後向長老覆命，僅用於豐富對話分支
+- 接取金字塔任務後，你必須去找小屋旁的園丁雀斑，獲取砍刀 (用來砍斷竹竿)
+- 只有答對門上的謎語才能進入金字塔，但你必須先和長老的顧問交談才能得知答案 (接取金字塔任務後)
+- 帶著未啟用的碎片回到長老處，他會為碎片注入魔力，任務完成
+GOGI INTRO
+[title=Gogi_0_begin]
+"戈吉": 哇！ 這竹子長得可真密！我都看不見空地那頭了！
+"戈吉": 要是我有一把大剪刀，直接全砍了就沒事了了！
+"戈吉": 嗯……這片五彩密林深處說不定藏著什麼<color=#03cffc><b>好東西</b></color>! 給我帶個紀念品回來！
+"戈吉": 好啦！ 別在茂密灌木叢裡迷路了，玩[jitter=5 angle=0]得開心哦！[/jitter]
+[title=Gogi_0_end]
+ROUND 1 PREQUEST
+MUSHROOM Gardener Freckle
+[title=gardener_0_begin]
+园丁雀斑: [jitter=5 angle=0]嘎啊……![/jitter] 我的褐菇啊！
+园丁雀斑: 天啊，別這麼偷偷摸摸湊過來！ 會嚇到花兒的，我才剛種下它們！
+园丁雀斑: 我一整天都儘量多陪著它們。 這些小不點可得精心照料才行！
+园丁雀斑: 今天天氣這麼好，正好把我那些<color=#fcf403><b>大傢伙事</b></color>收起來，專心打理花園。
+[title=gardener_0_end]
+MUSHROOM GUY
+[title=villager_0_begin]
+村民加布: 這種天氣啊，我就愛盯著窗外發好幾個小時呆，曬著暖呼呼的太陽。 睏意都上來了……
+村民加布: 嘿，看你這樣子總是風風火火的。 怎麼不休息一下呢？
+[title=villager_0_end]
+MUSHROOM WIFE
+[title=wife_0_begin]
+多蒂: 你見過我丈夫<color=#fcf403><b>奈爾斯</b></color>嗎？ 他一早出門"探險"去了，也沒說去哪裡。
+多蒂: 唉……都好幾個小時了。 希望他沒事。 白天一個人待著可太孤單了。
+多蒂: 要是你剛好要去那邊……麻煩把他帶回家好嗎？
+[title=wife_0_end]
+Toadstool Tommy
+[title=kid_0_begin]
+毒伞汤米: 嘿兄弟！ 要不要陪我玩呀？ 今天天氣多好啊！
+[title=kid_0_end]
+MUSHROOM ADVISOR
+[title=advisor_0_begin]
+顾问芒格: 呀，稀客稀客！ 這位英俊的陌生人，我是芒格, <color=#5efc03><b>鎮長</b></color>的助理、帳房兼顧問，隨時為您效勞。
+顾问芒格: 這裡是鎮長的宅邸，朋友。 他這時候不在，也不知道跑哪裡去了……總偷偷溜出去摸魚。
+顾问芒格: 你要是找他，就在村子裡轉轉找找看吧。 我就在這裡整理他的藏書。
+[title=advisor_0_end]
+ROUND 2
+Toadstool Tommy
+[title=kid_1_begin]
+毒伞汤米: 這邊走！ 這邊走！ 房子後面！ 我們去探險吧！
+[title=kid_1_end]
+[title=kid_2_begin]
+毒伞汤米: 哇！ 居然是個隱秘的泉水。 看著好涼快。
+[title=kid_2_end]
+MUSHROOM MAYOR
+[title=mayor_0_begin]
+???: 看來終於有人找到我最愛的祕密據點了。 老頭想清靜會兒都不行咯！
+莫雷尔镇长: [question=0]唉，沒什麼能一直藏得住的。 我就是鎮長，你應該也猜到了, <color=#5efc03><b>莫雷爾鎮長</b></color>. 找我有什麼事嗎？
+[choice]夢之碎片？[newtalk start=answer_mayor_0_begin break=answer_mayor_0_end]
+[choice]蘑菇長得不錯。[newtalk start=answer_mayor_mushroom_begin break=answer_mayor_mushroom_end]
+[title=mayor_0_end]
+[title=answer_mayor_mushroom_begin]
+莫雷尔镇长: 蘑菇？ 你這人還挺奇怪的。 別介意，就是覺得這話有點突兀……
+莫雷尔镇长: 不過確實--這些蘑菇長得可好了。 一天比一天高，坐上去當墊子都舒服！
+莫雷尔镇长: [question=01]還有別的事嗎，年輕人？ 不是我沒禮貌，就是你在這裡有點打擾我摸魚了。
+[choice]夢之碎片？[newtalk start=answer_mayor_0_begin break=answer_mayor_0_end]
+[choice]蘑菇長得不錯。[newtalk start=answer_mayor_mushroom_begin break=answer_mayor_mushroom_end]
+[title=answer_mayor_mushroom_end]
+[title=answer_mayor_0_begin]
+莫雷尔镇长: <color=#03cffc><b>夢之碎片</b></color>? 嗯……沒聽過。 不過，其實……
+莫雷尔镇长: 我聽說密林裡最近冒出了一座<color=#fcba03><b>古老的荒廢建築</b></color>. 指不定裡面藏著什麼寶藏！
+莫雷尔镇长: 我們有個村民前去調查了，一直沒回來。 這片叢林大部分都還沒勘探過，恐怕是凶多吉少。
+莫雷尔镇长: 但看你膽子挺大的，正好找你幫忙。 去密林裡找找那座建築，儘量把失蹤的冒險者帶回來。
+莫雷尔镇长: 順便說不定還能撈著那所謂的寶藏！ 行了，出發吧年輕人！ 我就在這裡等你回來。
+[title=answer_mayor_0_end]
+ROUND 3 - MID QUEST
+MUSHROOM MAYOR
+[title=mayor_1_begin]
+莫雷尔镇长: 還在四處跑呢？ 要不和其他村民聊聊吧。 他們肯定比我有更多東西能告訴你。
+[title=mayor_1_end]
+Toadstool Tommy
+[title=kid_3_begin]
+毒伞汤米: 你要去探險嗎？ 我也想去！
+[title=kid_3_end]
+MUSHROOM GUY
+[title=villager_1_begin]
+村民加布: 呼……呼……呼……
+(他睡著了？ 還是別打擾了.)
+[title=villager_1_end]
+[title=villager_01_begin]
+园丁雀斑: 唉，累死我了！ 忙活一整天，親手給這片景色添點生機，雖然累但也值了。
+园丁雀斑: 砍刀的事你別放心上，本來就快不能用了。 我本來也打算晚點去砍那片瘋長的竹子的！
+园丁雀斑: 不過嘛，祝你一路順利。 說不定哪天你園藝能趕上我呢。 回見啦。
+[title=villager_01_end]
+MUSHROOM WIFE
+[title=wife_1_begin]
+多蒂: 好擔心我丈夫。 希望他能快點從密林探險回來。
+[title=wife_1_end]
+MUSHROOM ADVISOR
+[title=advisor_1_begin]
+顾问芒格: 又見面啦，朋友！ 不得不說，鎮長收藏的各類書籍可太有意思了。
+顾问芒格: 他居然還有幾本講<i>經典謎語</i>和笑話的書！ 真沒想到他居然這麼有<b>梗！</b>
+顾问芒格: ...咳咳……抱歉。 嘿嘿。
+顾问芒格: 話說回來--聽說你要去密林裡探險。 我們一直邊摸索邊繪製地圖，但那裡至今還是個謎。
+顾问芒格: 等我有空了說不定也去一趟。 說不定我們兩個能遇上。 祝你好運！
+[title=advisor_1_end]
+BAMBOO WALL WITH NO MACHETE
+[title=bamboo_00_begin]
+又是一大片竹竿。 密密麻麻地擠在一起。
+[title=bamboo_00_end]
+[title=bamboo_0_begin]
+湊近一看，這片竹竿似乎不太一樣。 能感覺到有微風從縫隙裡吹過來。
+但這片竹子實在太密了，根本沒辦法扒開鑽過去。 要是有什麼<color=#fcf403><b>鋒利的東西</b></color>就好了……
+[title=bamboo_0_end]
+MUSHROOM Gardener Freckle
+[title=gardener_question_1_begin]
+园丁雀斑: [jitter=5 angle=0]嘎、嘎啊……![/jitter]
+园丁雀斑: 天啊！ 你是不是總愛偷偷摸摸湊到別人跟前啊！ 真是的！
+园丁雀斑: [question=1]總之，我也該把工具收起來收工了。 趁這之前有什麼事嗎？
+[choice]改天再說？[newtalk start=answer_gardener_no_0_begin break=answer_gardener_no_0_end]
+[choice]花園打理得真好。[newtalk start=answer_gardener_garden_begin break=answer_gardener_garden_end]
+[title=gardener_question_1_end]
+MUSHROOM Gardener Freckle NO
+[title=answer_gardener_no_0_begin]
+园丁雀斑: 行吧！ 我打算回小屋眯一下，改主意的話趁我沒睡趕緊說。
+[title=answer_gardener_no_0_end]
+[title=answer_gardener_garden_begin]
+园丁雀斑: 嘿，謝啦朋友，你可太會說話了！ 我就是想給這到處都是竹子的地方換換花樣。
+[title=answer_gardener_garden_end]
+[title=gardener_question_1_repeat_begin]
+园丁雀斑: [jitter=5 angle=0]嘎、嘎啊……![/jitter]
+园丁雀斑: 天啊！ 你是不是總愛偷偷摸摸湊到別人跟前啊！
+园丁雀斑: [question=2]你到底有事沒事，還是就打算在這裡閒晃？
+[choice]暫時沒事。[newtalk start=answer_gardener_no_0_begin break=answer_gardener_no_0_end]
+[choice]有切割工具嗎？[newtalk start=answer_gardener_yes_0_begin break=answer_gardener_yes_0_end]
+[title=gardener_question_1_repeat_end]
+MUSHROOM Gardener Freckle YES
+[title=answer_gardener_yes_0_begin]
+园丁雀斑: 切割工具啊？ 我有一把舊<color=#fcba03><b>砍刀</b></color>, 也就這個了。 都快用壞了，你拿去吧。[event=0]
+[title=answer_gardener_yes_0_end]
+BAMBOO WALL WITH MACHETE
+[title=bamboo_1_begin]
+你掏出了園丁雀斑給你的<color=#fcba03><b>砍刀</b></color>. 手起刀落--[event=3]
+整片竹牆被你砍得七零八落！ 砍刀也跟著報廢了。 辛苦你了，老朋友。
+[title=bamboo_1_end]
+PYRAMID EYE
+[title=pyramid_0_begin]
+怪门: 哈啊……嗯？ 哦，來客了。 行吧。 你想幹嘛？ 我正睡覺呢！
+怪门: 我猜猜……你就想大搖大擺走進我的神殿，把這裡洗劫一空對吧。
+怪门: 哼，我可不會隨便放任何人進去。 上次那傢伙硬闖進來之後更不可能了！ 門也是有感情的好吧。[event=4]
+怪门: 不過……你還滿可愛的，我可以破個例……前提是你答對我的謎語！
+怪门: 是啊，我就是塊有自我意識眼睛的神秘古老石板。 有謎語不是很正常嗎。[event=5][newtalk start=answer_pyramid_question_0_begin break=answer_pyramid_question_0_end]
+[title=pyramid_0_end]
+[title=answer_pyramid_question_0_begin]
+怪门: 咳咳……好了，你終於準備好認真答題了？ 行吧，聽好了。
+怪门: [question=3]有城沒有房，有山沒有樹，有河沒有魚。 <b>我是什麼？</b>
+[choice]一座花園？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]一個人？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]一場夢？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]不知道。[newtalk start=answer_pyramid_leave_0_begin break=answer_pyramid_leave_0_end]
+[choice]我覺得你挺可愛的。[newtalk start=answer_pyramid_leave_00_begin break=answer_pyramid_leave_00_end]
+[title=answer_pyramid_question_0_end]
+[title=answer_pyramid_leave_0_begin]
+怪门: 我就知道。 要不你去找個更懂謎語的人問問……
+怪门: 回見啦，小怪人！[event=8]
+[title=answer_pyramid_leave_0_end]
+[title=answer_pyramid_leave_flirt_begin]
+怪门: 我就知道。 要不你去找個更懂謎語的人問問……
+怪门: 回見啦，小怪人！[event=9]
+[title=answer_pyramid_leave_flirt_end]
+PYRAMID FLIRT OPTIONS
+[title=answer_pyramid_leave_00_begin]
+怪门: 呃……啊？ 什麼？！ [event=4]
+怪门: 不、不行！ 我得走了！[event=6]
+[title=answer_pyramid_leave_00_end]
+[title=answer_pyramid_leave_01_begin]
+怪门: 對，沒錯！ 趕緊走吧你，小怪人。
+[title=answer_pyramid_leave_01_end]
+[title=answer_pyramid_leave_02_begin]
+怪门: 我、我應付不來了。 我們之間進展太快了……看得我眼都暈了！[event=11]
+怪门: 實話說……不是你的問題，是我的問題。 我覺得我們需要分開冷靜一下。[event=7]
+[title=answer_pyramid_leave_02_end]
+[title=answer_pyramid_flirt_0_begin]
+怪门: 又是你……是想再猜一次謎語，還是打算接著跟我瞎調情？
+怪门: 咳咳……行了。 謎語再給你說一遍，聽好了。
+怪门: [question=03]有城沒有房，有山沒有樹，有河沒有魚。 <b>我是什麼？</b>
+[choice]你……很可愛？[newtalk start=answer_flirt_00_begin break=answer_flirt_00_end]
+[choice](繼續調情)[newtalk start=answer_flirt_01_begin break=answer_flirt_01_end]
+[choice]我不知道。[newtalk start=answer_pyramid_leave_flirt_begin break=answer_pyramid_leave_flirt_end]
+[title=answer_pyramid_flirt_0_end]
+[title=answer_flirt_00_begin]
+怪门: 你、你認真的嗎。 我居然被一個渾身閃粉的地精搭訕了。
+怪门: 我可從沒打算陪人玩這個。 ...行吧，我就陪你玩玩。[event=4]
+怪门: [question=06]你覺得我哪裡"可愛"了？ 真是的。
+[choice]你的眼睛。[newtalk start=answer_flirt_02_begin break=answer_flirt_02_end]
+[choice]你的質感。[newtalk start=answer_flirt_03_begin break=answer_flirt_03_end]
+[choice]你的外形。[newtalk start=answer_flirt_04_begin break=answer_flirt_04_end]
+[choice]你的性格。[newtalk start=flirt_win_begin break=flirt_win_end]
+[title=answer_flirt_00_end]
+[title=answer_flirt_02_begin]
+怪门: 我的<b>眼睛</b>? 哼。 我眼睛確實挺帥的。 畢竟佔了我身體30%呢。[event=5]
+怪门: 也不是什麼新鮮誇獎。 都有點無聊了。 嘖，你不是我喜歡的類型，抱歉。
+[title=answer_flirt_02_end]
+[title=answer_flirt_03_begin]
+怪门: 我的<b>質感</b>? 嘿、別碰！ 我得保持乾淨整潔的樣子給冒險者看，離遠點！[event=5]
+怪门: 沒人教過你別隨便用髒手摸有紋路的牆和門嗎？ 走開。
+[title=answer_flirt_03_end]
+[title=answer_flirt_04_begin]
+怪门: 我的<b>外形</b>? 哦，我懂了。 你就是那種只看<i>外表</i>的人。 可真膚淺啊朋友。[event=5]
+怪门: 我可不止有好看的門面和周正的方塊身材。 但以你的品味根本發現不了，對吧？ 走開！
+[title=answer_flirt_04_end]
+[title=flirt_win_begin]
+怪门: 我的<b>性格</b>? 這倒是新鮮……沒幾個人喜歡我這種神神秘秘的門設定。[event=5]
+怪门: 不過……聽著還挺開心的。 雖然我們才剛認識。 等等，我在說什麼啊！ 我才不能被你撩到！[event=4]
+怪门: 這算什麼，廉價戀愛模擬遊戲嗎？ 你絕對是我見過最奇怪、最離譜、又最……可愛的小地精了！
+怪门: 哎呀……你給我整得都臉紅了！ 我、我得出去冷靜冷靜！ 先走了！[event=10]
+[title=flirt_win_end]
+[title=answer_flirt_01_begin]
+怪门: 不、別鬧了！ 別、別這樣……這也太尷尬了。 我連走都走不了，卡在這塊花花綠綠的石頭裡。
+怪门: [question=04]你幹嘛這樣！ 就不能像正常冒險者一樣好好答謎語嗎！
+[choice](繼續調情)[newtalk start=answer_pyramid_leave_02_begin break=answer_pyramid_leave_02_end]
+[choice]謎語？[newtalk start=answer_pyramid_question_0_begin break=answer_pyramid_question_0_end]
+[choice]回見。[newtalk start=answer_pyramid_leave_01_begin break=answer_pyramid_leave_01_end]
+[title=answer_flirt_01_end]
+---
+PYRAMID EYE ANSWER WRONG
+[title=answer_pyramid_wrong_0_begin]
+怪门: 答對了！ 噗……騙你的。 抱歉，我實在忍不住了。 答錯了，朋友！
+怪门: 多猜幾個謎語再來吧，或者找個懂行的人問問！[event=8]
+[title=answer_pyramid_wrong_0_end]
+MUSHROOM ADVISOR
+[title=advisor_2_begin]
+顾问芒格: 呀，就知道我們會在這裡遇上，朋友！ 路挺遠的，我就停下來休息一下看會兒書。
+顾问芒格: 我最近瘋狂迷上鎮長的<i>謎語書</i>了，看得停不下來。 太有意思了。
+顾问芒格: 給你說一個聽聽……
+顾问芒格: "有城沒有房，有山沒有樹，有河沒有魚。 \n我是什麼？"
+顾问芒格: 猜到了嗎？<b>是地圖！</b>你看，攤開一張，山河城鎮全在上頭。還想聽謎語就來找我吧！
+[title=advisor_2_end]
+[title=advisor_22_begin]
+顾问芒格: 呀，又見面了，老朋友。 探險進行得怎麼樣？ 遇上什麼稀奇事了嗎？
+顾问芒格: 我自己都有點喘了。 打算看完這幾頁謎語書就回村子去。
+顾问芒格: 再給你說一個，你肯定喜歡……
+顾问芒格: 猜個英文單字。開頭是 T，結尾是 T，裡面也裝滿了 T。是什麼？
+顾问芒格: <b>茶壺</b>，teapot！壺裡裝的是茶，tea 和字母 T 念起來一模一樣。哎，說得我都渴了。
+[title=advisor_22_end]
+[title=advisor_23_begin]
+顾问芒格: 再來一個謎語？ 聽好了朋友，保準你笑出聲……
+顾问芒格: 什麼東西能環遊世界，卻一直待在角落裡？
+顾问芒格: 是<b>郵票</b>! 這笑話太絕了，太真實了！
+[title=advisor_23_end]
+[title=advisor_24_begin]
+顾问芒格: 再來一個謎語？ 聽好了朋友，保準你覺得有意思……
+顾问芒格: 哪個英文單字裡有 room（房間），卻沒有門也沒有窗？
+顾问芒格: 是<b>蘑菇</b>（mushroom）！多應景啊，我們的蘑菇屋也沒門沒窗。
+[title=advisor_24_end]
+[title=advisor_25_begin]
+顾问芒格: 再來一個謎語？ 聽好了朋友，你肯定愛聽……
+顾问芒格: 兩人為伴，三人成群，那四加五等於什麼？
+顾问芒格: 當然是<b>九</b>啦！ 算術加冷笑話，絕了。
+顾问芒格: 我可喜歡看大家的反應了，要麼笑要麼翻白眼！
+[title=advisor_25_end]
+[title=advisor_26_begin]
+顾问芒格: 還要再來一個？ 你好像和我一樣喜歡這些啊。 行，最後一個。
+顾问芒格: 什麼時候 a door（一扇門）會變成 a jar（一個罐子）？好好想想！
+顾问芒格: 當門<b>半開著</b>的時候！英文裡半開是 ajar，聽著就像 a jar。看不清你的表情，但我猜你快憋不住笑了！
+顾问芒格: 我還會在這裡待一下，想聊天隨時過來。 回見！
+[title=advisor_26_end]
+PYRAMID EYE (question after knowledge)
+[title=answer_pyramid_question_1_begin]
+怪门: 嘖，你又回來了？ 這麼快。 可真黏人。 還想進去的話，規矩沒變，先答對謎語。
+怪门: [question=4]行吧，聽好了。 有城沒有房，有山沒有樹，有河沒有魚。 我是什麼？
+[choice]一座花園？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]一個人？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]一場夢？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]是地圖！[newtalk start=answer_pyramid_correct_0_begin break=answer_pyramid_correct_0_end]
+[title=answer_pyramid_question_1_end]
+PYRAMID EYE ANSWER RIGHT
+[title=answer_pyramid_correct_0_begin]
+怪门: 什、什麼？ 居、居然答對了？ 你怎麼知道的！ 肯定是查答案了！
+怪门: 可惡……這可是我最難的謎語之一。 下次再來人我得加大難度了。
+怪门: 算了，進去吧。 但給我記住……我可盯著你呢。[event=1]
+[title=answer_pyramid_correct_0_end]
+MUSHROOM EXPLORER
+[title=explorer_0_begin]
+???: 呃……嘿，能幫幫我嗎？ 我今早下來的，不知怎麼就被關在裡面了。
+探险家奈尔斯: 我是<color=#fcf403><b>奈爾斯</b></color>, 就是個本地探險家，看來這次是不自量力了。
+探险家奈尔斯: 入口的門本來關得死死的，我撬開邁進來之後，它"砰"一下就關上了！
+探险家奈尔斯: [question=5]外面有什麼消息嗎？ 我特別想回到我妻子身邊！
+[choice]門開了！[newtalk start=answer_explorer_0_begin break=answer_explorer_0_end]
+[choice]沒有。 祝你好運！[newtalk start=answer_explorer_1_begin break=answer_explorer_1_end]
+[title=explorer_0_end]
+[title=answer_explorer_0_begin]
+探险家奈尔斯: 哦、真的嗎?! 太感謝了！ 我這就回去。 祝你好運，那些平台我實在爬不動了！
+[title=answer_explorer_0_end]
+[title=answer_explorer_1_begin]
+探险家奈尔斯: 真的假的?! 那你是怎麼下來的，你這損人？ 我才不會放棄！
+探险家奈尔斯: 我得想辦法回村子去。 多謝你什麼忙也沒幫，混蛋……
+[title=answer_explorer_1_end]
+DREAM SHARD
+[title=shard_0_begin]
+這裡有一塊<color=#03cffc><b>奇異水晶</b></color>的碎片。 看起來是某個更大物件的一部分。
+它似乎沒有任何魔力，但……當個像樣的寶藏也不錯。 你把它收了起來。
+[title=shard_0_end]
+POST QUEST
+MUSHROOM ADVISOR
+[title=advisor_3_begin]
+顾问芒格: 看你從密林裡完好無損地回來了！ 可真厲害啊，冒險家朋友。
+顾问芒格: 不僅找到了失蹤的寶藏，還把我們走失的村民帶回來了，幹得漂亮！
+顾问芒格: 鎮長肯定想聽你說說這事。 他應該在老地方待著。
+[title=advisor_3_end]
+MUSHROOM FAMILY (WIFE AND EXPLORER)
+[title=family_0_begin]
+多蒂: 謝天謝地你終於回來了！ 我都快擔心瘋了，總怕你出什麼事。
+探险家奈尔斯: 是啊，能活著出來可太好了。 那座廢墟差點把我留在那裡！
+[title=family_0_end]
+MUSHROOM GUY
+[title=villager_2_begin]
+村民加布: 呼……呼……嗯?! 啊……啥……呼……
+(他還在打盹呢。 還是別打擾了.)
+[title=villager_2_end]
+Toadstool Tommy
+[title=kid_4_begin]
+毒伞汤米: 你是最棒的冒險家！ 全世界最棒的！ 我長大也要像你一樣！
+[title=kid_4_end]
+MUSHROOM MAYOR
+[title=mayor_2_begin]
+莫雷尔镇长: 哦喲，活著回來了！ 幹得漂亮，年輕人。 我從來沒懷疑過你。 我們得好好聊聊這次探險。
+莫雷尔镇长: 看你也累了，我就不耽誤你太久！ 告訴我，你找到你要找的東西了嗎？
+莫雷尔镇长: [question=6]啊哈，我就知道你能帶點有意思的東西回來。 那金字塔裡果然藏著寶藏！
+[choice]你能修復它嗎？[newtalk start=answer_mayor_1_begin break=answer_mayor_1_end]
+[choice]這是什麼？[newtalk start=answer_mayor_11_begin break=answer_mayor_11_end]
+[title=mayor_2_end]
+[title=answer_mayor_11_begin]
+莫雷尔镇长: 看起來是某件東西的碎片。 一件體積很大、想必非常重要的東西！
+莫雷尔镇长: 要我說的話，我敢打賭，它就是你之前提到的那枚<color=#03cffc><b>夢之碎片</b></color>的一部分。
+莫雷尔镇长: 不管怎樣，花點功夫，我說不定能讓它重新煥發光芒。[newtalk start=mayor_22_begin break=mayor_22_end]
+[title=answer_mayor_11_end]
+[title=mayor_22_begin]
+莫雷尔镇长: [question=7]不管它是什麼，我強烈感覺它不屬於這裡。 它該跟著你走。
+[choice]你能修復它嗎？[newtalk start=answer_mayor_1_begin break=answer_mayor_1_end]
+[choice]這是什麼？[newtalk start=answer_mayor_11_begin break=answer_mayor_11_end]
+[title=mayor_22_end]
+[title=answer_mayor_1_begin]
+莫雷尔镇长: 哦，我也說不準，但它肯定飽經風霜了。 畢竟這是件遠古遺物，說不定比時間本身還要古老。[event=2]
+莫雷尔镇长: 但我可以試試！ 天啊，想想看，這東西就在我們村子外頭，不知道躺了多久了。
+莫雷尔镇长: 給我一分鐘……我的修復魔法有點生疏了。 希望能讓它恢復一點生機。
+莫雷尔镇长: 好了，煥然一新。 看到沒？ 哪怕是最殘破、最被遺忘的小物件，只要用心照料就能重獲新生。 好好收著吧。
+莫雷尔镇长: 接下來的旅途裡，請好好保管這枚碎片，但最重要的是，好好照顧你自己。
+莫雷尔镇长: 再會了，年輕人！
+[title=answer_mayor_1_end]
+[title=kidrun_0_begin]
+毒伞汤米: 這邊走！ 這邊走！ 房子後面！ 我們去探險吧！
+[title=kidrun_0_end]
+[title=mountain_begin]
+你站在陡峭的懸崖邊，深吸一口氣，望向金色的地平線。
+清新凜冽的山間空氣緩緩湧入肺腑。 你感到平靜。 安心。 放鬆。
+你覺得自己可以永遠待在這裡，但想起還有任務在身，必須動身了。
+[title=mountain_end]
+[title=door_close_begin]
+怪门: 嘿嘿嘿……可別再回來了……! \n<i>(唉，以後再也不給這些怪人開門了……)</i>
+[title=door_close_end]
+[title=secret_0_begin]
+(他正忙著跟著音樂晃，根本沒注意到你.)
+[title=secret_0_end]
+[title=gardener_scared_begin]
+园丁雀斑: [jitter=5 angle=0]嘎、嘎啊……![/jitter] 我的褐菇啊！ 別嚇我！ 你知道我膽子小！ 你就沒別的事可做了嗎？
+[title=gardener_scared_end]

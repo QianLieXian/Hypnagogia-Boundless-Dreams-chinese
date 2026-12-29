@@ -1,0 +1,639 @@
+4_얼음 세계 대화
+
+NOTES:
+- 슬프고 우울한 분위기의 세계. 대화가 중심이고 본격적인 발판 구간은 거의 없다.
+- 동굴 근처에 산이나 절벽을 만들어 발판을 타고 오르는 구간을 추가할 것.
+- 집을 잃은 주민들이 저마다 이야기를 한다. 마지막 건물에 아무도 안 산다는 말을 자꾸 한다(유령이 있다는 암시).
+- 건물에 숨어 사는 유령 같은 인물을 만나, 잃어버린 개를 찾아 달라는 부탁을 받는다.
+- 그전에는 쓰러진 광고판 근처의 울타리가 길을 막고 있어 앞으로 갈 수 없다.
+- 유령과 이야기하면 울타리가 사라진다.
+- 산을 올라가
+꼭대기에서 개가 사는 동굴을 찾아야 한다.
+- 간식 없이는 개가 말을 듣지 않는다. 유령이 미리 알려 준다. 부탁을 받은 뒤 다른 주민에게서 간식을 받아야 한다.
+- 간식을 주는 인물은 탑 아래에 있는 낚시꾼이다.
+- 개가 돌아가게 한 뒤 유령을 다시 찾아가면, 고맙다는 말을 남기고 사라진다.
+꿈의 조각은 유령이 마지막으로 있던 곳에 있다.
+
+고기 등장
+[title=Gogi_0_begin]
+"Gogi": [jitter=5 angle=0]으으, 추워[/jitter]... 여기도 한때는 잘나갔나 본데, 지금은 영 아니네!
+난 여기서 살라고 하면 절대 못 살아!
+"Gogi": 확실한 건, 여기 진짜 춥다는 거야. 두꺼운 외투는 가져왔지?
+아, 내가 제일 좋아하는 뜨끈한 핫초코가 한 잔 당긴다!
+"Gogi": 아무튼... 그 귀한 조각은 꼭 챙겨야 하니까, 얼어 죽으면 안 돼!
+"Gogi": 헤헤, [jitter=5 angle=0]신나게 놀아![/jitter]
+[title=Gogi_0_end]
+
+1차
+
+걷는 사람
+[title=walking_0_begin]
+流浪者 Reece: *콜록콜록* 응? 나한테 할 말이라도 있나?
+이야기할 시간 없어.
+流浪者 Reece: 걸으면 딴생각을 안 하게 돼. 걷는 데만 집중해야지. 운동도 되고.
+流浪者 Reece: 미안해... 난 가야겠어... *콜록콜록* [title=walking_0_end]
+
+개 장난감
+[title=toy_0_begin]
+삑삑 소리가 나는 <color=#fc0328><b>빨간 공</b></color>이 눈에 반쯤 파묻혀 있다.
+아이들이 갖고 놀던 건가?
+굳이 손댈 이유가 없어 그대로 뒀다.
+[title=toy_0_end]
+
+처음 만나는 사람
+[title=guy_start_0_begin]
+无家可归的 Phil: 아주 오래전 어느 날, 눈이 내리기 시작했어. 반짝이는 눈송이가 얼마나 신기했는지, 다들 넋을 놓고 봤지.
+말 그대로 숨도 못 쉬었어.
+无家可归的 Phil: 여긴 원래 덥고 습했거든. 깜짝 놀라긴 했지만, 다들 달라진 날씨를 반겼어.
+그땐 정말 그런 변화가 필요했어...
+无家可归的 Phil: 그런데 말이야... 눈발이 점점 굵어지더니, 아무리 기다려도 그칠 줄을 모르더군.
+몇 년이 지나도 그대로야. 아직도 내리잖아.
+无家可归的 Phil: 이제 우리한텐 이 환경에 적응하는 수밖에 없어.
+다 빼앗기고 나서야 우리가 얼마나 좋은 걸 누렸는지 알게 됐어.
+[title=guy_start_0_end]
+
+사람 0
+[title=guy_0_0_begin]
+无家可归的 Frankie: 매일 자전거 타고 출근하던 게 생각나. 다른 사람들처럼, 늘 그랬듯이 말이야.
+그저 하던 일을 하면서 살았지.
+无家可归的 Frankie: 이제 버틸 수 있는 건 언젠가 다시 해를 볼지도 모른다는 희망 덕분이야.
+无家可归的 Frankie: 그때까지 이 불을 쬐며 버틸 생각인데, 정말 그걸로 될지는 모르겠어.
+无家可归的 Frankie: 다른 사람들도 얼마나 절실할지 알아. 몸 녹이고 싶으면 언제든 들러.
+[title=guy_0_0_end]
+
+낚시꾼
+[title=guy_fish_0_begin]
+渔夫 Joe: 어이, 나그네. 신경 쓰지 마. 낚시 중이니까.
+渔夫 Joe: [question=0]이 날씨에 옷이 꽤 얇네. 무슨 생각 하고 있어?
+[choice]낚시요?[newtalk start=answer_fish_0_begin break=answer_fish_0_end]
+[choice]추워요.[newtalk start=answer_fish_1_begin break=answer_fish_1_end]
+[choice]아무것도요.[newtalk start=answer_fish_2_begin break=answer_fish_2_end]
+[title=guy_fish_0_end]
+
+[title=guy_fish_0_repeat_begin]
+渔夫 Joe: [question=1]또 다른 생각도 하고 있었나?
+[choice]낚시요?[newtalk start=answer_fish_0_begin break=answer_fish_0_end]
+[choice]추워요.[newtalk start=answer_fish_1_begin break=answer_fish_1_end]
+[choice]아무것도요.[newtalk start=answer_fish_2_begin break=answer_fish_2_end]
+[title=guy_fish_0_repeat_end]
+
+낚시꾼 선택지 1
+[title=answer_fish_0_begin]
+渔夫 Joe: 그렇지! 무슨 생각인지 이제 알겠네.
+“저 밑의 물고기는 벌써 다 얼음덩이가 됐겠지?”
+渔夫 Joe: 글쎄, 알 길이 없지. 이 연못은 벌써 몇 년 전에 얼었거든.
+우리 발밑에 얼음이 일 마일쯤은 될걸.
+渔夫 Joe: 난 밑에 물고기가 있다고 봐.
+필요한 건 인내심이야. 아주 많이. 이 추위에 내가 질 수야 없지.[newtalk start=guy_fish_0_repeat_begin break=guy_fish_0_repeat_end]
+[title=answer_fish_0_end]
+
+낚시꾼 선택지 2
+[title=answer_fish_1_begin]
+渔夫 Joe: 뭐, 익숙해질 거야.
+우리 종족이 생각보다 질기거든. 너도 그럴 거야. 너무 깊이 생각하지 마.
+渔夫 Joe: 우리끼리 하는 말인데, 난 이 정도는 괜찮아. 어쩌면 좀 좋은지도 모르지.
+너무 추우면 옷을 더 입으면 되고, 더우면 벗으면 되잖아.
+渔夫 Joe: 날씨가 처음부터 미친 듯이 더우면 그럴 수도 없다고. 무슨 말인지 알지?
+뭐든 좋은 쪽을 보라는 거야. 뭐, 그런 거 있잖아.[newtalk start=guy_fish_0_repeat_begin break=guy_fish_0_repeat_end]
+[title=answer_fish_1_end]
+
+낚시꾼 선택지 3
+[title=answer_fish_2_begin]
+渔夫 Joe: 그래. 단단히 껴입어, 알겠지?
+이야기하고 싶으면 근처에 있을 거야.
+[title=answer_fish_2_end]
+
+울타리 앞 사람
+[title=guy_fence_0_begin]
+小 Ollie: [question=08]우와, 옷을 그렇게 조금만 입었어? 안 추워?
+혹시 못 봤나 본데, 지금 눈보라가 장난 아니야.
+[choice]무슨 일이야?[newtalk start=guy_fence_01_begin break=guy_fence_01_end]
+[choice]난 괜찮아.[newtalk start=guy_fence_bye_begin break=guy_fence_bye_end]
+[title=guy_fence_0_end]
+
+[title=guy_fence_bye_begin]
+小 Ollie: 헤.
+나 완전히 속았네. 아무튼 이야기해서 좋았어. 나중에 봐.
+[title=guy_fence_bye_end]
+
+[title=guy_fence_01_begin]
+小 Ollie: 저 광고판 넘어진 지 한참 됐어. 봐, 녹슨 철판이 죄다 뒤틀려서 길을 꽉 막고 있잖아.
+小 Ollie: 엄마 아빠는 근처에도 가지 말래. 헤, 그럴수록 저 뒤에 뭐 재밌는 게 있다는 거잖아!
+小 Ollie: 저런 게 날 막을 줄 알고? 오늘 꼭 뚫고 들어갈 거야![event=8]
+[title=guy_fence_01_end]
+
+사람 2
+[title=guy_2_0_begin]
+无家可归的 Moe: 어이, 무슨 일이야?
+여기 틀어박히고 나니 좀 따뜻해졌지.
+无家可归的 Moe: 저 녀석은 나보다 오래 있었으면서 아직도 이 추위가 익숙하지 않대!
+无家可归的 Moe: 별일이지. 아무리 지나도 적응 못 하는 사람은 있나 봐.
+[title=guy_2_0_end]
+
+사람 3
+[title=guy_3_0_begin]
+无家可归的 Bailey: 어, 이게 얼마 만이야.
+찾아오는 사람이 다 있네! 드문 일이야. 대부분은 마을 이쪽엔 얼씬도 안 하거든.
+无家可归的 Bailey: 몇 달 동안 나 혼자였어! 최근에 위층에 누가 들어왔지. 그전엔... 건물에 아무도 없었어.
+无家可归的 Bailey: 아주 오래전엔 여기 다른 사람이 살았던 것 같은데, 그 뒤로 어떻게 됐는진 몰라.
+无家可归的 Bailey: 아무튼, 있고 싶을 때까지 있어. 옆에 누가 있으면 조금은 따뜻해지거든.
+[title=guy_3_0_end]
+
+유령
+[title=guy_ghost_0_begin]
+???: 실례합니다... 번거롭게 해서 미안한데, 제 <color=#fcbe2b><b>개</b></color>를 보신 적 있나요?
+곁을 떠난 지 너무 오래돼서 어떻게 생겼는지도 기억이 잘 안 나네요.
+???: 잠을 못 잔 지 얼마나 됐는지도 모르겠어요. 그 애는 추워하고 있겠죠.
+돌아오게만 할 수 있다면 뭐든 할 텐데.
+???: 제가 직접 찾아 나설 수만 있다면 그러겠지만, 무언가가... 절 여기에 붙들어 둬요.
+그 애를 보시면, 어떻게 해서든 여기로 데려다주실 수 있을까요?
+???: 다만 그 애가 제일 좋아하는 반짝이는 <color=#fc0328><b>빨간 공</b></color>이 있어야 말을 들을 거예요.
+눈 속 어딘가에 잃어버렸어요.
+???: [question=00]도와주실 수 있나요?
+[choice]물론이죠.[newtalk start=answer_ghost_0_begin break=answer_ghost_0_end]
+[choice]바빠요.[newtalk start=answer_ghost_1_begin break=answer_ghost_1_end]
+[title=guy_ghost_0_end]
+
+[title=answer_ghost_0_begin]
+???: 아, 고마워요. 정말 감사합니다.
+단서를 찾으시면 여기로 와 주세요.[event=5]
+[title=answer_ghost_0_end]
+
+[title=answer_ghost_1_begin]
+???: 그럼 도와줄 사람이 올 때까지 계속 기다려야겠네요.
+마음이 바뀌셨으면 좋겠어요.
+[title=answer_ghost_1_end]
+
+2차
+
+유령
+[title=guy_ghost_1_begin]
+???: 뭐라도 찾으셨나요?
+그 애가 좋아하는 <color=#fc0328><b>빨간 공</b></color>부터 꼭 찾으셔야 해요. 없으면 말을 안 들을 테니까요.
+???: 그 애를 찾으셨으면 좋겠어요. 꼭 자기 힘으로 못 내려올 곳에 올라가곤 했거든요.
+[title=guy_ghost_1_end]
+
+사람 3
+[title=guy_3_1_begin]
+无家可归的 Bailey: 내가 불편하게 한 건 아니지? 친구가 있어 본 적이 없어서 그래.
+无家可归的 Bailey: 언제든 가도 돼. 서운해하지 않을게... (뭐, 조금은 그럴지도.)
+[title=guy_3_1_end]
+
+사람 2
+[title=guy_2_1_begin]
+无家可归的 Moe: 어이, 어이, 조심해!
+후, 여기도 좀 비좁아졌네. 셋이면 너무 꽉 찬다고, 알지?
+无家可归的 Moe: 길 끝에 있는 건물에서 좀 피해 있는 건 어때? 여기보다는 자리가 넓을 거야.
+[title=guy_2_1_end]
+
+호숫가 아이 1
+[title=guy_fence_11_begin]
+小 Ollie: 지금 저 철판 몇 장을 뜯어내고 있어.
+잔뜩 녹슬어서 그렇게 오래 걸리진 않을 거야.
+小 Ollie: 좀 있다 또 와. 그땐 다 뜯어 놨을지도 몰라.
+[title=guy_fence_11_end]
+
+호숫가 아이 2
+[title=guy_fence_1_begin]
+小 Ollie: 방금 광고판 밑에 있는 울타리를 조금 걷어 냈어.
+小 Ollie: 어릴 때부터 어른들이 탐험대가 이 길로 지나갔다고 하는 걸 들었어.
+小 Ollie: 아주 옛날 얘기야. 내가 태어나기 전 일이지.
+그때 사라진 사람 하나를 끝내 못 찾았대.
+小 Ollie: 아무튼 조심해.
+아무도 밟지 않은 눈 밑이 얼마나 버틸지 모르잖아.
+[title=guy_fence_1_end]
+
+호숫가 아이 3
+[title=guy_fence_12_begin]
+小 Ollie: 세상에.
+저게 언젠간 무너질 줄 알았어. 거기에 파묻히지 않아서 다행이야...
+小 Ollie: 얼음 밑의 그 낡은 파이프에 아직 물이 흐를 줄은 몰랐는데.
+뭐야, 대체...
+小 Ollie: 아, 됐어. 협곡을 잘 올라가 봐.
+난, 어... 그냥 여기 있을래.
+[title=guy_fence_12_end]
+
+낚시꾼
+[title=guy_fish_1_begin]
+渔夫 Joe: 어이, 또 보네. 다른 사람들처럼 여전히 정처 없이 돌아다니나?
+渔夫 Joe: [question=2]지금은 무슨 생각 하고 있어?
+[choice]아직도 낚시해요?[newtalk start=answer_fish_3_begin break=answer_fish_3_end]
+[choice]개를 본 적 있나요?[newtalk start=answer_fish_4_begin break=answer_fish_4_end]
+[choice]아무것도요.[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=guy_fish_1_end]
+
+낚시꾼 선택지 1
+[title=answer_fish_3_begin]
+渔夫 Joe: 하하, 그럼. 아직도 하지.
+아무것도 안 하는 것보단 낫잖아. 곧 물 거야. 내가 장담해.
+渔夫 Joe: [question=2_2]하긴, 안 할 이유가 뭐가 있어?
+어차피 이것보다 시간을 잘 보낼 방법도 없고.
+[choice]개를 본 적 있나요?[newtalk start=answer_fish_4_begin break=answer_fish_4_end]
+[choice]나중에 봐요.[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=answer_fish_3_end]
+
+낚시꾼 선택지 2
+[title=answer_fish_4_begin]
+渔夫 Joe: <color=#fcbe2b><b>개</b></color>라고?
+개를 못 본 지 얼마나 됐더라... 몇 년은 됐는데.
+여기가 좀 더 따뜻할 땐 근처에 있었겠지만... 지금은 없어.
+渔夫 Joe: 허, 다들 겨울나러 남쪽으로 갔나 봐! 어, 미안해. 전혀 짐작이 안 가, 친구.
+渔夫 Joe: [question=3]그나저나 개는 왜 찾는 거야? 내가 보기엔 헛수고 같은데.
+[choice]누굴 돕고 있어요.[newtalk start=answer_fish_5_begin break=answer_fish_5_end]
+[choice]별 이유 없어요.[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=answer_fish_4_end]
+
+낚시꾼 선택지 3
+[title=answer_fish_2_0_begin]
+渔夫 Joe: 그래. 단단히 껴입어, 알겠지?
+이야기하고 싶으면 근처에 있을 거야.
+[title=answer_fish_2_0_end]
+
+낚시꾼 선택지 1
+[title=answer_fish_5_begin]
+渔夫 Joe: 누구일지 모르겠네.
+이 얼어붙은 작은 마을에 개를 키우는 사람은 없어. 적어도 내가 아는 사람 중에는.
+渔夫 Joe: 그래도 잃어버린 걸 꼭 찾고 싶거든 북쪽 옛 연못 주변을 살펴봐.
+渔夫 Joe: 조심하는 게 좋을 거야. 오솔길은 버려진 지 오래야. 위로 올라가는 길은 자칫 무너질걸. 행운을 빌어.
+[title=answer_fish_5_end]
+
+사람 0
+[title=guy_0_1_begin]
+无家可归的 Frankie: 배고프네... 저 낚시꾼한테 언제쯤 물고기가 잡힐 것 같은지 물어봐야겠어.
+[title=guy_0_1_end]
+
+잠든 사람
+[title=guy_sleeping_1_begin]
+여기 있는 건 눈더미뿐이다.
+[title=guy_sleeping_1_end]
+
+개 장난감
+[title=toy_1_begin]
+삑삑 소리가 나는 <color=#fc0328><b>빨간 공</b></color>이 눈에 반쯤 파묻혀 있다.
+개가 좋아할 법한 물건이다. 쌓인 눈을 털고 챙겼다.
+[title=toy_1_end]
+
+처음 만나는 사람
+[title=guy_start_1_begin]
+无家可归的 Phil: 응? 이 얼음 지옥을 아직도 돌아다니고 있다니 별일이군. 기운 하나는 대단해.
+无家可归的 Phil: 그래도 누구든 언젠가는 지쳐. 당연한 거지. 부끄러워할 필요 없어.
+无家可归的 Phil: 이 매서운 날씨를 피하고 싶으면 여기서 얼마든지 쉬다 가.
+[title=guy_start_1_end]
+
+3차
+
+길 잃은 개
+[title=dog_0_begin]
+狗: 멍! 멍!
+길 잃은 개가 한 마리 있다. 어찌어찌 여기까지 올라왔는데 내려가지 못하는 모양이다.
+겁먹은 눈치지만, 이 만남이 당신만큼이나 뜻밖이라는 게 보인다.
+[question=4]어떻게 할까?
+[choice]쓰다듬는다.[newtalk start=answer_dog_0_begin break=answer_dog_0_end]
+[choice]그냥 둔다.[newtalk start=answer_dog_1_begin break=answer_dog_1_end]
+[choice]이름표를 살핀다.[newtalk start=answer_dog_2_begin break=answer_dog_2_end]
+[title=dog_0_end]
+
+[title=dog_0_repeat_begin]
+[question=4]개는 참을성 있게 앉아 있다.
+어떻게 할까?
+[choice]쓰다듬는다.[newtalk start=answer_dog_0_begin break=answer_dog_0_end]
+[choice]그냥 둔다.[newtalk start=answer_dog_1_begin break=answer_dog_1_end]
+[choice]이름표를 살핀다.[newtalk start=answer_dog_2_begin break=answer_dog_2_end]
+[title=dog_0_repeat_end]
+
+개 선택지 1
+[title=answer_dog_0_begin]
+개를 쓰다듬었다.
+의외로 사람을 잘 따른다. 신이 나서 꼬리를 흔든다.[event=4]
+狗: 멍![newtalk start=dog_0_repeat_begin break=dog_0_repeat_end]
+[title=answer_dog_0_end]
+
+개 선택지 2
+[title=answer_dog_1_begin]
+개를 그냥 두기로 했다.
+실망한 눈치다.[event=0]
+[title=answer_dog_1_end]
+
+개 선택지 3
+[title=answer_dog_2_begin]
+다가가서 개의 목걸이를 살폈다. 이름표에는 <color=#fcbe2b><b>비스킷</b></color>이라고 쓰여 있다.
+귀여운 이름이다.
+[question=5]비스킷을 어떻게 할까?
+[choice]비스킷을 쓰다듬는다.[newtalk start=answer_dog_3_begin break=answer_dog_3_end]
+[choice]비스킷을 집에 데려간다.[newtalk start=answer_dog_4_begin break=answer_dog_4_end]
+[title=answer_dog_2_end]
+
+[title=answer_dog_2_repeat_begin]
+[question=5_0]비스킷을 어떻게 할까?
+[choice]비스킷을 또 쓰다듬는다.[newtalk start=answer_dog_3_begin break=answer_dog_3_end]
+[choice]비스킷을 집에 데려간다.[newtalk start=answer_dog_4_begin break=answer_dog_4_end]
+[title=answer_dog_2_repeat_end]
+
+개 선택지 4
+[title=answer_dog_3_begin]
+비스킷을 쓰다듬었다.
+곁에 있어 주는 게 고마운 눈치다.[event=4]
+饼干: 멍! 멍![newtalk start=answer_dog_2_repeat_begin break=answer_dog_2_repeat_end]
+[title=answer_dog_3_end]
+
+[title=answer_dog_33_begin]
+비스킷을 쓰다듬었다! 곁에 있어 주는 게 고마운 눈치다.
+[event=4]
+饼干: 멍! 멍![newtalk start=dog_00_repeat_begin break=dog_00_repeat_end]
+[title=answer_dog_33_end]
+
+개 선택지 5
+[title=answer_dog_4_begin]
+비스킷을 원래 주인에게 돌려보내려 한다.
+[question=6]비스킷이 손에 든 빨간 공을 알아보고는 신이 나서 꼬리를 흔든다.
+[choice]공을 준다.[newtalk start=answer_dog_5_begin break=answer_dog_5_end]
+[choice]공을 주지 않는다.[newtalk start=answer_dog_55_begin break=answer_dog_55_end]
+[title=answer_dog_4_end]
+
+[title=answer_dog_55_begin]
+무슨 이유에서인지 비스킷이 제일 좋아하는 장난감을 주지 않기로 했다.[event=6]
+실망한 눈치다.
+어떻게 그럴 수가 있어?
+[title=answer_dog_55_end]
+
+[title=dog_00_repeat_begin]
+[question=44]비스킷이 참을성 있게 앉아 있다. 손에 든 공을 원하는 것 같다. 어떻게 할까?
+[choice]비스킷을 쓰다듬자![newtalk start=answer_dog_33_begin break=answer_dog_33_end]
+[choice]공을 준다.[newtalk start=answer_dog_5_begin break=answer_dog_5_end]
+[choice]공을 주지 않는다.[newtalk start=answer_dog_55_begin break=answer_dog_55_end]
+[title=dog_00_repeat_end]
+
+개 선택지 6
+[title=answer_dog_5_begin]
+비스킷에게 공을 줬다.
+비스킷은 손에 든 공을 홱 물고 갑자기 동굴 밖으로 뛰어나갔다.[event=1]
+어디로 가는 걸까?
+[title=answer_dog_5_end]
+
+4차
+
+호숫가 아이
+[title=guy_fence_2_begin]
+小 Ollie: 야! 네가 위에서 내려오기 직전에 바람이 훅 부는 것 같았어. 바람 아니면 뭐 딴 거였겠지!
+小 Ollie: 뭔가 내 옆을 휙 지나갔거든. 내가 딴 데 보고 있었나.
+[title=guy_fence_2_end]
+
+모여든 사람들
+[title=crowd_0_begin]
+(굶주린 사람들이 들뜬 얼굴로 한데 모여 있다.)
+[title=crowd_0_end]
+
+낚시꾼
+[title=guy_fish_final_begin]
+渔夫 Joe: 거봐, 뭐든 잡힐 거라고 했잖아!
+기다리는 사람에게 복이 오는 법이지.
+渔夫 Joe: 먹고 싶으면 좀 가져가. 나누고도 남아.
+[title=guy_fish_final_end]
+
+유령
+[title=guy_ghost_final_begin]
+???: 아, 비스킷! 보고 싶었어. 이렇게 돌아오니 얼마나 기쁜지 몰라.
+???: 여기서 말 한마디 나눌 사람도 없이 아주 오래 혼자였거든.
+네가 여기 있으니 이제야 내가 온전해진 것 같아.
+???: 친절을 베풀어 주셔서 고맙습니다, 나그네님.
+이제야 우리도 이곳을 떠날 수 있겠네요.
+???: 절대 잊지 않겠습니다. 몸조심하세요.
+[title=guy_ghost_final_end]
+
+비밀 발동
+
+[title=secret_0_begin]
+조그만 흑요석 비석이 있다. 기이하게도 속이 빈 듯한 모습에, 마음 한구석이 텅 빈 것만 같다.
+[question=99]비석을 계속 바라볼까?
+[choice]시선을 돌린다.[newtalk start=answer_secret_0_begin break=answer_secret_0_end]
+[choice]더 깊이 들여다본다.[newtalk start=answer_secret_1_begin break=answer_secret_1_end]
+[title=secret_0_end]
+
+[title=answer_secret_0_begin]
+기이한 비석에서 시선을 돌렸다.[event=3]
+[title=answer_secret_0_end]
+
+[title=answer_secret_1_begin]
+비석을 더 깊이 들여다보자 감각이 무뎌지기 시작하고 눈알이 뒤로 돌아갔다.[event=2]
+[title=answer_secret_1_end]
+
+비밀 발동 뒤 유령
+
+[title=guy_ghost_final1_begin]
+沾满灰尘的灵魂: 당신이 돌아오기만을 얼마나 오래 기다렸는지 몰라요.
+정말, 정말 긴 시간이었죠. 결국 한 세계를 내주고 다른 세계를 얻었어요.
+沾满灰尘的灵魂: 그때 제가 그리 부주의하지 않았더라면, 더 나은 것만 좇겠다고 끝까지 고집하지 않았더라면 좋았을 텐데요.
+그랬더라면 뭐라도 달라졌을지도 모르죠.
+沾满灰尘的灵魂: 하지만 그럴 수밖에 없었어요. 이 모든 것에서 벗어나고 싶었거든요.
+대가가 뭐든 상관없었어요. 우리는 더 나은 삶을 누릴 자격이 있었어요.
+沾满灰尘的灵魂: 당신도 더 나은 무언가를 찾고 있다는 걸 알아요.
+우리가 다시 만난 건 당신 덕분이에요. 언젠가 당신과도 다시 마주쳤으면 좋겠어요.
+沾满灰尘的灵魂: 안녕히.
+[title=guy_ghost_final1_end]
+
+[title=guy0_snowball0_begin]
+小 Tilly: 여긴 봐 봤자 얼음밖에 없다고 생각하지? 우리한텐 통째로 놀이터라고!
+小 Tilly: 어른들은 어디를 가도 한숨만 쉬어. 우리 웃음소리로 그 한숨이 안 들리게 실컷 놀자!
+小 Tilly: 아야! 루카스, 반칙이잖아!
+[title=guy0_snowball0_end]
+
+[title=guy0_snowball1_begin]
+小 Tilly: 올리가 낡은 광고판 옆 울타리를 떼 냈으려나.
+小 Tilly: 이렇게 재밌는 눈싸움도 놓치네. 뭐, 자기 좋을 대로 하겠지.
+[title=guy0_snowball1_end]
+
+[title=guy0_snowball2_begin]
+小 Tilly: 어? 나도 올리가 찾은 길로 올라가서 꼭대기에 뭐가 있는지 보려고 했는데.
+小 Tilly: 잠깐! 그렇게 큰 눈사태가 났는데 올라갔어?!
+우리 셋을 다 합친 것보다 용감하네!
+[title=guy0_snowball2_end]
+
+[title=guy1_snowball0_begin]
+小 Lucas: 하하! 야, 조심해!
+이건 중요한 싸움이거든. 눈싸움 챔피언 자리를 지켜야 해!
+小 Lucas: 도와줄 필요는 없어. 그래도 고마워. 어차피 내 요새는 둘이 숨기엔 좁으니까 어서 가!
+小 Lucas: 저쪽 낡은 광고판에 가서 올리랑 놀아. 또 거기 혼자 숨어 있더라.
+[title=guy1_snowball0_end]
+
+[title=guy1_snowball1_begin]
+小 Lucas: 올리는 맨날 그 낡은 울타리 얘기뿐이야. 뒤에 뭔가 근사한 게 있다나.
+小 Lucas: 나까지 좀 궁금해졌어... 한번 보러 갈까 봐.
+뭐가 있든 엄청 시시할 게 뻔하긴 해.
+[title=guy1_snowball1_end]
+
+[title=guy1_snowball2_begin]
+小 Lucas: 그 낡은 길로는 못 갈 줄 알았다니까!
+그래도 눈사태 하나는 끝내줬어.
+小 Lucas: 올리는 뭔가 옆으로 휙 지나갔다고 계속 떠들어. 그림자였다가, 바람이었다가. 누가 알겠어.
+난 아무것도 못 봤는데...
+[title=guy1_snowball2_end]
+
+안을 수 있는 사람들
+
+[title=answer_hug_no_begin]
+이 작은 녀석을 그냥 뒀다.
+[title=answer_hug_no_end]
+
+잠든 사람
+[title=guy_hugged_0_begin]
+颤抖的 Danny: 으음... 으으... 음...
+(옷을 몇 겹이나 껴입고도 떨고 있다.)
+颤抖的 Danny: [question=008]으음... 으...
+[choice]안아 준다.[newtalk start=answer_hug_0_yes_begin break=answer_hug_0_yes_end]
+[choice]떠난다.[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_0_end]
+
+[title=answer_hug_0_yes_begin]
+얼어붙을 것 같은 사람을 따뜻하게 안아 줬다.[event=9]
+颤抖的 Danny: 응?
+아-아, 저-정말 친절하시네요... 훨씬 나아졌어요. 고마워요, 낯선 분.
+颤抖的 Danny: 여기서 좀 더 쉬다 가야겠어요. 오늘은 눈보라가 좀 잦아들면 좋을 텐데.
+颤抖的 Danny: 밖에 우리처럼 <color=#14d8ff><b>얼어붙기 직전인 사람</b></color>이 더 있을지도 몰라요. 도와줄 사람이 필요할 거예요...
+[title=answer_hug_0_yes_end]
+
+사람 1
+[title=guy_hugged_1_begin]
+颤抖的 Eli: 으-으-으... 으... 하...
+(추위에 말도 거의 못 한다. 안쓰러운 모습이다.)
+颤抖的 Eli: [question=06]으음... 으-음...
+[choice]안아 준다.[newtalk start=answer_hug_1_yes_begin break=answer_hug_1_yes_end]
+[choice]떠난다.[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_1_end]
+
+[title=answer_hug_1_yes_begin]
+얼어붙을 것 같은 사람을 따뜻하게 안아 줬다.[event=10]
+颤抖的 Eli: 아-아, 저-정말 친절하시네요.
+금세 한기가 가시는 것 같아요. 고마워요, 낯선 분.
+颤抖的 Eli: 이 구석에서 바람을 피하면 좀 나을 줄 알았는데, 꼭 그렇지만은 않네요.
+자연은 조금도 봐주지 않나 봐요. 그렇죠?
+颤抖的 Eli: 밖에 우리처럼 <color=#14d8ff><b>얼어붙기 직전인 사람</b></color>이 더 있을지도 몰라요. 도와줄 사람이 필요할 거예요...
+[title=answer_hug_1_yes_end]
+
+사람 2
+[title=guy_hugged_2_begin]
+颤抖的 Brynn: 얼지 않으려면... 정신을... 똑바로 차려야 해...
+(몸이 걷잡을 수 없이 덜덜 떨리고 있다.)
+颤抖的 Brynn: [question=077]이런... 추위에선... 한순간도... 긴장을... 늦추면... 안 돼...
+[choice]안아 준다.[newtalk start=answer_hug_2_yes_begin break=answer_hug_2_yes_end]
+[choice]떠난다.[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_2_end]
+
+[title=answer_hug_2_yes_begin]
+얼어붙을 것 같은 사람을 따뜻하게 안아 줬다.[event=11]
+颤抖的 Brynn: 아-아, 저-정말 친절하시네요.
+몸에 온기가 되돌아오는 게 느껴져요. 고마워요, 낯선 분.
+颤抖的 Brynn: 대붕괴가 일어나기 전엔 우리 가족이 지금 발밑에 있는 건물에 살았어요.
+아직도 가라앉고 있지만요.
+颤抖的 Brynn: 밖에 우리처럼 <color=#14d8ff><b>얼어붙기 직전인 사람</b></color>이 더 있을지도 몰라요. 도와줄 사람이 필요할 거예요...
+[title=answer_hug_2_yes_end]
+
+사람 3
+[title=guy_hugged_3_begin]
+颤抖的 Gale: 여-여기 위-위쪽은 바-바람이 대-대체 왜 이래?!
+(거센 바람 탓에 상태가 더 나빠진 듯하다.)
+颤抖的 Gale: [question=088]어-어떻게 아-안 추-추워요?
+[choice]안아 준다.[newtalk start=answer_hug_3_yes_begin break=answer_hug_3_yes_end]
+[choice]떠난다.[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_3_end]
+
+[title=answer_hug_3_yes_begin]
+얼어붙을 것 같은 사람을 따뜻하게 안아 줬다.[event=12]
+颤抖的 Gale: 아-아, 저-정말 친절하시네요.
+이제 훨씬 따뜻해요. 고마워요, 낯선 분.
+颤抖的 Gale: 이런 날엔 두툼한 외투 하나 마련하셔야 해요.
+우린 직접 지어 입지만, 당신은 어떻게든 마련하실 수 있을 거예요.
+颤抖的 Gale: 밖에 우리처럼 <color=#14d8ff><b>얼어붙기 직전인 사람</b></color>이 더 있을지도 몰라요. 도와줄 사람이 필요할 거예요...
+[title=answer_hug_3_yes_end]
+
+사람 4
+[title=guy_hugged_4_begin]
+颤抖的 Alex: 너-너무 추-추워요.
+부-불도 없-없고...
+(체온이 위험할 만큼 떨어진 듯하다.)
+颤抖的 Alex: [question=099]으으음...
+[choice]안아 준다.[newtalk start=answer_hug_4_yes_begin break=answer_hug_4_yes_end]
+[choice]떠난다.[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_4_end]
+
+[title=answer_hug_4_yes_begin]
+얼어붙을 것 같은 사람을 따뜻하게 안아 줬다.[event=7]
+颤抖的 Alex: 아-아, 저-정말 친절하시네요.
+누가 보살펴 주면 언제나 기분이 좋네요. 고마워요, 낯선 분.
+颤抖的 Alex: 저기 모가 요즘은 이 추위쯤엔 익숙해져야 한다면서 자꾸 시비를 걸어요.
+내 말 들어 봐요. 보기보다 훨씬 어렵다고요.
+颤抖的 Alex: 밖에 우리처럼 <color=#14d8ff><b>얼어붙기 직전인 사람</b></color>이 더 있을지도 몰라요. 도와줄 사람이 필요할 거예요...
+[title=answer_hug_4_yes_end]
+
+사람 5
+[title=guy_hugged_5_begin]
+颤抖的 Shane: 아-안에 있으면 조-조금은 더 따-따뜻할 줄 알았는데...
+(매서운 추위가 서서히 몸을 집어삼키는 게 보인다.)
+颤抖的 Shane: [question=109]나-남은 오-온기가 조-조금이라도 있-있을까요...?
+[choice]안아 준다.[newtalk start=answer_hug_5_yes_begin break=answer_hug_5_yes_end]
+[choice]떠난다.[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_5_end]
+
+[title=answer_hug_5_yes_begin]
+얼어붙을 것 같은 사람을 따뜻하게 안아 줬다.[event=13]
+颤抖的 Shane: 아-아, 저-정말 친절하시네요.
+몸에 온기가 돌아오는 것 같아요. 고마워요, 낯선 분.
+颤抖的 Shane: 실내에 있어도 그 미친 바람을 피할 수 없다는 걸 진작 알았어야 했는데.
+면도날 천 개가 마하 5로 얼굴에 날아드는 것 같았다니까요.
+颤抖的 Shane: 밖에 우리처럼 <color=#14d8ff><b>얼어붙기 직전인 사람</b></color>이 더 있을지도 몰라요. 도와줄 사람이 필요할 거예요...
+[title=answer_hug_5_yes_end]
+
+눈밭 아이의 비밀 동굴
+
+[title=icegirl_0_begin]
+雪地孩子: 앗!
+깜짝 놀랐잖아! 너 어디서 본 것 같은데. 무슨 일로 여기까지 올라왔어?
+雪地孩子: 하하, 뭐 어때. 나 뭐 하고 있냐고? 뭐 하는 것 같은데?
+이 눈사람을 완성하려고!
+雪地孩子: 있잖아, 나랑 같이 놀래?
+눈사람 아저씨를 마저 만드는 걸 도와주면 돼!
+[question=55]잠시 쉬면서 아이가 눈사람을 완성하도록 도와줄까?
+[choice]그러지, 뭐![newtalk start=icegirl_yes_begin break=icegirl_yes_end]
+[choice]너무 바빠![newtalk start=icegirl_no_begin break=icegirl_no_end]
+[title=icegirl_0_end]
+
+[title=icegirl_repeat0_begin]
+雪地孩子: 야, 다시 왔구나...!
+雪地孩子: 이제 놀 시간이 생겼어?
+[question=54]잠시 쉬면서 아이가 눈사람을 완성하도록 도와줄까?
+[choice]그러지, 뭐![newtalk start=icegirl_yes_begin break=icegirl_yes_end]
+[choice]너무 바빠![newtalk start=icegirl_no_begin break=icegirl_no_end]
+[title=icegirl_repeat0_end]
+
+[title=icegirl_yes_begin]
+雪地孩子: 우와, 좋아! 너 진짜 최고야!
+나랑 놀아 준 사람이 아주 오랫동안 없었어.
+雪地孩子: 좋아, 그러면 머리는 잘 뭉쳐지는 눈으로 만들고, 코에는 당근 하나를 꽂으면 돼.
+雪地孩子: 이 근처 어딘가에 있는 걸 본 것 같아... 네가 찾는 동안 난 몸통을 마저 만들게![event=0]
+[title=icegirl_yes_end]
+
+[title=icegirl_no_begin]
+雪地孩子: 아... 그래, 그럴 수도 있지... 그럼 혼자서 마저 만들어 볼래, 심술쟁이!
+[title=icegirl_no_end]
+
+[title=icegirl_repeat1_begin]
+雪地孩子: 뭐라도 찾았어? 잘 뭉쳐지는 눈이랑 코에 꽂을 당근이 필요해!
+[title=icegirl_repeat1_end]
+
+[title=icegirl_done_begin]
+雪地孩子: ...됐다! 드디어 완성이야. 다 붙이고 보니까 꽤 괜찮지 않아?
+雪地孩子: 있잖아, 도와줘서 고마워. 너랑 조금 더 놀고 싶었는데!
+엄마가 나 부르는 소리가 들린 것 같아.
+雪地孩子: 아픈데 밖에 나왔다고 화내실지도 몰라... 억울해!
+雪地孩子: 친구들을 못 본 지 정말 오래됐지만... 오늘 새 친구가 생긴 것 같아.
+고마워.[event=1]
+雪地孩子: ...에-취! 지금 가요, 엄마!
+[title=icegirl_done_end]
+
+[title=snowball_begin]
+여기 <color=#e0d33f><b>동그랗게 뭉친 눈덩이</b></color>가 있다.
+단단히 다져져 있어 눈사람 머리로 안성맞춤이다. \n챙겼다.
+[title=snowball_end]
+
+[title=carrot_begin]
+바닥에 작은... <color=#e0d33f><b>당근</b></color>이 있다? 여기 떨어져 있는 게 좀 이상하지만 마침 필요하다. \n챙겼다.
+[title=carrot_end]

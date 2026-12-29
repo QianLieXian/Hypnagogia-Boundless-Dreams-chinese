@@ -1,0 +1,132 @@
+caption.on	소리 자막 켜짐
+caption.off	소리 자막 꺼짐
+control.sprint	달리기
+control.zoom	길게 눌러\n확대
+control.crouch	웅크리기
+control.interact	상호작용
+control.jump	점프
+control.move	이동/선택
+control.pause	일시 정지
+control.look	시점 조작
+save.word	저장 중
+sfx_creepy_voices	[희미하고 기괴한 목소리]
+sfx_demons_whispering	[귓가에 속삭이는 악마]
+sfx_ghost_whispers	[유령들의 속삭임]
+sfx_crying_child	[아이의 울음소리]
+sfx_statueWhispers	[석상에서 새어 나오는 속삭임]
+sfx_alien_radiochatter	[무전에서 알아듣기 힘든 말소리가 들린다]
+sfx_monster_laugh	[괴물의 웃음소리]
+sfx_monster_laugh_short	[괴물이 짧게 웃는다]
+sfx_laugh_evil3_long	[음산한 웃음소리]
+sfx_laugh_evil3_spedup	[날카로운 웃음소리]
+sfx_laugh_evil3_spedup norm	[날카로운 웃음소리]
+sfx_monster_crying	[괴물의 흐느낌]
+sfx_dog_whine	[개가 낑낑대는 소리]
+sfx_uw_creature_cry	[물속에서 들려오는 애처로운 울음]
+sneeze	[재채기 소리]
+sfx_breathing_creepy	[묵직한 숨소리]
+sfx_demon_breathing_fast	[가쁜 숨소리]
+name."戈吉"	“고기”
+name.工人斯科罗布林	광부 스크로블린
+name.工人斯泰格兹	광부 스태그즈
+name.监工奥格	감시역 오그
+name.工人	광부
+name.懒鬼吉布	게으름뱅이 깁
+name.工头弗兰	감독 프랜
+name.贤者伯纳德	현자 버나드
+name.水神阿尔索斯	물의 신 알소스
+name.司库西勒斯	스쿠실러스
+name.绿先知格里斯	초록 예언자 그리스
+name.红先知雷穆斯	붉은 예언자 레무스
+name.阿尔索斯	알소스
+name.守墓人格雷迪	묘지기 그레이디
+name."高吉"	“고기”
+name.孩子	아이
+name.形族	기하족
+name.aiukhiop'rih	아이우키오프리흐
+name.弃民	버림받은 이
+name.守门者	문지기
+name.幽灵国王	유령왕
+name.幽灵	유령
+name.沉睡的幽灵	잠든 유령
+name.不安的幽灵	불안한 유령
+name.流浪者伦佐	떠돌이 렌조
+name.流浪者弗鲁兹	떠돌이 프루즈
+name.流浪者杰斯	떠돌이 제스
+name.斯卡兹	스카즈
+name.骑师	기수
+name.游泳者加夫	물에 들어간 개프
+name.流浪者特鲁菲尔	떠돌이 트루필
+name.流浪者海登	떠돌이 헤이든
+name.流浪者林	떠돌이 린
+name.打盹的流浪者	조는 떠돌이
+name.驯兽师瓦尔	조련사 발
+name.达斯提	더스티
+name.疾行鸟	달음박새
+name.园丁雀斑	정원사 주근깨
+name.村民加布	주민 가브
+name.多蒂	도티
+name.毒伞汤米	독버섯 토미
+name.顾问芒格	참모 멍거
+name.莫雷尔镇长	모렐 촌장
+name.怪门	괴상한 문
+name.探险家奈尔斯	탐험가 나일스
+name.哈罗德	해럴드
+name.麦克斯韦	맥스웰
+name.查理	찰리
+name.邦妮	보니
+name.弗朗辛	프랜신
+name.冈博	검보
+name.城堡守卫	성 경비병
+name.糖果国王	사탕왕
+name.隐士	은둔자
+name.肉肉	고깃덩이
+name.伐木工	나무꾼
+name."gogi"	“고기”
+name.小 lucas	꼬마 루카스
+name.小 ollie	꼬마 올리
+name.小 tilly	꼬마 틸리
+name.无家可归的 bailey	집을 잃은 베일리
+name.无家可归的 frankie	집을 잃은 프랭키
+name.无家可归的 moe	집을 잃은 모
+name.无家可归的 phil	집을 잃은 필
+name.沾满灰尘的灵魂	먼지투성이 영혼
+name.流浪者 reece	떠돌이 리스
+name.渔夫 joe	낚시꾼 조
+name.狗	개
+name.雪地孩子	눈밭 아이
+name.颤抖的 alex	떨고 있는 알렉스
+name.颤抖的 brynn	떨고 있는 브린
+name.颤抖的 danny	떨고 있는 대니
+name.颤抖的 eli	떨고 있는 일라이
+name.颤抖的 gale	떨고 있는 게일
+name.颤抖的 shane	떨고 있는 셰인
+name.饼干	비스킷
+name.塞拉	테라
+name.- 整体剧情设定	전체 이야기 설정
+name.- 挑战房间1	첫 번째 도전 방
+name.伊登	이든
+name.罗尔克队长	로크 대장
+name.凯尔德拉丝	켈드라스
+name.梅格研究员	메그 연구원
+name.布莱尔斯研究员	블레어스 연구원
+name.斯科奇研究员	스코치 연구원
+name.沃克研究员	워커 연구원
+name.drizzle	이슬비
+name.主管切特	팀장 체트
+name.赫克勒	헤클러
+name.ceo斯坦	CEO 스탠
+name.老板切特	사장 체트
+name.切特本人	체트 본인
+name.凡人斯坦	인간 스탠
+name.主管细雨	팀장 이슬비
+name.米尔顿	밀턴
+name.工人斯克罗布林	광부 스크로블린
+name.矿车	광산 수레
+name.工人们	광부들
+name.你	당신
+name.细雨	이슬비
+name.股东切特	주주 체트
+name.总裁斯坦	CEO 스탠
+name.普通人斯坦	평범한 스탠
+name.路标	이정표

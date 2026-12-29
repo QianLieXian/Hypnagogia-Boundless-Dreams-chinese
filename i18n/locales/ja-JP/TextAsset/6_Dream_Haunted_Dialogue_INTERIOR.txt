@@ -1,0 +1,335 @@
+6 幽霊屋敷・屋内の会話
+[title=door_front_begin]
+ただの壁だ。向こうに空間はない。
+[title=door_front_end]
+---------------
+第1段階
+---------------
+大広間
+[title=door_dining_begin]
+目に見えない霊の力で、扉が閉ざされている。
+[title=door_dining_end]
+[title=door_cellar_begin]
+この扉に近づくと、うなじの毛が逆立ち、腕に鳥肌が立った。
+幸い、扉は鍵がかかっている。
+[title=door_cellar_end]
+幽霊王
+[title=ghost_king_0_begin]
+幽灵国王：おお……客か。お前は私に似ている。だが、違う。血と肉の体はないが、何かに取りつかれているな。
+幽灵国王：それとも私と同じで、あてもなくさまよっているだけか。遠い昔、私は<color=#db3630><b>心臓</b></color>を失った。今はそこに、穴が開いているだけだ。
+幽灵国王：探す気力も一緒に失った。だがお前は……どうやら人を助けることに慣れているようだな。
+幽灵国王：[question=00]どうだ……迷い込んだ、見知らぬ魂よ。私と一緒に心臓を探してくれないか？
+[choice]探そう。[newtalk start=king_yes_begin break=king_yes_end]
+[choice]遠慮する。[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_0_end]
+[title=king_yes_begin]
+幽灵国王：エレベーターで地下へ下りてくれ。失った<color=#db3630><b>心臓</b></color>を最後に見たのはあそこ……私の<i>地下室の、さらに下の地下室</i>だ。もう私には、あそこへ足を踏み入れる勇気がない。
+幽灵国王：ああ、あの扉の鍵もどこへ消えたやら……なんと哀れなことだ。まず鍵を探さねばならない。さあ、行ってくれ。[event=7]
+[title=king_yes_end]
+[title=king_no_begin]
+幽灵国王：私はとうに忘れ去られた罪の報いを、永遠に受け続けよう。どうか、また戻ってきてくれ。[event=8]
+[title=king_no_end]
+[title=ghost_king_00_begin]
+幽灵国王：薄情な迷い人が戻ってきたか……まだ屋敷に呑まれていないのか？ その時は近いぞ……
+幽灵国王：[question=00]後悔に沈む王のために、長いあいだ失われた<color=#db3630><b>心臓</b></color>を探してはくれないか？
+[choice]探そう。[newtalk start=king_yes_begin break=king_yes_end]
+[choice]遠慮する。[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_00_end]
+幽霊王（再会話）
+[title=ghost_king_0_repeat_begin]
+幽灵国王：手ぶらで戻ってきたか。失った<color=#db3630><b>心臓</b></color>が帰ってくるまで、私は待ち続けるとしよう。
+[title=ghost_king_0_repeat_end]
+置き時計
+[title=clock_0_begin]
+ほこりをかぶった置き時計が、今もチクタク鳴っている。だが針も振り子も動かない。
+[title=clock_0_end]
+普通の本棚
+[title=bookshelf_0_begin]
+ごく普通の本棚だ。変わったところはない。
+[title=bookshelf_0_end]
+左の寝室
+[title=ghost_0_begin]
+幽灵：い、今は話せない……集中しないと。頭がごちゃごちゃで。
+幽灵：も、もう長く先延ばしにしてる。何年も……？ もっと長かったかな。
+幽灵：ただ……集中するだけでいい。ずっと頭が痛い。割れそうだ。
+どうやら、<color=#e0d33f><b>本</b></color>か何かを書き上げようとしているようだ。
+[title=ghost_0_end]
+[title=ghost_0_repeat_begin]
+幽霊は機械のように頭を机へ何度も打ちつけている。こちらにはまるで気づいていない。
+机に<color=#e0d33f><b>本</b></color>が開いてあり、文章が読める。
+『グリムソーンの狂喜』 \n第1章 - 2ページ
+「独りでは弱く、大勢で来ようがひとたまりもない。私はお前たちのすべて。私の意志は砕けはせぬ。罪なき者すべての夢に溶け込んでやる」
+「小さな生き物は、荒れ狂うおぞましい闇の渦を下から見上げ、哀れな表情を浮かべた。」
+「生き物が言った。『あなたの穢れた意志に私はこうべを垂れる。だが、あなたが滅ぼそうとするもののために屈したりは――』」
+あとのページはなくなっている。
+[title=ghost_0_repeat_end]
+右の寝室
+[title=lockeddoor_0_begin]
+「冷酷無情なヘルムズフィールド公爵夫人」
+「魂よ、安らかに眠れ。 \nヘルムズフィールドの屋敷の下で」
+[title=lockeddoor_0_end]
+[title=ghost_1_begin]
+沉睡的幽灵：ぐう……ぐう……あいつらには……絶対わかりっこない……へへ……
+沉睡的幽灵：ぐう……ぐう……<color=#e0d33f><b>隠し通路……</b></color>
+[title=ghost_1_end]
+[title=ghost_1_repeat1_begin]
+沉睡的幽灵：ぐう……ぐう……うまく隠した……完璧……ぐう……
+沉睡的幽灵：ぐう……本……棚……
+沉睡的幽灵：ぐう……ぐう……ぐう……
+[title=ghost_1_repeat1_end]
+[title=ghost_sleeping_begin]
+不安的幽灵：ぐう……ぐう……出られない……
+（幽霊は眠りながら寝返りを打ち続けている。）
+不安的幽灵：ぐう……ぐう……ぐう……ここに……
+不安的幽灵：ぐう……ぐう……<color=#e0d33f><b>もう一つの部屋……</b></color>
+[title=ghost_sleeping_end]
+仕掛けの本棚
+[title=bookshelf_1_begin]
+近くでよく見ると、本棚の後ろから冷たい風がかすかに漏れてくる。
+一冊だけ背表紙が少し出っ張っている。さっきからあったのだろうか？
+[question=0]出っ張った本を押し込む？
+[choice]押す。[newtalk start=answer_book_yes_begin break=answer_book_yes_end]
+[choice]押さない。[newtalk start=answer_book_no_begin break=answer_book_no_end]
+[title=bookshelf_1_end]
+本棚：押さない
+[title=answer_book_no_begin]
+本棚には触れなかった。
+[title=answer_book_no_end]
+本棚：押す
+[title=answer_book_yes_begin]
+出っ張った本を押し込んだ。何かがかみ合う小さな音がした。[event=0]
+[title=answer_book_yes_end]
+書庫
+[title=ghost_maid_0_begin]
+幽灵：あら、こんにちは、おちびさん。びっくりした。こんな時間に人が来るなんて。
+幽灵：まあ、ごめんなさいね。近ごろ書庫に手が回らなくて。見てのとおり、散らかり放題。
+幽灵：小物がそこらじゅうに転がってるわ。探し物なら、この中にあるかもしれない。
+幽灵：じゃあ失礼するわね。この愛しいがらくたを片づけなきゃ。倒れた本棚には気をつけるのよ？
+[title=ghost_maid_0_end]
+[title=note_begin]
+机にしわくちゃの紙が一枚ある。日記のようだ。
+<i>六――月一日\n職を退く前に書く、最後の日記になるだろう。考えがまとまらない。</i>
+<i>公爵夫人が今日、外に出ることを許してくれた。首輪はつけたままだが、天気は悪くなかった。</i>
+<i>王と口をきかなくなってからというもの、夫人は地下室に閉じこもった。</i>
+<i>庭師には、地窖の扉から遺体を運び入れさせている。何のためかは分からない。</i>
+<i>あのかけらは夫人にも影響を与えたのだと思う。時間の問題だ。その前に――</i>
+続きはない。
+[title=note_end]
+鍵
+[title=key_0_begin]
+古い真鍮の鍵だ。こんな場所にある理由は、神のみぞ知るところだ。
+[question=001]小さな札に「地窖の扉 ― 紛失厳禁」と書いてある。\n拾う？
+[choice]拾う。[newtalk start=answer_key0_yes_begin break=answer_key0_yes_end]
+[choice]拾わない。[newtalk start=answer_key0_no_begin break=answer_key0_no_end]
+[title=key_0_end]
+[title=answer_key0_yes_begin]
+鍵を手に入れた。[event=11]
+[title=answer_key0_yes_end]
+[title=answer_key0_no_begin]
+鍵は取らなかった。
+[title=answer_key0_no_end]
+------
+第2段階
+------
+冷蔵庫1
+[title=fridge_0_begin]
+腐臭を放つ冷蔵庫がある。扉の金具に南京錠がかかっている。
+拾った真鍮の鍵の札を見直すと、今は「冷蔵庫」とだけ書いてある。
+[question=1]この鍵で開けてみる？
+[choice]開ける。[newtalk start=answer_fridge_yes_begin break=answer_fridge_yes_end]
+[choice]開けない。[newtalk start=answer_fridge_no_begin break=answer_fridge_no_end]
+[title=fridge_0_end]
+冷蔵庫：開ける
+[title=answer_fridge_yes_begin]
+冷蔵庫の南京錠に真鍮の鍵を差し込んだ。吐き気をもよおす臭いが中から漂い、一歩後ずさった。[event=1]
+[title=answer_fridge_yes_end]
+冷蔵庫：開けない
+[title=answer_fridge_no_begin]
+冷蔵庫には触らなかった。だが、いずれ開けずにはいられなくなるだろう。
+[title=answer_fridge_no_end]
+心臓1
+[title=heart_0_begin]
+生きて脈打つ<color=#db3630><b>心臓</b></color>。バスケットボールほどの大きさだ。意志があるかのように身をよじっている。
+心臓を拾い、持っていくことにした。
+[title=heart_0_end]
+心臓の怪物1
+[title=monster_0_begin]
+[jitter=5 angle=0]逃げろ。[/jitter]
+[title=monster_0_end]
+幽霊王
+[title=ghost_king_1_begin]
+幽灵国王：ああ、ようやく戻ったのか。それに、失われた<color=#db3630><b>心臓</b></color>まで持ち帰ったようだな。
+幽灵国王：おかげでようやく、元の自分に戻れる。探すのに、あまり苦労はしなかっただろうか。
+幽灵国王：心からの礼に、この家宝を受け取ってほしい。私にはもう、その呪いは効かない。
+幽灵国王：忘れ去られた地の奥深くに埋まっていたものだ。我が一族に幾代も受け継がれてきた。
+幽灵国王：きっとお前の役に立つだろう。呪いが残っているかは分からない。重ねて礼を言う……我が家の扉はいつでもお前に開かれている。
+[title=ghost_king_1_end]
+[title=ghost_king_11_begin]
+幽灵国王：薄情な旅人はまだ、この気色の悪い屋敷をさまよっているのか。何のためだろうな。
+幽灵国王：いつまでもお前に感謝する。この呪われた屋敷にとどまってもかまわない。ろくに慰めは得られないだろうが。
+幽灵国王：長くとどまれば、大広間の亡霊たちも迷える者と友になれる……
+[title=ghost_king_11_end]
+お菓子の世界のあとの幽霊王
+[title=ghost_king_2_begin]
+幽灵国王：ん？ 幽霊でも見たような顔だな。かつては華やかで、今は抜け殻になったこの屋敷が、さほど迷惑をかけていなければよいが。
+幽灵国王：ここへ来た者は以前もいた。居心地がよすぎて、最後には帰りたがらなかった……陰気な空気が合う者もいるらしい。
+幽灵国王：ああ、話がそれたな。心臓に再び命が灯った。取り戻してくれたことに、改めて礼を言わねば。
+幽灵国王：また会おう……旅人よ。
+[title=ghost_king_2_end]
+美術室の鍵のかかった扉
+[title=secret_door0_begin]
+閉ざされた扉がある。ほかの扉とはどこか違う……
+<color=#e0d33f><b>鍵</b></color>がなければ開けられない。
+[title=secret_door0_end]
+[title=secret_key_begin]
+書庫の幽霊が<color=#e0d33f><b>用途の分からない鍵</b></color>を落とした。
+札は真っ白だ。何かを開けられるかもしれない……持っていくことにした。
+[title=secret_key_end]
+[title=secret_door1_begin]
+幽霊が落とした<color=#e0d33f><b>鍵</b></color>で扉を開けた。
+[title=secret_door1_end]
+ピアノの謎
+[title=piano_0_begin]
+楽譜は色があせて読めない。隅に、走り書きが一行ある。
+「<color=#e0d33f><b>死者の評議会</b></color>の正しき順を見いだせ。さすれば道は開かれん。」
+[question=2]鍵盤を弾いてみる？
+[choice]弾く。[newtalk start=answer_piano_yes_begin break=answer_piano_yes_end]
+[choice]弾かない。[newtalk start=answer_piano_no_begin break=answer_piano_no_end]
+[title=piano_0_end]
+[title=answer_piano_yes_begin]
+[question=3]どの鍵盤を弾く？
+[choice]Fの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Gの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Aの鍵盤。[newtalk start=piano_key_correct0_begin break=piano_key_correct0_end]
+[choice]Bの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Cの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=answer_piano_yes_end]
+[title=answer_piano_no_begin]
+ピアノには触らないことにした。何が棲みついているか分からない。
+[title=answer_piano_no_end]
+[title=piano_key_wrong_begin]
+鍵盤を押した。[event=6]
+違うようだ……
+[title=piano_key_wrong_end]
+[title=piano_key_correct0_begin]
+鍵盤を押した。[event=10]
+[question=4]もう一つ弾く？
+[choice]Fの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Gの鍵盤。[newtalk start=piano_key_correct1_begin break=piano_key_correct1_end]
+[choice]Aの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Bの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Cの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct0_end]
+[title=piano_key_correct1_begin]
+鍵盤を押した。[event=9]
+[question=5]もう一つ弾く？
+[choice]Fの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Gの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Aの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Bの鍵盤。[newtalk start=piano_key_correct2_begin break=piano_key_correct2_end]
+[choice]Cの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct1_end]
+[title=piano_key_correct2_begin]
+鍵盤を押した。[event=5]
+[question=55]もう一つ弾く？
+[choice]Fの鍵盤。[newtalk start=piano_key_correct22_begin break=piano_key_correct22_end]
+[choice]Gの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Aの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Bの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Cの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct2_end]
+[title=piano_key_correct22_begin]
+鍵盤を押した。[event=4]
+[question=55]もう一つ弾く？
+[choice]Fの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Gの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Aの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Bの鍵盤。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]Cの鍵盤。[newtalk start=piano_key_correct3_begin break=piano_key_correct3_end]
+[title=piano_key_correct22_end]
+[title=piano_key_correct3_begin]
+鍵盤を押した。[event=3]
+部屋の中で金属がかちりと鳴った……[event=2]
+[title=piano_key_correct3_end]
+[title=piano_done_begin]
+もう鍵盤は押し込めなくなっている。
+[title=piano_done_end]
+書物
+[title=book_0_begin]
+机に<color=#e0d33f><b>本</b></color>が開いてあり、文章が読める。
+『グリムソーンの狂喜』 \n第1章 - 1ページ
+「小さな生き物は大いなる影を倒すことを企て、ついには見せしめとなった。失敗は影のようについて回った。」
+「大いなる影はこの上なく威厳に満ちた声で答えた。『お前と私は、もとより同じ世界に属さぬ。この存在に許される主は、ただひとりだ。』」
+「真っ黒な影は突き出した四つのあごを開き、耳ざわりな<b>逆さ言葉</b>で何かを語り続けた。」
+あとのページはなくなっている。
+[title=book_0_end]
+[title=book_2_begin]
+机に<color=#e0d33f><b>本</b></color>が開いてあり、文章が読める。
+『グリムソーンの狂喜』 \n第1章 - 3ページ
+「――目の前の世界はいとも簡単に壊れよう。だが私の意志は揺るがせない。お前を惨めな生まれ故郷、穢れた深淵へ送り返してやる。」
+「影は苦しげに身をよじった。腐肉と膿と名状しがたいものの塊が、うねり続ける。小さな相手へ身をかがめ、迫っていった。」
+「反響の中から天地を覆う、尽きることのない咆哮が生まれた。影は、言葉ではとても表せないおぞましい姿へ変じた。」
+あとのページはなくなっている。
+[title=book_2_end]
+[title=book_3_begin]
+机に<color=#e0d33f><b>本</b></color>が開いてあり、文章が読める。
+『グリムソーンの狂喜』 \n第1章 - 4ページ
+「歯が鳴り、刃のような爪が光る。むき出しの怒りが形を持った。海のような闇と悪夢が、小さな生き物の前に立ちこめる。」
+「虚空から棘だらけの大きな手が伸びた。指先は不規則に、不気味ならせんを描いて開き、大地に残るものをすべて覆った。」
+「闇の中から、かすかな鈴の音がした。聞こえるか聞こえないかほどの音だ。生き物の首の鈴には、宇宙の命がすべて詰まっていた。」
+あとのページはなくなっている。
+[title=book_3_end]
+[title=book_4_begin]
+机に<color=#e0d33f><b>本</b></color>が開いてあり、文章が読める。
+『グリムソーンの狂喜』 \n第1章 - 5ページ
+「宇宙を満たすまばゆい力が、厳かな長い響きとともにあふれ出した。迫りくる闇を呑み込み、天を明るく照らした。」
+「影は燃えさかる光に肉を焼かれ、胸も裂けんばかりに叫んだ。無数の魔物から成る存在は、いくつもの目で、そのあまりにも美しい光景を見た。」
+「黒焦げになり、生き物の前に倒れた。運命は決した。まばゆい聖なる光を浴びながら、生き物が言った。『私は死に消える。だが、お前の夢には永遠に生き続けよう。』」
+続きはない。
+[title=book_4_end]
+絵画
+[title=painting_0_begin]
+『野心の兄弟』
+[title=painting_0_end]
+[title=painting_1_begin]
+『集いの夜』
+[title=painting_1_end]
+[title=painting_2_begin]
+「ブランバート出身の<color=#ebe72a><b>A</b></color>lexander Marple」
+[title=painting_2_end]
+[title=painting_3_begin]
+「ゴドリッチ出身のLucille Lockwood」
+[title=painting_3_end]
+[title=painting_33_begin]
+『澄みわたる姿』
+[title=painting_33_end]
+[title=painting_4_begin]
+「グリネイム出身の<color=#ebe72a><b>G</b></color>orgio Bryton」
+[title=painting_4_end]
+[title=painting_5_begin]
+『捨てられた欲』
+[title=painting_5_end]
+[title=painting_6_begin]
+「フェアバーグ出身のLorcan Anworth」
+[title=painting_6_end]
+[title=painting_7_begin]
+「ウェスホール出身のSpencer Allencourt」
+[title=painting_7_end]
+[title=painting_8_begin]
+「アンバーフォード出身のClarice Barnes」
+[title=painting_8_end]
+[title=painting_9_begin]
+「ロスヴェン出身のOscar Brimsey」
+[title=painting_9_end]
+[title=painting_10_begin]
+「パーキット出身の<color=#ebe72a><b>F</b></color>rancis Remington」
+[title=painting_10_end]
+[title=painting_11_begin]
+"..."
+[title=painting_11_end]
+[title=painting_12_begin]
+「ブライトン出身の<color=#ebe72a><b>C</b></color>hristopher Rennoch」
+[title=painting_12_end]
+[title=painting_13_begin]
+「アンドール出身の<color=#ebe72a><b>B</b></color>ranlen Wilford」
+[title=painting_13_end]

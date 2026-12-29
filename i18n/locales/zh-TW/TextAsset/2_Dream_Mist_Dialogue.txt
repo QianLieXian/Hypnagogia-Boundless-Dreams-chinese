@@ -1,0 +1,336 @@
+2_夢霧 對話
+備註:
+- 本關卡對話量極大，流程迂迴
+- 是否考慮將本關移至第3關而非第2關？ (節奏偏慢，會拖慢遊戲進度)
+- 核心設定：一塊夢之碎片的兩半分別落入了兩處水池
+- 水神會在你收集兩處池水後將兩半重新黏合（但他不會提前說明這點）
+- 其他互動可加入一隻在關卡中隨機遊走的蠕蟲生物(?)
+GOGI 開場
+[title=Gogi_0_begin]
+"Gogi": 哦，嗨！又碰到你了，真巧！這地方真是[jitter=5 angle=0]又濕又潮[/jitter]!
+"Gogi": 我之前遇到了些<i>古里古怪</i>的生物，說著<i>聽不懂的</i>怪話！哦對了，我還看到一個巨大的旋轉水團！
+"Gogi": 希望那塊<color=#03cffc><b>碎片</b></color>不在那下面！記住- 你得儘快拿到它，這事非常重要！
+"Gogi": 唉……看來你只能見機行事了！玩[jitter=5 angle=0]得開心點哦！[/jitter]
+[title=Gogi_0_end]
+大門
+[title=gate_green_locked_begin]
+一扇精緻的鐵門。欄杆上牢牢鎖著一把<color=#24d62a><b>綠色</b></color>掛鎖。
+[title=gate_green_locked_end]
+[title=gate_red_locked_begin]
+一扇精緻的鐵門。欄杆上牢牢鎖著一把<color=#d63924><b>紅色</b></color>掛鎖。
+[title=gate_red_locked_end]
+[title=gate_unlock_begin]
+你用大門鑰匙打開了鎖。
+[title=gate_unlock_end]
+藍色裝置 未啟用
+[title=obj_blue_0_begin]
+一件極為奇特的藍色物體懸浮在基座上。像是某種古代控制台？
+[question=0]底座上刻著詭異的符號。你要觸碰這件物體嗎？
+[choice]當然。[newtalk start=answer_blue_yes0_begin break=answer_blue_yes0_end]
+[choice]嗯……算了。[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_0_end]
+[title=answer_blue_yes0_begin]
+什麼都沒發生……
+[title=answer_blue_yes0_end]
+[title=answer_blue_no0_begin]
+你離開了基座。
+[title=answer_blue_no0_end]
+水神 前置任務
+[title=god_00_begin]
+你站在漩渦上方時，一條巨蛇出現在你面前。[newtalk start=god_0_begin break=god_0_end]
+[title=god_00_end]
+[title=god_0_begin]
+???: 你好啊，小旅人。你肯定迷路了吧。
+???: [question=1]有什麼我能幫你的？
+[choice]我聽不懂。
+[choice]你說了算。
+???: 看來我們沒辦法理解彼此。
+???: 去北邊，啟用那裡的古代控制台。
+[title=god_0_end]
+[title=god_after_begin]
+漩渦裡的神秘存在說著你聽不懂的語言。一定有辦法能和它溝通。
+[title=god_after_end]
+遊走的蛇 前置任務
+[title=snake_move0_begin]
+???: 勞駕，勞駕！我忙得很。失陪了！我得走了。
+???: 你好像聽不懂我的話。真遺憾！
+[title=snake_move0_end]
+藍色裝置 已啟用
+[title=obj_blue_1_begin]
+一件極為奇特的藍色物體懸浮在基座上。看起來有辦法啟用它。
+[question=3]你勉強能辨認出底座上刻著的詭異符號。直覺讓你去觸碰這件物體……
+[choice]碰。[newtalk start=answer_blue_yes1_begin break=answer_blue_yes1_end]
+[choice]再說。[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_1_end]
+[title=answer_blue_yes1_begin]
+平台開始自行移動。[event=0]
+[title=answer_blue_yes1_end]
+紅色裝置 已啟用
+[title=obj_red_0_begin]
+石質基座上還懸浮著另一件詭異的物體，透著不祥的氣息。
+它的表面打磨得光潔如鏡，完美映出周遭的一切。
+[question=4]你要觸碰這件物體嗎？
+[choice]必須碰。[newtalk start=answer_red_yes0_begin break=answer_red_yes0_end]
+[choice]算了。[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_red_0_end]
+[title=answer_red_yes0_begin]
+你遲疑地碰了碰物體……[event=9]
+指尖泛起一陣輕微的麻意。這感覺蔓延至全身，又忽然消散。
+你感到平靜，是記憶裡從未有過的安寧。那些曾經<b>陌生</b>的事物，你如今都能聽懂了。[event=1]
+物體漸漸消失了。可它的模樣，你仍能清晰地在腦海中浮現。
+[title=answer_red_yes0_end]
+水神 任務後
+[title=god_1_begin]
+???: 啊，沒錯，沒錯，我明白了- 你帶著新生的認知回來了！我是蛇神阿爾索斯- 執掌這片靈水。
+水神阿尔索斯: 歡迎來到這片我們稱之為家的土地。它不過是外面廣袤世界裡渺小的一隅。
+水神阿尔索斯: [question=5]那麼，告訴我吧，小小的生靈……你為何出現在我面前？
+[choice]夢之碎片？[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]想尋求建議？[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]你覺得呢。[newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_end]
+[title=god_1_repeat_begin]
+水神阿尔索斯: [question=5]你……還有別的問題嗎？ 或者還有什麼需要我解答的？
+[choice]夢之碎片？[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]想尋求建議？[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]你覺得呢！[newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_repeat_end]
+[title=answer_god_0_begin]
+水神阿尔索斯: <color=#03cffc><b>夢之碎片</b></color>……是啊。這個名字我隱約還有點印象。見諒，我的記性不如從前了。
+水神阿尔索斯: 很久很久以前……有個什麼東西的碎片現身於此。碎成了兩半，不再完整。
+水神阿尔索斯: 後來它被自然消解，精髓融入了我們的水域之中。
+水神阿尔索斯: 如果你來就是為了它，想找到實體形態的碎片恐怕很難……但也不是全無希望。[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_0_end]
+[title=answer_god_1_begin]
+水神阿尔索斯: 嗯。建議！在你之前，很多人都問過同樣的問題，而我始終會給出我認為最純粹的答案。
+水神阿尔索斯: 你要知道，這世上有時你會遇到一些力量，它們存在的意義就是困住你，不讓你前進半步。
+水神阿尔索斯: 實際上，這些力量都是你自己造出來的。是你給自己設的路障。你任由它們存在，它們才會存在。
+水神阿尔索斯: 凌駕於它們之上，告訴自己這些都只是暫時的阻礙。視困苦如流水，你總能找到穿過去的辦法，從這一頭，到那一頭。[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_1_end]
+[title=answer_god_2_begin]
+水神阿尔索斯: 哦，當然，當然。有時候我們漫無目的地遊蕩，只是需要有人指個方向！
+水神阿尔索斯: 你要找的碎片精髓就在這裡，融在我們的水中。東邊和西邊各有一處聖映池。
+水神阿尔索斯: 你去兩處各取一瓶水吧。那裡的先知或許會先和你說上幾句話。
+水神阿尔索斯: 不過他們的大門應該鎖了有些時日了。如果<color=#fcbe2b><b>司庫西勒斯</b></color>在附近的話，他或許知道怎麼開門。
+水神阿尔索斯: 等你拿到兩瓶不同顏色的水，回來找我。我就在這裡等你。
+[title=answer_god_2_end]
+遊走的蛇 任務後
+[title=snake_move1_begin]
+???: 勞駕！今天忙得很。得巡查水道。事情太多了，太多了。請接受我最誠摯的歉意。 
+司库西勒斯: 我是<color=#fcbe2b><b>司庫西勒斯</b></color>，想必你還不知道。要是有什麼十萬火急的事，不如晚點再來！
+司库西勒斯: 那先失陪了- 我得回去巡視水域了。再見。
+[title=snake_move1_end]
+[title=snake_move2_begin]
+司库西勒斯: 我今天注意力不太集中……但我性子還算耐心。有什麼我能幫你的嗎？
+司库西勒斯: 我懂了，池水的精髓與你共鳴了！真是不可思議。你得立刻去告訴先知們。
+司库西勒斯: 去西院的綠池看看吧。那裡的先知會指引你。拿著這把<color=#3aeb34><b>綠門鑰匙</b></color>去拜訪他們。
+司库西勒斯: 哦！要是你有空，不妨去參拜我們四位彩色神明，每位都會賜予你祝福。多謝。
+司库西勒斯: 那先失陪了- 我得回去巡視水域了。告辭。
+[title=snake_move2_end]
+西門 對話
+[title=green_water_0_begin]
+一池散發著微光的綠色液體。莫名讓你感到安心。
+[question=6]觸碰池水？
+[choice]碰。[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]不碰。[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=green_water_0_end]
+[title=answer_water_yes0_begin]
+你試著把手伸進水裡，卻像撲了個空。這一切都是你的幻覺嗎？
+[title=answer_water_yes0_end]
+[title=answer_water_no0_begin]
+你決定不碰池水。
+[title=answer_water_no0_end]
+[title=green_seer_0_begin]
+绿先知格里斯: 你好啊，小不點。我知道你想取走我這綠映池裡的水。
+绿先知格里斯: 當然可以，當然。但你並非來自我們的世界，所以這水對你而言只是幻覺。
+绿先知格里斯: 你得先獲得池水的信任，才能把它帶走。容我問你一個問題-
+绿先知格里斯: [question=7]旅人啊，這片土地最根本的是什麼？
+[choice]是安寧。[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]是乏味。[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]是歸宿。[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_0_end]
+[title=green_seer_01_begin]
+绿先知格里斯: 抱歉，旅人。池水還不信任你。我再問一次-
+绿先知格里斯: [question=71]告訴我，這片土地最根本的是什麼？
+[choice]是安寧。[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]是乏味。[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]是歸宿。[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_01_end]
+[title=answer_green_seer_0_begin]
+绿先知格里斯: 啊，是<b>安寧</b>啊。我們之中，很少有人懂得放慢腳步，看看沿途的風景。但是……
+绿先知格里斯: ……雖說主觀上這話沒錯，但這並非這片土地最根本的東西。[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_0_end]
+[title=answer_green_seer_1_begin]
+绿先知格里斯: 生命中很多事都<b>乏味無趣</b>。我們都得學會接受這些常態，才不會忘記自己為何在此。
+绿先知格里斯: 你永遠可以選擇離開，再也不回來。但我想，這並不是你真正想要的。[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_1_end]
+[title=answer_green_seer_2_begin]
+绿先知格里斯: 你能這麼想，很有智慧。<b>歸宿</b>本該讓你安心，讓你心神安定，讓你心生歸屬感。
+绿先知格里斯: 去吧，去旁邊的池子裡取一瓶綠水。取完之後，再來找我。
+[title=answer_green_seer_2_end]
+[title=green_seer_leave_begin]
+绿先知格里斯: 你已經取到水了，現在該往東去，到紅映池那裡。
+绿先知格里斯: 帶上這把<color=#e33424><b>紅門鑰匙</b></color>。你要打開那邊的大門用得上它。祝你一路好運。
+[title=green_seer_leave_end]
+[title=green_water_1_begin]
+你雙手捧成碗狀，輕輕伸進泛著微光的綠池水中。
+液體在你掌心自然凝聚，凝成一只瓶子。
+[title=green_water_1_end]
+東門 對話
+[title=red_water_0_begin]
+一池散發著微光的紅色液體。莫名讓你感到煩躁。
+[question=8]觸碰池水？
+[choice]碰。[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]不碰。[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=red_water_0_end]
+[title=red_seer_0_begin]
+红先知雷穆斯: 好了好了，你想幹什麼？ 我忙得很，沒空跟你瞎聊。
+红先知雷穆斯: [question=9]你要是想從我這紅映池裡取水，想都別想，馬上給我走開。
+[choice]對、對不起。[newtalk start=answer_red_seer_0_begin break=answer_red_seer_0_end]
+[choice]讓開。[newtalk start=answer_red_seer_1_begin break=answer_red_seer_1_end]
+[title=red_seer_0_end]
+[title=answer_red_seer_0_begin]
+红先知雷穆斯: 哼。說得輕巧，真以為自己有資格碰這聖水？
+红先知雷穆斯: 現在請你離開。毫無意義的會面……我可沒空陪你浪費寶貴的時間。
+[title=answer_red_seer_0_end]
+[title=answer_red_seer_1_begin]
+红先知雷穆斯: 嗯。不錯……你這份膽識還值得稱道。我本以為你是個沒骨氣的傢伙。
+红先知雷穆斯: 行吧。我就準你用一次我的池子，僅此一次。不過我得再考考你的見識。
+红先知雷穆斯: [question=10]告訴我，堅守立場能讓人得到什麼？
+[choice]什麼都得不到。[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]自我滿足。[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]品格。[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=answer_red_seer_1_end]
+[title=repeat_red_seer_0_begin]
+红先知雷穆斯: 哼。池水不信任你，我一點也不意外。
+红先知雷穆斯: [question=11]我再問一次……堅守立場能讓人得到什麼？
+[choice]什麼都得不到。[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]自我滿足。[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]品格。[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=repeat_red_seer_0_end]
+[title=answer_red_seer_2_begin]
+红先知雷穆斯: <b>什麼都得不到？</b> 哼！你該不會是傻了吧……腦子在霧裡迷迷糊糊的？
+红先知雷穆斯: 那我今天的地位怎麼來的？ 一身銳氣讓我走到了今天，也讓我學識淵博。[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_2_end]
+[title=answer_red_seer_3_begin]
+红先知雷穆斯: <b>自我滿足？</b> 或許吧。但只要有點理智就知道，這只是一時的收穫。
+红先知雷穆斯: 長久的品性才更有價值，才配稱得上是回報，可比這種膚淺的東西強多了。[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_3_end]
+[title=answer_red_seer_4_begin]
+红先知雷穆斯: 很有見地。<b>品格</b>正是我們與其他蠻荒族群的區別，其價值不可估量。
+红先知雷穆斯: 快去池邊取一瓶水，動作快點。趁我還沒反悔。[event=2]
+[title=answer_red_seer_4_end]
+[title=red_seer_leave_begin]
+红先知雷穆斯: 我們沒什麼好說的了。滾吧。
+[title=red_seer_leave_end]
+[title=red_water_1_begin]
+你雙手捧成碗狀，輕輕伸進泛著微光的紅池水中。
+液體在你掌心自然凝聚，凝成一只瓶子。
+[title=red_water_1_end]
+水神 結局
+[title=god_2_begin]
+水神阿尔索斯: 啊，小旅人終於回來了！
+水神阿尔索斯: 看來你已經集齊了兩瓶聖水。但願先知們沒太為難你。[event=3]
+水神阿尔索斯: 以我微薄之力，我會將這兩縷水之殘魂重新融合。它們會恢復完整，變回原本的模樣。
+水神阿尔索斯: 帶上它，回到它被驅逐的故土吧。小不點，能助你一程，我們深感榮幸。
+水神阿尔索斯: 不過，務必保持警惕。我能察覺到黑暗勢力正在蠢蠢欲動。
+水神阿尔索斯: 希望他日還能再見。告辭。
+[title=god_2_end]
+隱藏內容
+[title=book_000_begin]
+一本古怪的舊典籍。外觀神秘，表面蒙著厚厚的灰塵。
+你伸手去拿這本帶著黴味的書。剛碰到它，你就開始覺得頭暈目眩。
+[title=book_000_end]
+[title=book_0_begin]
+一本古怪的舊典籍。外觀神秘，表面蒙著厚厚的灰塵。
+[question=12]一股奇異的誘惑湧上心頭，讓你想翻開書頁，探尋其中的祕密。你要繼續嗎？
+[choice]當然。[newtalk start=book_yes_begin break=book_yes_end]
+[choice]還是算了……[newtalk start=book_no_begin break=book_no_end]
+[title=book_0_end]
+[title=book_yes_begin]
+你伸手去拿這本帶著黴味的書。剛碰到它，你就開始覺得頭暈目眩。[event=4]
+[title=book_yes_end]
+[title=book_no_begin]
+你決定不翻開這本書，轉身離開了。
+[title=book_no_end]
+[title=book_00_begin]
+一本古怪的舊典籍。外觀神秘，表面蒙著厚厚的灰塵。
+[question=12]一股奇異的誘惑湧上心頭，讓你想翻開書頁，探尋其中的祕密。你要繼續嗎？
+[choice]當然。[newtalk start=book_yes1_begin break=book_yes1_end]
+[choice]還是算了……[newtalk start=book_no1_begin break=book_no1_end]
+[title=book_00_end]
+[title=book_yes1_begin]
+你伸手去拿這本帶著黴味的書。剛碰到它，你就開始覺得頭暈目眩。[event=10]
+[title=book_yes1_end]
+[title=book_no1_begin]
+你決定不翻開這本書，轉身離開了。
+[title=book_no1_end]
+隱藏物品
+[title=shard_no_begin]
+你保持著安全距離。
+[title=shard_no_end]
+[title=shard0_yes_begin]
+你小心翼翼地碰了碰碎片。[event=5]
+你隱約感覺到，某處出現了一條新的路徑。
+[title=shard0_yes_end]
+[title=shard1_yes_begin]
+你小心翼翼地碰了碰碎片。[event=6]
+你隱約感覺到，某處出現了一條新的路徑。
+[title=shard1_yes_end]
+[title=shard2_yes_begin]
+你小心翼翼地碰了碰碎片。[event=7]
+你隱約感覺到，某處出現了一條新的路徑。
+[title=shard2_yes_end]
+[title=shard3_yes_begin]
+你小心翼翼地碰了碰碎片。[event=8]
+你隱約感覺到，某處出現了一條新的路徑。
+[title=shard3_yes_end]
+[title=hiddenobject_0_begin]
+[question=14]看著這塊發亮的碎片，你感到<color=#3fd624><b>嫉妒</b></color>。你要觸碰這塊奇異的碎片嗎？
+[choice]觸碰。[newtalk start=shard0_yes_begin break=shard0_yes_end]
+[choice]拒絕。[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_0_end]
+[title=hiddenobject_1_begin]
+[question=14]看著這塊發亮的碎片，你感到<color=#d6244e><b>熱血沸騰</b></color>。你要觸碰這塊奇異的碎片嗎？
+[choice]觸碰。[newtalk start=shard1_yes_begin break=shard1_yes_end]
+[choice]拒絕。[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_1_end]
+[title=hiddenobject_2_begin]
+[question=14]看著這塊發亮的碎片，你感到<color=#5485ff><b>悵然若失</b></color>。你要觸碰這塊奇異的碎片嗎？
+[choice]觸碰。[newtalk start=shard2_yes_begin break=shard2_yes_end]
+[choice]拒絕。[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_2_end]
+[title=hiddenobject_3_begin]
+[question=14]看著這塊發亮的碎片，你感到<color=#a754ff><b>膽怯不安</b></color>。你要觸碰這塊奇異的碎片嗎？
+[choice]觸碰。[newtalk start=shard3_yes_begin break=shard3_yes_end]
+[choice]拒絕。[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_3_end]
+雕像 對話
+[title=statue_no_begin]
+這裡立著一座紀念碑。上面的銘文你一個字都看不懂……
+[title=statue_no_end]
+[title=statue_0_begin]
+一座巨蛇神明的紀念碑。下方嵌著一塊小銘牌。
+"<color=#3fd624><b>卡托特爾</b></color>，嫉妒女神。世人皆知她無止境地追逐他人的財富與名望。"
+"收下神明的饋贈，你將獲得獎賞。"
+[title=statue_0_end]
+[title=statue_1_begin]
+一座巨蛇神明的紀念碑。下方嵌著一塊小銘牌。
+"<color=#d6244e><b>達加魯斯</b></color>，激情之神。世人皆知他對自我滿足有著無盡的追求。"
+"收下神明的饋贈，你將獲得獎賞。"
+[title=statue_1_end]
+[title=statue_2_begin]
+一座巨蛇神明的紀念碑。下方嵌著一塊小銘牌。
+"<color=#a754ff><b>烏克斯翠斯</b></color>，恐懼女神。世人皆知她對社交娛樂心懷忌憚。"
+"收下神明的饋贈，你將獲得獎賞。"
+[title=statue_2_end]
+[title=statue_3_begin]
+一座巨蛇神明的紀念碑。下方嵌著一塊小銘牌。
+"<color=#5485ff><b>瓦芬</b></color>，悲傷之神。世人皆知他與人生無盡的苦難相伴相生。"
+"收下神明的饋贈，你將獲得獎賞。"
+[title=statue_3_end]
+退出隱藏對話
+[title=althos_quit0_begin]
+阿尔索斯: 又見面了，旅人。你看起來心神不寧。身體不舒服嗎？
+阿尔索斯: 希望在這片陌生的水域跋涉，沒讓你太過疲憊。不過……你最好別去深水區。
+阿尔索斯: 不必多說，只有我能擋在你和水下潛藏的未知之物之間……
+[title=althos_quit0_end]

@@ -1,0 +1,335 @@
+6. Особняк с привидениями: внутри
+[title=door_front_begin]
+Сплошная стена.
+[title=door_front_end]
+---------------
+Первый этап
+---------------
+Главный зал
+[title=door_dining_begin]
+Дверь запечатана невидимой силой.
+[title=door_dining_end]
+[title=door_cellar_begin]
+От одного приближения к двери волосы на затылке встают дыбом, а по рукам бегут мурашки.
+Хорошо, что она заперта.
+[title=door_cellar_end]
+Король-призрак
+[title=ghost_king_0_begin]
+幽灵国王：О… Гость. Ты на меня похож, но и отличаешься. Не из плоти и крови, а всё же чем-то одержим.
+幽灵国王：А может, ты, как и я, бродишь без цели. Видишь ли, давным-давно я лишился <color=#db3630><b>сердца</b></color>. На его месте пустота.
+幽灵国王：Вместе с ним пропала воля искать его. Но ты… кажется, умеешь помогать другим.
+幽灵国王：[question=00]Как скажешь… незваная душа? Поможешь мне его вернуть?
+[choice]Помогу.[newtalk start=king_yes_begin break=king_yes_end]
+[choice]Не стану.[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_0_end]
+[title=king_yes_begin]
+幽灵国王：Спустись в погреб на лифте. Там я видел своё потерянное <color=#db3630><b>сердце</b></color> в последний раз. Мой <i>подвал под подвалом</i>. Я сам больше не смею туда ступить.
+幽灵国王：Увы, ключ от двери тоже где-то затерялся… Какая трагедия. Сперва найди его. Ступай.[event=7]
+[title=king_yes_end]
+[title=king_no_begin]
+幽灵国王：Я и дальше буду нести вечную кару за давно забытые грехи. Надеюсь, ты вернёшься.[event=8]
+[title=king_no_end]
+[title=ghost_king_00_begin]
+幽灵国王：Равнодушный гость вернулся… Дом ещё не поглотил тебя? Всё ближе этот час…
+幽灵国王：[question=00]Поможешь ли ты раскаявшемуся королю найти его давно потерянное <color=#db3630><b>сердце</b></color>?
+[choice]Помогу.[newtalk start=king_yes_begin break=king_yes_end]
+[choice]Не стану.[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_00_end]
+Король-призрак (повторный диалог)
+[title=ghost_king_0_repeat_begin]
+幽灵国王：Ты вернулся с пустыми руками. Я буду ждать, пока вернётся моё потерянное <color=#db3630><b>сердце</b></color>.
+[title=ghost_king_0_repeat_end]
+Часы
+[title=clock_0_begin]
+Пыльные часы продолжают тикать. Ни стрелки, ни маятник не шевелятся.
+[title=clock_0_end]
+Обычный книжный шкаф
+[title=bookshelf_0_begin]
+Простой книжный шкаф. Ничего особенного.
+[title=bookshelf_0_end]
+Спальня слева
+[title=ghost_0_begin]
+幽灵：Я… я не могу сейчас говорить. Нужно… сосредоточиться. В голове каша.
+幽灵：Я… слишком долго откладываю. Сколько лет уже…? Или дольше?
+幽灵：Если бы… мне просто сосредоточиться. Голова не перестаёт болеть. Как будто лопнет.
+Похоже, призрак старается дописать <color=#e0d33f><b>книгу</b></color> или что-то подобное.
+[title=ghost_0_end]
+[title=ghost_0_repeat_begin]
+Призрак монотонно бьётся головой о стол, не замечая тебя.
+На столе открыта <color=#e0d33f><b>книга</b></color>. Видно несколько абзацев.
+«Восторг Гримторн»\nГлава 1, страница 2
+«„Поодиночке вы слабы. Вместе так же беспомощны. А я и есть все вы. Мою волю не сломать, я войду в сны всех невинных“».
+«Крохотное создание внизу глядело на страшный, затмивший всё вихрь тьмы. Вид у него был жалкий».
+«Оно произнесло: „Скверна твоей воли заставляет меня склонить голову. Но я не преклонюсь перед тем, что ты жаждешь уничтожить…“»
+Остальные страницы пропали.
+[title=ghost_0_repeat_end]
+Спальня справа
+[title=lockeddoor_0_begin]
+«Безжалостная герцогиня Хелмсфилд»
+«Да упокоится её душа\nпод поместьем Хелмсфилд»
+[title=lockeddoor_0_end]
+[title=ghost_1_begin]
+沉睡的幽灵：Хр-р… Хр-р… Они никогда… не найдут… хе-хе…
+沉睡的幽灵：Хр-р… Хр-р… <color=#e0d33f><b>Тайный ход…</b></color>
+[title=ghost_1_end]
+[title=ghost_1_repeat1_begin]
+沉睡的幽灵：Хр-р… Хр-р… Спрятано… не подкопаться… хр-р…
+沉睡的幽灵：Хр-р… Книжный… шкаф…
+沉睡的幽灵：Хр-р… Хр-р-р…
+[title=ghost_1_repeat1_end]
+[title=ghost_sleeping_begin]
+不安的幽灵：Хр-р… Хр-р… Не выйти…
+(Призрак ворочается во сне.)
+不安的幽灵：Хр-р… Хр-р… Прямо здесь…
+不安的幽灵：Хр-р… Хр-р… <color=#e0d33f><b>Другая комната…</b></color>
+[title=ghost_sleeping_end]
+Шкаф с потайным механизмом
+[title=bookshelf_1_begin]
+Подойдя ближе, ты чувствуешь, как из-за шкафа тянет прохладой.
+Один корешок немного выступает. Разве прежде он там был?
+[question=0]Вдавить книгу?
+[choice]Да.[newtalk start=answer_book_yes_begin break=answer_book_yes_end]
+[choice]Нет.[newtalk start=answer_book_no_begin break=answer_book_no_end]
+[title=bookshelf_1_end]
+Шкаф (не трогать)
+[title=answer_book_no_begin]
+Ты не трогаешь шкаф.
+[title=answer_book_no_end]
+Шкаф (вдавить книгу)
+[title=answer_book_yes_begin]
+Ты нажимаешь на выступающий корешок. Механизм тихонько щёлкает.[event=0]
+[title=answer_book_yes_end]
+Библиотека
+[title=ghost_maid_0_begin]
+幽灵：О, здравствуй, малыш. Напугал меня, честное слово. Не думал, что кто-нибудь зайдёт так поздно.
+幽灵：Ах, прошу прощения. Библиотека давно требует починки. Видишь, какой беспорядок.
+幽灵：Всякая мелочь разбросана. Если что-то ищешь, оно может оказаться тут.
+幽灵：Не обессудь, надо разобрать этот прелестный хлам. Смотри под ноги, тут шкафы попадали.
+[title=ghost_maid_0_end]
+[title=note_begin]
+На столе мятый листок с записью из дневника.
+<i>1 июня\nЭто последняя запись до моего ухода с должности. Мысли путаются.</i>
+<i>Герцогиня сегодня позволила мне выйти. Ошейник снимать нельзя, зато погода славная.</i>
+<i>С тех пор как они с королём перестали разговаривать, она заперлась в подвале.</i>
+<i>Она всё приказывает садовнику таскать трупы через дверь погреба. Не знаю зачем.</i>
+<i>Кажется, осколок и ей заморочил голову. Теперь лишь вопрос времени, а до тех пор…</i>
+Больше ничего нет.
+[title=note_end]
+Ключ
+[title=key_0_begin]
+Старый латунный ключ. Откуда он взялся в таком месте, одному богу известно.
+[question=001]На бирке написано: «Дверь в погреб. Не потерять».\nПоднять ключ?
+[choice]Да.[newtalk start=answer_key0_yes_begin break=answer_key0_yes_end]
+[choice]Нет.[newtalk start=answer_key0_no_begin break=answer_key0_no_end]
+[title=key_0_end]
+[title=answer_key0_yes_begin]
+Ты забираешь ключ.[event=11]
+[title=answer_key0_yes_end]
+[title=answer_key0_no_begin]
+Ты не берёшь ключ.
+[title=answer_key0_no_end]
+------
+Второй этап
+------
+Холодильник 1
+[title=fridge_0_begin]
+От холодильника несёт гнилью. На дверце навесной замок.
+На бирке латунного ключа, который ты поднял, теперь только одно слово: «Холодильник».
+[question=1]Попробовать открыть этим ключом?
+[choice]Да.[newtalk start=answer_fridge_yes_begin break=answer_fridge_yes_end]
+[choice]Нет.[newtalk start=answer_fridge_no_begin break=answer_fridge_no_end]
+[title=fridge_0_end]
+Холодильник (открыть)
+[title=answer_fridge_yes_begin]
+Ты вставляешь латунный ключ в замок. Приходится отступить, из холодильника тянет тошнотворной вонью.[event=1]
+[title=answer_fridge_yes_end]
+Холодильник (не открывать)
+[title=answer_fridge_no_begin]
+Ты не трогаешь холодильник. Но рано или поздно захочется узнать, что внутри.
+[title=answer_fridge_no_end]
+Сердце 1
+[title=heart_0_begin]
+Живое пульсирующее <color=#db3630><b>сердце</b></color>, величиной примерно с баскетбольный мяч. Извивается, будто у него свой разум.
+Ты поднимаешь и забираешь сердце.
+[title=heart_0_end]
+Чудовище-сердце 1
+[title=monster_0_begin]
+[jitter=5 angle=0]Беги.[/jitter]
+[title=monster_0_end]
+Король-призрак
+[title=ghost_king_1_begin]
+幽灵国王：Ах, ты наконец вернулся. И, вижу, принёс моё потерянное <color=#db3630><b>сердце</b></color>.
+幽灵国王：Благодаря тебе я снова стану целым. Надеюсь, поиски не слишком тебе повредили.
+幽灵国王：В знак самой искренней благодарности хочу подарить семейную реликвию. Её проклятие больше не имеет надо мной власти.
+幽灵国王：Она была глубоко погребена в давно забытой земле. В моём роду её передавали много поколений.
+幽灵国王：Тебе она пригодится. Не ручаюсь, что проклятие ушло. Ещё раз благодарю… Мой дом всегда открыт для тебя.
+[title=ghost_king_1_end]
+[title=ghost_king_11_begin]
+幽灵国王：Равнодушный путник всё ещё зачем-то бродит по этому мерзкому дому.
+幽灵国王：Я навеки благодарен тебе. Оставайся в проклятом доме, если желаешь, хотя утешения он даст мало.
+幽灵国王：Если остаться надолго, призраки в залах подружатся даже с заблудшим…
+[title=ghost_king_11_end]
+Король-призрак после мира сладостей
+[title=ghost_king_2_begin]
+幽灵国王：М-м? Вид у тебя, будто призрака увидел. Надеюсь, эта оболочка былого великолепия не слишком тебе досадила.
+幽灵国王：До тебя сюда уже приходили. Так уютно устроились, что не захотели уходить… Мрачность на иных действует и так.
+幽灵国王：Эх, я отвлёкся. Моё сердце снова ожило. Ещё раз спасибо, что вернул его.
+幽灵国王：До новой встречи… путник.
+[title=ghost_king_2_end]
+Запертые двери галереи
+[title=secret_door0_begin]
+Запертая дверь. Она не такая, как остальные…
+Без <color=#e0d33f><b>ключа</b></color> не открыть.
+[title=secret_door0_end]
+[title=secret_key_begin]
+Призрак в библиотеке обронил <color=#e0d33f><b>ключ непонятно от чего</b></color>.
+Бирка пустая. Вдруг он что-нибудь открывает… Ты решаешь его забрать.
+[title=secret_key_end]
+[title=secret_door1_begin]
+Ты открываешь дверь <color=#e0d33f><b>ключом</b></color>, который выронил призрак.
+[title=secret_door1_end]
+Загадка с пианино
+[title=piano_0_begin]
+Ноты выцвели до неразборчивости. В углу нацарапана строка.
+«Узнай порядок <color=#e0d33f><b>совета мёртвых</b></color>, и откроется путь».
+[question=2]Попробовать нажать клавишу?
+[choice]Да.[newtalk start=answer_piano_yes_begin break=answer_piano_yes_end]
+[choice]Нет.[newtalk start=answer_piano_no_begin break=answer_piano_no_end]
+[title=piano_0_end]
+[title=answer_piano_yes_begin]
+[question=3]Какую клавишу нажать?
+[choice]F.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A.[newtalk start=piano_key_correct0_begin break=piano_key_correct0_end]
+[choice]B.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=answer_piano_yes_end]
+[title=answer_piano_no_begin]
+Ты оставляешь пианино в покое. Кто знает, какой дух в нём обитает.
+[title=answer_piano_no_end]
+[title=piano_key_wrong_begin]
+Ты нажимаешь клавишу.[event=6]
+Кажется, не то…
+[title=piano_key_wrong_end]
+[title=piano_key_correct0_begin]
+Ты нажимаешь клавишу.[event=10]
+[question=4]Нажать ещё одну?
+[choice]F.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G.[newtalk start=piano_key_correct1_begin break=piano_key_correct1_end]
+[choice]A.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct0_end]
+[title=piano_key_correct1_begin]
+Ты нажимаешь клавишу.[event=9]
+[question=5]Нажать ещё одну?
+[choice]F.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B.[newtalk start=piano_key_correct2_begin break=piano_key_correct2_end]
+[choice]C.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct1_end]
+[title=piano_key_correct2_begin]
+Ты нажимаешь клавишу.[event=5]
+[question=55]Нажать ещё одну?
+[choice]F.[newtalk start=piano_key_correct22_begin break=piano_key_correct22_end]
+[choice]G.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct2_end]
+[title=piano_key_correct22_begin]
+Ты нажимаешь клавишу.[event=4]
+[question=55]Нажать ещё одну?
+[choice]F.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C.[newtalk start=piano_key_correct3_begin break=piano_key_correct3_end]
+[title=piano_key_correct22_end]
+[title=piano_key_correct3_begin]
+Ты нажимаешь клавишу.[event=3]
+По комнате разносится негромкий металлический щелчок…[event=2]
+[title=piano_key_correct3_end]
+[title=piano_done_begin]
+Клавиши больше не нажимаются.
+[title=piano_done_end]
+Книги
+[title=book_0_begin]
+На столе открыта <color=#e0d33f><b>книга</b></color>. Видно несколько абзацев.
+«Восторг Гримторн»\nГлава 1, страница 1
+«Крохотное создание вознамерилось свергнуть великую Тень и само стало назиданием другим. Неудача следовала за ним по пятам».
+«Великая Тень ответила с непререкаемым величием: „Мы принадлежим разным мирам. У этого бытия может быть лишь один господин“».
+«Чёрный силуэт разомкнул четыре выступающие челюсти и продолжил что-то говорить грубым, режущим слух языком <b>задом наперёд</b>».
+Остальные страницы пропали.
+[title=book_0_end]
+[title=book_2_begin]
+На столе открыта <color=#e0d33f><b>книга</b></color>. Видно несколько абзацев.
+«Восторг Гримторн»\nГлава 1, страница 3
+«…Пусть этот мир хрупок, моей воли тебе никогда не поколебать. Я отправлю тебя туда, где ты родилась, в мерзкую бездну».
+«Тень корчилась от боли. Груда гнилой плоти, язв и всякой неописуемой мерзости ходила ходуном. Тень нависла над крохотным противником».
+«Раздалось эхо, из него вырос оглушительный, нескончаемый рёв. Тень приняла облик столь ужасный, что слов для него нет».
+Остальные страницы пропали.
+[title=book_2_end]
+[title=book_3_begin]
+На столе открыта <color=#e0d33f><b>книга</b></color>. Видно несколько абзацев.
+«Восторг Гримторн»\nГлава 1, страница 4
+«Скрежет зубов, сверкающие когти. Ничем не разбавленная ярость обрела тело. Океан мрака и кошмаров навис над маленьким существом».
+«Из пустоты вытянулась громадная рука в шипах. Пальцы дико, жутко расплелись по спирали и накрыли всё, что осталось от земли».
+«В темноте слабо, едва слышно звякнул колокольчик на шее существа. В нём заключалась вся жизнь Вселенной».
+Остальные страницы пропали.
+[title=book_3_end]
+[title=book_4_begin]
+На столе открыта <color=#e0d33f><b>книга</b></color>. Видно несколько абзацев.
+«Восторг Гримторн»\nГлава 1, страница 5
+«Сияющая сила, какой впору быть космической, разлилась с величественным протяжным кличем. Она поглотила наступающий мрак и осветила небо».
+«Ярый свет опалил плоть Тени, и та пронзительно завыла. Сотканная из множества чудовищ, она видела эту красоту всеми своими глазами».
+«Почерневшее тело рухнуло перед существом. Судьба Тени была решена. Существо, купаясь в ослепительном свете, сказало: „Смерть унесёт меня. Но я буду жить в твоих снах вечно“».
+Больше ничего нет.
+[title=book_4_end]
+Картины
+[title=painting_0_begin]
+«Честолюбивые братья»
+[title=painting_0_end]
+[title=painting_1_begin]
+«Ночь собрания»
+[title=painting_1_end]
+[title=painting_2_begin]
+«<color=#ebe72a><b>A</b></color>lexander Marple из Брамберта»
+[title=painting_2_end]
+[title=painting_3_begin]
+«Lucille Lockwood из Годрика»
+[title=painting_3_end]
+[title=painting_33_begin]
+«Ясный облик»
+[title=painting_33_end]
+[title=painting_4_begin]
+«<color=#ebe72a><b>G</b></color>orgio Bryton из Грингема»
+[title=painting_4_end]
+[title=painting_5_begin]
+«Жажда отречения»
+[title=painting_5_end]
+[title=painting_6_begin]
+«Lorcan Anworth из Фэрбурга»
+[title=painting_6_end]
+[title=painting_7_begin]
+«Spencer Allencourt из Уэсхолла»
+[title=painting_7_end]
+[title=painting_8_begin]
+«Clarice Barnes из Эмберфорда»
+[title=painting_8_end]
+[title=painting_9_begin]
+«Oscar Brimsey из Росвена»
+[title=painting_9_end]
+[title=painting_10_begin]
+«<color=#ebe72a><b>F</b></color>rancis Remington из Парлкита»
+[title=painting_10_end]
+[title=painting_11_begin]
+"..."
+[title=painting_11_end]
+[title=painting_12_begin]
+«<color=#ebe72a><b>C</b></color>hristopher Rennoch из Брайтона»
+[title=painting_12_end]
+[title=painting_13_begin]
+«<color=#ebe72a><b>B</b></color>ranlen Wilford из Андора»
+[title=painting_13_end]

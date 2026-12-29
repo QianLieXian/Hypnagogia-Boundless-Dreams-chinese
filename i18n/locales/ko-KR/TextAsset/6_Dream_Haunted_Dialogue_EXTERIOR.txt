@@ -1,0 +1,137 @@
+6_Dream_Haunted Dialogue EXTERIOR
+GOGI INTRO
+[title=Gogi_0_begin]
+"戈吉": 와, 여기 죽은 듯이 가라앉은 것 좀 봐! 너무 음침하지 않아?
+"戈吉": 저 앞에 무서운 게 잔뜩 보여서 등골이 오싹했어…! 완전 기괴해!
+"戈吉": 죽음이 차갑고 무정하게 날 껴안는다고 생각하니 온 삶이 의심스러워!\n아무리 생각해도 모르겠다고!
+"戈吉": 에이, 됐다. 하하하. 어차피 다 꿈이잖아. 그래, 꿈이라고! [jitter=5 angle=0]재밌게 놀아![/jitter]
+[title=Gogi_0_end]
+HEADSTONES
+[title=grave0_begin]
+R. C. \n1990 - 2021 \n수면 부족으로 사망.
+[title=grave0_end]
+[title=grave1_begin]
+E. Frost \n1950 - 2020
+[title=grave1_end]
+[title=grave2_begin]
+G. Jackson \n1941 - 1999
+[title=grave2_end]
+[title=grave3_begin]
+E. Carney \n1850 - 1878
+[title=grave3_end]
+[title=grave4_begin]
+A. Matthews \n1898 - 1978
+[title=grave4_end]
+[title=grave5_begin]
+L. Walls \n1921 - 1931
+[title=grave5_end]
+[title=grave6_begin]
+P. Bruce \n2000 - 2009
+[title=grave6_end]
+[title=grave7_begin]
+T. Buckner \n1888 - 1932
+[title=grave7_end]
+[title=grave8_begin]
+I. Livingston \n1801 - 1880
+[title=grave8_end]
+[title=grave9_begin]
+C. Flynn \n1944 - 1978
+[title=grave9_end]
+[title=grave10_begin]
+S. Bryan \n1909 - 1950
+[title=grave10_end]
+[title=grave_blank_begin]
+묘비 하나가 있다. 글씨가 닳아 무슨 말인지 알아볼 수 없다.
+[title=grave_blank_end]
+ROUND 1
+GRAVEDIGGER
+[title=digger_0_begin]
+守墓人格雷迪: 또 밤이군. 이번에도 친구라고는 사방에 낀 탁하고 짙은 안개뿐이야.
+守墓人格雷迪: 매번 구덩이를 똑같은 깊이로 파는데, 다음 날 보면 어째서인지 더 깊어져 있더구나.
+守墓人格雷迪: 저 <color=#fcbe2b><b>집</b></color>에서 떨어져, 꼬마야. 안에서 무언가가 널 따라 나오길 바라지 않는다면.
+[title=digger_0_end]
+[title=digger_repeat_begin]
+守墓人格雷迪: 왜 그러냐, 꼬마야? 나 일하는 거 안 보여? 무덤 파는 일은 평생 해도 안 끝나.
+[title=digger_repeat_end]
+[title=digger_repeat1_begin]
+守墓人格雷迪: …
+(널 무시하고 계속 땅을 판다.)
+[title=digger_repeat1_end]
+[title=gate_0_begin]
+뜰의 대문이 녹슨 자물쇠로 잠겨 있다. 열쇠가 분명 어딘가에 있겠다.
+[title=gate_0_end]
+[title=cellar_0_begin]
+이 집의 지하 저장고로 통하는 입구 같다. 문은 꼼짝도 하지 않는다.
+오히려 잘된 일일지도 모른다.
+[title=cellar_0_end]
+ROUND 2
+[title=digger_1_begin]
+守墓人格雷迪: 아, 문을 열어 봤니? 이곳에 멋대로 들어갈 수 있을 거라 생각한 거냐?
+守墓人格雷迪: 이 음산한 밤에 무단으로 들어갈 만큼 어리석진 않을 줄 알았다. 굳이 멍청한 짓을 하겠다면 막기도 귀찮다.
+守墓人格雷迪: 안뜰 열쇠를 빌려 주마. 안에 있는 것이 앞으로 감당할 일의 값어치는 하길 바란다, 꼬마야.
+守墓人格雷迪: 열쇠는 돌려줄 필요 없다. 돌려줄 때까지 살아 있지도 못할 테니. 즐거운 밤 보내거라.
+[title=digger_1_end]
+[title=gate_1_begin]
+묘지기의 열쇠로 삐걱대는 빗장을 열었다.
+[title=gate_1_end]
+[title=well_0_begin]
+소원 비는 분수에 동전이 하나도 없다…
+[title=well_0_end]
+[title=well_1_begin]
+분수는 바싹 말랐다. 오래전부터 쓰지 않은 모양이다.
+[title=well_1_end]
+[title=mansion_0_leave_begin]
+[question=0]저택에 들어갈까? 문턱을 넘으면 돌아갈 수 없을 것 같은 예감이 든다.
+[choice]문을 밀고 들어간다.[newtalk start=answer_mansion_0_yes_begin break=answer_mansion_0_yes_end]
+[choice]지금은 들어가지 않는다.[newtalk start=answer_mansion_0_no_begin break=answer_mansion_0_no_end]
+[title=mansion_0_leave_end]
+[title=answer_mansion_0_yes_begin]
+공포를 꾹 누르고 저택 문을 밀었다. 안에서 무슨 끔찍한 것이 기다리고 있을까?[event=0]
+[title=answer_mansion_0_yes_end]
+[title=answer_mansion_0_no_begin]
+음산한 입구가 계속 손짓하는 듯했지만 뒤로 물러났다.[event=1]
+[title=answer_mansion_0_no_end]
+[title=well_begin]
+우물에 이상한 종이 한 장이 떠 있다.
+빤히 들여다보고 있자니 머릿속을 무언가 더듬고 있는 느낌이 든다.
+[title=well_end]
+[title=well_norm_begin]
+우물이 있다. 딱히 특별할 건 없다.
+[title=well_norm_end]
+[title=grave_secret_begin]
+아직 다 파지 않은 빈 무덤이 여기에도 있다. 이건 조금 달라 보인다…
+가까이 다가가자 고약한 썩은 냄새가 구덩이에서 확 올라왔다.
+도대체 얼마나 깊은 구덩이인지 궁금해졌다.
+[title=grave_secret_end]
+[title=gate_shadow_begin]
+...
+저 그림자…
+[title=gate_shadow_end]
+[title=mansion_1_leave_begin]
+이제 정문은 잠겨 있지 않다.
+[question=0]저택에 들어갈까? 문턱을 넘으면 돌아갈 수 없을 것 같은 예감이 든다.
+[choice]문을 밀고 들어간다.[newtalk start=answer_mansion_1_yes_begin break=answer_mansion_1_yes_end]
+[choice]지금은 들어가지 않는다.[newtalk start=answer_mansion_1_no_begin break=answer_mansion_1_no_end]
+[title=mansion_1_leave_end]
+[title=answer_mansion_1_yes_begin]
+공포를 꾹 누르고 저택 문을 밀었다. 안에서 무슨 끔찍한 것이 기다리고 있을까?[event=0]
+[title=answer_mansion_1_yes_end]
+[title=answer_mansion_1_no_begin]
+음산한 입구가 계속 손짓하는 듯했지만 뒤로 물러났다.[event=1]
+[title=answer_mansion_1_no_end]
+[title=mansion_locked_begin]
+저택 정문을 밀어 봤지만 굳게 잠겨 있다.
+손잡이 아래에 작은 <color=#fcbe2b><b>금도금 열쇠 구멍</b></color>이 있다.
+[title=mansion_locked_end]
+[title=key1_begin]
+쓰러진 가로등에 작은 <color=#fcbe2b><b>금도금 열쇠</b></color>가 걸려 있다.
+[question=000]열쇠를 가져갈까?
+[choice]가져간다.[newtalk start=answer_key_yes_begin break=answer_key_yes_end]
+[choice]그만둔다.[newtalk start=answer_key_no_begin break=answer_key_no_end]
+[title=key1_end]
+[title=answer_key_yes_begin]
+가로등에서 열쇠를 걸어 빼 내어 챙겼다.[event=2]
+[title=answer_key_yes_end]
+[title=answer_key_no_begin]
+열쇠가 걸린 채로 두었다…
+[title=answer_key_no_end]

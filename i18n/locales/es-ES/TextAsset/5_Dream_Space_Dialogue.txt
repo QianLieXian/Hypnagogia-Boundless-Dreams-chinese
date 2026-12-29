@@ -1,0 +1,211 @@
+Dream_5_Space Dialogue
+NOTES:
+- whole concept involves exploring this derelict series of space tubes
+- there are weird looking space creatures called shapezoids that speak in gobbledy gook
+GOGI INTRO
+[title=Gogi_0_begin]
+"Gogi": [jitter=5 angle=0]¡Aaaah![/jitter] ¿Qué lumbreras ha bajado la gravedad? ¡Estoy flotando!
+"Gogi": ¡Igual tú también puedes flotar por ahí! ¡Y a lo mejor hasta vuelas más alto!
+"Gogi": En fin, está todo patas arriba. ¡A mí no me hace ninguna gracia!
+"Gogi": Bueno, da igual… ¡No te caigas en ningún abismo raro del espacio! ¡A menos que el fragmento esté abajo!
+"Gogi": ¡Que te [jitter=5 angle=0]divieeertas![/jitter]
+[title=Gogi_0_end]
+Dream_5_Space Dialogue DEMO
+JETPACK
+[title=jetpack_0_begin]
+Esto parece una <color=#fcbe2b><b>mochila propulsora</b></color>. Reluce que da gusto. A ti te encantan las cosas brillantes.
+Si te la pones, podrás moverte flotando por esta zona sin esfuerzo.
+[question=0]¿Te llevas la mochila?
+[choice]¿Cómo? ¡Pues claro![newtalk start=jetpack_yes_begin break=jetpack_yes_end]
+[choice]Ni hablar.[newtalk start=jetpack_no_begin break=jetpack_no_end]
+[title=jetpack_0_end]
+JETPACK CHOICE YES
+[title=jetpack_yes_begin]
+Recoges la mochila propulsora y te la pones. ¡Mantén pulsado el <b><color=#eded24>botón de salto</color></b> para propulsarte! [event=0]
+[title=jetpack_yes_end]
+JETPACK CHOICE NO
+[title=jetpack_no_begin]
+Por algún motivo no tocas la mochila propulsora. Y mira que mola.
+[title=jetpack_no_end]
+LOCKED SPACE DOOR
+[title=lockeddoor_0_begin]
+Hay una compuerta de iris pesada, pero no se abre. Algo la ha bloqueado.
+[title=lockeddoor_0_end]
+CODEX KEY
+[title=codex_0_begin]
+Este tomo contiene los secretos del universo, escritos en una lengua antigua que nunca serás capaz de descifrar.
+A pesar de tus reparos, lo tocas y recibes la marca de poder que te permite seguir.
+[title=codex_0_end]
+SHAPEZOID 0
+[title=shape_0_begin]
+形族: Mmm. <i>Qué raro</i>. <i>Fascinante</i>. Se han cerrado solas un montón de puertas. Esto no había pasado nunca.
+形族: Pero nosotros podemos teletransportarnos a voluntad, así que no me supone un problema. En tu caso…
+形族: No te veo atravesando paredes. Así que… bueno. Suerte. Ya pensarás en algo.
+形族: Nos llama el <color=#ae52b3><b>Ojo que Todo lo Ve</b></color>. Me largo. Cuídate, saco de carne.
+[title=shape_0_end]
+SHAPEZOID 00
+[title=shape_00_begin]
+形族: Ver todo el día este sitio sin vida, lleno de ideas de una sola clase, es soporífero. Mi único ojo me suplica que me lo arranque.
+形族: Es mi maldición: conocer a la perfección las leyes de todas las cosas y adivinar con exactitud qué pasará, pero no poder decir ni una palabra.
+形族: Quita esa cara de pasmo. Era una broma. No tengo ni idea de nada. No te preocupes: tú tampoco.
+形族: Solo puedo imaginar qué estás pensando. El <color=#ae52b3><b>Ojo que Todo lo Ve</b></color> no tiene que imaginarlo. Nos dice con toda claridad lo que tenemos que saber.
+[title=shape_00_end]
+SHAPEZOID 1
+[title=shape_1_begin]
+形族: <i>Aaah… Ooooh… Mmm</i>. ¿Eh? ¿Qué? Ah. No estoy muy bien hoy. Será que llevo días sin dormir lo suficiente.
+形族: No paro de ver esas tramas repetidas, tan juntas, por todas partes. Me vuelven loco y no consigo dormir. ¿Tú no las ves?
+形族: Y no consigo pararlas, ni hacer que vayan más despacio. Mantenerlas quietas… Es demasiado difícil.
+形族: Mejor… habla con otra persona. El <color=#ae52b3><b>Ojo que Todo lo Ve</b></color> nos está observando. Me voy antes de que se enfade.
+[title=shape_1_end]
+SHAPEZOID 1.1
+[title=shape_11_begin]
+形族: Me sorprende que a tanta gente le entusiasme hacer destrozos brutos y ruidosos sin venir a cuento.
+形族: A mí también se me pasa por la cabeza de vez en cuando, no te mentiré. Romper cosas da un subidón.
+形族: Pero, si lo repites mucho, todo pierde la gracia. Y entonces nada tiene sentido.
+形族: Después de un rato de charla te noto un poco acelerado. Vuelve en unos minutos. Tengo <color=#fcbe2b><b>algo bueno</b></color> preparado para ti.
+[title=shape_11_end]
+[title=shape_12_begin]
+形族: Tu premio personalizado no está listo. Sin tu permiso, he registrado, clasificado y archivado toda tu impaciencia.
+形族: Te llaman los conductos circulares y las turbinas de nuestra sala de máquinas. Date una vuelta por allí y vuelve.
+[title=shape_12_end]
+SHAPEZOID 2
+[title=shape_2_begin]
+形族: Todo tiene un límite. Como dicen, lo que bien empieza también acaba algún día.
+形族: Pero me parece que lo importante no es el principio ni el final, sino lo que pasa entre medias. Cada paso, cada decisión cuenta.
+形族: Bien o mal, tú estás en mitad del proceso. Ahora mismo. En este instante.
+形族: Podemos cruzar deprisa este extraño vacío y marcharnos igual de deprisa. Mira, te lo enseño.
+[title=shape_2_end]
+SHAPEZOID 2.1
+[title=shape_21_begin]
+形族: ¿Te empieza a aburrir este sitio? Qué pena. Hay muchísimas cosas aburridas. La <b>vida</b> misma es aburrida.
+形族: Te quejarás hasta el fin de los tiempos y aun así tendrás que seguir andando. Grítale al vacío, hará como que escucha.
+形族: Como veo que «te lo has currado», te voy a dar algo. Más no puedo hacer por alguien que tiene tan… poca paciencia.
+形族: Date la vuelta. Pulsa el botón. Me llama el <color=#ae52b3><b>Ojo que Todo lo Ve</b></color>. Una lástima que no vaya a ver lo que sigue.
+[title=shape_21_end]
+[title=button_begin]
+Hay un botón grande, rojo y brillante. No recuerdas haberlo visto antes. ¿Qué pondrá en marcha?
+[question=06]Parece importante. Te mueres por pulsarlo. Aunque, ahora que lo piensas, ¿y si no debieras?
+[choice]Pulsarlo.[newtalk start=button_yes_begin break=button_yes_end]
+[choice]No tocarlo.[newtalk start=button_no_begin break=button_no_end]
+[title=button_end]
+[title=button_yes_begin]
+Pulsas el botón…[event=1]
+[title=button_yes_end]
+[title=button_no_begin]
+Decides no perder el tiempo pulsando botones al tuntún.
+[title=button_no_end]
+SHAPEZOID 3
+[title=shape_3_begin]
+形族: <i>Eh…</i> Pues sí. Flotando por aquí. Ya sabes, de vez en cuando da por ahí. A ti se te da bastante bien.
+形族: ¿Me haces un favor? Si de pronto se para todo y me caigo, ¿me coges?
+形族: Tengo un vértigo tremendo. Bueno, me dan miedo muchas cosas. Pero en cuanto estoy en alto me quedo paralizado.
+形族: El <color=#ae52b3><b>Ojo que Todo lo Ve</b></color> conoce todos nuestros miedos. Nos llama a ti y a mí. No lo hagamos esperar.
+[title=shape_3_end]
+SHAPEZOID 4
+[title=shape_4_begin]
+形族: Eh, esta habitación es <i>mía</i>. No puedes venir flotando y tocar lo que te dé la gana sin permiso. ¿No estás bien de la cabeza?
+形族: Bah, qué más da. Tengo cosas mucho peores de las que ocuparme. Ni te las imaginas.
+形族: Muchas cosas cambian sin parar, pero otras siguen ahí. No hay forma de quitármelas de encima.
+形族: El <color=#4d30db><b>Ojo que Todo lo Ve</b></color>… Anda siempre en el rabillo de mi ojo, vigilando cada movimiento. No te fíes.
+[title=shape_4_end]
+BIG EVIL EYE MONSTER
+[title=eye_00_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Forastero, anomalía, <i>salvador</i>. Al fin te presentas ante nosotros. ¿Ignorancia deliberada o prisa necia? Has acudido a tu cita.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Existimos desde antes que el tiempo. Somos el signo inmutable de cuanto la materia puede ser. De lo visible y de lo invisible. Tú eres distinto…
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Tu viaje carece de final. Cada paso que das pisa los sueños olvidados de mil durmientes. Y sigues adelante.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=00]¿Qué buscas con tal urgencia?
+[choice]Conocimiento.[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]Un fragmento de sueño.[newtalk start=eye_answer2_begin break=eye_answer2_end]
+[choice]La victoria.[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[title=eye_00_end]
+[title=eye_answer1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Muy bien.[event=3]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Mira en lo hondo de este ojo de espacio y tiempo infinitos. Busca tu percepción más íntima, tus deseos más oscuros, tu pesadilla más terrible.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=01]¿Qué visión quieres contemplar?
+[choice]Caos.[newtalk start=eye_1_begin break=eye_1_end]
+[choice]Algo maldito.[newtalk start=eye_2_begin break=eye_2_end]
+[choice]Algo adorable.[newtalk start=eye_3_begin break=eye_3_end]
+[choice]Otra cosa.[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_answer1_end]
+[title=eye_answer2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: El <color=#03cffc><b>fragmento de sueño</b></color>…[event=4]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Restos de un artefacto vivo que latía. El corazón de un reino de sueños a medio despertar. En el vasto orden de las cosas, su pequeñez no se puede expresar.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Flotamos por un vacío que se expande sin fin. Recogemos objetos de gran importancia para otros y los guardamos en una cámara de la que nadie escapa.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Este fragmento es uno de ellos. Se perdió hace eras, abandonado en el vacío. Si lo quieres recuperar, habrás de adentrarte en una oscuridad inconcebible.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=02]Si tu deseo pesa más que el miedo, lánzate al abismo. Míralo fijamente y él te devolverá la mirada. A no ser que… busques otra cosa.
+[choice]Conocimiento.[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]La victoria.[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[choice]Adiós.[newtalk start=eye_finish_begin break=eye_finish_end]
+[title=eye_answer2_end]
+[title=eye_answer3_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Necio, persigues un fin sin sentido. La sed de un triunfo ilusorio te llevará a la ruina. El abismo te tragará. No quedará rastro…[event=2]
+[title=eye_answer3_end]
+[title=eye_finish_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Entonces, hazte uno con el abismo que tienes debajo. Si el deseo vence al miedo, allí encontrarás lo que buscas…[event=2]
+[title=eye_finish_end]
+[title=eye_repeat1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Muy bien.[event=5]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Al quedarte, has trastocado la secuencia natural del tiempo en el universo.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=03]¿Qué buscas con tal urgencia?
+[choice]Conocimiento.[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]Un fragmento de sueño.[newtalk start=eye_answer2_begin break=eye_answer2_end]
+[choice]La victoria.[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[title=eye_repeat1_end]
+[title=eye_1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Muy bien.[event=6]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Mira a los ojos de este extraño mundo diminuto.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Superpoblación. Consumismo desbocado. Explosión de información digital. Guerra. Son los cimientos del mundo que queda fuera del sueño.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: El caos nos rodea a distintas escalas, con distinta intensidad y distintas formas. No se sacia jamás.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=04]Quizá quieras contemplar otra visión…
+[choice]Algo <b>maldito</b>.[newtalk start=eye_2_begin break=eye_2_end]
+[choice]Algo <b>adorable</b>.[newtalk start=eye_3_begin break=eye_3_end]
+[choice]Otra cosa.[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_1_end]
+[title=eye_2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Muy bien.[event=7]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Mira a los ojos de las pesadillas de tantos soñadores en vela.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Aniquilación abstracta. Llamas desbocadas. Demonios al acecho. Un millón de realidades se entretejen y deforman hasta que solo quedan sombras del ayer.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Solo tú sabes de qué se componen tus pesadillas… y qué significan. Tu imaginación llenará todos los huecos.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=05]Quizá quieras contemplar otra visión…
+[choice]<b>Caos</b>.[newtalk start=eye_1_begin break=eye_1_end]
+[choice]Algo <b>adorable</b>.[newtalk start=eye_3_begin break=eye_3_end]	
+[choice]Otra cosa.[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_2_end]
+[title=eye_3_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Muy bien.[event=8]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Mira a los ojos de la inocencia encarnada.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Su mundo no conoce la corrupción, el odio, la ira ni la codicia. Viven en pureza. Pero ¿con qué soñarán? ¿Cuáles serán sus pesadillas?
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: Sin ellos, quizá el vacío tendría más fondo. Con ellos, el universo parece mejor. En calma. Afable.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=05]Quizá quieras contemplar otra visión…
+[choice]<b>Caos</b>.[newtalk start=eye_1_begin break=eye_1_end]
+[choice]Algo <b>maldito</b>.[newtalk start=eye_2_begin break=eye_2_end]
+[choice]Otra cosa.[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_3_end]
+[title=eye_repeat2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: No te resistas a la llamada del vacío. Seguirá resonando hasta que respondas.
+[title=eye_repeat2_end]
+INSIDE THE BLACKHOLE
+[title=outro_0_begin]
+Vaya. No me digas que se te ha ocurrido hacer esa locura de verdad.
+[title=outro_0_end]
+[title=outro_1_begin]
+Un dios espacial rarísimo te dijo que saltaras a un agujero negro y tú… ¿saltaste?
+[title=outro_1_end]
+[title=outro_2_begin]
+No te lo tomes a pecho. Cualquiera se equivoca. Estas cosas son las que hacen que seamos… nosotros.
+[title=outro_2_end]
+[title=outro_3_begin]
+Da igual lo hondo que hayas caído, aunque sea en un agujero negro. Al otro lado siempre espera algo nuevo.
+[title=outro_3_end]
+[title=outro_4_begin]
+Escucha… Llevo un rato buscando y he encontrado <color=#03cffc><b>algo</b></color> que te puede animar.
+[title=outro_4_end]
+[title=outro_5_begin]
+Está cerca. Lo he guardado bien aquí. Llévatelo de vuelta.
+[title=outro_5_end]
+[title=outro_6_begin]
+Lo has hecho de maravilla. Todo. No sabes hasta qué punto mereces que te lo digan.
+[title=outro_6_end]
+[title=outro_7_begin]
+Recuerda siempre… que nunca has estado a solas. Nosotros seguiremos contigo.
+[title=outro_7_end]

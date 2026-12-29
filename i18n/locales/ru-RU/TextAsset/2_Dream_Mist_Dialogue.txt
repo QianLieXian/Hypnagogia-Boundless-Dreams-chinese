@@ -1,0 +1,336 @@
+2. Туманный мир: диалоги
+Примечания:
+- Здесь очень много диалогов и извилистый маршрут.
+- Не поставить ли этот уровень третьим, а не вторым? (Размеренный темп может замедлить игру.)
+- Главное: две половинки осколка снов упали в разные водоёмы.
+- Бог воды соединит половинки, когда ты соберёшь воду из обоих водоёмов (но заранее не скажет).
+- В качестве дополнительной встречи можно пустить по уровню бродячего червя (?).
+Вступление Гоги
+[title=Gogi_0_begin]
+"Gogi": О, привет! Вот так встреча! Тут же [jitter=5 angle=0]мокро и сыро[/jitter]!
+"Gogi": Я видел <i>чудных</i> созданий, они говорили что-то <i>непонятное</i>! А, ещё там крутится огромная куча воды!
+"Gogi": Хоть бы <color=#03cffc><b>осколок</b></color> был не под ней! И помни: надо скорее его взять, это очень важно!
+"Gogi": Эх… Дальше решай по обстановке. Хорошенько [jitter=5 angle=0]повеселись![/jitter]
+[title=Gogi_0_end]
+Ворота
+[title=gate_green_locked_begin]
+Изящные железные ворота. На прутьях висит крепко запертый <color=#24d62a><b>зелёный</b></color> замок.
+[title=gate_green_locked_end]
+[title=gate_red_locked_begin]
+Изящные железные ворота. На прутьях висит крепко запертый <color=#d63924><b>красный</b></color> замок.
+[title=gate_red_locked_end]
+[title=gate_unlock_begin]
+Ты отпираешь замок ключом от ворот.
+[title=gate_unlock_end]
+Синее устройство, неактивное
+[title=obj_blue_0_begin]
+Над постаментом парит причудливый синий предмет. Похоже на древний пульт?
+[question=0]На основании вырезаны странные знаки. Прикоснуться к предмету?
+[choice]Конечно.[newtalk start=answer_blue_yes0_begin break=answer_blue_yes0_end]
+[choice]Хм… не стоит.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_0_end]
+[title=answer_blue_yes0_begin]
+Ничего не происходит…
+[title=answer_blue_yes0_end]
+[title=answer_blue_no0_begin]
+Ты отходишь от постамента.
+[title=answer_blue_no0_end]
+Бог воды, начало задания
+[title=god_00_begin]
+Ты стоишь над водоворотом. Перед тобой появляется огромный змей.[newtalk start=god_0_begin break=god_0_end]
+[title=god_00_end]
+[title=god_0_begin]
+???: Приветствую, маленький путник. Верно, ты заблудился.
+???: [question=1]Могу ли я помочь?
+[choice]Я не понимаю.
+[choice]Говори что хочешь.
+???: Похоже, мы не понимаем друг друга.
+???: Иди на север и запусти там древний пульт.
+[title=god_0_end]
+[title=god_after_begin]
+Таинственное существо в водовороте говорит на незнакомом языке. Должен быть способ с ним объясниться.
+[title=god_after_end]
+Бродячий змей, начало задания
+[title=snake_move0_begin]
+???: Простите, простите! Я очень занят. Прошу простить! Мне пора.
+???: Похоже, ты меня не понимаешь. Как жаль!
+[title=snake_move0_end]
+Синее устройство, активное
+[title=obj_blue_1_begin]
+Над постаментом парит причудливый синий предмет. Как будто можно его запустить.
+[question=3]Ты с трудом разбираешь странные знаки на основании. Чутьё подсказывает прикоснуться к предмету…
+[choice]Прикоснуться.[newtalk start=answer_blue_yes1_begin break=answer_blue_yes1_end]
+[choice]Не сейчас.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_1_end]
+[title=answer_blue_yes1_begin]
+Платформа сама приходит в движение.[event=0]
+[title=answer_blue_yes1_end]
+Красное устройство, активное
+[title=obj_red_0_begin]
+Над каменным постаментом висит другой странный предмет. От него веет чем-то зловещим.
+Его поверхность отполирована до блеска и ровно отражает всё вокруг, как зеркало.
+[question=4]Прикоснуться к предмету?
+[choice]Обязательно.[newtalk start=answer_red_yes0_begin break=answer_red_yes0_end]
+[choice]Не стоит.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_red_0_end]
+[title=answer_red_yes0_begin]
+Ты нерешительно касаешься предмета…[event=9]
+На кончиках пальцев лёгкое покалывание. Оно разбегается по телу и вдруг стихает.
+На душе тихо, как не бывало никогда. То, что прежде было <b>чужим</b>, теперь понятно.[event=1]
+Предмет постепенно исчезает. Но его облик ясно стоит у тебя перед глазами.
+[title=answer_red_yes0_end]
+Бог воды, после задания
+[title=god_1_begin]
+???: А, да, вижу. Ты вернулся с новым пониманием! Я Алсос, змеиный бог этих священных вод.
+水神阿尔索斯: Добро пожаловать в земли, которые мы зовём домом. Всего лишь малый уголок большого мира.
+水神阿尔索斯: [question=5]Так поведай, маленькое создание… Зачем ты явился предо мной?
+[choice]Осколок снов?[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]Можно совета?[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]Как ты думаешь?[newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_end]
+[title=god_1_repeat_begin]
+水神阿尔索斯: [question=5]У тебя… ещё есть вопросы? Что-нибудь тебе разъяснить?
+[choice]Осколок снов?[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]Можно совета?[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]Как ты думаешь?![newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_repeat_end]
+[title=answer_god_0_begin]
+水神阿尔索斯: <color=#03cffc><b>Осколок снов</b></color>… Да. Это имя едва теплится в памяти. Прости, память уже не та.
+水神阿尔索斯: Давно-предавно здесь возник обломок чего-то. Он раскололся надвое и утратил целостность.
+水神阿尔索斯: Потом он сам растворился, и его сущность разошлась по нашим водам.
+水神阿尔索斯: Если пришёл за ним, твёрдого осколка, боюсь, не отыскать… но надежда есть.[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_0_end]
+[title=answer_god_1_begin]
+水神阿尔索斯: Хм. Совет! До тебя это спрашивали многие. Я всегда отвечаю как можно честнее.
+水神阿尔索斯: Знай: порой тебе встретятся силы, единственное назначение которых удержать тебя, не дать шагнуть дальше.
+水神阿尔索斯: На деле ты сам их создал. Сам поставил заслоны на своём пути. Они есть, пока ты даёшь им быть.
+水神阿尔索斯: Поднимись над ними. Напомни себе, что преграды временны. Смотри на трудности как на течение: всегда можно найти, где перебраться с одного берега на другой.[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_1_end]
+[title=answer_god_2_begin]
+水神阿尔索斯: О, конечно, конечно. Иногда бродишь без цели, потому что нужен кто-то, кто укажет дорогу.
+水神阿尔索斯: Сущность осколка здесь, в нашей воде. На востоке и на западе есть по священному зеркальному пруду.
+水神阿尔索斯: Набери по флакону воды из каждого. Возможно, провидцы сперва захотят с тобой поговорить.
+水神阿尔索斯: Но ворота там уже давно на замке. Если <color=#fcbe2b><b>Скусил</b></color> поблизости, он, возможно, знает, как их отпереть.
+水神阿尔索斯: Когда у тебя будут два флакона воды разного цвета, вернись ко мне. Я жду тебя здесь.
+[title=answer_god_2_end]
+Бродячий змей, после задания
+[title=snake_move1_begin]
+???: Простите! Сегодня столько дел. Проверяю русла, работа, работа. Примите мои нижайшие извинения.
+司库西勒斯: Меня зовут <color=#fcbe2b><b>Скусил</b></color>, если ещё не знаешь. Если у тебя дело не терпит отлагательств, заходи попозже!
+司库西勒斯: Прошу простить. Мне надо осмотреть воды. До свидания.
+[title=snake_move1_end]
+[title=snake_move2_begin]
+司库西勒斯: Я сегодня несколько рассеян… но терпения пока хватает. Могу чем-то помочь?
+司库西勒斯: Понимаю. Сущность воды отозвалась на твою! Поразительно. Надо немедленно сообщить провидцам.
+司库西勒斯: Сходи к зелёному пруду в западном дворе. Тамошний провидец подскажет. Вот <color=#3aeb34><b>ключ от зелёных ворот</b></color>, возьми.
+司库西勒斯: О! Будет время, навести наших четырёх разноцветных божеств. Каждое тебя благословит. Благодарю.
+司库西勒斯: А теперь прошу простить. Пора вернуться к осмотру вод. Прощай.
+[title=snake_move2_end]
+Западные ворота: диалог
+[title=green_water_0_begin]
+Пруд со слабо светящейся зелёной водой. Отчего-то тебе спокойно.
+[question=6]Коснуться воды?
+[choice]Коснуться.[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]Не трогать.[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=green_water_0_end]
+[title=answer_water_yes0_begin]
+Ты тянешься к воде, но пальцы проходят сквозь неё. Неужели всё это мерещится?
+[title=answer_water_yes0_end]
+[title=answer_water_no0_begin]
+Ты решаешь не трогать воду.
+[title=answer_water_no0_end]
+[title=green_seer_0_begin]
+绿先知格里斯: Приветствую, малыш. Ты пришёл за водой из моего зелёного пруда, я знаю.
+绿先知格里斯: Можно, конечно, можно. Но ты не из нашего мира, и для тебя эта вода пока только видение.
+绿先知格里斯: Чтобы унести её, сперва снищи её доверие. Позволь спросить…
+绿先知格里斯: [question=7]Скажи, путник, в чём сущность этих земель?
+[choice]В покое.[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]В скуке.[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]В том, что это дом.[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_0_end]
+[title=green_seer_01_begin]
+绿先知格里斯: Прости, путник. Вода тебе пока не доверяет. Спрошу снова…
+绿先知格里斯: [question=71]Скажи, в чём сущность этих земель?
+[choice]В покое.[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]В скуке.[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]В том, что это дом.[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_01_end]
+[title=answer_green_seer_0_begin]
+绿先知格里斯: А, <b>в покое</b>. Мало кто у нас умеет сбавить шаг и полюбоваться тем, что вокруг. Но…
+绿先知格里斯: …хоть для тебя это и верно, не в этом сущность наших земель.[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_0_end]
+[title=answer_green_seer_1_begin]
+绿先知格里斯: В жизни многое <b>скучно</b>. Всем нам надо научиться принимать обыденность, чтобы не забыть, зачем мы здесь.
+绿先知格里斯: Уйти и не вернуться ты всегда можешь. Но, думаю, не этого ты в самом деле хочешь.[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_1_end]
+[title=answer_green_seer_2_begin]
+绿先知格里斯: Мудрый ответ. <b>Дом</b> должен дарить покой и уверенность, что здесь тебе есть место.
+绿先知格里斯: Ступай, набери у соседнего пруда флакон зелёной воды. После возвращайся ко мне.
+[title=answer_green_seer_2_end]
+[title=green_seer_leave_begin]
+绿先知格里斯: Вода у тебя. Теперь иди на восток, к красному пруду.
+绿先知格里斯: Возьми <color=#e33424><b>ключ от красных ворот</b></color>. Он тебе пригодится. Удачи в пути.
+[title=green_seer_leave_end]
+[title=green_water_1_begin]
+Ты складываешь ладони чашей и осторожно погружаешь их в слабо светящуюся зелёную воду.
+Жидкость сама собирается в ладонях, принимая форму флакона.
+[title=green_water_1_end]
+Восточные ворота: диалог
+[title=red_water_0_begin]
+Пруд со слабо светящейся красной водой. Отчего-то тебе неспокойно.
+[question=8]Коснуться воды?
+[choice]Коснуться.[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]Не трогать.[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=red_water_0_end]
+[title=red_seer_0_begin]
+红先知雷穆斯: Ну-ну, чего тебе? Я очень занят, не до разговоров.
+红先知雷穆斯: [question=9]Если за водой из моего красного пруда, даже не вздумай. Прочь отсюда.
+[choice]П-прости.[newtalk start=answer_red_seer_0_begin break=answer_red_seer_0_end]
+[choice]Дай пройти.[newtalk start=answer_red_seer_1_begin break=answer_red_seer_1_end]
+[title=red_seer_0_end]
+[title=answer_red_seer_0_begin]
+红先知雷穆斯: Хм. Легко сказать. Ты и правда вообразил, будто достоин этой священной воды?
+红先知雷穆斯: А теперь уйди. Бесполезная встреча… У меня нет времени на такие пустяки.
+[title=answer_red_seer_0_end]
+[title=answer_red_seer_1_begin]
+红先知雷穆斯: Хм. Недурно… Твоя смелость заслуживает уважения. Я-то думал, ты бесхребетный.
+红先知雷穆斯: Ладно. Один раз позволю тебе подойти к моему пруду, только один. Но сперва проверю твою мудрость.
+红先知雷穆斯: [question=10]Скажи, что даёт умение стоять на своём?
+[choice]Ничего.[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]Самодовольство.[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]Характер.[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=answer_red_seer_1_end]
+[title=repeat_red_seer_0_begin]
+红先知雷穆斯: Хм. Вода тебе не доверяет. Кто бы сомневался.
+红先知雷穆斯: [question=11]Снова спрашиваю… Что даёт умение стоять на своём?
+[choice]Ничего.[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]Самодовольство.[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]Характер.[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=repeat_red_seer_0_end]
+[title=answer_red_seer_2_begin]
+红先知雷穆斯: <b>Ничего?</b> Хм! Ты что, глуп? Или в тумане мозги затуманились?
+红先知雷穆斯: Я тогда откуда взялся на своём месте? Напористость привела меня сюда и помогла обрести знания.[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_2_end]
+[title=answer_red_seer_3_begin]
+红先知雷穆斯: <b>Самодовольство?</b> Может быть. Но всякий мало-мальски разумный поймёт, что оно быстро проходит.
+红先知雷穆斯: Стойкость куда ценнее и уж точно достойнее называться наградой, чем такая пустота.[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_3_end]
+[title=answer_red_seer_4_begin]
+红先知雷穆斯: Проницательно. <b>Характер</b> отличает нас от диких племён. Его ценность неизмерима.
+红先知雷穆斯: Живо иди к пруду и набери флакон. Поторопись, пока я не передумал.[event=2]
+[title=answer_red_seer_4_end]
+[title=red_seer_leave_begin]
+红先知雷穆斯: У меня к тебе больше ничего нет. Проваливай.
+[title=red_seer_leave_end]
+[title=red_water_1_begin]
+Ты складываешь ладони чашей и осторожно погружаешь их в слабо светящуюся красную воду.
+Жидкость сама собирается в ладонях, принимая форму флакона.
+[title=red_water_1_end]
+Бог воды, развязка
+[title=god_2_begin]
+水神阿尔索斯: А, маленький путник вернулся!
+水神阿尔索斯: Вижу, оба флакона священной воды у тебя. Надеюсь, провидцы не слишком тебя утомили.[event=3]
+水神阿尔索斯: Своей скромной силой я соединю эти два отголоска воды. Они вновь станут целым и обретут прежний облик.
+水神阿尔索斯: Забирай его и верни туда, откуда он был изгнан. Для нас честь помочь тебе, малыш.
+水神阿尔索斯: Только будь начеку. Я чувствую, как тёмные силы приходят в движение.
+水神阿尔索斯: Надеюсь, мы ещё увидимся. Прощай.
+[title=god_2_end]
+Тайное содержимое
+[title=book_000_begin]
+Странный старый фолиант. Загадочная обложка под толстым слоем пыли.
+Ты тянешься к затхлой книге. Стоит её коснуться, как кружится голова.
+[title=book_000_end]
+[title=book_0_begin]
+Странный старый фолиант. Загадочная обложка под толстым слоем пыли.
+[question=12]Странное влечение побуждает раскрыть книгу и узнать её тайну. Продолжить?
+[choice]Конечно.[newtalk start=book_yes_begin break=book_yes_end]
+[choice]Нет уж…[newtalk start=book_no_begin break=book_no_end]
+[title=book_0_end]
+[title=book_yes_begin]
+Ты тянешься к затхлой книге. Стоит её коснуться, как кружится голова.[event=4]
+[title=book_yes_end]
+[title=book_no_begin]
+Ты решаешь не открывать книгу и уходишь.
+[title=book_no_end]
+[title=book_00_begin]
+Странный старый фолиант. Загадочная обложка под толстым слоем пыли.
+[question=12]Странное влечение побуждает раскрыть книгу и узнать её тайну. Продолжить?
+[choice]Конечно.[newtalk start=book_yes1_begin break=book_yes1_end]
+[choice]Нет уж…[newtalk start=book_no1_begin break=book_no1_end]
+[title=book_00_end]
+[title=book_yes1_begin]
+Ты тянешься к затхлой книге. Стоит её коснуться, как кружится голова.[event=10]
+[title=book_yes1_end]
+[title=book_no1_begin]
+Ты решаешь не открывать книгу и уходишь.
+[title=book_no1_end]
+Тайные предметы
+[title=shard_no_begin]
+Ты держишься поодаль.
+[title=shard_no_end]
+[title=shard0_yes_begin]
+Ты осторожно касаешься осколка.[event=5]
+Чутьё подсказывает: где-то открылся новый путь.
+[title=shard0_yes_end]
+[title=shard1_yes_begin]
+Ты осторожно касаешься осколка.[event=6]
+Чутьё подсказывает: где-то открылся новый путь.
+[title=shard1_yes_end]
+[title=shard2_yes_begin]
+Ты осторожно касаешься осколка.[event=7]
+Чутьё подсказывает: где-то открылся новый путь.
+[title=shard2_yes_end]
+[title=shard3_yes_begin]
+Ты осторожно касаешься осколка.[event=8]
+Чутьё подсказывает: где-то открылся новый путь.
+[title=shard3_yes_end]
+[title=hiddenobject_0_begin]
+[question=14]При виде светящегося осколка тебя охватывает <color=#3fd624><b>зависть</b></color>. Коснуться странного осколка?
+[choice]Коснуться.[newtalk start=shard0_yes_begin break=shard0_yes_end]
+[choice]Не трогать.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_0_end]
+[title=hiddenobject_1_begin]
+[question=14]При виде светящегося осколка в тебе <color=#d6244e><b>вскипает кровь</b></color>. Коснуться странного осколка?
+[choice]Коснуться.[newtalk start=shard1_yes_begin break=shard1_yes_end]
+[choice]Не трогать.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_1_end]
+[title=hiddenobject_2_begin]
+[question=14]При виде светящегося осколка тебя охватывает <color=#5485ff><b>тоска</b></color>. Коснуться странного осколка?
+[choice]Коснуться.[newtalk start=shard2_yes_begin break=shard2_yes_end]
+[choice]Не трогать.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_2_end]
+[title=hiddenobject_3_begin]
+[question=14]При виде светящегося осколка тебя охватывает <color=#a754ff><b>робость</b></color>. Коснуться странного осколка?
+[choice]Коснуться.[newtalk start=shard3_yes_begin break=shard3_yes_end]
+[choice]Не трогать.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_3_end]
+Статуи: диалог
+[title=statue_no_begin]
+Здесь стоит памятник. Ты не можешь разобрать ни слова из надписи…
+[title=statue_no_end]
+[title=statue_0_begin]
+Памятник огромному змеиному божеству. Внизу вделана маленькая табличка.
+«<color=#3fd624><b>Каторетель</b></color>, богиня зависти. Известна бесконечной погоней за чужим богатством и славой».
+«Прими дар божества и будешь вознаграждён».
+[title=statue_0_end]
+[title=statue_1_begin]
+Памятник огромному змеиному божеству. Внизу вделана маленькая табличка.
+«<color=#d6244e><b>Дагарус</b></color>, бог страсти. Известен ненасытной жаждой собственного довольства».
+«Прими дар божества и будешь вознаграждён».
+[title=statue_1_end]
+[title=statue_2_begin]
+Памятник огромному змеиному божеству. Внизу вделана маленькая табличка.
+«<color=#a754ff><b>Укстрисс</b></color>, богиня страха. Известна боязнью людских забав».
+«Прими дар божества и будешь вознаграждён».
+[title=statue_2_end]
+[title=statue_3_begin]
+Памятник огромному змеиному божеству. Внизу вделана маленькая табличка.
+«<color=#5485ff><b>Вафен</b></color>, бог печали. Известен тем, что несёт вечные тяготы жизни».
+«Прими дар божества и будешь вознаграждён».
+[title=statue_3_end]
+После тайного уровня
+[title=althos_quit0_begin]
+阿尔索斯: Снова встречаемся, путник. Ты сам не свой. Тебе нехорошо?
+阿尔索斯: Надеюсь, блуждания по этим незнакомым водам не слишком тебя вымотали. Но… на глубину лучше не заплывать.
+阿尔索斯: Не говори ничего. Только я могу встать между тобой и неведомым, что таится на дне…
+[title=althos_quit0_end]

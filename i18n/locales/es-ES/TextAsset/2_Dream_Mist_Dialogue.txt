@@ -1,0 +1,336 @@
+2_Sueño de la niebla: diálogos
+Notas:
+- Este nivel tiene mucho diálogo y un recorrido bastante enrevesado.
+- ¿Cambiar este nivel del puesto 2 al 3? (El ritmo es lento y puede frenar el avance).
+- Idea central: las dos mitades de un fragmento del sueño caen en dos estanques distintos.
+- El dios del agua reúne las mitades cuando has recogido ambas aguas, pero no te lo cuenta de antemano.
+- ¿Añadir un gusano que recorra el nivel al azar como interacción extra?
+Presentación de Gogi
+[title=Gogi_0_begin]
+"Gogi": ¡Ah, hola! Qué casualidad que nos volvamos a ver. ¡Qué sitio tan [jitter=5 angle=0]húmedo y pringoso[/jitter]!
+"Gogi": Me he topado con unos seres <i>rarísimos</i> que decían cosas que <i>no entendía</i>. ¡Ah, y he visto una mole de agua dando vueltas!
+"Gogi": ¡Espero que el <color=#03cffc><b>fragmento</b></color> no esté ahí debajo! Acuérdate: hay que cogerlo cuanto antes. ¡Es importantísimo!
+"Gogi": En fin... ¡Te tocará improvisar! ¡Que lo pases [jitter=5 angle=0]de miedo![/jitter]
+[title=Gogi_0_end]
+Verja
+[title=gate_green_locked_begin]
+Una verja de hierro labrada. Un candado <color=#24d62a><b>verde</b></color> cierra los barrotes.
+[title=gate_green_locked_end]
+[title=gate_red_locked_begin]
+Una verja de hierro labrada. Un candado <color=#d63924><b>rojo</b></color> cierra los barrotes.
+[title=gate_red_locked_end]
+[title=gate_unlock_begin]
+Abres el candado con la llave de la verja.
+[title=gate_unlock_end]
+Dispositivo azul sin activar
+[title=obj_blue_0_begin]
+Un objeto azul de lo más extraño flota sobre un pedestal. ¿Será una especie de consola antigua?
+[question=0]Hay unos símbolos inquietantes grabados en la base. ¿Quieres tocar el objeto?
+[choice]Claro.[newtalk start=answer_blue_yes0_begin break=answer_blue_yes0_end]
+[choice]Mmm... Mejor no.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_0_end]
+[title=answer_blue_yes0_begin]
+No ocurre nada...
+[title=answer_blue_yes0_end]
+[title=answer_blue_no0_begin]
+Te alejas del pedestal.
+[title=answer_blue_no0_end]
+Dios del agua: antes del encargo
+[title=god_00_begin]
+Mientras estás sobre el remolino, aparece ante ti una serpiente enorme.[newtalk start=god_0_begin break=god_0_end]
+[title=god_00_end]
+[title=god_0_begin]
+???: Saludos, viajero menudo. Te has perdido, ¿no es eso?
+???: [question=1]¿En qué puedo ayudarte?
+[choice]No te entiendo.
+[choice]Lo que tú digas.
+???: Parece que no nos entendemos.
+???: Ve al norte y activa la antigua consola que hay allí.
+[title=god_0_end]
+[title=god_after_begin]
+El ser del remolino habla un idioma que no entiendes. Alguna manera habrá de comunicarte con él.
+[title=god_after_end]
+Serpiente errante: antes del encargo
+[title=snake_move0_begin]
+???: ¡Permiso, permiso! Tengo mucho que hacer. ¡Disculpa! Debo irme.
+???: Parece que no me entiendes. ¡Qué lástima!
+[title=snake_move0_end]
+Dispositivo azul activado
+[title=obj_blue_1_begin]
+Un objeto azul de lo más extraño flota sobre un pedestal. Parece que hay una manera de activarlo.
+[question=3]Apenas distingues los inquietantes símbolos grabados en la base. Tu instinto te dice que toques el objeto...
+[choice]Tocarlo.[newtalk start=answer_blue_yes1_begin break=answer_blue_yes1_end]
+[choice]En otro momento.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_1_end]
+[title=answer_blue_yes1_begin]
+La plataforma empieza a moverse por sí sola.[event=0]
+[title=answer_blue_yes1_end]
+Dispositivo rojo activado
+[title=obj_red_0_begin]
+Otro objeto extraño flota sobre un pedestal de piedra. No presagia nada bueno.
+Tiene la superficie tan pulida que refleja todo lo que la rodea, como un espejo perfecto.
+[question=4]¿Quieres tocarlo?
+[choice]Tengo que tocarlo.[newtalk start=answer_red_yes0_begin break=answer_red_yes0_end]
+[choice]Mejor no.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_red_0_end]
+[title=answer_red_yes0_begin]
+Tocas el objeto con cierta vacilación...[event=9]
+Notas un leve cosquilleo en los dedos. Te recorre el cuerpo entero y, de golpe, desaparece.
+Sientes una calma que no recuerdas haber sentido nunca. Ahora entiendes lo que antes te resultaba <b>extraño</b>.[event=1]
+El objeto se desvanece poco a poco. Aun así, su figura sigue nítida en tu memoria.
+[title=answer_red_yes0_end]
+Dios del agua: después del encargo
+[title=god_1_begin]
+???: Ah, sí, sí, ya veo. ¡Has vuelto con una sabiduría nueva! Soy Alsos, el dios serpiente que vela por estas aguas sagradas.
+水神阿尔索斯: Bienvenido a esta tierra que llamamos hogar. No es más que un rincón en la inmensidad del mundo exterior.
+水神阿尔索斯: [question=5]Dime, pequeña criatura... ¿Qué te trae ante mí?
+[choice]¿El fragmento del sueño?[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]¿Algún consejo?[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]¿Tú qué crees?[newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_end]
+[title=god_1_repeat_begin]
+水神阿尔索斯: [question=5]¿Tienes... alguna otra pregunta? ¿Algo que pueda aclararte?
+[choice]¿El fragmento del sueño?[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]¿Algún consejo?[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]¡Tú dirás![newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_repeat_end]
+[title=answer_god_0_begin]
+水神阿尔索斯: El <color=#03cffc><b>fragmento del sueño</b></color>... Sí, ese nombre me suena vagamente. Perdona. Mi memoria ya no es la que era.
+水神阿尔索斯: Hace mucho, muchísimo... apareció aquí una pieza de no sé qué. Se había partido en dos. Ya no estaba entera.
+水神阿尔索斯: El tiempo acabó deshaciéndola y su esencia se fundió con nuestras aguas.
+水神阿尔索斯: Si has venido por ella, difícilmente la encontrarás tal como era... Pero no está todo perdido.[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_0_end]
+[title=answer_god_1_begin]
+水神阿尔索斯: ¡Ah, consejos! Muchos antes que tú me han hecho esa pregunta. Siempre doy la respuesta más sincera que conozco.
+水神阿尔索斯: Has de saber que a veces encontrarás fuerzas cuya única razón de ser es atraparte y que no avances ni un paso.
+水神阿尔索斯: En realidad, esas fuerzas las creas tú. Son obstáculos que te pones a ti mismo. Existen porque se lo permites.
+水神阿尔索斯: Elévate por encima de ellas. Recuerda que no son más que trabas pasajeras. Piensa en las dificultades como agua que corre. Siempre hallarás la manera de cruzar de una orilla a otra.[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_1_end]
+[title=answer_god_2_begin]
+水神阿尔索斯: Ah, claro, claro. A veces damos vueltas sin rumbo y lo único que hace falta es que alguien nos indique por dónde ir.
+水神阿尔索斯: La esencia del fragmento que buscas está aquí, disuelta en nuestras aguas. Hay un estanque sagrado de los reflejos al este y otro al oeste.
+水神阿尔索斯: Recoge un frasco de agua de cada uno. Puede que sus profetas quieran hablar contigo primero.
+水神阿尔索斯: Aunque las verjas deben de llevar ya tiempo cerradas. Si <color=#fcbe2b><b>Silas, el tesorero</b></color> anda cerca, quizá sepa abrirlas.
+水神阿尔索斯: Vuelve cuando tengas los dos frascos de agua de distinto color. Aquí te esperaré.
+[title=answer_god_2_end]
+Serpiente errante: después del encargo
+[title=snake_move1_begin]
+???: ¡Permiso! Hoy estoy ocupadísimo. Tengo que inspeccionar los canales. Cuántas cosas por hacer. Le ruego acepte mis más sinceras disculpas.
+司库西勒斯: Soy <color=#fcbe2b><b>Silas, el tesorero</b></color>, por si no lo sabía. Si tiene algo urgentísimo, ¡vuelva más tarde!
+司库西勒斯: Y ahora, con su permiso, he de retomar mi ronda por las aguas. Hasta otra.
+[title=snake_move1_end]
+[title=snake_move2_begin]
+司库西勒斯: Hoy ando algo distraído... pero no me falta paciencia. ¿En qué puedo ayudarle?
+司库西勒斯: ¡Ahora lo entiendo! La esencia del estanque ha entrado en sintonía con usted. Es increíble. Tiene que contárselo enseguida a los profetas.
+司库西勒斯: Vaya al estanque verde, en el patio oeste. El profeta de allí le indicará qué hacer. Tome la <color=#3aeb34><b>llave de la verja verde</b></color>.
+司库西勒斯: ¡Ah! Si tiene un rato, visite a nuestras cuatro deidades de colores. Cada una le concederá su bendición. Muchas gracias.
+司库西勒斯: Y ahora, con su permiso, he de retomar mi ronda por las aguas. Adiós.
+[title=snake_move2_end]
+Diálogos de la verja oeste
+[title=green_water_0_begin]
+Un estanque de líquido verde, tenuemente luminoso. No sabes por qué, pero te tranquiliza.
+[question=6]¿Quieres tocar el agua?
+[choice]Tocarla.[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]No tocarla.[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=green_water_0_end]
+[title=answer_water_yes0_begin]
+Intentas meter la mano en el agua, pero atraviesas el aire. ¿Será todo una ilusión?
+[title=answer_water_yes0_end]
+[title=answer_water_no0_begin]
+Decides no tocar el agua.
+[title=answer_water_no0_end]
+[title=green_seer_0_begin]
+绿先知格里斯: Saludos, criatura. Sé que quieres llevarte agua de mi estanque verde de los reflejos.
+绿先知格里斯: Por supuesto, por supuesto. Pero no eres de nuestro mundo y, para ti, esta agua no es más que una ilusión.
+绿先知格里斯: Antes de llevártela, tendrás que ganarte su confianza. Déjame preguntarte algo...
+绿先知格里斯: [question=7]Viajero, ¿qué es lo que mejor define a esta tierra?
+[choice]La calma.[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]El aburrimiento.[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]Es un hogar.[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_0_end]
+[title=green_seer_01_begin]
+绿先知格里斯: Lo siento, viajero. El agua aún no se fía de ti. Te lo pregunto otra vez...
+绿先知格里斯: [question=71]Dime, ¿qué es lo que mejor define a esta tierra?
+[choice]La calma.[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]El aburrimiento.[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]Es un hogar.[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_01_end]
+[title=answer_green_seer_0_begin]
+绿先知格里斯: Ah, la <b>calma</b>. Pocos sabemos bajar el paso y mirar el paisaje en el camino. Pero...
+绿先知格里斯: ...No es que te falte razón. Sencillamente, no es lo que mejor define esta tierra.[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_0_end]
+[title=answer_green_seer_1_begin]
+绿先知格里斯: Muchas cosas de la vida son <b>aburridas</b>. Hemos de aceptar lo habitual para no olvidar por qué estamos aquí.
+绿先知格里斯: Siempre puedes irte y no volver. Aunque dudo que sea eso lo que de verdad quieres.[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_1_end]
+[title=answer_green_seer_2_begin]
+绿先知格里斯: Eso demuestra sabiduría. Un <b>hogar</b> debe dar sosiego y seguridad, hacerte sentir parte de algo.
+绿先知格里斯: Anda. Llena un frasco de agua verde en el estanque de al lado y vuelve cuando lo tengas.
+[title=answer_green_seer_2_end]
+[title=green_seer_leave_begin]
+绿先知格里斯: Ya tienes el agua. Ahora ve al este, al estanque rojo.
+绿先知格里斯: Llévate la <color=#e33424><b>llave de la verja roja</b></color>. La necesitarás para abrir la entrada. Buen viaje.
+[title=green_seer_leave_end]
+[title=green_water_1_begin]
+Ahuecas las manos y las introduces despacio en el agua verde que despide un brillo tenue.
+El líquido se recoge en tus palmas de forma natural, hasta tomar forma de frasco.
+[title=green_water_1_end]
+Diálogos de la verja este
+[title=red_water_0_begin]
+Un estanque de líquido rojo, tenuemente luminoso. No sabes por qué, pero te irrita.
+[question=8]¿Quieres tocar el agua?
+[choice]Tocarla.[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]No tocarla.[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=red_water_0_end]
+[title=red_seer_0_begin]
+红先知雷穆斯: Ya, ya. ¿Qué quieres? Estoy muy ocupado para perder el tiempo contigo.
+红先知雷穆斯: [question=9]Si quieres llevarte agua de mi estanque rojo de los reflejos, ni lo sueñes. Lárgate ahora mismo.
+[choice]P-perdona.[newtalk start=answer_red_seer_0_begin break=answer_red_seer_0_end]
+[choice]Quítate de en medio.[newtalk start=answer_red_seer_1_begin break=answer_red_seer_1_end]
+[title=red_seer_0_end]
+[title=answer_red_seer_0_begin]
+红先知雷穆斯: Hum. Qué fácil lo dices. ¿De verdad te crees digno de tocar esta agua sagrada?
+红先知雷穆斯: Y ahora, vete. Menudo encuentro más inútil... No tengo tiempo para malgastarlo contigo.
+[title=answer_red_seer_0_end]
+[title=answer_red_seer_1_begin]
+红先知雷穆斯: Mmm. Bien... Hay que reconocer que tienes agallas. Creía que no tenías sangre en las venas.
+红先知雷穆斯: Vale. Te dejo usar mi estanque una vez, y solo una. Pero antes tendré que poner a prueba tu juicio.
+红先知雷穆斯: [question=10]Dime: ¿qué se gana al mantenerse firme?
+[choice]No se gana nada.[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]Satisfacción personal.[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]Carácter.[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=answer_red_seer_1_end]
+[title=repeat_red_seer_0_begin]
+红先知雷穆斯: Hum. No me sorprende que el agua no se fíe de ti.
+红先知雷穆斯: [question=11]Te lo vuelvo a preguntar... ¿Qué se gana al mantenerse firme?
+[choice]No se gana nada.[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]Satisfacción personal.[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]Carácter.[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=repeat_red_seer_0_end]
+[title=answer_red_seer_2_begin]
+红先知雷穆斯: ¿<b>No se gana nada</b>? ¡Ja! ¿Te has quedado tonto... o no ves más allá de tu propia niebla?
+红先知雷穆斯: ¿De dónde te crees que me viene mi posición? Mi brío me ha traído hasta aquí y me ha hecho sabio.[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_2_end]
+[title=answer_red_seer_3_begin]
+红先知雷穆斯: ¿<b>Satisfacción personal</b>? Tal vez. Pero cualquiera con dos dedos de frente sabe que es un premio pasajero.
+红先知雷穆斯: Un carácter que perdura vale mucho más. Eso sí merece llamarse recompensa, no esa nimiedad.[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_3_end]
+[title=answer_red_seer_4_begin]
+红先知雷穆斯: Bien visto. El <b>carácter</b> es lo que nos distingue de los pueblos salvajes. Su valor es incalculable.
+红先知雷穆斯: Venga, recoge un frasco del estanque. Y date prisa, antes de que me arrepienta.[event=2]
+[title=answer_red_seer_4_end]
+[title=red_seer_leave_begin]
+红先知雷穆斯: Ya no tengo nada más que hablar contigo. Largo.
+[title=red_seer_leave_end]
+[title=red_water_1_begin]
+Ahuecas las manos y las introduces despacio en el agua roja que despide un brillo tenue.
+El líquido se recoge en tus palmas de forma natural, hasta tomar forma de frasco.
+[title=red_water_1_end]
+Dios del agua: desenlace
+[title=god_2_begin]
+水神阿尔索斯: ¡Ah, por fin regresa nuestro pequeño viajero!
+水神阿尔索斯: Veo que has reunido los dos frascos de agua sagrada. Espero que los profetas no te lo hayan puesto muy difícil.[event=3]
+水神阿尔索斯: Con la poca fuerza que tengo, volveré a fundir estos dos vestigios del alma del agua. Serán uno y recobrarán su forma original.
+水神阿尔索斯: Llévalo contigo a la tierra de la que fue expulsado. Criatura, ha sido un honor compartir parte de tu camino.
+水神阿尔索斯: Pero mantente alerta, te lo ruego. Noto que un poder oscuro está empezando a moverse.
+水神阿尔索斯: Espero que nuestros caminos se crucen de nuevo algún día. Adiós.
+[title=god_2_end]
+Contenido secreto
+[title=book_000_begin]
+Un tomo antiguo e insólito, de aspecto misterioso, cubierto por una capa gruesa de polvo.
+Alargas la mano hacia el libro, que huele a moho. Nada más rozarlo, empiezas a marearte.
+[title=book_000_end]
+[title=book_0_begin]
+Un tomo antiguo e insólito, de aspecto misterioso, cubierto por una capa gruesa de polvo.
+[question=12]Te asalta una extraña tentación de abrir el libro y descubrir qué oculta. ¿Quieres seguir?
+[choice]Claro.[newtalk start=book_yes_begin break=book_yes_end]
+[choice]Mejor no...[newtalk start=book_no_begin break=book_no_end]
+[title=book_0_end]
+[title=book_yes_begin]
+Alargas la mano hacia el libro, que huele a moho. Nada más rozarlo, empiezas a marearte.[event=4]
+[title=book_yes_end]
+[title=book_no_begin]
+Decides no abrir el libro. Das media vuelta y te vas.
+[title=book_no_end]
+[title=book_00_begin]
+Un tomo antiguo e insólito, de aspecto misterioso, cubierto por una capa gruesa de polvo.
+[question=12]Te asalta una extraña tentación de abrir el libro y descubrir qué oculta. ¿Quieres seguir?
+[choice]Claro.[newtalk start=book_yes1_begin break=book_yes1_end]
+[choice]Mejor no...[newtalk start=book_no1_begin break=book_no1_end]
+[title=book_00_end]
+[title=book_yes1_begin]
+Alargas la mano hacia el libro, que huele a moho. Nada más rozarlo, empiezas a marearte.[event=10]
+[title=book_yes1_end]
+[title=book_no1_begin]
+Decides no abrir el libro. Das media vuelta y te vas.
+[title=book_no1_end]
+Objetos ocultos
+[title=shard_no_begin]
+Te mantienes a una distancia prudente.
+[title=shard_no_end]
+[title=shard0_yes_begin]
+Tocas el fragmento con cuidado.[event=5]
+Intuyes que se ha abierto un camino en alguna parte.
+[title=shard0_yes_end]
+[title=shard1_yes_begin]
+Tocas el fragmento con cuidado.[event=6]
+Intuyes que se ha abierto un camino en alguna parte.
+[title=shard1_yes_end]
+[title=shard2_yes_begin]
+Tocas el fragmento con cuidado.[event=7]
+Intuyes que se ha abierto un camino en alguna parte.
+[title=shard2_yes_end]
+[title=shard3_yes_begin]
+Tocas el fragmento con cuidado.[event=8]
+Intuyes que se ha abierto un camino en alguna parte.
+[title=shard3_yes_end]
+[title=hiddenobject_0_begin]
+[question=14]Al mirar el fragmento reluciente, sientes <color=#3fd624><b>envidia</b></color>. ¿Quieres tocarlo?
+[choice]Tocarlo.[newtalk start=shard0_yes_begin break=shard0_yes_end]
+[choice]Dejarlo.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_0_end]
+[title=hiddenobject_1_begin]
+[question=14]Al mirar el fragmento reluciente, sientes un arranque de <color=#d6244e><b>pasión</b></color>. ¿Quieres tocarlo?
+[choice]Tocarlo.[newtalk start=shard1_yes_begin break=shard1_yes_end]
+[choice]Dejarlo.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_1_end]
+[title=hiddenobject_2_begin]
+[question=14]Al mirar el fragmento reluciente, te invade la <color=#5485ff><b>melancolía</b></color>. ¿Quieres tocarlo?
+[choice]Tocarlo.[newtalk start=shard2_yes_begin break=shard2_yes_end]
+[choice]Dejarlo.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_2_end]
+[title=hiddenobject_3_begin]
+[question=14]Al mirar el fragmento reluciente, te invade el <color=#a754ff><b>miedo</b></color>. ¿Quieres tocarlo?
+[choice]Tocarlo.[newtalk start=shard3_yes_begin break=shard3_yes_end]
+[choice]Dejarlo.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_3_end]
+Diálogos de las estatuas
+[title=statue_no_begin]
+Aquí se alza un monumento. No entiendes ni una letra de su inscripción...
+[title=statue_no_end]
+[title=statue_0_begin]
+Un monumento a una deidad serpiente gigante. Tiene una plaquita con una inscripción.
+«<color=#3fd624><b>Katotl</b></color>, diosa de la envidia. Bien conocida por perseguir sin descanso la fortuna y la fama de otros».
+«Acepta el don de la deidad y recibirás tu recompensa».
+[title=statue_0_end]
+[title=statue_1_begin]
+Un monumento a una deidad serpiente gigante. Tiene una plaquita con una inscripción.
+«<color=#d6244e><b>Dagarus</b></color>, dios de la pasión. Bien conocido por perseguir sin tregua su propia satisfacción».
+«Acepta el don de la deidad y recibirás tu recompensa».
+[title=statue_1_end]
+[title=statue_2_begin]
+Un monumento a una deidad serpiente gigante. Tiene una plaquita con una inscripción.
+«<color=#a754ff><b>Ukstris</b></color>, diosa del miedo. Bien conocida por recelar de las fiestas y las reuniones».
+«Acepta el don de la deidad y recibirás tu recompensa».
+[title=statue_2_end]
+[title=statue_3_begin]
+Un monumento a una deidad serpiente gigante. Tiene una plaquita con una inscripción.
+«<color=#5485ff><b>Vafen</b></color>, dios de la tristeza. Bien conocido por ir siempre de la mano con las penas interminables de la vida».
+«Acepta el don de la deidad y recibirás tu recompensa».
+[title=statue_3_end]
+Diálogo al salir del secreto
+[title=althos_quit0_begin]
+阿尔索斯: Nos volvemos a encontrar, viajero. Te noto intranquilo. ¿Te encuentras mal?
+阿尔索斯: Espero que estas aguas desconocidas no te hayan agotado. Pero... más te vale no ir a las aguas profundas.
+阿尔索斯: No necesitas decir más. Solo yo puedo interponerme entre tú y lo que acecha ahí abajo...
+[title=althos_quit0_end]

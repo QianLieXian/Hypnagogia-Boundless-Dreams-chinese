@@ -1,0 +1,176 @@
+Main Hub Dialogue
+MAIN HUB 00
+HYPNO INTRO
+[title=hypno_0_intro_begin]
+???: Mmm… Has ido a parar a un sueño de los grandes. Qué interesante. Y qué… casualidad.[event=1]
+???: Te doy la bienvenida al Nexo de los Sueños. Todo cuanto conoces confluye aquí. Aunque, por ahora… no conoces gran cosa.
+???: Ha habido un pequeño contratiempo. Cuando sepas lo que ha pasado, quizá puedas echar una mano.
+Hypno: Ah, ni me he presentado. Soy <color=#b642f5><b>Hypno</b></color>, la <i>guardiana</i> de este lugar.
+Hypno: [question=0]Pregunta lo que quieras. Si no tienes preguntas, sigo.
+[choice]¿Dónde estoy?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]¿Qué ha ocurrido?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]No tengo más preguntas.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_0_intro_end]
+HYPNO CHOICE 1 WHERE
+[title=hypno_choice_1_begin]
+Hypno: Estás en el <color=#fffc36><b>Nexo de los Sueños</b></color>, claro. Por ahora no te preocupes de cómo llegó a existir. Pasarás a menudo por aquí.
+Hypno: [question=1]Imagina que de cada mundo sale un túnel y que todos se cruzan bajo tus pies. Para ir de un sitio a otro, primero tendrás que pasar por aquí.
+[choice]¿Qué ha ocurrido?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]No tengo más preguntas.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_1_end]
+[title=hypno_choice_2_begin]
+Hypno: [question=2]Al preciado <color=#42f5e6><b>Cristal de los Sueños</b></color> le ocurrió algo… Se hizo añicos. Los fragmentos están dispersos por la conciencia. Sin él, todo es un caos.
+[choice]¿Un cristal… de los sueños?[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]¿Dónde estoy?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]No tengo más preguntas.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_end]
+HYPNO CHOICE 2-1 CRYSTAL
+[title=hypno_choice_2_1_begin]
+Hypno: Mira, está suspendido justo encima. El <color=#42f5e6><b>Cristal de los Sueños</b></color> es como un corazón que late. Dentro está todo cuanto has imaginado, incluso lo que no te ha dado tiempo a imaginar.
+Hypno: [question=3]Cuando está entero regula tanto la conciencia como el subconsciente. Si se rompe, nada los contiene y crecen a su antojo.
+[choice]¿Y los fragmentos?[newtalk start=hypno_choice_2_2_begin break=hypno_choice_2_2_end]
+[choice]¿Dónde estoy?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]No tengo más preguntas.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_1_end]
+HYPNO CHOICE 2-2 REMNANTS
+[title=hypno_choice_2_2_begin]
+Hypno: Eso es… Si nos ayudas, reuniremos los fragmentos del <color=#42f5e6><b>Cristal de los Sueños</b></color> en el Nexo y este mundo recuperará el <i>equilibrio</i>.
+Hypno: [question=4]Cruza los portales y recupera los fragmentos que hay en cada sueño. Eso es lo que quiero encomendarte.
+[choice]¿Me lo puedes repetir?[newtalk start=hypno_choice_2_3_begin break=hypno_choice_2_3_end]
+[choice]¿Dónde estoy?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]Ya puedo empezar.[newtalk start=hypno_choice_33_begin break=hypno_choice_33_end]
+[title=hypno_choice_2_2_end]
+HYPNO CHOICE 2-3 REPEAT
+[title=hypno_choice_2_3_begin]
+Hypno: ¿Eh? ¿Te habías distraído? Puedo explicarlo otra vez, pero este sitio no aguantará mucho. Escucha bien…
+Hypno: [question=5]Al preciado <color=#42f5e6><b>Cristal de los Sueños</b></color> le ocurrió algo… Se hizo añicos. Los fragmentos están dispersos por la conciencia. Sin él, todo es un caos.
+[choice]¿Un cristal… de los sueños?[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]¿Dónde estoy?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]No tengo más preguntas.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_3_end]
+HYPNO CHOICE 3 PASS
+[title=hypno_choice_3_begin]
+Hypno: Bien, bien, nadie quiere demorarse aquí. Hay muchos sitios por ver, gente por conocer y unas cosas… que tienes que traerme.
+Hypno: Una cosa más. Basta con visitar los sueños que te he señalado. Pero hay rincones adonde no llega la luz… y donde se <color=#fffc36><b>ocultan</b></color> otros sueños.
+Hypno: Así que no dejes a un lado la curiosidad <i>demasiado pronto</i>. Ve. Todos estaremos mirando…[event=0]
+[title=hypno_choice_3_end]
+[title=hypno_choice_33_begin]
+Hypno: No quieres perder ni un segundo, muy bien. Aprendes rápido. A ver si mantienes el ritmo cuando salgas de aquí…[event=2]
+Hypno: Una cosa más. Basta con visitar los sueños que te he señalado. Pero hay rincones adonde no llega la luz… y donde se <color=#fffc36><b>ocultan</b></color> otros sueños.
+Hypno: Así que no dejes a un lado la curiosidad <i>demasiado pronto</i>. Ve. Todos estaremos mirando…[event=0]
+[title=hypno_choice_33_end]
+HYPNO CHOICE 3 PASS AGAIN
+[title=hypno_choice_3_1_begin]
+Hypno: Muy bien. Vuelve en cuanto tengas el fragmento. Cada segundo que pasa, este mundo pierde fuerzas.
+[title=hypno_choice_3_1_end]
+HYPNO TALK AGAIN
+[title=hypno_0_repeat_begin]
+Hypno: [question=6]¿Eh? ¿Te queda alguna pregunta? Cuanto antes salgas, mejor.
+[choice]¿Dónde estoy?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]¿Qué ha ocurrido?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]Nada más.[newtalk start=hypno_choice_3_1_begin break=hypno_choice_3_1_end]
+[title=hypno_0_repeat_end]
+----------------
+[title=hypno_choice_no_begin]
+Hypno: Ay, esta memoria mía. Con la edad hasta se me olvida que tu tiempo aquí es limitado. Ten cuidado…
+[title=hypno_choice_no_end]
+MAIN HUB 02
+[title=hypno_mist_begin]
+Hypno: ¿Has encontrado el primero? Estupendo… muy bien. Parece que no me equivoqué contigo.
+Hypno: Aunque quizás aún no te hayas preguntado dónde te has metido realmente. Como todos los de aquí: llegaron y se quedaron.
+Hypno: [question=7]Y ahora que lo pienso, ¿qué te ha parecido la gente que has encontrado por el camino?
+[choice]Bastante amable.[newtalk start=hypno_mist_choice0_begin break=hypno_mist_choice0_end]
+[choice]Bastante pesada.[newtalk start=hypno_mist_choice1_begin break=hypno_mist_choice1_end]
+[choice]Se meten en todo.[newtalk start=hypno_mist_choice2_begin break=hypno_mist_choice2_end]
+[choice]Tengo que irme.[newtalk start=hypno_choice_no_begin break=hypno_choice_no_end]
+[title=hypno_mist_end]
+[title=hypno_mist_choice0_begin]
+Hypno: ¿<b>Amable</b>? Un juicio sencillo para unas criaturas tan sencillas. Otra cosa es que estés en lo cierto…
+Hypno: Hay quien se reiría de tu ingenuidad. Para hacer el mal tienen mucha más energía que para hacer el bien.
+Hypno: Tú sí has querido ayudarme a reunir los fragmentos. Buen corazón no te falta. Aunque… ¿me habré precipitado yo también?
+Hypno: Bueno, no bajes la guardia. Estaré pendiente de ti.
+[title=hypno_mist_choice0_end]
+[title=hypno_mist_choice1_begin]
+Hypno: ¿<b>Pesada</b>? Ja, ja, tú no te cortas. Pero viven pendientes de sí mismos y no les sobran los buenos modales. Algo de razón tienes.
+Hypno: Perdona, me he ido por las ramas. Seguro que ya has sacado tus propias conclusiones.
+Hypno: Darle tantas vueltas no sirve de mucho, pero… eso es lo que dicen.
+Hypno: Bueno, no bajes la guardia. Estaré pendiente de ti.
+[title=hypno_mist_choice1_end]
+[title=hypno_mist_choice2_begin]
+Hypno: ¿Que son <b>entrometidos</b>? Curioso. Yo diría que lo que más desean es que los demás los dejen en paz.
+Hypno: Pero enseguida se dan la vuelta y se meten en la vida del vecino. Unos mangonean a otros y nadie encuentra la calma. Qué tontería.
+Hypno: Si se te da bien pensar por tu cuenta, no dejes que los chismes decidan por ti. Aunque a mí me lo enseñó otra persona.
+Hypno: Bueno, no bajes la guardia. Estaré pendiente de ti.
+[title=hypno_mist_choice2_end]
+MAIN HUB 03
+[title=hypno_bamboo_begin]
+Hypno: ¿También tienes el segundo? Qué rapidez. Y tiene mérito haber aguantado ese sueño con tanta paciencia.
+Hypno: Si no estuviera atrapada en este supuesto «Nexo de los Sueños», podría ayudarte. Míralo: no queda más que un cascarón. Se rompe con tocarlo…
+Hypno: El Nexo se debilita. Yo también. Como sigamos así, solo quedará el vacío. Ni siquiera habrá nada con que soñar. Date prisa.
+Hypno: Bueno, no bajes la guardia. Estaré pendiente de ti.
+[title=hypno_bamboo_end]
+MAIN HUB 05
+[title=hypno_space_begin]
+Hypno: ¿Ya estás aquí? Te he estado observando. Mitad del camino. Buen trabajo.
+Hypno: Los sueños se van en un pestañeo. Pero, cuando dejas atrás uno para irte a otro, algo de ti se queda allí. Ten cuidado con una cosa más…
+Hypno: [question=8]Muchos esconden una segunda cara. La confianza vale oro en cualquier lugar. ¿De quién te fías?
+[choice]De ti.[newtalk start=hypno_space_choice0_begin break=hypno_space_choice0_end]
+[choice]De Gogi.[newtalk start=hypno_space_choice1_begin break=hypno_space_choice1_end]
+[choice]De mí.[newtalk start=hypno_space_choice2_begin break=hypno_space_choice2_end]
+[choice]De nadie.[newtalk start=hypno_space_choice3_begin break=hypno_space_choice3_end]
+[title=hypno_space_end]
+[title=hypno_space_choice0_begin]
+Hypno: ¿<b>De mí</b>? Qué halago. Pero apenas nos conocemos. ¿Ya pondrías tu vida en mis manos?
+Hypno: Tampoco me sorprende. Caigo bien vaya donde vaya. ¿Quién no querría hacerse amigo de la más peligrosa de la sala?
+Hypno: Lo dejamos aquí por hoy. No bajes la guardia. Estaré pendiente de ti.
+[title=hypno_space_choice0_end]
+[title=hypno_space_choice1_begin]
+Hypno: ¿<b>Gogi</b>? Nos dejó tirados justo cuando hacía más falta. ¿De verdad te fías de un guardián así?
+Hypno: Es descuidado y no se hace responsable de nada. Yo no me tomaría en serio lo que dice. Pero… tú decides de quién te fías.
+Hypno: Lo dejamos aquí por hoy. No bajes la guardia. Estaré pendiente de ti.
+[title=hypno_space_choice1_end]
+[title=hypno_space_choice2_begin]
+Hypno: ¿Solo <b>de ti</b>? Así también puedes llegar lejos. Aunque hay caminos de los que ya no se puede volver.
+Hypno: Recuerda: si tú te metes en un callejón sin salida, tendrás que encontrar la forma de salir.
+Hypno: Lo dejamos aquí por hoy. No bajes la guardia. Estaré pendiente de ti.
+[title=hypno_space_choice2_end]
+[title=hypno_space_choice3_begin]
+Hypno: Tienes buena vista. Pero desconfiar de todos, ¿es tan inteligente? No te decepcionarán. Eso sí, si les cierras a todos la puerta…
+Hypno: …tarde o temprano te toparás con algo que no puedas afrontar sin ayuda. Cuando llegue el momento, mira bien a quién le das la espalda.
+Hypno: Lo dejamos aquí por hoy. No bajes la guardia. Estaré pendiente de ti.
+[title=hypno_space_choice3_end]
+MAIN HUB 06
+[title=hypno_mansion_begin]
+Hypno: ¿Lo notas? Qué vibración… Los <color=#42f5e6><b>fragmentos</b></color> le están devolviendo su poder al cristal.
+Hypno: [question=9]Cuanto más tardemos en recomponer el cristal, más inestables serán los sueños. Lo que vas a ver ahora puede darte mucho más miedo.
+[choice]Me da un poco de miedo.[newtalk start=hypno_mansion_afraid_begin break=hypno_mansion_afraid_end]
+[choice]Puedo con ello.[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[choice]Me gusta tu sombrero.[newtalk start=hypno_mansion_hat_begin break=hypno_mansion_hat_end]
+[title=hypno_mansion_end]
+[title=hypno_mansion_afraid_begin]
+Hypno: Es normal tener miedo. Cuanto más te adentres en los sueños, más miedo tendrás. Llegar hasta el final depende de si te atreves a dar otro paso…[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[title=hypno_mansion_afraid_end]
+[title=hypno_mansion_hat_begin]
+Hypno: Gracias. ¿De verdad tienes tiempo para fijarte en mi sombrero a estas alturas?… Ya que estamos: no te distraigas.[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[title=hypno_mansion_hat_end]
+[title=hypno_mansion0_begin]
+Hypno: El valor no te bastará para lo que viene. Pronto sabremos cuánto aguantas, y si puedes apretar los dientes hasta el final.
+Hypno: Quizá aún haya algún rincón <color=#fffc36><b>oculto</b></color> del sueño donde todavía no se haya descontrolado todo.
+Hypno: Suerte…
+[title=hypno_mansion0_end]
+MAIN HUB 08
+[title=hypno_tower_begin]
+Hypno: Casi ha llegado el momento. El <color=#42f5e6><b>cristal</b></color> se recompondrá pronto y se acabará este espejismo entre la vigilia y el sueño. El poder volverá… y todo gracias a ti.
+Hypno: No pensé que aguantarías tanto. Impresionante. Solo queda un tramo: recuerda…
+Hypno: Esos miserables quieren los sueños para ellos solos. Son capaces de mentirte con cualquier cosa. No les creas.
+Hypno: Cuando llegue la hora, mírate con claridad. Vence tu flaqueza, acepta la redención y afronta el final.
+[title=hypno_tower_end]
+[title=guide_0_begin]
+???: ¡Vaya! ¿Te has pasado <b>todo el juego</b>? Bueno, al menos los niveles principales. ¡Te doy la bienvenida al <i>selector de sueños!</i>
+???: Aquí puedes volver a cualquier mundo principal y enterarte de lo que hay detrás de cada uno.
+???: Si te perdiste algún <color=#fffc36><b>nivel oculto</b></color> u otra cosa curiosa, ahora puedes ponerte al día. Mola, ¿eh?
+???: ¡Ah, casi se me olvida! El jefe me ha pasado un soplo. Parece que aquí hay un <b>secreto</b> muy bien escondido…
+???: <i>(No te lo he contado yo, ¿vale?)</i>
+
+¡Pásalo bien!
+[title=guide_0_end]

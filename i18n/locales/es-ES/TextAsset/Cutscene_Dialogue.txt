@@ -1,0 +1,115 @@
+CUTSCENE DIALOGUE HYPNAGOGIA 2
+Angel intro
+[title=angel_0_begin]
+Por fin llegas.
+[title=angel_0_end]
+[title=angel_1_begin]
+Llevamos mucho tiempo esperando.
+[title=angel_1_end]
+[title=angel_2_begin]
+Tendrás que esperar un poco más.
+[title=angel_2_end]
+[title=angel_3_begin]
+Te necesitamos más de lo que imaginas.
+[title=angel_3_end]
+[title=angel_4_begin]
+Solo tienes que hacer una cosa…
+[title=angel_4_end]
+[title=angel_5_begin]
+<b>Dormir.</b>
+[title=angel_5_end]
+Cutscene hub intro
+[title=avatar_0_begin]
+¿Oh? Parece que tenemos visita…
+[title=avatar_0_end]
+Cutscene Gogi Outro
+[title=demon_0_begin]
+[jitter=5 angle=0]Te has convertido en una mosca en mi sopa.[/jitter]
+[title=demon_0_end]
+[title=demon_1_begin]
+[jitter=5 angle=0]No volverás jamás al reino de los sueños.[/jitter]
+[title=demon_1_end]
+Cutscene Final part 0
+[title=hypno_00_begin]
+Tu papel ha terminado. Lárgate.
+[title=hypno_00_end]
+[title=hypno_0_begin]
+El poder de los sueños… Por fin es mío.
+[title=hypno_0_end]
+[title=hypno_1_begin]
+¡¿Qué?! ¡¿Qué es esto?!
+[title=hypno_1_end]
+[title=hypno_2_begin]
+¡No… No puede ser! ¡Te habían sellado!
+[title=hypno_2_end]
+[title=gogi_0_begin]
+Tu corrupción jamás tocará el Cristal de los Sueños.
+[title=gogi_0_end]
+[title=hypno_3_begin]
+Ja, ja, ja… Idiotas. Por más tiempo que ganéis, el final no va a cambiar.
+[title=hypno_3_end]
+[title=hypno_33_begin]
+Ahora… vais a [jitter=4 angle=0]morir.[/jitter]
+[title=hypno_33_end]
+Cutscene Final part 1
+[title=hypno_4_begin]
+Debería haberte aplastado del todo cuando pude.
+[title=hypno_4_end]
+[title=hypno_5_begin]
+Cuando acabe contigo, las pesadillas se adueñarán de todo este reino.
+[title=hypno_5_end]
+[title=mimic_0_begin]
+¡Ji, ji! ¡Ha sido facilísimo encerraros! Ahora os toca a los dos…
+[title=mimic_0_end]
+[title=hypno_6_begin]
+<b>¡Tú…!</b>
+[title=hypno_6_end]
+[title=hypno_7_begin]
+¡Inútil! ¡Te ordené que me trajeras los fragmentos!
+[title=hypno_7_end]
+[title=mimic_1_begin]
+P-pero… yo creí que usted dijo que bastaba con…
+[title=mimic_1_end]
+[title=hypno_77_begin]
+<b>Imbécil.</b>
+[title=hypno_77_end]
+[title=hypno_8_begin]
+¡Me has fallado, impostor de pacotilla!
+[title=hypno_8_end]
+[title=mimic_2_begin]
+¡E-espera… no!
+[title=mimic_2_end]
+[title=gogi_1_begin]
+¡¿A esto llamas paraíso?!
+[title=gogi_1_end]
+[title=gogi_11_begin]
+El sueño es sagrado. Tú no mereces existir aquí…
+[title=gogi_11_end]
+[title=hypno_9_begin]
+<i>¿Qué has dicho?</i> ¿Que no merezco existir? \nNi siquiera sabes lo que significa esa palabra.
+[title=hypno_9_end]
+[title=hypno_98_begin]
+¿No soy <i>yo</i> quien da sentido al Soñador? \n¿Quien le da una <i>meta</i>? ¿Un camino hasta el final?
+[title=hypno_98_end]
+[title=hypno_99_begin]
+Soy el equilibrio que este mundo patético necesita a gritos…
+[title=hypno_99_end]
+[title=hypno_10_begin]
+…y ahora os enseñaré cuánto merezco <i>existir aquí</i>.
+[title=hypno_10_end]
+Cutscene Final part 2
+[title=hypno_11_begin]
+Pobre imbécil. Así ha sido hasta el final. \nDesviviéndose por esa cosa ridícula que los de tu especie llamáis <i>sueño</i>.
+[title=hypno_11_end]
+[title=hypno_12_begin]
+Ahora… tu alma quedará presa en mi mundo para siempre.
+[title=hypno_12_end]
+[title=hypno_13_begin]
+No… Nunca acabaréis conmigo. \nLas pesadillas no se pueden destruir.
+[title=hypno_13_end]
+[title=gogi_2_begin]
+No estés triste, durmiente.
+[title=gogi_2_end]
+[title=gogi_3_begin]
+Yo… cuidaré de ti para siempre…
+[title=gogi_3_end]

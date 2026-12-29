@@ -1,0 +1,365 @@
+3_Dream_Bamboo Dialogue
+NOTES:
+・荒れたピラミッドに遺物が現れる設定（力を失った空っぽの夢のかけら）。
+・長老が依頼を出す。かけらを探し出し、魔力を注ぐ。
+・長老はピラミッドで行方不明の冒険者にも触れる。中に入り、本人と話し（最終的には死亡する）、長老に報告できる。会話の分岐を増やすためだけの要素。
+・ピラミッドの依頼を受けたら、小屋のそばの庭師フレックルズに会い、竹を切るための鉈をもらう。
+・扉のなぞなぞに正解すれば入れる。答えを知るには依頼後に長老の顧問と話す必要がある。
+・力を失ったかけらを長老に持ち帰り、魔力を注いでもらえば依頼完了。
+GOGI INTRO
+[title=Gogi_0_begin]
+"戈吉": わあ！ 竹がびっしり！ 広場の向こうが見えないよ！
+"戈吉": 大きなはさみがあればなあ。全部切っちゃえば一発なのに！
+"戈吉": うーん……こんな色とりどりの森の奥には、きっと<color=#03cffc><b>いいもの</b></color>があるよ！ お土産持ってきてね！
+"戈吉": よーし！ 茂みで迷わないように、楽し[jitter=5 angle=0]んでおいで！[/jitter]
+[title=Gogi_0_end]
+ROUND 1 PREQUEST
+MUSHROOM Gardener Freckle
+[title=gardener_0_begin]
+园丁雀斑: [jitter=5 angle=0]ぎゃあっ！[/jitter] しいたけ様、お助けを！
+园丁雀斑: もう、こっそり近づかないでくれ！ 植えたばかりの花がびっくりするだろう！
+园丁雀斑: 朝から晩までできるだけそばにいるんだ。この子たちは丁寧に世話しないとね！
+园丁雀斑: こんなに天気がいいんだ。<color=#fcf403><b>大きな道具</b></color>は片づけて、庭の世話に専念しよう。
+[title=gardener_0_end]
+MUSHROOM GUY
+[title=villager_0_begin]
+村民加布: こんな日は、何時間も窓の外をぼうっと眺めて日なたぼっこさ。眠くなってきた……
+村民加布: なあ、いつもせかせかしてるみたいだけど、ちょっと休んだらどうだい？
+[title=villager_0_end]
+MUSHROOM WIFE
+[title=wife_0_begin]
+多蒂: 夫の<color=#fcf403><b>ナイルズ</b></color>を見かけませんでしたか？ 今朝「探検」に出て、行き先も言わなかったんです。
+多蒂: はあ……もう何時間もたつわ。無事だといいけど。昼間にひとりでいると寂しくて。
+多蒂: もしそっちへ行くなら……あの人を連れて帰ってもらえませんか？
+[title=wife_0_end]
+Toadstool Tommy
+[title=kid_0_begin]
+毒伞汤米: やあ、お兄さん！ 一緒に遊ばない？ いい天気だよ！
+[title=kid_0_end]
+MUSHROOM ADVISOR
+[title=advisor_0_begin]
+顾问芒格: おやおや、これは珍しい！ すてきなお客人、私はマンガー。 <color=#5efc03><b>村長</b></color>の助手、会計係、顧問を兼ねております。何なりとどうぞ。
+顾问芒格: ここは村長の屋敷です。今は留守で、どこへ行ったんだか……よく仕事を抜け出すんですよ。
+顾问芒格: お探しでしたら、村を回ってみては。私はここで蔵書を整理しておきます。
+[title=advisor_0_end]
+ROUND 2
+Toadstool Tommy
+[title=kid_1_begin]
+毒伞汤米: こっち、こっち！ 家の裏だよ！ 探検に行こう！
+[title=kid_1_end]
+[title=kid_2_begin]
+毒伞汤米: わあ、隠れた泉だ！ 涼しそう！
+[title=kid_2_end]
+MUSHROOM MAYOR
+[title=mayor_0_begin]
+???: とうとうわしのとっておきの隠れ家が見つかったか。年寄りがのんびりする場所もないのう。
+莫雷尔镇长: [question=0]まあ、永遠に隠しとくのは無理か。お察しのとおり、わしが <color=#5efc03><b>モレル村長</b></color>じゃ。何の用かね？
+[choice]夢のかけら？[newtalk start=answer_mayor_0_begin break=answer_mayor_0_end]
+[choice]立派なキノコだね。[newtalk start=answer_mayor_mushroom_begin break=answer_mayor_mushroom_end]
+[title=mayor_0_end]
+[title=answer_mayor_mushroom_begin]
+莫雷尔镇长: キノコ？ 変わったことを言うねえ。いや、悪い意味じゃないぞ。急だったもので……
+莫雷尔镇长: しかしそのとおりじゃ。ここのキノコは立派に育つ。日に日に大きくなって、上に座ると座布団みたいにふかふかじゃぞ。
+莫雷尔镇长: [question=01]ほかには何かあるかい、若いの？ 無礼を言うつもりはないが、今はこっそり休憩中なのでね。
+[choice]夢のかけら？[newtalk start=answer_mayor_0_begin break=answer_mayor_0_end]
+[choice]立派なキノコだね。[newtalk start=answer_mayor_mushroom_begin break=answer_mayor_mushroom_end]
+[title=answer_mayor_mushroom_end]
+[title=answer_mayor_0_begin]
+莫雷尔镇长: <color=#03cffc><b>夢のかけら</b></color>？ ふうむ……聞いたことはないな。ただ、そういえば……
+莫雷尔镇长: 森の奥に最近、<color=#fcba03><b>古びた廃墟</b></color>が現れたそうじゃ。お宝が隠れておるやもしれんな！
+莫雷尔镇长: 村の者がひとり、調べに行って戻ってこん。森のほとんどは未踏の地じゃから、心配でのう。
+莫雷尔镇长: お前さんは度胸がありそうじゃ。頼めるかな。森でその建物を探し、できれば冒険者を連れ戻してほしい。
+莫雷尔镇长: ついでに噂のお宝も手に入るかもな！ さあ、行っておいで。ここで帰りを待っとるぞ。
+[title=answer_mayor_0_end]
+ROUND 3 - MID QUEST
+MUSHROOM MAYOR
+[title=mayor_1_begin]
+莫雷尔镇长: まだ辺りを回っているのかい？ 村のみんなと話してみるといい。わしより知っとることがあるはずじゃ。
+[title=mayor_1_end]
+Toadstool Tommy
+[title=kid_3_begin]
+毒伞汤米: 探検に行くの？ ぼくも行きたい！
+[title=kid_3_end]
+MUSHROOM GUY
+[title=villager_1_begin]
+村民加布: すう……すう……すう……
+（眠ったみたいだ。起こさないでおこう。）
+[title=villager_1_end]
+[title=villager_01_begin]
+园丁雀斑: はあ、疲れた！ 一日がかりでここに彩りを添えたんだ。骨が折れたけど、そのかいはあったな。
+园丁雀斑: 鉈のことは気にしなくていい。どうせ寿命だったし、あの伸び放題の竹は後で切るつもりだったんだ。
+园丁雀斑: じゃあ、道中気をつけて。いつか君の庭仕事も私に追いつくかもね。またな。
+[title=villager_01_end]
+MUSHROOM WIFE
+[title=wife_1_begin]
+多蒂: 夫のことが心配で……。森の探検から早く帰ってくるといいのだけれど。
+[title=wife_1_end]
+MUSHROOM ADVISOR
+[title=advisor_1_begin]
+顾问芒格: またお会いしましたね！ 村長の蔵書には、実に面白いものが多いんです。
+顾问芒格: なんと<i>昔ながらのなぞなぞ</i>や冗談の本までお持ちで！ まさかこんなに<b>笑いが分かる方だったとは！</b>
+顾问芒格: ……こほん。失礼。ふふっ。
+顾问芒格: そうそう、森へ探検に行くそうですね。調べながら地図を描いてはいますが、あの場所は今も謎だらけです。
+顾问芒格: 私も暇ができたら行ってみようかな。向こうでばったり会うかもしれませんね。ご武運を！
+[title=advisor_1_end]
+BAMBOO WALL WITH NO MACHETE
+[title=bamboo_00_begin]
+また竹が一面に生えている。隙間もないほど密集している。
+[title=bamboo_00_end]
+[title=bamboo_0_begin]
+近づくと、ここの竹は少し違うようだ。隙間から風がそよいでいる。
+だが竹が密集しすぎていて、かき分けられない。<color=#fcf403><b>よく切れる道具</b></color>があれば……
+[title=bamboo_0_end]
+MUSHROOM Gardener Freckle
+[title=gardener_question_1_begin]
+园丁雀斑: [jitter=5 angle=0]ぎゃ、ぎゃあっ！[/jitter]
+园丁雀斑: もう！ 人にこっそり近づくのが趣味なのか？ まったく！
+园丁雀斑: [question=1]とにかく、道具を片づけて仕事を終えるところだ。その前に何か用かな？
+[choice]また今度にする？[newtalk start=answer_gardener_no_0_begin break=answer_gardener_no_0_end]
+[choice]きれいな庭だね。[newtalk start=answer_gardener_garden_begin break=answer_gardener_garden_end]
+[title=gardener_question_1_end]
+MUSHROOM Gardener Freckle NO
+[title=answer_gardener_no_0_begin]
+园丁雀斑: そうかい。小屋でちょっと昼寝する。気が変わったら、寝つく前に言ってくれ。
+[title=answer_gardener_no_0_end]
+[title=answer_gardener_garden_begin]
+园丁雀斑: いやあ、ありがとう。お世辞がうまいねえ！ 竹だらけだから、ちょっと違う景色にしたくてね。
+[title=answer_gardener_garden_end]
+[title=gardener_question_1_repeat_begin]
+园丁雀斑: [jitter=5 angle=0]ぎゃ、ぎゃあっ！[/jitter]
+园丁雀斑: もう！ 人にこっそり近づくのが趣味なのか？
+园丁雀斑: [question=2]本当に用があるのか？ それとも、ただうろうろしてるだけ？
+[choice]今は何も。[newtalk start=answer_gardener_no_0_begin break=answer_gardener_no_0_end]
+[choice]何か切れる道具は？[newtalk start=answer_gardener_yes_0_begin break=answer_gardener_yes_0_end]
+[title=gardener_question_1_repeat_end]
+MUSHROOM Gardener Freckle YES
+[title=answer_gardener_yes_0_begin]
+园丁雀斑: 切れる道具かい？ 古い<color=#fcba03><b>鉈</b></color>が一本あるよ。それしかないし、壊れかけだけど、持っていきな。[event=0]
+[title=answer_gardener_yes_0_end]
+BAMBOO WALL WITH MACHETE
+[title=bamboo_1_begin]
+庭師フレックルズにもらった<color=#fcba03><b>鉈</b></color>を取り出し、一気に振り下ろした。[event=3]
+竹の壁は切り刻まれた！ 鉈もいっしょにお釈迦だ。お疲れさま、相棒。
+[title=bamboo_1_end]
+PYRAMID EYE
+[title=pyramid_0_begin]
+怪门: ふぁあ……ん？ 客か。しょうがないな。何の用だ？ 寝てたんだけど！
+怪门: 当ててやろうか。私の神殿にずかずか入り込んで、お宝を根こそぎ持っていくつもりだな？
+怪门: ふん、誰でも通すわけじゃない。前のやつが押し入ったあとじゃ、なおさらだ。扉にだって気持ちはあるんだから。[event=4]
+怪门: でも……お前、ちょっとかわいいな。特別に通してもいいけど……なぞなぞに正解したらな！
+怪门: そうさ、目も意思もある古代の謎めいた石板だ。なぞなぞのひとつくらい持ってて当然だろ。[event=5][newtalk start=answer_pyramid_question_0_begin break=answer_pyramid_question_0_end]
+[title=pyramid_0_end]
+[title=answer_pyramid_question_0_begin]
+怪门: こほん……さて、本気で答える気になった？ じゃあ聞いて。
+怪门: [question=3]町があるのに家がない。山があるのに木がない。川があるのに魚がいない。 <b>私は何？</b>
+[choice]庭？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]人？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]夢？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]分からない。[newtalk start=answer_pyramid_leave_0_begin break=answer_pyramid_leave_0_end]
+[choice]君、けっこうかわいい。[newtalk start=answer_pyramid_leave_00_begin break=answer_pyramid_leave_00_end]
+[title=answer_pyramid_question_0_end]
+[title=answer_pyramid_leave_0_begin]
+怪门: やっぱりね。なぞなぞにもっと詳しい人に聞いてみたら……
+怪门: じゃあね、変なやつ！[event=8]
+[title=answer_pyramid_leave_0_end]
+[title=answer_pyramid_leave_flirt_begin]
+怪门: やっぱりね。なぞなぞにもっと詳しい人に聞いてみたら……
+怪门: じゃあね、変なやつ！[event=9]
+[title=answer_pyramid_leave_flirt_end]
+PYRAMID FLIRT OPTIONS
+[title=answer_pyramid_leave_00_begin]
+怪门: えっ……は？ 何だって？！ [event=4]
+怪门: む、無理！ 行かなくちゃ！[event=6]
+[title=answer_pyramid_leave_00_end]
+[title=answer_pyramid_leave_01_begin]
+怪门: そう、そのとおり！ さっさと行ってくれよ、変なやつ。
+[title=answer_pyramid_leave_01_end]
+[title=answer_pyramid_leave_02_begin]
+怪门: お、追いつけないよ。僕ら、進展が早すぎるって……目が回りそう！[event=11]
+怪门: 正直に言うと……君のせいじゃない。僕の問題だ。ちょっと離れて頭を冷やそう。[event=7]
+[title=answer_pyramid_leave_02_end]
+[title=answer_pyramid_flirt_0_begin]
+怪门: また来たのか……なぞなぞに再挑戦？ それともまた、口説くつもり？
+怪门: こほん……はいはい。もう一度なぞなぞを言うから、聞いてて。
+怪门: [question=03]町があるのに家がない。山があるのに木がない。川があるのに魚がいない。 <b>私は何？</b>
+[choice]君が……かわいいとか？[newtalk start=answer_flirt_00_begin break=answer_flirt_00_end]
+[choice]（口説き続ける）[newtalk start=answer_flirt_01_begin break=answer_flirt_01_end]
+[choice]分からない。[newtalk start=answer_pyramid_leave_flirt_begin break=answer_pyramid_leave_flirt_end]
+[title=answer_pyramid_flirt_0_end]
+[title=answer_flirt_00_begin]
+怪门: ほ、本気かよ。全身キラキラのゴブリンにナンパされるなんて。
+怪门: こんなお遊びに付き合うつもりはなかったんだけど。……まあ、付き合ってやるか。[event=4]
+怪门: [question=06]いったいどこが「かわいい」って？ もう、まったく。
+[choice]目。[newtalk start=answer_flirt_02_begin break=answer_flirt_02_end]
+[choice]手触り。[newtalk start=answer_flirt_03_begin break=answer_flirt_03_end]
+[choice]見た目。[newtalk start=answer_flirt_04_begin break=answer_flirt_04_end]
+[choice]性格。[newtalk start=flirt_win_begin break=flirt_win_end]
+[title=answer_flirt_00_end]
+[title=answer_flirt_02_begin]
+怪门: 私の<b>目</b>が？ ふん。確かに格好いいさ。体の30％もあるんだから。[event=5]
+怪门: でも別に新鮮な褒め言葉じゃない。ちょっと飽きてる。悪いけど、君は好みじゃないね。
+[title=answer_flirt_02_end]
+[title=answer_flirt_03_begin]
+怪门: 私の<b>手触り</b>？ おい、触るな！ 冒険者に見せるんだから、きれいにしときたいんだ。離れろ！[event=5]
+怪门: でこぼこの壁や扉に汚い手で触るなって、教わらなかったのか？ あっち行け。
+[title=answer_flirt_03_end]
+[title=answer_flirt_04_begin]
+怪门: 私の<b>見た目</b>？ ああ、分かった。君は人を<i>外見</i>だけで判断するんだな。ずいぶん浅いね、お友達。[event=5]
+怪门: きれいな表面と四角い体だけが取り柄じゃない。君の好みじゃ分からないだろうけどね。あっち行け！
+[title=answer_flirt_04_end]
+[title=flirt_win_begin]
+怪门: 私の<b>性格</b>？ それは新鮮だな……謎めいた扉キャラが好きな人はあんまりいない。[event=5]
+怪门: でも……ちょっとうれしいな。会ったばっかりだけど。待てよ、何言ってるんだ私！ 口説かれてどうする！[event=4]
+怪门: 何だよこれ、安っぽい恋愛ゲームか？ 君ほど変てこで、理解不能で、それでいて……かわいいゴブリンは見たことがない！
+怪门: ああもう……顔が赤くなっちゃったじゃないか！ そ、外で頭を冷やしてくる！ じゃあね！[event=10]
+[title=flirt_win_end]
+[title=answer_flirt_01_begin]
+怪门: や、やめろよ！ そ、そんなこと言うなよ……気まずいじゃないか。この派手な石に身動きも取れず埋まってるのに。
+怪门: [question=04]どうしてそうなんだ！ 普通の冒険者みたいに、ちゃんとなぞなぞに答えてくれよ！
+[choice]（口説き続ける）[newtalk start=answer_pyramid_leave_02_begin break=answer_pyramid_leave_02_end]
+[choice]なぞなぞ？[newtalk start=answer_pyramid_question_0_begin break=answer_pyramid_question_0_end]
+[choice]またね。[newtalk start=answer_pyramid_leave_01_begin break=answer_pyramid_leave_01_end]
+[title=answer_flirt_01_end]
+---
+PYRAMID EYE ANSWER WRONG
+[title=answer_pyramid_wrong_0_begin]
+怪门: 正解！ ぷっ……うそうそ。ごめん、我慢できなかった。ハズレだよ、お友達！
+怪门: なぞなぞをもう少し練習してくるか、詳しい人に聞いてみな！[event=8]
+[title=answer_pyramid_wrong_0_end]
+MUSHROOM ADVISOR
+[title=advisor_2_begin]
+顾问芒格: やあ、ここでお会いすると思いました！ 道が長いので、休みがてら本を読んでいたんです。
+顾问芒格: 最近、村長の<i>なぞなぞの本</i>に夢中で、やめられなくて。実に面白い。
+顾问芒格: ひとつお聞かせしましょうか……
+顾问芒格: 「町があるのに家がない。山があるのに木がない。川があるのに魚がいない。 \n私は何？」
+顾问芒格: 分かりましたか？ <b>地図です！</b>広げれば町も山も川も、みんな載っているでしょう。また聞きたくなったらお声がけを！
+[title=advisor_2_end]
+[title=advisor_22_begin]
+顾问芒格: やあ、またお会いしましたね。探検はいかがです？ 何か珍しいことはありましたか？
+顾问芒格: 私も歩き疲れまして。このなぞなぞの本をあと数ページ読んだら村に戻ります。
+顾问芒格: きっと気に入るもう一問をどうぞ……
+顾问芒格: 英単語ですよ。最初が T、最後も T、中にも T がたっぷり。さて、何でしょう？
+顾问芒格: <b>ティーポット</b>、teapot です！ 中に入っているお茶の tea は、文字の T と同じ発音ですよね。ああ、言っていたら喉が渇きました。
+[title=advisor_22_end]
+[title=advisor_23_begin]
+顾问芒格: もう一問？ お聞きください。これは思わず笑ってしまいますよ……
+顾问芒格: 世界中を旅しても、いつもすみにいるものは何でしょう？
+顾问芒格: 答えは<b>切手</b>です！ いい冗談でしょう。まったくそのとおりで！
+[title=advisor_23_end]
+[title=advisor_24_begin]
+顾问芒格: もう一問？ では、これは面白いですよ……
+顾问芒格: 英単語で、room（部屋）があるのに、ドアも窓もないものは？
+顾问芒格: 答えは<b>キノコ</b>、mushroom です！ ぴったりですね、うちのキノコのおうちにもドアも窓もありません。
+[title=advisor_24_end]
+[title=advisor_25_begin]
+顾问芒格: もう一問？ これもお好きでしょう……
+顾问芒格: 二人連れ、三人なら人だかり。さて、四足す五は？
+顾问芒格: もちろん<b>九</b>です！ 算数と寒い冗談を合わせてみました。傑作でしょう。
+顾问芒格: 私は皆さんの反応を見るのが好きでね。笑うか、白目をむくか！
+[title=advisor_25_end]
+[title=advisor_26_begin]
+顾问芒格: もうひとつ？ あなたも私と同じくらい好きなんですね。では最後の一問。
+顾问芒格: a door（扉）が a jar（瓶）になるのはいつでしょう？ よく考えてくださいね。
+顾问芒格: 扉が<b>半開き</b>のときです！ 英語では半開きは ajar。a jar と同じ音です。お顔は見えませんが、笑いをこらえているでしょう！
+顾问芒格: しばらくここにおりますから、話したくなったらいつでも。ではまた！
+[title=advisor_26_end]
+PYRAMID EYE (question after knowledge)
+[title=answer_pyramid_question_1_begin]
+怪门: ちっ、また戻ってきたのか？ 早いな。しつこいね。入りたいなら話は同じだ。なぞなぞに正解しろ。
+怪门: [question=4]じゃあ、よく聞け。町があるのに家がない。山があるのに木がない。川があるのに魚がいない。私は何？
+[choice]庭？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]人？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]夢？[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]地図だ！[newtalk start=answer_pyramid_correct_0_begin break=answer_pyramid_correct_0_end]
+[title=answer_pyramid_question_1_end]
+PYRAMID EYE ANSWER RIGHT
+[title=answer_pyramid_correct_0_begin]
+怪门: な、何？ せ、正解だと？ どうして分かった！ 答えを調べたな！
+怪门: くそっ……とっておきの難問だったのに。次に来るやつにはもっと難しくしてやる。
+怪门: もういい、入れ。覚えとけよ……見てるからな。[event=1]
+[title=answer_pyramid_correct_0_end]
+MUSHROOM EXPLORER
+[title=explorer_0_begin]
+???: うぅ……そこの人、助けてくれないか？ 今朝降りてきて、どういうわけか閉じ込められたんだ。
+探险家奈尔斯: 私は<color=#fcf403><b>ナイルズ</b></color>、この村の探検家だ。今回は身の程知らずだったな。
+探险家奈尔斯: 入口が固く閉まってて、こじ開けて入ったらバタンと閉まったんだ！
+探险家奈尔斯: [question=5]外で何か聞かなかったか？ 妻のところに帰りたいんだ！
+[choice]扉が開いたよ！[newtalk start=answer_explorer_0_begin break=answer_explorer_0_end]
+[choice]何も。頑張ってね！[newtalk start=answer_explorer_1_begin break=answer_explorer_1_end]
+[title=explorer_0_end]
+[title=answer_explorer_0_begin]
+探险家奈尔斯: ほ、本当に？！ ありがとう！ すぐ帰るよ。そちらも気をつけて。あの足場は私には登れそうにない！
+[title=answer_explorer_0_end]
+[title=answer_explorer_1_begin]
+探险家奈尔斯: まさか？！ じゃあ、どうやってここまで来たんだよ、この意地悪め。あきらめるもんか！
+探险家奈尔斯: どうにか村に戻るさ。見事な役立たずっぷりだったよ、こんちくしょう……
+[title=answer_explorer_1_end]
+DREAM SHARD
+[title=shard_0_begin]
+そこには<color=#03cffc><b>不思議な結晶</b></color>のかけらがある。もっと大きな何かの一部だったようだ。
+魔力は感じないが……お宝としては立派なものだ。拾っておいた。
+[title=shard_0_end]
+POST QUEST
+MUSHROOM ADVISOR
+[title=advisor_3_begin]
+顾问芒格: おや、森から無事に戻られましたね！ お見事です、冒険者さん。
+顾问芒格: 失われたお宝を見つけて、行方不明だった村人まで連れ戻した。すばらしい！
+顾问芒格: 村長が話を聞きたがるでしょう。いつもの場所にいらっしゃるはずです。
+[title=advisor_3_end]
+MUSHROOM FAMILY (WIFE AND EXPLORER)
+[title=family_0_begin]
+多蒂: ああ、ようやく帰ってきたのね！ 何かあったらどうしようって、心配でたまらなかった。
+探险家奈尔斯: ああ、生きて帰れて何よりだ。危うくあの廃墟で終わるところだったよ！
+[title=family_0_end]
+MUSHROOM GUY
+[title=villager_2_begin]
+村民加布: すう……すう……ん？！ ああ……何……すう……
+（まだ寝ている。そっとしておこう。）
+[title=villager_2_end]
+Toadstool Tommy
+[title=kid_4_begin]
+毒伞汤米: 君は最高の冒険者だ！ 世界で一番！ 大きくなったら君みたいになるよ！
+[title=kid_4_end]
+MUSHROOM MAYOR
+[title=mayor_2_begin]
+莫雷尔镇长: おお、生きて戻ったか！ よくやった、若いの。信じとったぞ。さあ、探検の話を聞かせておくれ。
+莫雷尔镇长: 疲れておるだろうから、手短にしよう。探していたものは見つかったかい？
+莫雷尔镇长: [question=6]ほうら、おもしろいものを持ち帰ると思っとった。あのピラミッドにはやはり宝があったんじゃな！
+[choice]直せる？[newtalk start=answer_mayor_1_begin break=answer_mayor_1_end]
+[choice]これは何？[newtalk start=answer_mayor_11_begin break=answer_mayor_11_end]
+[title=mayor_2_end]
+[title=answer_mayor_11_begin]
+莫雷尔镇长: 何かのかけらだね。大きくて、とても大事なもののようじゃ。
+莫雷尔镇长: 間違いない。さっき話しておった<color=#03cffc><b>夢のかけら</b></color>の一部じゃろう。
+莫雷尔镇长: ともあれ、少し手をかければ、また光らせることができるかもしれん。[newtalk start=mayor_22_begin break=mayor_22_end]
+[title=answer_mayor_11_end]
+[title=mayor_22_begin]
+莫雷尔镇长: [question=7]何にせよ、ここに置いとくものじゃないような気がする。お前さんが連れていってやりなさい。
+[choice]直せる？[newtalk start=answer_mayor_1_begin break=answer_mayor_1_end]
+[choice]これは何？[newtalk start=answer_mayor_11_begin break=answer_mayor_11_end]
+[title=mayor_22_end]
+[title=answer_mayor_1_begin]
+莫雷尔镇长: ううむ、わしにも分からん。ただ、歳月に磨かれたのは確かだ。古い遺物だからね。時間よりも昔からあるのかもしれん。[event=2]
+莫雷尔镇长: だがやってみよう！ まさか村のすぐ外でこんなものが、ずっと眠っておったとは。
+莫雷尔镇长: 少し待っておくれ……修復の魔法は久しぶりでのう。少しでも命を吹き込めればいいが。
+莫雷尔镇长: さあ、新品みたいじゃろ？ どんなに朽ちて忘れられたものも、丁寧に手をかければ息を吹き返す。大事に持っていきなさい。
+莫雷尔镇长: 旅の先でもかけらを大事に。だが、それよりもまず自分を大切にするのじゃぞ。
+莫雷尔镇长: またな、若いの！
+[title=answer_mayor_1_end]
+[title=kidrun_0_begin]
+毒伞汤米: こっち、こっち！ 家の裏だよ！ 探検に行こう！
+[title=kidrun_0_end]
+[title=mountain_begin]
+切り立った崖の縁で深呼吸をし、金色の地平線を見渡す。
+澄んだ冷たい山の空気が肺を満たす。心は静まり、安らいで、体の力が抜けていく。
+いつまでもここにいられそうだ。だが、まだ務めが残っている。そろそろ行こう。
+[title=mountain_end]
+[title=door_close_begin]
+怪门: へへへ……もう戻ってくるなよ……！ \n<i>（はあ、二度とあんな変なやつに開けてやらないぞ……）</i>
+[title=door_close_end]
+[title=secret_0_begin]
+（音楽に合わせて揺れていて、こちらにはまるで気づかない。）
+[title=secret_0_end]
+[title=gardener_scared_begin]
+园丁雀斑: [jitter=5 angle=0]ぎゃ、ぎゃあっ！[/jitter] しいたけ様、お助けを！ 驚かせないでくれ！ 怖がりだと知ってるだろ！ ほかにすることはないのかい？
+[title=gardener_scared_end]

@@ -1,0 +1,206 @@
+8 Torre del Cielo
+Notas
+- No sé si encaja aquí el impostor de Gogi. Quizá salga corriendo cuando se acerque el jugador.
+- La idea general es subir hasta la cima de un complejo de torres gigantesco (?).
+- Cerca de la base hay demonios con capucha cuyos diálogos son tristes y opresivos.
+- A cierta altura aparecen criaturas como los guardianes, con diálogos alentadores.
+- En el mar del fondo flotan restos de sueños anteriores.
+- En la última cima hay un guardián alado gigantesco. Ante él está el último fragmento del Cristal de los Sueños.
+- El ambiente, la música y los sonidos cambian al llegar a ciertas alturas.
+- Los puntos de reaparición ascienden a medida que subes.
+- ¿Suena demasiado aleccionador?
+Goblins demoníacos
+Goblin 1
+[title=reject_1_begin]
+弃民: Nos desecharon. Somos los <color=#8a2727><b>rechazados</b></color>. Todos los que ves aquí nacimos para que se deshicieran de nosotros.
+弃民: Parece que a ti también te han tirado a la basura.
+弃民: Aquí solo quedan recuerdos viejos. Pedazos de sueños que hace mucho se olvidaron. [event=4]
+弃民: A lo lejos hay alguien que te espera. Parte ya o acabarás siendo uno de nosotros.
+[title=reject_1_end]
+Goblin 2
+[title=reject_2_begin]
+弃民: El panorama no tiene límites y parece lleno de posibilidades. Y, sin embargo, todo está desierto, vacío, a nadie le importa.
+弃民: Anhelábamos cosas más grandes. Quizá nuestros sueños, como este paisaje, estaban demasiado ensombrecidos.
+弃民: [question=00]No tenía por qué ser así. Pero nadie intentó cambiarlo. ¿Tú qué opinas?
+[choice]No tiene sentido.[newtalk start=answer_reject_2_no_begin break=answer_reject_2_no_end]
+[choice]Aún hay esperanza.[newtalk start=answer_reject_2_yes_begin break=answer_reject_2_yes_end]
+[title=reject_2_end]
+Goblin 2: opción 1
+[title=answer_reject_2_no_begin]
+弃民: Tienes razón. Esto es un mar frío y negro de nada. Le da igual que nos estemos hundiendo poco a poco.
+弃民: Quizá todo deba ser así, decidido de antemano. El universo hace lo que le da la gana. Es lo único bueno de vivir en este mundillo miserable.
+[title=answer_reject_2_no_end]
+Goblin 2: opción 2
+[title=answer_reject_2_yes_begin]
+弃民: Mantener unas expectativas tan altas en un sitio como este… Puede que un día tus palabras animen a alguien.
+弃民: O puede que seas idiota. El optimismo, el entusiasmo, la felicidad… Ya no queda nada de todo eso.
+[title=answer_reject_2_yes_end]
+Goblin 3-1
+[title=reject_3-1_begin]
+弃民: Hace mucho que perdí la noción del tiempo. A veces todavía veo siluetas borrosas pasar por mi lado.
+弃民: Sentado aquí, me pregunto cómo he acabado en semejante estado. ¿Qué decisiones me han traído, paso a paso, hasta aquí?
+弃民: Pasé años eligiendo lo que creía correcto y planeando en vano el resto de mi vida. Sabía que apenas había esperanza de que el futuro fuera mejor.
+弃民: Quizá algún día lo entienda. Seguramente no. Quién sabe.
+[title=reject_3-1_end]
+Goblin 3
+[title=reject_3_begin]
+弃民: Comida… un poco de comida… lo que sea… lo que sea…
+弃民: Montones de basura… pegotes de porquería… trastos inservibles…
+[title=reject_3_end]
+Goblin 4
+[title=reject_4_begin]
+弃民: Me paso el día y la noche aquí tumbado. Espero cerrar los ojos y despertarme en otro sitio.
+弃民: El suelo está frío y duro. Al menos estos escombros que nunca dejan de arder me calientan la espalda.
+[title=reject_4_end]
+Goblin 5
+[title=reject_5_begin]
+弃民: Soñé una vez que todo cuanto existía se colocaba de otra forma. Cada cosa se movía de sitio un poquito, sin que se notara apenas.
+弃民: A lo mejor solo se movieron unos centímetros, o unos pasos. Y todos fueron más felices.
+弃民: Me parece que todas las formas en que aquel sueño pudo cumplirse acabaron aquí.
+弃民: Pasaré el resto de mi vida infinita buscándolas de nuevo. Tú también.
+[title=reject_5_end]
+Goblin 6
+[title=reject_6_begin]
+弃民: Llevo aquí tanto que no sé cuánto, pero nunca he llegado a la segunda torre.
+弃民: Podría irme en cualquier momento, como todos. Pero cada paso me vuelve más pesado, más lento.
+弃民: [question=01]Tardaría días en llegar al sitio más cercano. Mejor sigo descansando aquí.
+[choice]Tienes razón.[newtalk start=answer_reject_6_no_begin break=answer_reject_6_no_end]
+[choice]Inténtalo otra vez.[newtalk start=answer_reject_6_yes_begin break=answer_reject_6_yes_end]
+[title=reject_6_end]
+Goblin 6: opción 1
+[title=answer_reject_6_no_begin]
+弃民: Sí… Se está bien descansando. Solo… sentado… aquí. Qué fácil… Qué a gusto.
+[title=answer_reject_6_no_end]
+Goblin 6: opción 2
+[title=answer_reject_6_yes_begin]
+弃民: No… No sé… La gente que conozco quiere quedarse. Tal vez yo también deba hacerlo. Me lo pensaré.
+[title=answer_reject_6_yes_end]
+Goblin 7
+[title=reject_7_begin]
+弃民: Antes de que me arrancaran de allí para traerme a este mundo, qué feliz era sin ver nada de lo que pasaba a mi alrededor.
+弃民: Qué arrogancia hace falta para arrancar un alma de la nada, meterla en un cuerpo de carne y hueso y arrojar esa vida a esta trituradora.
+弃民: Mi pensamiento se estanca. Lo que llego a entender nunca basta. Quiero volver.
+[title=reject_7_end]
+Goblin 8
+[title=reject_8_begin]
+弃民: ¿De verdad no queda nada delante? Siempre lo mismo, una vez tras otra. No puede ser… No me lo creo.
+弃民: Tiene que haber algo más que buscar ahí fuera. Esto no puede ser todo. No aguanto más. Duele demasiado.
+弃民: [question=02]¿Qué he hecho mal?
+[choice]Todo.[newtalk start=answer_reject_8_no_begin break=answer_reject_8_no_end]
+[choice]Sigue intentándolo.[newtalk start=answer_reject_8_yes_begin break=answer_reject_8_yes_end]
+[title=reject_8_end]
+Goblin 8: opción 1
+[title=answer_reject_8_no_begin]
+弃民: No puede ser… Solo hice lo que había aprendido, lo que ya conocía…
+弃民: Si todo está mal, yo… no sé qué más puedo hacer. Tengo que pensarlo bien.
+[title=answer_reject_8_no_end]
+Goblin 8: opción 2
+[title=answer_reject_8_yes_begin]
+弃民: ¿D-de verdad lo crees? Puedo… Lo haré. Aunque tarde meses, años o décadas, llegaré adonde quiero ir.
+弃民: G-gracias por decirlo.
+[title=answer_reject_8_yes_end]
+Ángeles cúbicos
+Guardián inferior
+[title=Gatekeeper_0_begin]
+守门者: Ha llegado la anomalía. Soy el intermediario. Hemos presenciado todo tu avance.
+守门者: Pero tu viaje no ha terminado. Tienes delante <color=#e0d33f><b>tres pilares que tú has forjado</b></color>.
+守门者: En algún rincón de este sueño hay una salida. Solo existe para ti. Te llama.
+守门者: [question=0]¿Te quedas o sigues adelante? Tú decides.
+[choice]Seguir adelante.[newtalk start=answer_cube0_yes_begin break=answer_cube0_yes_end]
+[choice]Quedarme.[newtalk start=answer_cube0_no_begin break=answer_cube0_no_end]
+[title=Gatekeeper_0_end]
+[title=answer_cube0_yes_begin]
+守门者: Parte ya. Sube a los <color=#e0d33f><b>tres pilares</b></color> que se alzan ante ti.[event=0]
+[title=answer_cube0_yes_end]
+[title=answer_cube0_no_begin]
+守门者: Sufrirás con nosotros.
+[title=answer_cube0_no_end]
+Guardián intermedio
+[title=Gatekeeper_1_begin]
+守门者: Todos fuimos soñadores. Recuerdos de la familia, apego a lo material, reinos en el cielo.
+守门者: Después vino la pesadilla y no cesó. Hoy vivimos en un mundo caótico hecho de pedazos del pasado.
+守门者: Lamento que hayas ido a parar a este desbarajuste. No perteneces aquí.
+守门者: [question=1]¿Te quedas o sigues adelante? Tú decides.
+[choice]Seguir adelante.[newtalk start=answer_cube1_yes_begin break=answer_cube1_yes_end]
+[choice]Quedarme.[newtalk start=answer_cube1_no_begin break=answer_cube1_no_end]
+[title=Gatekeeper_1_end]
+[title=answer_cube1_yes_begin]
+守门者: Muchos de los nuestros habrían dado cualquier cosa por poder elegirlo. Parte ya.[event=1]
+[title=answer_cube1_yes_end]
+[title=answer_cube1_no_begin]
+守门者: Sufrirás con nosotros.
+[title=answer_cube1_no_end]
+Guardián superior
+[title=Gatekeeper_2_begin]
+守门者: Mue-ve… los… cubos…
+守门者: Pre… párate… para el… final…
+[title=Gatekeeper_2_end]
+[title=Gatekeeper_3_begin]
+守门者: [question=2]¿Quedarte… o irte…?
+[choice]Irme.[newtalk start=answer_cube2_yes_begin break=answer_cube2_yes_end]
+[choice]Quedarme.[newtalk start=answer_cube2_no_begin break=answer_cube2_no_end]
+[title=Gatekeeper_3_end]
+[title=answer_cube2_yes_begin]
+守门者: Ve… te…
+守门者: A… diós.[event=5]
+[title=answer_cube2_yes_end]
+[title=answer_cube2_no_begin]
+守门者: Su… fre…
+[title=answer_cube2_no_end]
+Cubo de la cima
+[title=Cube_0_begin]
+[question=3]¿Activar el cubo?
+[choice]Sí.[newtalk start=answer_cube3_yes_begin break=answer_cube3_yes_end]
+[choice]No.[newtalk start=answer_cube3_no_begin break=answer_cube3_no_end]
+[title=Cube_0_end]
+[title=answer_cube3_yes_begin]
+Has activado el cubo. Puedes seguir. [event=2]
+[title=answer_cube3_yes_end]
+[title=answer_cube3_no_begin]
+El cubo sigue inactivo.
+[title=answer_cube3_no_end]
+Rey gigante de los ángeles
+[title=angel_big_0_begin]
+???: No temas, Soñador. Te he estado esperando. Todos los habitantes de este sueño y de los mundos anteriores te esperan.
+???: Sabemos que vienes de lejos, que has superado obstáculos. Unos insignificantes, otros tediosos, muchos espantosos. Todos formaban parte del camino.
+???: Aquí está lo último que buscas. Lleva aquí desde el principio de los tiempos. Cuando lo tengas en las manos, tu viaje habrá llegado a su fin.
+???: [question=4]Si deseas respuestas, puedo aclarar todas tus dudas.
+[choice]¿Qué eres?[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]¿Qué estoy buscando?[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]¿Dónde está Gogi?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=angel_big_0_end]
+Ángel: opción 1
+[title=answer_angel_1_begin]
+???: Tengo muchos nombres. Observador. Regente. Guardián. Profeta de la creación.
+???: Todo cuanto ha sucedido hasta hoy ha seguido el curso que dictó de antemano mi sola voluntad.
+???: [question=5]Tus actos, tus elecciones y las vidas en las que has dejado huella te han guiado hasta aquí. Para bien o para mal, es tu destino.
+[choice]¿Qué estoy buscando?[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]¿Dónde está Gogi?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_1_end]
+Ángel: opción 2
+[title=answer_angel_2_begin]
+???: Buscas recomponer el Cristal de los Sueños del vacío. Llevas buscándolo más tiempo del que puedas imaginar. Reunir sus partes es la clave de todo.
+???: [question=6]El último fragmento está intacto. Nadie lo ha tocado desde que llegó aquí. Pero no solo tú lo buscas.
+[choice]¿Qué eres?[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]¿Dónde está Gogi?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_2_end]
+Ángel: opción 3
+[title=answer_angel_3_begin]
+???: El guardián del sueño vive. Su cuerpo lleva mucho tiempo sumido en un sueño profundo. Nada puede despertarlo.
+???: Por eso le quedan pocas fuerzas para resistir a las pesadillas. Debes liberarlo antes de que este mundo se derrumbe y caiga en la oscuridad.
+???: [question=7]Te queda poco tiempo, Soñador. Cuanto más tardes en recomponer el cristal, más terribles serán las pesadillas.
+[choice]¿Qué eres?[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]¿Qué estoy buscando?[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_3_end]
+Ángel: opción 4
+[title=answer_angel_4_begin]
+???: Escúchame bien, Soñador. Al dar el último paso del viaje, no olvides cuanto te ha costado llegar hasta aquí.
+???: Sin ti, estos mundos seguirán deformándose hasta volverse horrores sin remedio. Tú eres la cerradura. El fragmento es la llave.
+???: Debo irme. Te espera la última pieza del rompecabezas. La luz te mostrará el camino.
+???: Este es mi último mensaje. Nos encontraremos en otra vida, en otro sueño.
+???: Adiós.
+[title=answer_angel_4_end]

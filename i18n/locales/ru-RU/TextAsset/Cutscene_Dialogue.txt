@@ -1,0 +1,115 @@
+CUTSCENE DIALOGUE HYPNAGOGIA 2
+Angel intro
+[title=angel_0_begin]
+Вот ты и здесь.
+[title=angel_0_end]
+[title=angel_1_begin]
+Мы так долго ждали.
+[title=angel_1_end]
+[title=angel_2_begin]
+Теперь тебе придётся немного подождать.
+[title=angel_2_end]
+[title=angel_3_begin]
+Ты нужен нам сильнее, чем думаешь.
+[title=angel_3_end]
+[title=angel_4_begin]
+От тебя требуется только одно:
+[title=angel_4_end]
+[title=angel_5_begin]
+<b>Усни.</b>
+[title=angel_5_end]
+Cutscene hub intro
+[title=avatar_0_begin]
+О? У нас гости…
+[title=avatar_0_end]
+Cutscene Gogi Outro
+[title=demon_0_begin]
+[jitter=5 angle=0]А ты занозой оказался. Настоящей.[/jitter]
+[title=demon_0_end]
+[title=demon_1_begin]
+[jitter=5 angle=0]В Страну снов тебе больше не вернуться.[/jitter]
+[title=demon_1_end]
+Cutscene Final part 0
+[title=hypno_00_begin]
+Твоя роль сыграна. Прочь.
+[title=hypno_00_end]
+[title=hypno_0_begin]
+Сила Страны снов… Наконец-то моя.
+[title=hypno_0_end]
+[title=hypno_1_begin]
+Что?! Как это?!
+[title=hypno_1_end]
+[title=hypno_2_begin]
+Этого… не может быть! Ты же был запечатан!
+[title=hypno_2_end]
+[title=gogi_0_begin]
+Твоя скверна не властна над кристаллом снов.
+[title=gogi_0_end]
+[title=hypno_3_begin]
+Ха-ха-ха… Глупцы. Тяните сколько угодно. Конец один.
+[title=hypno_3_end]
+[title=hypno_33_begin]
+А теперь… вы все [jitter=4 angle=0]умрёте.[/jitter]
+[title=hypno_33_end]
+Cutscene Final part 1
+[title=hypno_4_begin]
+Надо было раздавить тебя ещё тогда.
+[title=hypno_4_end]
+[title=hypno_5_begin]
+Покончу с тобой, и кошмары захватят всю Страну снов.
+[title=hypno_5_end]
+[title=mimic_0_begin]
+Хи-хи! Запереть вас здесь оказалось проще простого! Теперь вы оба…
+[title=mimic_0_end]
+[title=hypno_6_begin]
+<b>Ты…!</b>
+[title=hypno_6_end]
+[title=hypno_7_begin]
+Бесполезная дрянь! Я велела принести мне осколки!
+[title=hypno_7_end]
+[title=mimic_1_begin]
+Н-но… я думал, вы сказали, что нужно только…
+[title=mimic_1_end]
+[title=hypno_77_begin]
+<b>Идиот.</b>
+[title=hypno_77_end]
+[title=hypno_8_begin]
+Ты меня подвёл. Никчёмное подобие!
+[title=hypno_8_end]
+[title=mimic_2_begin]
+П-погодите! Нет!
+[title=mimic_2_end]
+[title=gogi_1_begin]
+Это, по-твоему, рай?!
+[title=gogi_1_end]
+[title=gogi_11_begin]
+Сны священны. Ты не имеешь права здесь быть…
+[title=gogi_11_end]
+[title=hypno_9_begin]
+<i>Что ты сказал?</i> Не имею права быть?\nТебе и невдомёк, что значит «быть».
+[title=hypno_9_end]
+[title=hypno_98_begin]
+Разве не <i>я</i> дала Сновидцу смысл?\n<i>Цель</i>? Путь, у которого есть конец?
+[title=hypno_98_end]
+[title=hypno_99_begin]
+Я то равновесие, в котором этот жалкий мир так нуждается…
+[title=hypno_99_end]
+[title=hypno_10_begin]
+…а теперь посмотрим, есть ли у меня право <i>здесь быть</i>.
+[title=hypno_10_end]
+Cutscene Final part 2
+[title=hypno_11_begin]
+Жалкий дурак. Таким он и сдох.\nДо последнего защищал то убожество, что вы называете <i>сном</i>.
+[title=hypno_11_end]
+[title=hypno_12_begin]
+А теперь… твоя душа навечно останется в моём мире.
+[title=hypno_12_end]
+[title=hypno_13_begin]
+Нет… Меня не уничтожить.\nКошмар вам не убить.
+[title=hypno_13_end]
+[title=gogi_2_begin]
+Не печалься, спящий.
+[title=gogi_2_end]
+[title=gogi_3_begin]
+Я буду… всегда беречь тебя…
+[title=gogi_3_end]

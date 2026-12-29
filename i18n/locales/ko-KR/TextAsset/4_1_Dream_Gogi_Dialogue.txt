@@ -1,0 +1,67 @@
+고기의 시련 대화
+꿈의 수정 · 임무 전
+[title=gem_int0_begin]
+오래전에 잃어버린 <color=#03cffc><b>꿈의 수정</b></color>… 잠잠해져 힘을 잃었다.
+다른 곳, 다른 시간에서 온 또 하나의 꿈 짓는 이. 꿈의 자유를 되찾는 길은 순수한 두 길 사이에 숨었다.
+[title=gem_int0_end]
+오른쪽 꿈의 수정
+[title=gem_right0_begin]
+거센 악몽이 갉아먹은 <color=#03cffc><b>꿈의 수정</b></color>.
+수많은 뜬눈의 밤은 여기서 비롯되었다. 꿈은 현실과 뒤엉키고, 현실은 꿈에 녹아들었다.
+살고자 하는 뜻은 진작 닳아 없어졌다. 하지만 다시 순수해질 수는 있다.
+[question=0]이 수정을 정화할까?
+[choice]정화한다.[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]정화하지 않는다.[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_end]
+오른쪽 꿈의 수정 · 수락
+[title=gem_right0_yes_begin]
+온 힘을 쏟아 수정을 정화했다. 회복까지는 시간이 걸린다.[event=0]
+[title=gem_right0_yes_end]
+오른쪽 꿈의 수정 · 거절
+[title=gem_right0_no_begin]
+잠식된 수정에서 펄쩍 물러났다.[event=2]
+[title=gem_right0_no_end]
+오른쪽 꿈의 수정 · 반복
+[title=gem_right0_repeat_begin]
+[question=0]이 수정을 정화할까?
+[choice]정화한다.[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]정화하지 않는다.[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_repeat_end]
+왼쪽 꿈의 수정
+[title=gem_left0_begin]
+금이 간 채 버려진 <color=#03cffc><b>꿈의 수정</b></color>. 홀로 남았고, 생기는 느껴지지 않는다.
+한때 사람들에게 한없는 사랑과 기쁨을 주었으나 이제는 슬픔만 남았다.
+텅 빈 껍데기 깊은 곳에 희망의 불씨가 어렴풋이 남아 있다. 그 영혼의 빛을 되찾을 수 있을 것이다.
+[question=0]이 수정을 정화할까?
+[choice]정화한다.[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]정화하지 않는다.[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_end]
+왼쪽 꿈의 수정 · 수락
+[title=gem_left0_yes_begin]
+온 힘을 쏟아 수정을 정화했다. 회복까지는 시간이 걸린다.[event=1]
+[title=gem_left0_yes_end]
+왼쪽 꿈의 수정 · 거절
+[title=gem_left0_no_begin]
+잠식된 수정에서 펄쩍 물러났다.[event=3]
+[title=gem_left0_no_end]
+왼쪽 꿈의 수정 · 반복
+[title=gem_left0_repeat_begin]
+[question=0]이 수정을 정화할까?
+[choice]정화한다.[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]정화하지 않는다.[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_repeat_end]
+꿈의 수정 · 임무 후
+[title=gem_int1_begin]
+<color=#03cffc><b>꿈의 수정</b></color>이 다시 희미하게 뛴다. 온전히 회복하려면 아주 오랜 시간이 필요하다.
+생기를 되찾은 수정은 이 위태로운 곳을 떠나 집으로 향한다. 아마 너도 그런 길을 걷게 될 것이다.
+[title=gem_int1_end]
+악마 석상
+[title=statue_begin]
+다시 꿈꾸고 싶지 않은 모든 것을 새긴 기념비. 악몽이 되어 돌아오는 것들이 새겨져 있다.
+네 야망과 환상과 영감을 빼앗으려 한다… 그 욕망은 영원히 채워지지 않으리라.
+[title=statue_end]
+거울
+[title=mirror_begin]
+네가 너라고 여기는 모습이 비친다. 하지만 정말 너일까? 거울 맞은편에는 무엇이 숨어 있을까?
+엇갈린 시간선에 놓인 평행 세계. 한쪽 끝은 현실, 다른 쪽은 악몽. \n진짜 너 자신과 마주하라.
+[title=mirror_end]

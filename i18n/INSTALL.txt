@@ -1,0 +1,22 @@
+Hypnagogia: Boundless Dreams / 无限之梦
+Windows Steam 多语言补丁 / Windows Steam multilingual patch
+
+1. 退出游戏。不要把 ZIP 解压到游戏目录。不用安装系统字体。
+2. 完整解压后双击 DreamLanguages.bat，输入数字并选择含游戏 EXE 的目录。
+3. 安装成功后从 Steam 启动。F8 开关环境声音提示。
+4. 想切换语言，重新运行同一个 BAT。选 0 还原原版 DLL。
+   装过 v0.3 等替换游戏资源的旧版补丁，请用 Steam 校验文件还原旧资源。
+
+简体中文为原 v0.4.4，新增语言是测试翻译，仅提供大致翻译。
+如果发现漏译、不顺、显示异常，请附图和关卡在此反馈：
+https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/issues
+
+Quit the game, extract the whole ZIP outside the game directory, and run
+DreamLanguages.bat. Choose a number and select the folder that contains the
+game EXE. Launch from Steam. F8 toggles ambient sound captions.
+Run the same BAT to switch languages or restore original DLLs (option 0).
+If you used an older asset-replacement patch, verify game files through Steam.
+
+Simplified Chinese is the unchanged v0.4.4 payload. Added translations are
+experimental. Some baked-in artwork/video text remains English. This package
+contains no game copy, recorded dialogue, or music.

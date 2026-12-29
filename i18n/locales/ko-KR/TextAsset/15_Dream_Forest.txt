@@ -1,0 +1,585 @@
+15_Dream_Forest Dialogue
+NOTES
+- 떠다니는 해골, 이름은 샬람? 길잡이 역할? 작은 야생 고블린으로 할 수도 있다. 불타는 해골을 머리에 얹은 작은 고블린이라든가.
+- 괴상한 문은 사람 형태의 돌 골렘이다. 이름은 테라(Thera).
+- 도전 방마다 전용 문 NPC? 잰던, 아비던, 언던, 루던.
+- 대화는 전반적으로 간결하게. NPC 대사와 퍼즐 힌트만 조금 넣기.
+- 整体剧情设定: 플레이어가 괴상한 문 골렘의 꿈에 들어왔다. 그녀가 플레이어에게 도움을 부탁한다.
+- 괴상한 문이 뿌리에 얽혀 중앙 뜰 포털을 막고 있다. 도전 방을 하나 완료할 때마다 뿌리가 하나씩 없어지고 대사도 바뀐다.
+- 도전 방 끝마다 룬 구슬이 나타난다. 중앙 뜰로 가져와야 한다.
+- 도전 방에는 점프 액션, 함정 문, 구슬을 이용하는 퍼즐과 방마다 고유한 수수께끼 하나를 넣는다.
+- 挑战房间1: 기본적인 발판 점프와 이동 발판.
+
+PICKUPS
+[title=pickup_hookshot_begin]
+상자에서 <color=#fcba03><b>갈고리</b></color>를 발견했다!
+X 키나 RB를 눌러 특정 벽면의 고리에 걸 수 있다.
+[title=pickup_hookshot_end]
+
+[title=pickup_map_begin]
+상자에서 <color=#fcba03><b>미로 지도</b></color>를 발견했다!
+F 키나 뒤로 버튼으로 지도를 켜고 끌 수 있다. 이젠 길 잃을 일 없겠지!
+[title=pickup_map_end]
+
+[title=pickup_ring0_begin]
+지금까지 봤던 것과는 딴판인 큼직하고 화려한 보물 상자가 놓여 있다.
+[question=50]열어 볼까?
+[choice]열어 본다.[newtalk start=ring0_yes_begin break=ring0_yes_end]
+[choice]그만둔다.[newtalk start=ring0_no_begin break=ring0_no_end]
+[title=pickup_ring0_end]
+
+[title=ring0_yes_begin]
+상자를 열어 본다.[event=9]
+[title=ring0_yes_end]
+
+[title=ring0_no_begin]
+상자를 건드리지 않았다.[event=10]
+[title=ring0_no_end]
+
+[title=pickup_ring1_begin]
+상자 안에 <color=#00b3ff><b>무지갯빛 성물</b></color>이 들어 있다.
+형형색색의 광석으로 만든 아름다운 반지다. 눈이 부실 정도로 에너지가 빛난다.
+너무 커서 손가락에 낄 수는 없지만 챙겨 두었다.
+[title=pickup_ring1_end]
+
+[title=pickup_bomb_begin]
+상자에서 <color=#fcba03><b>체리 폭탄</b></color>을 발견했다!
+R 키나 왼쪽 스틱 버튼을 눌러 던지면 4초 뒤 터진다. \n<color=#ff0000><b>경고</b></color> - 먹지 말 것.
+[title=pickup_bomb_end]
+
+[title=pickup_vinebomb_begin]
+상자에서 <color=#42f563><b>오리 폭탄</b></color>을 발견했다! 강력하다!
+R 키나 왼쪽 스틱 버튼으로 집속 폭탄을 던지면 4초 뒤 터진다. \n<color=#fcba03><b>참고</b></color> - 진짜 오리가 아님.
+[title=pickup_vinebomb_end]
+
+[title=pickup_key_white_begin]
+상자에서 <color=#81aee6><b>은 열쇠</b></color>를 발견했다!
+이 열쇠로 은 자물쇠를 <b>하나</b> 열 수 있다.
+[title=pickup_key_white_end]
+
+[title=pickup_key_gallery_begin]
+상자에서 <color=#ff00d0><b>수수께끼의 열쇠</b></color>를 발견했다!
+대체 뭘 여는 열쇠일까?
+[title=pickup_key_gallery_end]
+
+ROUND 1
+GALLERY DOOR
+[title=door_gallery_begin]
+흔들거리는 철창문에 특이한 자물쇠가 달려 있다.
+[title=door_gallery_end]
+
+MID-ROOM
+[title=golem_0_begin]
+???: 으, 어떻게 들어가지? 나보다 작은 녀석이 도와주면 좋을 텐데…
+[title=golem_0_end]
+
+[title=golem_1_begin]
+???: 응? 거기 누구야?[event=11]
+???: 뭐, 뭐야? 너… 숲에서 만났던 그 녀석! 여기서 뭐 해?!
+???: 나한테 작업 걸더니 이젠 내 <b>꿈</b>까지 쳐들어와? 너 미쳤어?![event=12]
+???: 아, 알겠다. 내가 머릿속에서 안 떠나지? 그런데 이건 너무 수상한데. <i>엄청나게 수상해</i>. 그래, 나야. 틀림없다고.
+???: 쯧, 남의 사생활 존중하는 법은 안 배웠어? 됐어. 너랑 이러고 있을 시간 없어. 할 일이 있거든.
+???: [question=0]그런데… 마침 잘 왔네. 귀찮은 일 하나만 도와줄 수 있을 것 같은데…
+[choice]뭘 도와줘?[newtalk start=golem_yes0_begin break=golem_yes0_end]
+[choice]됐어, 고마워.[newtalk start=golem_no0_begin break=golem_no0_end]
+[title=golem_1_end]
+
+[title=golem_yes0_begin]
+???: 하! 관심 있을 줄 알았어. 여기까지 들어온 게 내 관심이나 끌려고 그런 건 아닐 테니까.[newtalk start=golem_2_begin break=golem_2_end]
+[title=golem_yes0_end]
+
+[title=golem_no0_begin]
+???: 쯧. 잘 들어. 너도 나도 여기 갇혔거든. 앞으로 가는 수밖에 없어. 그러니 일하는 <i>척이라도</i> 해 줄래?[newtalk start=golem_2_begin break=golem_2_end]
+[title=golem_no0_end]
+
+[title=golem_2_begin]
+???: 됐어. 이왕 같이 갇혔으니 통성명이나 하자. \n내 이름은 <color=#ed2d1f><b>테라</b></color>야.
+塞拉: [question=1]…너는?
+[choice]음… 어… 그러니까…[newtalk start=golem_answer0_begin break=golem_answer0_end]
+[choice]이름 없는 사람.[newtalk start=golem_answer1_begin break=golem_answer1_end]
+[choice](계속 작업을 건다)[newtalk start=golem_answer2_begin break=golem_answer2_end]
+[title=golem_2_end]
+
+[title=golem_answer0_begin]
+塞拉: 왜, 긴장해서 말도 안 나와? 내가 너를 이렇게 쩔쩔매게 할 줄이야. 그럴수록 내 콧대만 높아지는데.[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer0_end]
+
+[title=golem_answer1_begin]
+塞拉: 어머, 정말 <i>신비롭네</i>. 풀리지 않는 수수께끼인걸. 이제 그만 멋 부려. 안 속아.[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer1_end]
+
+[title=golem_answer2_begin]
+塞拉: 네 수작은 뻔히 알아. 그만 좀 해, 진부하니까. 우리 어른스럽게 굴자, 응?[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer2_end]
+
+[title=golem_3_begin]
+塞拉: 그래, 맘대로 해. 네가 누군지 꼭 알아야 하는 것도 아니니까. 예전처럼 불러 줄게. <i>별난 녀석</i>.
+塞拉: 들어 봐. 이 성스러운 사원이 어떤 힘에 흐트러졌어. 나는 여기서… <color=#00b3ff><b>귀중한 성물</b></color>을 찾고 있어.
+塞拉: 문마다 빌어먹게 좁아서 내 웅장한 몸이 통과를 못 해. 하지만 넌 딱 맞는 크기잖아. 그러니 좀 부탁할게.
+塞拉: 간단해. 앞쪽 중앙 뜰로 가야 하는데, 가는 길에 멍청하기 짝이 없는 퍼즐이 잔뜩 막고 있어. 알겠지?
+塞拉: …표정이 영 모르겠다는 얼굴이네. 에휴, 일단 이 문을 열고 여기로 돌아와. 너라면 하겠지.
+[title=golem_3_end]
+
+[title=golem_repeat0_begin]
+塞拉: 진심이야? 시작부터 벌써 길을 잃었어? 저쪽 방은 안 가 봤고?
+塞拉: <i>(앞으로 얼마나 고생할지 벌써 눈에 훤하네.)</i>
+[title=golem_repeat0_end]
+
+MID-ROOM -------- LEFT ROOM
+MID-ROOM -------- RIGHT ROOM
+
+ROUND 2
+[title=golem_4_begin]
+塞拉: 오, 오…! 벌써 열쇠를 찾을 줄이야… 제법인데? 나쁘지 않아.[event=12]
+塞拉: 그런데 있잖아. 느껴져. 중앙 뜰이 여기서 멀지 않은 것 같아.
+塞拉: 이 문은 내가 지나가기엔 너무 좁아. 다른 길로 돌아가야겠다.
+塞拉: 자, 너부터 가. 빨리, 여기서 둘 다 지루해 죽기 전에.
+[title=golem_4_end]
+
+[title=golem_4_repeat_begin]
+塞拉: 아, 그러고 보니… 네가 헤매는 동안 <color=#fcba03><b>지도</b></color>를 하나 주웠어.
+塞拉: [question=02]너한테 쓸모 있을 텐데. 가져갈래?
+[choice]줘.[newtalk start=golem_map0_yes_begin break=golem_map0_yes_end]
+[choice]됐어, 고마워.[newtalk start=golem_map0_no_begin break=golem_map0_no_end]
+[title=golem_4_repeat_end]
+
+[title=golem_map0_no_begin]
+塞拉: 흥. 필요 없을 거라 생각하는 모양이지? 난 신경도 안 써…
+塞拉: …라고 할 줄 알았지.
+塞拉: 쯧, 네 맘대로 해. 손해 보는 건 너니까. 생각 바뀌면 말해.
+[title=golem_map0_no_end]
+
+[title=golem_map0_yes_begin]
+塞拉: 어어, 성격 급하긴. 잠깐 기다려. 수수께끼 하나만 풀어 봐.
+塞拉: 맞히면 바로 줄게. 그런데 틀리면…
+塞拉: …이건 내 거야![newtalk start=golem_map1_begin break=golem_map1_end]
+[title=golem_map0_yes_end]
+
+[title=golem_map1_begin]
+塞拉: 잘 들어. 이 정도는 어렵지 않겠지?
+塞拉: [question=03]<b>POST</b>가 1234에 대응하고… \n…<b>FLIRT</b>가 56784에 대응한다면… \n…<b>FROST</b>는 무엇에 대응할까?
+[choice]58243[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[choice]58234[newtalk start=map_answer_correct_begin break=map_answer_correct_end]
+[choice]52384[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[choice]43285[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[title=golem_map1_end]
+
+[title=map_answer_wrong_begin]
+塞拉: 흐음…[event=8]
+塞拉: 틀렸어. 용기는 가상하네! 이런 쉬운 수수께끼는 잘 풀 줄 알았는데.
+塞拉: 아쉽게 됐다… 이 귀여운 물건은 이제 내 거네! 헤헤헤.[event=5]
+[title=map_answer_wrong_end]
+
+[title=map_answer_correct_begin]
+塞拉: 흐음…[event=7]
+塞拉: 와, 진짜 맞혔네! 쯧, 내가 문제를 참 못 내는구나.
+塞拉: 네가 이겼어. 약속은 약속이니까, 가져가.
+塞拉: 저쪽 큰 보물 상자에 들어 있어. 힘내, 별난 녀석.[event=6]
+[title=map_answer_correct_end]
+
+[title=golem_map_wrong_begin]
+塞拉: 길 잃었어? 흥. 그때 수수께끼에 맞혔으면 이럴 일도 없잖아.
+塞拉: 됐어, 지나간 일이니까. 인생이 다 그렇지. 너는 먼저 가. 나는 다른 길을 찾을게.
+[title=golem_map_wrong_end]
+
+[title=golem_map_correct_begin]
+塞拉: 그래, 그래, 알았어. 겨우 수수께끼 하나 맞혔다고 그렇게 자랑할 일이야?
+塞拉: 어서 가 봐. 이따 보자.
+[title=golem_map_correct_end]
+
+ROUND 3
+SHADOW ROOM
+[title=shadowroom_0_begin]
+세월의 흔적이 묻어나는 오래된 명판이 서 있다. \n새겨진 글귀는…
+“운명의 길은 어제 <color=#ebc934><b>묻은 열 개의 파편</b></color>으로 놓이리라.”
+[title=shadowroom_0_end]
+
+BOULDER
+[title=boulder_0_begin]
+위쪽 바위벽에서 떨어진 듯한 거대한 바위가 앞을 가로막고 있다.
+달리 돌아갈 길은 없어 보인다…[event=0]
+[title=boulder_0_end]
+
+[title=golem_boulder0_begin]
+塞拉: 어이, 별난 녀석!
+塞拉: 하하! 설마 돌덩이 하나 때문에 막혔어? 에휴, 너 참 답 없다![event=0]
+塞拉: 비켜 봐! 내가 할 테니까…
+[title=golem_boulder0_end]
+
+[title=golem_boulder1_begin]
+塞拉: 봤지? 다리 힘으로 하는 거야. 다행이지? 내가 여기서 힘쓰는 일을 해 주니까.[event=0]
+塞拉: 따, 딱히 네가 좋아서 도와준 건 아니고…
+塞拉: 자… 계속 가자. 뜰이 저 앞에 있어.[event=1]
+[title=golem_boulder1_end]
+
+COURTYARD
+[title=golem_5_begin]
+塞拉: 큰일이네…
+[title=golem_5_end]
+
+[title=golem_6_begin]
+塞拉: 이 나무는… <color=#fcba03><b>생명의 나무</b></color>야. 꿈 세계에 아주 중요한 존재지.
+塞拉: 최근에 일어난 일들로 색을 잃고 자라지 못하게 됐어. 가엾어라…[event=0][newtalk start=golem_6_1_begin break=golem_6_1_end]
+[title=golem_6_end]
+
+[title=golem_6_1_begin]
+塞拉: [question=2]이 나무를 낫게 해 줘야 해. 하지만 나는… 곁을 지켜야 하거든. 나 혼자서는 못 해.
+[choice]도와줄게.[newtalk start=golem_6_yes_begin break=golem_6_yes_end]
+[choice]내 알 바 아니야.[newtalk start=golem_6_no_begin break=golem_6_no_end]
+[title=golem_6_1_end]
+
+[title=golem_6_no_begin]
+塞拉: 와, 어쩜 그렇게 <i>매정해</i>? 죄 없는 생명이 고통받는데 못 본 척하다니, 너무 잔인하잖아.
+塞拉: 그러면 내 마음 못 얻을걸. 어차피 갈 데도 없으니 다시 생각해 봐.[event=1]
+[title=golem_6_no_end]
+
+[title=golem_6_yes_begin]
+塞拉: 도와주겠다고? 용감한 기사라도 된 거야? 그래, 조금 의외인데.
+塞拉: [question=3]하긴 여기까지 왔으니 이상할 것도 없지. 너한텐 진짜 모험가다운 면이 있어.
+[choice]어, 그게…[newtalk start=golem_7_0_begin break=golem_7_0_end]
+[choice]당연하지.[newtalk start=golem_7_1_begin break=golem_7_1_end]
+[title=golem_6_yes_end]
+
+[title=golem_7_0_begin]
+塞拉: 아유, 겸손 떨긴! 평소에도 칭찬받는 걸 그렇게 싫어해?[newtalk start=golem_7_begin break=golem_7_end]
+[title=golem_7_0_end]
+
+[title=golem_7_1_begin]
+塞拉: 이제 허세는 그만. 너무 자신만만하면 언젠가 큰코다쳐.[newtalk start=golem_7_begin break=golem_7_end]
+[title=golem_7_1_end]
+
+[title=golem_7_begin]
+塞拉: 그래, 그래. 잘 들어. 나한테는 정말 중요한 일이야. 그 <color=#00b3ff><b>성물</b></color>을 꼭 찾아야 해. <color=#fcba03><b>생명의 나무</b></color>를 치료하는 게 첫 단계고.
+塞拉: 이제 네 모험가 솜씨를 또 보여 줄 때야. 사원 주변을 돌아보며 단서를 찾아 줘.
+塞拉: 나는 여기 남아서 <color=#fcba03><b>생명의 나무</b></color>를 지킬게.[event=2]
+[title=golem_7_end]
+
+REPEAT
+[title=golem_6_1_repeat_begin]
+塞拉: 쯧, 또 너야? 마음 바뀌었어? <color=#fcba03><b>생명의 나무</b></color>는 아직 도움을 기다리고 있는데.
+塞拉: [question=22]이 나무를 낫게 해 줘야 해. 하지만 나는… 곁을 지켜야 하거든. 나 혼자서는 못 해.
+[choice]도와줄게.[newtalk start=golem_6_yes1_begin break=golem_6_yes1_end]
+[choice]내 알 바 아니야.[newtalk start=golem_6_no1_begin break=golem_6_no1_end]
+[title=golem_6_1_repeat_end]
+
+[title=golem_6_no1_begin]
+塞拉: 그러면 내 마음 못 얻을걸. 어차피 갈 데도 없으니 다시 생각해 봐.
+[title=golem_6_no1_end]
+
+[title=golem_6_yes1_begin]
+塞拉: 도와주겠다고? 용감한 기사라도 된 거야? 그래, 조금 의외인데.
+塞拉: [question=33]하긴 여기까지 왔으니 이상할 것도 없지. 너한텐 진짜 모험가다운 기질이 있어.
+[choice]어, 그게…[newtalk start=golem_7_0_begin break=golem_7_0_end]
+[choice]당연하지.[newtalk start=golem_7_1_begin break=golem_7_1_end]
+[title=golem_6_yes1_end]
+
+[title=golem_7_2_begin]
+塞拉: 아유, 겸손 떨긴. 가끔 칭찬 좀 받으면 어때? 참나.[newtalk start=golem_77_begin break=golem_77_end]
+[title=golem_7_2_end]
+
+[title=golem_7_3_begin]
+塞拉: 이제 허세는 그만. 너무 자신만만하면 언젠가 큰코다쳐.[newtalk start=golem_77_begin break=golem_77_end]
+[title=golem_7_3_end]
+
+[title=golem_77_begin]
+塞拉: 그래, 그래. 잘 들어. 나한테는 정말 중요한 일이야. 그 <color=#00b3ff><b>성물</b></color>을 꼭 찾아야 해. <color=#fcba03><b>생명의 나무</b></color>를 치료하는 게 첫 단계고.
+塞拉: 이제 네 모험가 솜씨를 또 보여 줄 때야. 사원 주변을 돌아보며 단서를 찾아 줘.
+塞拉: 나는 여기 남아서 <color=#fcba03><b>생명의 나무</b></color>를 지킬게.[event=1]
+[title=golem_77_end]
+
+[title=golem_7_repeat_begin]
+塞拉: 또 길 잃었어? 포기하지 마. 거의 다 풀었어. 같이 힘내자.
+[title=golem_7_repeat_end]
+
+ROUND 4 BALL 1
+[title=plaque_redroom_begin]
+세월의 흔적이 묻어나는 오래된 명판이 서 있다. \n새겨진 글귀는…
+“세 가지 색과 모양, <color=#ebc934><b>엇갈려 놓으라</b></color>. 성물이 제자리에 들면 잃은 길이 다시 보이리라.”
+[title=plaque_redroom_end]
+
+TALKHOLDER
+[title=golem_8_0_begin]
+塞拉: 저기 봐, 봐! 네가 해낸 일이 효과가 있어! <color=#fcba03><b>생명의 나무</b></color>에 색이 돌아오고 있어!
+塞拉: 계속 힘내, 별난 녀석!
+[title=golem_8_0_end]
+
+TALKTRIGGER
+[title=golem_8_0_repeat_begin]
+塞拉: 첫 구슬을 되찾으니 <color=#fcba03><b>생명의 나무</b></color> 뿌리에 다시 영양분이 흐르는 모양이야.
+塞拉: 하지만 아직 약해. 나머지 구슬도 찾아 줘. 어서!
+[title=golem_8_0_repeat_end]
+
+ROUND 5 BALL 2
+[title=plaque_greenroom_begin]
+세월의 흔적이 묻어나는 오래된 명판이 서 있다. \n새겨진 글귀는…
+“<color=#ebc934><b>땅에 묻힌 세 받침대</b></color>가 점액 심연 깊이 잠든 돌을 깨우리라.”
+[title=plaque_greenroom_end]
+
+TALKHOLDER
+[title=golem_8_1_begin]
+塞拉: <color=#fcba03><b>생명의 나무</b></color>가 조금씩 생기를 되찾고 있어! 이제 절반이네.
+塞拉: 포기하지 마. 난 네가 할 수 있다고 믿어!
+[title=golem_8_1_end]
+
+TALKTRIGGER
+[title=golem_8_1_repeat_begin]
+塞拉: 기억이 시작된 이래 이 사원을 계속 꿈꿔 왔어. 하지만 내가 잃어버린 <color=#00b3ff><b>성물</b></color>은 찾을 수 없었지.
+塞拉: 내게는 더없이 소중한 물건이야. 여기서 찾을 수 있다면 드디어 과거를 내려놓을 수 있을 거야.
+[title=golem_8_1_repeat_end]
+
+ROUND 6 BALL 3
+[title=plaque_yellowroom_begin]
+세월의 흔적이 묻어나는 오래된 명판이 서 있다. \n새겨진 글귀는…
+“머리는 재빠르게, <color=#ebc934><b>발걸음은 바람처럼</b></color>. 산과 속도를 겨뤄 깊은 골짜기로 들어서라.”
+[title=plaque_yellowroom_end]
+
+TALKHOLDER
+[title=golem_8_2_begin]
+塞拉: <color=#fcba03><b>생명의 나무</b></color> 가지들이 거의 생기를 되찾았어!
+塞拉: 공기마저 차츰 맑고 밝아지는 게 느껴져.
+[title=golem_8_2_end]
+
+TALKTRIGGER
+[title=golem_8_2_repeat_begin]
+塞拉: 뜰의 그늘이 조금씩 걷히고 있어. 너 정말 대단해!
+塞拉: 하지만 아직 끝은 아니야… <color=#fcba03><b>생명의 나무</b></color>에게 마지막 한 걸음이 필요해.
+[title=golem_8_2_repeat_end]
+
+ROUND 7 ALL BALLS COLLECTED, CATHEDRAL
+[title=plaque_blueroom_begin]
+세월의 흔적이 묻어나는 오래된 명판이 서 있다. \n새겨진 글귀는…
+“사라졌다 나타나는 룬이 재회의 열쇠를 드러내리라. 얼어붙은 벗이 <color=#ebc934><b>길을 놓으리라</b></color>.”
+[title=plaque_blueroom_end]
+
+TALKHOLDER (TRIGGER CUTSCENE AFTER THIS)
+[title=golem_8_3_begin]
+塞拉: 해냈어! 봐, <color=#fcba03><b>생명의 나무</b></color>에 다시 잎이 무성해졌어![event=0]
+[title=golem_8_3_end]
+
+ROUND 8 --- CUTSCENE DIALOGUE
+[title=golem_cutscene0_begin]
+<color=#fcba03><b>생명의 나무</b></color>가 예전의 아름다움을 완전히 되찾았다.
+[title=golem_cutscene0_end]
+
+[title=golem_cutscene1_begin]
+나… 솔직히 하고 싶은 말이 있어. 사실 처음엔 별로 기대 안 했거든.
+[title=golem_cutscene1_end]
+
+[title=golem_cutscene2_begin]
+나 혼자서는 절대 못 할 일을 네가 해냈어. 너… 생각보다 그렇게 별난 건 아니네.
+[title=golem_cutscene2_end]
+
+[title=golem_cutscene22_begin]
+아휴, 이런 말을 잘 못 해서. 그러니까 내 말은…
+[title=golem_cutscene22_end]
+
+[title=golem_cutscene23_begin]
+아무도 이렇게 나를 도와준 적 없었어. 그러니까… 고마워.
+[title=golem_cutscene23_end]
+
+[title=golem_cutscene3_begin]
+이상하게도 네가 참 친근하게 느껴져. 평생 알고 지낸 사이처럼.
+[title=golem_cutscene3_end]
+
+[title=golem_cutscene4_begin]
+자, 이제 마지막 구간만 남았네.
+[title=golem_cutscene4_end]
+
+[title=golem_cutscene5_begin]
+잠깐, 이 나무 어떻게 된 거야? 아직 문이 얽혀 있어.
+[title=golem_cutscene5_end]
+
+[title=golem_cutscene6_begin]
+뭔가 더 필요한가 봐… 그 <color=#00b3ff><b>성물</b></color>. 맞다!
+[title=golem_cutscene6_end]
+
+[title=golem_cutscene7_begin]
+좋아, 마지막 하나야! 구슬들을 올려놓으면서 뭔가 달라졌을 거야.
+[title=golem_cutscene7_end]
+
+[title=golem_cutscene8_begin]
+분명 사원 어딘가에 성물이 있을 거야. 부탁할게!
+[title=golem_cutscene8_end]
+
+TALKTRIGGER (GOLEM WAITING IN FRONT OF TREE DOOR)
+[title=golem_wait_repeat_begin]
+塞拉: <color=#00b3ff><b>성물</b></color>을 찾았어? 분명 사원 안 어딘가에 있을 거야.
+塞拉: 나도 같이 가고 싶지만… <color=#fcba03><b>생명의 나무</b></color>가 아직 나더러 여기 있으라고 해.
+塞拉: 여기서 기다릴게.
+[title=golem_wait_repeat_end]
+
+RETURN TO TREE WITH RING
+[title=lifetree_0_begin]
+...
+<color=#fcba03><b>생명의 나무</b></color>에서 편안한 울림이 들려온다. 가슴에 따스함이 밀려든다.
+생명의 나무에 이끌리듯 <color=#00b3ff><b>무지갯빛 성물</b></color>이 은은히 빛난다.
+[title=lifetree_0_end]
+
+LOST WOODS
+[title=plaque_lostwoods_begin]
+세월의 흔적이 묻어나는 오래된 명판이 서 있다. \n새겨진 글귀는…
+“오직 <color=#ebc934><b>숲의 선율</b></color>을 따르는 이만이 진정한 운명을 엿보리라.”
+[title=plaque_lostwoods_end]
+
+FAIRY FOUNTAIN
+[title=fairy_0_begin]
+???: 안녕! 몹시 지친 꼬마가 왔네. 길을 잃은 모양이야!
+???: [question=00]있잖아, 길 잃었어? 그렇지?
+[choice]응, 길을 잃었어.[newtalk start=fairy_yes0_begin break=fairy_yes0_end]
+[choice]아니.[newtalk start=fairy_no0_begin break=fairy_no0_end]
+[title=fairy_0_end]
+
+[title=fairy_no0_begin]
+???: 흥, 거짓말쟁이! 거짓말쟁이! 저리 가!
+[title=fairy_no0_end]
+
+[title=fairy_yes0_begin]
+???: 아, 정말 길을 잃었구나? 놀랍지도 않아. 딱 봐도 자주 길을 잃게 생겼네.
+???: [question=01]그럼 하나만 더 물어볼게. 이리, 조금만 가까이 와…
+[choice]다가간다.[newtalk start=fairy_yes1_begin break=fairy_yes1_end]
+[choice]물러난다.[newtalk start=fairy_no1_begin break=fairy_no1_end]
+[title=fairy_yes0_end]
+
+[title=fairy_no1_begin]
+???: 흥, 재미없어! 재미없어!
+[title=fairy_no1_end]
+
+[title=fairy_yes1_begin]
+???: [question=02]<i>쉿, 쉿</i>… 조금 더 가까이…
+[choice]더 가까이 간다.[newtalk start=fairy_yes2_begin break=fairy_yes2_end]
+[choice]물러난다.[newtalk start=fairy_no1_begin break=fairy_no1_end]
+[title=fairy_yes1_end]
+
+[title=fairy_yes2_begin]
+???: <i>psst psst</i> ... [event=3]
+???: [question=03]…혹시 뭘 잃어버렸어?!!
+[choice]으, 응…[newtalk start=fairy_liar_begin break=fairy_liar_end]
+[choice]아, 아니…[newtalk start=fairy_true_begin break=fairy_true_end]
+[title=fairy_yes2_end]
+
+[title=fairy_liar_begin]
+???: 흥! 거짓말도 참 못하네! 거짓말쟁이가 제일 싫어!
+[title=fairy_liar_end]
+
+[title=fairy_true_begin]
+???: 헤헤, 안 잃어버린 거 알아. 네가 얼마나 정직한지 보려던 거야!
+???: 이렇게 정직하니까 상을 줘야겠네. 저쪽 상자에 든 건 이제 네 거야!
+???: 잔뜩 지친 것 같네. 푹 쉬어.[event=4]
+작은 요정이 살며시 입을 맞췄다. <color=#7deb34><b>마력 +15</b></color>를 얻었다. 적어도 그런 기분이 들었다.
+[title=fairy_true_end]
+
+/////// NEED TO COMPLETE
+GOLEM CHAPEL FINAL DIALOGUE
+[title=golem_final0_begin]
+塞拉: 드디어 왔구나… 끝까지 왔네. 모든 게 원래 모습으로 돌아갔어.
+塞拉: 네가 이곳에 들어온 게 우연은 아닐 줄 알았어. 그 모진 사원의 복도를 끝까지 지나왔다니… 정말 대단해.
+塞拉: 그토록 오랫동안 잃어버렸던 내 <color=#00b3ff><b>반지</b></color>를 찾다니… 나를 위해 그렇게 애써 줘서 정말 고마워.
+塞拉: 대나무 숲에서 잠깐 이야기했을 뿐인데, 평생 알고 지낸 것 같아.
+塞拉: 너에게는 말로 표현하기 힘든 무언가가 있어. 내가 더 좋은 사람이 되고 싶게 만드는 그런 것.
+塞拉: 처음부터 넌 다른 이들과 다르다고 느꼈어. 그래, 어쩌면 네가, 내가 기다렸던 바로 그 사람일지도 몰라…
+塞拉: 그래서… 알고 싶어… 네게 묻고 싶은 건…
+塞拉: [question=04]…나를 행복하게 해 줄 사람이 되어 줄래?
+[choice]좋아.[newtalk start=golem_good0_begin break=golem_good0_end]
+[choice]미안해.[newtalk start=golem_bad0_begin break=golem_bad0_end]
+[title=golem_final0_end]
+
+GOOD END
+[title=golem_good0_begin]
+<color=#00b3ff><b>성물</b></color>을 꺼냈다.[event=0]
+塞拉: 이 <color=#00b3ff><b>무지갯빛 반지</b></color>… 얼마나 오랫동안 꿈속에서 찾아 헤맸는지 말로 다 할 수 없어.[event=5]
+塞拉: 계속 기다렸지… 누군가 찾아 주기를. 드디어 그 사람이 나타났네.
+塞拉: 조금 별나기는 해도 괜찮아. 우리 모두 별난 구석이 있으니까.
+塞拉: 아직 네가 할 중요한 일이 많이 남았어. 구원을 기다리는 사람도 많고.[event=4]
+塞拉: 그저 네가 내 인생을 바꿨다는 것만 알았으면 해.
+塞拉: 덕분에 난 정말이지…
+塞拉: 행복해.[event=1]
+[title=golem_good0_end]
+
+BAD END
+[title=golem_bad0_begin]
+塞拉: 난…[event=2]
+塞拉: 괜찮아. 사과하지 마.
+塞拉: 미안해야 하는 사람은… 나야.
+塞拉: 바보 같았지. 그런 일이… 가능할 거라 생각하다니.
+塞拉: 이제 알겠어. 까닭 없이 그런 부담을 너한테 떠안기는 건 너무 불공평했어…
+塞拉: 아마 네게서 작은 빛을 본 것 같아. 네가 나를 행복하게 해 주고, 나를 온전하게 만들어 줄 줄 알았어.
+塞拉: 인생이란…
+塞拉: 참 우습네.
+塞拉: 지금도 나 자신을 속이고 싶어… 너는 그저 꿈일 뿐이라고.
+塞拉: 하지만 알아…
+塞拉: …우리 모두가 그저 꿈일 뿐이라는 걸.[event=3]
+[title=golem_bad0_end]
+
+GOOD ENDING AFTER SCENE
+[title=gardener_begin]
+나는 신경 쓰지 마. 오솔길 끝 작은 숲에서 누군가 기다리고 있어.
+꽃을 밟지는 말아 줘.
+[title=gardener_end]
+
+[title=elder_good0_begin]
+???: 어이쿠! 이게 누구야, 돌아왔구나.[event=0]
+莫雷尔镇长: 젊은이, 우린 자네가 못 돌아올 줄 알았네! 자네가 떠난 사이 많은 일이 바뀌었다네.
+莫雷尔镇长: 산 위 오래된 덤불 속에 그런 특별한 정원이 숨어 있었을 줄이야. 참 뜻밖의 일이었어.
+莫雷尔镇长: 그 안에서 아주 소중한 경험을 했겠구먼. 잘됐어, 정말 잘됐네.
+莫雷尔镇长: 아, 참! 그러고 보니 다른 탐험가가 부서진 <color=#03cffc><b>조각</b></color>을 가져왔는데, 뭔지 모르겠더군.
+莫雷尔镇长: 중요한 물건 같아서 자네 것일지도 모른다고 생각했어. 떠날 때 잊지 말고 가져가게.
+莫雷尔镇长: [question=97]자! 어떤가, 젊은이? 여정을 이어 갈 준비가 됐나?
+[choice]떠날게요![newtalk start=elder_good0_yes_begin break=elder_good0_yes_end]
+[choice]잠시만요.[newtalk start=elder_good0_no_begin break=elder_good0_no_end]
+[title=elder_good0_end]
+
+[title=elder_good0_yes_begin]
+莫雷尔镇长: 하, 잘 생각했네! 젊은이들의 넘치는 기운이 부럽구먼. 고개 들고 당당히 나아가게! 꼭 원하는 곳에 닿을 거야.
+莫雷尔镇长: 참, 그 조각은 내가 잘 고쳐 주겠네. 자네 손에 들어가면 이제 아무 일도 없겠지.
+莫雷尔镇长: 다시 만날 수 있기를 바라네. 잘 가게![event=2]
+[title=elder_good0_yes_end]
+
+[title=elder_good0_no_begin]
+莫雷尔镇长: 그럼, 그럼, 서두를 것 없네. 천천히 하게.[event=1]
+[title=elder_good0_no_end]
+
+[title=elder_good0_repeat_begin]
+莫雷尔镇长: 산들바람과 나무, 따뜻한 햇살… 우리가 스스로를 잘 돌보기만 하면 모든 게 더 아름답고 밝아지지 않겠나?
+莫雷尔镇长: [question=97]자! 어떤가, 젊은이? 여정을 이어 갈 준비가 됐나?
+[choice]떠날게요![newtalk start=elder_good0_yes_begin break=elder_good0_yes_end]
+[choice]잠시만요.[newtalk start=elder_good0_no_begin break=elder_good0_no_end]
+[title=elder_good0_repeat_end]
+
+BAD ENDING AFTER SCENE
+[title=statue_bad0_begin]
+세월의 흔적이 묻어나는 오래된 명판이 있다. 글자가 닳아 알아보기 힘들다.
+“그녀의 파편은 오래전에 사라졌으니, 세월의 상흔은 아물지 못하리라.
+아무도 찾지 않고, 돕지 않고, 사랑하지 않으니. 그녀의 <color=#03cffc><b>심장</b></color>을 바쳐 영원한 안식을 얻으리라.”[newtalk start=elder0_begin break=elder0_end]
+[title=statue_bad0_end]
+
+[title=elder0_begin]
+???: 아, 자네가 기억나는군… 젊은이.[event=0]
+???: 얼마나 시간이 지났는지는 모르겠으나, 처음 출발했던 곳에 돌아왔네.
+???: 기억하기로는… 자네가 그 덤불로 들어갔지. 그 뒤로 오랫동안 길을 잃었겠구먼.
+???: 하지만 주위를 보게. 길을 잃은 이는 자네만이 아닌 것 같네.
+???: 음. 어떤 사람에게는 아직 마주할 때가 아닌 일도 있겠지. 인생을 바꾸는 중대한 선택 같은 것 말일세.
+???: 그래도 괜찮네. 자네 앞에는 긴 길이 남아 있어. 누구나 앞으로 나아가며 또 다른 선택을 만나지.
+???: 문제는 어떤 결정이 정말로 모든 것을 바꿀 수 있느냐는 거야. 또 어떤 것이 진정으로 중요한지 어떻게 알 수 있을까?[event=1]
+???: [question=99]중요한 건 선택을 하고 계속 앞으로 가는 것이네. 자네는 어떻게 생각하나?
+[choice]제물을 바친다.[newtalk start=elder0_yes_begin break=elder0_yes_end]
+[choice]아무것도 하지 않는다.[newtalk start=elder0_no_begin break=elder0_no_end]
+[title=elder0_end]
+
+[title=elder0_yes_begin]
+받침대 위에 <color=#00b3ff><b>무지갯빛 성물</b></color>을 올렸다.[event=2]
+[title=elder0_yes_end]
+
+[title=elder0_no_begin]
+조금 더 돌아보기로 했다. 하지만 이제 무슨 할 일이 남아 있을까?[event=3]
+[title=elder0_no_end]
+
+[title=elder0_repeat_begin]
+???: 기억 속 푸르른 숲은 오래전에 시들어 버렸네. 여기엔 이제 남은 것이 없어.[event=1]
+???: [question=98]앞으로 나아가야 하네. 그래서 어떻게 하겠나?
+[choice]제물을 바친다.[newtalk start=elder0_yes_begin break=elder0_yes_end]
+[choice]조금 더 머무른다.[newtalk start=elder0_no_begin break=elder0_no_end]
+[title=elder0_repeat_end]
+
+[title=elder0_exit_begin]
+잘 가게, 젊은이…
+[title=elder0_exit_end]

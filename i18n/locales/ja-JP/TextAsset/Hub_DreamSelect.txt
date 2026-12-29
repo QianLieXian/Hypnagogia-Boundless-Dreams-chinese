@@ -1,0 +1,82 @@
+ステージ選択の会話
+[title=npc_0_begin]
+やあ、旅の方。夢を選ぶハブへようこそ。
+メインルートで訪れた夢なら、いつでもまた行けるよ。
+行ったことのない場所も、まだ見つけていない秘密も、好きなだけ探しておいで。
+帰りたくなったら、ポーズメニューから出られるよ。
+[title=npc_0_end]
+[title=cave_begin]
+洞窟の世界へ通じるポータルだ。
+[question=0]洞窟の世界に入る？
+[choice]入る。[newtalk start=cave_yes_begin break=cave_yes_end]
+[choice]今は入らない。[newtalk start=no_begin break=no_end]
+[title=cave_end]
+[title=mist_begin]
+霧の世界へ通じるポータルだ。
+[question=1]霧の世界に入る？
+[choice]入る。[newtalk start=mist_yes_begin break=mist_yes_end]
+[choice]今は入らない。[newtalk start=no_begin break=no_end]
+[title=mist_end]
+[title=bamboo_begin]
+竹林の世界へ通じるポータルだ。
+[question=2]竹林の世界に入る？
+[choice]入る。[newtalk start=bamboo_yes_begin break=bamboo_yes_end]
+[choice]今は入らない。[newtalk start=no_begin break=no_end]
+[title=bamboo_end]
+[title=ice_begin]
+雪の世界へ通じるポータルだ。
+[question=3]雪の世界に入る？
+[choice]入る。[newtalk start=ice_yes_begin break=ice_yes_end]
+[choice]今は入らない。[newtalk start=no_begin break=no_end]
+[title=ice_end]
+[title=space_begin]
+宇宙の世界へ通じるポータルだ。
+[question=4]宇宙の世界に入る？
+[choice]入る。[newtalk start=space_yes_begin break=space_yes_end]
+[choice]今は入らない。[newtalk start=no_begin break=no_end]
+[title=space_end]
+[title=haunted_begin]
+幽霊屋敷の世界へ通じるポータルだ。
+[question=5]幽霊屋敷の世界に入る？
+[choice]入る。[newtalk start=haunted_yes_begin break=haunted_yes_end]
+[choice]今は入らない。[newtalk start=no_begin break=no_end]
+[title=haunted_end]
+[title=mall_begin]
+ショッピングモールの世界へ通じるポータルだ。
+[question=6]ショッピングモールの世界に入る？
+[choice]入る。[newtalk start=mall_yes_begin break=mall_yes_end]
+[choice]今は入らない。[newtalk start=no_begin break=no_end]
+[title=mall_end]
+[title=tower_begin]
+塔の世界へ通じるポータルだ。
+[question=6]塔の世界に入る？
+[choice]入る。[newtalk start=tower_yes_begin break=tower_yes_end]
+[choice]今は入らない。[newtalk start=no_begin break=no_end]
+[title=tower_end]
+[title=no_begin]
+ポータルから離れた。[event=0]
+[title=no_end]
+[title=cave_yes_begin]
+洞窟の世界へ移動中。[event=1]
+[title=cave_yes_end]
+[title=mist_yes_begin]
+霧の世界へ移動中。[event=2]
+[title=mist_yes_end]
+[title=bamboo_yes_begin]
+竹林の世界へ移動中。[event=3]
+[title=bamboo_yes_end]
+[title=ice_yes_begin]
+雪の世界へ移動中。[event=4]
+[title=ice_yes_end]
+[title=space_yes_begin]
+宇宙の世界へ移動中。[event=5]
+[title=space_yes_end]
+[title=haunted_yes_begin]
+幽霊屋敷の世界へ移動中。[event=6]
+[title=haunted_yes_end]
+[title=mall_yes_begin]
+ショッピングモールの世界へ移動中。[event=7]
+[title=mall_yes_end]
+[title=tower_yes_begin]
+塔の世界へ移動中。[event=8]
+[title=tower_yes_end]

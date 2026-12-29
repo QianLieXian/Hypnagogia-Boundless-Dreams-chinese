@@ -1,0 +1,111 @@
+Лабиринт: диалоги
+[title=flashlightdoor_locked_begin]
+Дверь крепко заперта. Над ручкой бирка: «Кладовая».
+[title=flashlightdoor_locked_end]
+[title=flashlightdoor_unlocked_begin]
+Ты отпираешь дверь <b>ключом от кладовой</b> и отбрасываешь ненужный ключ.
+[title=flashlightdoor_unlocked_end]
+[title=flashlightdoor_key_begin]
+[question=00]На столе маленький ключ. На бирке написано «<b>Кладовая</b>». Забрать?
+[choice]Забрать.[newtalk start=key_yes_begin break=key_yes_end]
+[choice]Оставить на столе.[newtalk start=key_no_begin break=key_no_end]
+[title=flashlightdoor_key_end]
+[title=key_yes_begin]
+Ты забираешь <b>ключ от кладовой</b>.[event=2]
+[title=key_yes_end]
+[title=key_no_begin]
+Ты оставляешь ключ на столе.
+[title=key_no_end]
+[title=drink_begin]
+Ты жмёшь на кнопку. Ничего. Похоже, автомат с напитками давно не работает.
+[title=drink_end]
+[title=drink_secret0_begin]
+Ты жмёшь ещё раз. Снова ничего, но внутри что-то щёлкает. Может быть…
+[title=drink_secret0_end]
+[title=drink_secret1_begin]
+Погоди… По звуку что-то сдвинулось.[newtalk start=drink_secret1_repeat_begin break=drink_secret1_repeat_end]
+[title=drink_secret1_end]
+[title=drink_secret1_repeat_begin]
+[question=0000]Из автомата выпал ключ. Поднять?
+[choice]Поднять.[newtalk start=key_secret_yes_begin break=key_secret_yes_end]
+[choice]Не трогать.[newtalk start=key_secret_no_begin break=key_secret_no_end]
+[title=drink_secret1_repeat_end]
+[title=key_secret_yes_begin]
+Ты поднимаешь ключ. На бирке написано «Кабинет директора».[event=3]
+[title=key_secret_yes_end]
+[title=key_secret_no_begin]
+Ты оставляешь ключ в лотке автомата.[event=4]
+[title=key_secret_no_end]
+[title=bulletin_0_begin]
+Объявления на доске почти все выцвели, и ничего не разобрать.
+[title=bulletin_0_end]
+[title=bulletin_00_begin]
+Доска объявлений упала со стены. На одной бумажке можно разобрать несколько строк.
+«Ты их разбудил. Это давно уже не твой сон. Тебе нельзя было сюда приходить».
+Дальше слишком неразборчиво.
+[title=bulletin_00_end]
+[title=bulletin_1_begin]
+На доске объявления о пропавших. Фотографии выцвели, лиц уже не узнать.
+[title=bulletin_1_end]
+[title=door_outside_begin]
+Снаружи слишком холодно. Сейчас не выйти.
+[title=door_outside_end]
+[title=door_locked_0_begin]
+Дверь не открывается.
+[title=door_locked_0_end]
+[title=door_locked_1_begin]
+Дверь не на замке, её как будто заклинило. Как ни налегай, не сдвинуть.
+[title=door_locked_1_end]
+[title=door_open_begin]
+Эта дверь, похоже, открывается.
+[title=door_open_end]
+[title=door_deadend_begin]
+Дверь заперта. На бирке написано «Кабинет директора».
+[title=door_deadend_end]
+[title=door_secret_unlocked_begin]
+Ты отпираешь дверь <b>кабинета директора</b> ключом.
+[title=door_secret_unlocked_end]
+[title=door_deadend2_begin]
+Дверь не поддаётся, словно изнутри чем-то подпёрта. На табличке «Тихая комната».
+[title=door_deadend2_end]
+[title=door_deadend3_begin]
+Шире дверь не открыть.
+[title=door_deadend3_end]
+[title=flashlight_begin]
+[question=0]На полу <b>фонарик</b>. Заряда ещё немного осталось. Взять?
+[choice]Взять.[newtalk start=flashlight_yes_begin break=flashlight_yes_end]
+[choice]Оставить на месте.[newtalk start=flashlight_no_begin break=flashlight_no_end]
+[title=flashlight_end]
+[title=flashlight_yes_begin]
+Ты поднимаешь фонарик и забираешь его.[event=0]
+[title=flashlight_yes_end]
+[title=flashlight_no_begin]
+Ты оставляешь фонарик на полу.
+[title=flashlight_no_end]
+[title=darkness_begin]
+Впереди кромешная тьма. Дальше не пройти.
+[title=darkness_end]
+[title=wires_0_begin]
+Путь преграждает проволочная сетка. Проволока острая, как лезвие. Голыми руками не раздвинуть.
+[title=wires_0_end]
+[title=wires_1_begin]
+Ты прорезаешь проход <b>кусачками</b>. Решив, что больше не пригодятся, бросаешь их.
+[title=wires_1_end]
+[title=cutters_0_begin]
+Силуэт стоит неподвижно. Он кажется знакомым. В руке что-то сжато.
+[question=1]Подойти и посмотреть?
+[choice]Рассмотреть вблизи.[newtalk start=cutters_yes_begin break=cutters_yes_end]
+[choice]Отойти.[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_0_end]
+[title=cutters_no_begin]
+Ты отступаешь на несколько шагов.
+[title=cutters_no_end]
+[title=cutters_yes_begin]
+Ты нерешительно протягиваешь руку к тому, что зажато в его пальцах.
+[question=2]Это <b>кусачки</b>. Забрать?
+[choice]Вырвать из руки.[newtalk start=cutters_yes_1_begin break=cutters_yes_1_end]
+[choice]Лучше не надо.[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_yes_end]
+[title=cutters_yes_1_begin]
+Ты с усилием выдёргиваешь <b>кусачки</b> у него из руки.[event=1]
+[title=cutters_yes_1_end]

@@ -1,0 +1,82 @@
+꿈 선택 대화
+[title=npc_0_begin]
+안녕하세요, 낯선 분. 꿈 선택 허브에 오신 걸 환영해요.
+이미 다녀온 주요 꿈에는 언제든 다시 갈 수 있어요.
+아직 가 보지 못한 곳과 발견하지 못한 비밀을 마음껏 찾아보세요.
+나가고 싶으면 일시 정지 메뉴를 열고 종료하면 돼요.
+[title=npc_0_end]
+[title=cave_begin]
+동굴 세계로 통하는 포털입니다.
+[question=0]동굴 세계에 들어갈까요?
+[choice]들어간다.[newtalk start=cave_yes_begin break=cave_yes_end]
+[choice]지금은 안 들어간다.[newtalk start=no_begin break=no_end]
+[title=cave_end]
+[title=mist_begin]
+안개 세계로 통하는 포털입니다.
+[question=1]안개 세계에 들어갈까요?
+[choice]들어간다.[newtalk start=mist_yes_begin break=mist_yes_end]
+[choice]지금은 안 들어간다.[newtalk start=no_begin break=no_end]
+[title=mist_end]
+[title=bamboo_begin]
+대나무 숲 세계로 통하는 포털입니다.
+[question=2]대나무 숲 세계에 들어갈까요?
+[choice]들어간다.[newtalk start=bamboo_yes_begin break=bamboo_yes_end]
+[choice]지금은 안 들어간다.[newtalk start=no_begin break=no_end]
+[title=bamboo_end]
+[title=ice_begin]
+얼음 세계로 통하는 포털입니다.
+[question=3]얼음 세계에 들어갈까요?
+[choice]들어간다.[newtalk start=ice_yes_begin break=ice_yes_end]
+[choice]지금은 안 들어간다.[newtalk start=no_begin break=no_end]
+[title=ice_end]
+[title=space_begin]
+우주 세계로 통하는 포털입니다.
+[question=4]우주 세계에 들어갈까요?
+[choice]들어간다.[newtalk start=space_yes_begin break=space_yes_end]
+[choice]지금은 안 들어간다.[newtalk start=no_begin break=no_end]
+[title=space_end]
+[title=haunted_begin]
+유령 저택 세계로 통하는 포털입니다.
+[question=5]유령 저택 세계에 들어갈까요?
+[choice]들어간다.[newtalk start=haunted_yes_begin break=haunted_yes_end]
+[choice]지금은 안 들어간다.[newtalk start=no_begin break=no_end]
+[title=haunted_end]
+[title=mall_begin]
+쇼핑몰 세계로 통하는 포털입니다.
+[question=6]쇼핑몰 세계에 들어갈까요?
+[choice]들어간다.[newtalk start=mall_yes_begin break=mall_yes_end]
+[choice]지금은 안 들어간다.[newtalk start=no_begin break=no_end]
+[title=mall_end]
+[title=tower_begin]
+탑 세계로 통하는 포털입니다.
+[question=6]탑 세계에 들어갈까요?
+[choice]들어간다.[newtalk start=tower_yes_begin break=tower_yes_end]
+[choice]지금은 안 들어간다.[newtalk start=no_begin break=no_end]
+[title=tower_end]
+[title=no_begin]
+포털에서 물러났습니다.[event=0]
+[title=no_end]
+[title=cave_yes_begin]
+동굴 세계로 들어갑니다.[event=1]
+[title=cave_yes_end]
+[title=mist_yes_begin]
+안개 세계로 들어갑니다.[event=2]
+[title=mist_yes_end]
+[title=bamboo_yes_begin]
+대나무 숲 세계로 들어갑니다.[event=3]
+[title=bamboo_yes_end]
+[title=ice_yes_begin]
+얼음 세계로 들어갑니다.[event=4]
+[title=ice_yes_end]
+[title=space_yes_begin]
+우주 세계로 들어갑니다.[event=5]
+[title=space_yes_end]
+[title=haunted_yes_begin]
+유령 저택 세계로 들어갑니다.[event=6]
+[title=haunted_yes_end]
+[title=mall_yes_begin]
+쇼핑몰 세계로 들어갑니다.[event=7]
+[title=mall_yes_end]
+[title=tower_yes_begin]
+탑 세계로 들어갑니다.[event=8]
+[title=tower_yes_end]

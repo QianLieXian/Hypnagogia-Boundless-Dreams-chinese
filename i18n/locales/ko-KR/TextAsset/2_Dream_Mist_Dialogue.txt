@@ -1,0 +1,336 @@
+2_안개 꿈 대화
+메모:
+- 이 스테이지는 대사가 아주 많고 동선이 복잡함
+- 2스테이지가 아니라 3스테이지로 옮기는 건 어떨까? (속도가 느려서 진행이 늘어질 수 있음)
+- 핵심 설정: 꿈의 조각이 반으로 갈라져 서로 다른 두 못에 떨어졌다.
+- 양쪽 물을 모아 오면 물의 신이 두 조각을 합쳐 준다. (미리 말해 주지는 않는다.)
+- 다른 상호작용거리로 스테이지를 무작위로 돌아다니는 벌레를 넣을 수도 있다(?)
+고기 등장
+[title=Gogi_0_begin]
+"Gogi": 어, 안녕! 또 만나다니 신기하네! 여기 정말 [jitter=5 angle=0]축축하고 찝찝하다[/jitter]!
+"Gogi": 아까 <i>별난</i> 생물들을 만났는데 <i>알아들을 수 없는</i> 말을 하더라! 아, 그리고 빙빙 도는 커다란 물덩이도 봤어!
+"Gogi": <color=#03cffc><b>조각</b></color>이 저 밑에 있는 건 아니었으면 좋겠네! 기억해. 빨리 주워야 해. 정말 중요한 일이야!
+"Gogi": 에휴… 그때 가서 어떻게든 해 보는 수밖에! [jitter=5 angle=0]신나게 놀아![/jitter]
+[title=Gogi_0_end]
+대문
+[title=gate_green_locked_begin]
+정교한 철문이다. 창살에 <color=#24d62a><b>초록색</b></color> 자물쇠가 단단히 걸려 있다.
+[title=gate_green_locked_end]
+[title=gate_red_locked_begin]
+정교한 철문이다. 창살에 <color=#d63924><b>빨간색</b></color> 자물쇠가 단단히 걸려 있다.
+[title=gate_red_locked_end]
+[title=gate_unlock_begin]
+대문 열쇠로 자물쇠를 열었다.
+[title=gate_unlock_end]
+파란 장치 · 비활성
+[title=obj_blue_0_begin]
+유난히 기이한 파란 물체가 받침대 위에 떠 있다. 옛날에 만든 조작 장치 같기도 하다.
+[question=0]받침대에 기묘한 기호가 새겨져 있다. 물체를 만져 볼까?
+[choice]당연하지.[newtalk start=answer_blue_yes0_begin break=answer_blue_yes0_end]
+[choice]음… 됐어.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_0_end]
+[title=answer_blue_yes0_begin]
+아무 일도 일어나지 않았다…
+[title=answer_blue_yes0_end]
+[title=answer_blue_no0_begin]
+받침대에서 물러났다.
+[title=answer_blue_no0_end]
+물의 신 · 임무 전
+[title=god_00_begin]
+소용돌이 위에 서자 거대한 뱀이 앞에 나타났다.[newtalk start=god_0_begin break=god_0_end]
+[title=god_00_end]
+[title=god_0_begin]
+???: 안녕, 작은 여행자여. 길을 잃은 게로구나.
+???: [question=1]내가 어떻게 도와주면 되겠느냐?
+[choice]무슨 말인지 모르겠어요.
+[choice]편하신 대로요.
+???: 아무래도 말이 통하지 않는 모양이구나.
+???: 북쪽으로 가 그곳의 오래된 조작 장치를 깨우거라.
+[title=god_0_end]
+[title=god_after_begin]
+소용돌이 안의 정체 모를 존재는 알아들을 수 없는 언어를 쓴다. 소통할 방법이 분명 있을 텐데.
+[title=god_after_end]
+떠돌이 뱀 · 임무 전
+[title=snake_move0_begin]
+???: 실례, 실례합니다! 몹시 바빠서. 이만 실례! 가 봐야겠습니다.
+???: 제 말을 알아듣지 못하신 것 같군요. 아쉽습니다!
+[title=snake_move0_end]
+파란 장치 · 활성
+[title=obj_blue_1_begin]
+유난히 기이한 파란 물체가 받침대 위에 떠 있다. 작동시킬 방법이 있는 듯하다.
+[question=3]받침대에 새긴 기이한 기호가 어렴풋이 읽힌다. 직감은 물체를 만지라고 한다…
+[choice]만진다.[newtalk start=answer_blue_yes1_begin break=answer_blue_yes1_end]
+[choice]나중에.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_1_end]
+[title=answer_blue_yes1_begin]
+발판이 저절로 움직이기 시작했다.[event=0]
+[title=answer_blue_yes1_end]
+빨간 장치 · 활성
+[title=obj_red_0_begin]
+돌 받침대 위에 또 다른 기이한 물체가 떠 있다. 불길한 느낌이 든다.
+거울처럼 매끈하게 닦인 표면에는 주위 풍경이 빠짐없이 비친다.
+[question=4]물체를 만져 볼까?
+[choice]만져야 한다.[newtalk start=answer_red_yes0_begin break=answer_red_yes0_end]
+[choice]그만둔다.[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_red_0_end]
+[title=answer_red_yes0_begin]
+망설이다가 살짝 물체를 건드렸다…[event=9]
+손끝이 살짝 저리더니 온몸으로 퍼졌다가 문득 사라졌다.
+기억 속 어느 때에도 없었던 평온이 깃든다. 한때 <b>낯설기만 하던</b> 것들이 이제 알아들을 수 있게 됐다.[event=1]
+물체는 천천히 사라졌지만 그 모습은 아직 머릿속에 선명하다.
+[title=answer_red_yes0_end]
+물의 신 · 임무 후
+[title=god_1_begin]
+???: 아, 그래, 그렇지. 알겠다. 새로이 깨달음을 얻고 돌아왔구나! 나는 신령한 물을 다스리는 뱀의 신 알소스라 한다.
+水神阿尔索斯: 우리의 보금자리에 온 것을 환영하노라. 저 너머 드넓은 세상의 작은 한 귀퉁이에 불과한 곳이지.
+水神阿尔索斯: [question=5]자, 말해 보거라, 작은 생명아… 어찌 내 앞에 왔느냐?
+[choice]꿈의 조각을 찾고 있어요.[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]조언을 구해도 될까요?[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]어떨 것 같으세요?[newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_end]
+[title=god_1_repeat_begin]
+水神阿尔索斯: [question=5]그대는… 다른 질문이 있느냐? 내가 답해 줄 것이 있느냐?
+[choice]꿈의 조각을 찾고 있어요.[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]조언을 구해도 될까요?[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]어떨 것 같으세요?[newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_repeat_end]
+[title=answer_god_0_begin]
+水神阿尔索斯: <color=#03cffc><b>꿈의 조각</b></color>이라… 그래. 어렴풋이 들어 본 이름이구나. 내 기억이 예전 같지 않은 걸 양해하거라.
+水神阿尔索斯: 아주 오랜 옛날… 무언가의 조각이 이곳에 나타났느니라. 두 쪽으로 갈라져 온전한 모습이 아니었지.
+水神阿尔索斯: 그러다 자연의 이치에 따라 녹아 그 정수가 이곳 물에 스며들었다.
+水神阿尔索斯: 그것을 구하러 왔으니, 실체를 가진 조각을 찾기는 어려울 게다… 하지만 아주 가망이 없는 건 아니다.[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_0_end]
+[title=answer_god_1_begin]
+水神阿尔索斯: 흠. 조언이라! 그대 이전에도 많은 이들이 같은 것을 물었지. 나는 언제나 스스로 가장 순수하다 여기는 답을 해 준다.
+水神阿尔索斯: 이 세상에는 그대를 붙들어 단 한 발짝도 앞으로 못 가게 할 목적으로 존재하는 힘이 있느니라.
+水神阿尔索斯: 하지만 그 힘은 모두 제 손으로 만들어 낸 것이니라. 스스로 놓은 걸림돌이지. 그대가 허락하기에 있는 것뿐이다.
+水神阿尔索斯: 그 위로 올라서서, 길을 잠시 막고 있을 뿐이라고 자신에게 일러라. 어려움도 흐르는 물이라 여기면, 한쪽에서 건너편까지 건널 길을 찾을 수 있으리라.[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_1_end]
+[title=answer_god_2_begin]
+水神阿尔索斯: 아, 그러하냐. 가끔은 길을 잃고 헤맬 때 방향을 가리켜 줄 이 하나면 충분하지!
+水神阿尔索斯: 그대가 찾는 조각의 정수는 여기, 우리 물에 녹아 있느니라. 동쪽과 서쪽에 성스러운 연못이 하나씩 있지.
+水神阿尔索斯: 두 곳에서 물을 한 병씩 길어 오거라. 거기 예언자들이 먼저 말을 걸지도 모르겠구나.
+水神阿尔索斯: 다만 문이 잠긴 지 한참 됐을 게다. 근처에 <color=#fcbe2b><b>스쿠실러스</b></color>가 있다면 여는 법을 알지도 모른다.
+水神阿尔索斯: 서로 다른 색의 물 두 병을 얻거든 돌아오거라. 여기에서 기다릴 테니.
+[title=answer_god_2_end]
+떠돌이 뱀 · 임무 후
+[title=snake_move1_begin]
+???: 실례합니다! 오늘은 무척 바쁩니다. 수로를 둘러봐야 해서요. 일이 너무 많습니다, 너무 많아요. 진심으로 사과드립니다.
+司库西勒斯: 아직 모르시겠지만 저는 <color=#fcbe2b><b>스쿠실러스</b></color>입니다. 몹시 급한 일이 있으셔도, 조금 이따 다시 오시는 건 어떻겠습니까?
+司库西勒斯: 그럼 이만 실례하겠습니다. 수로 순찰을 마쳐야 하거든요. 안녕히.
+[title=snake_move1_end]
+[title=snake_move2_begin]
+司库西勒斯: 오늘은 도통 집중이 되지 않는군요… 그래도 인내심은 좀 있는 편이지요. 어떻게 도와드릴까요?
+司库西勒斯: 아, 연못의 정수가 당신과 공명한 거로군요! 참 신기합니다. 곧바로 예언자들께 알려야 해요.
+司库西勒斯: 서쪽 뜰의 초록 연못으로 가 보십시오. 예언자가 길을 일러 줄 겁니다. 이 <color=#3aeb34><b>초록 문 열쇠</b></color>를 받으세요.
+司库西勒斯: 아! 시간이 나시면 네 분의 색을 관장하는 신께도 참배해 보세요. 저마다 축복을 내려 주실 겁니다. 감사합니다.
+司库西勒斯: 그럼 이만 실례하겠습니다. 수로를 마저 살펴야 해서요. 안녕히.
+[title=snake_move2_end]
+서쪽 문 대화
+[title=green_water_0_begin]
+은은하게 빛나는 초록 물이 고여 있다. 이상하게도 마음이 놓인다.
+[question=6]연못의 물을 만질까?
+[choice]만진다.[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]만지지 않는다.[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=green_water_0_end]
+[title=answer_water_yes0_begin]
+물에 손을 넣어 보지만 아무 느낌도 없다. 전부 네가 보는 환상일까?
+[title=answer_water_yes0_end]
+[title=answer_water_no0_begin]
+연못 물에는 손대지 않기로 했다.
+[title=answer_water_no0_end]
+[title=green_seer_0_begin]
+绿先知格里斯: 안녕, 조그만 친구야. 내 초록빛 연못에서 물을 길어 가고 싶은 모양이구나.
+绿先知格里斯: 물론 그래도 된단다. 하지만 넌 우리 세계에서 온 아이가 아니야. 네게 이 물은 그저 환상일 테지.
+绿先知格里斯: 물이 널 믿게 해야 가져갈 수 있어. 한 가지 묻자꾸나.
+绿先知格里斯: [question=7]여행자여, 이 땅의 가장 참된 모습은 무엇일까?
+[choice]평온이에요.[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]따분함이에요.[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]보금자리예요.[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_0_end]
+[title=green_seer_01_begin]
+绿先知格里斯: 미안하구나, 여행자여. 물은 아직 널 믿지 않는다. 다시 물어보마.
+绿先知格里斯: [question=71]말해 보렴. 이 땅의 가장 참된 모습은 무엇일까?
+[choice]평온이에요.[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]따분함이에요.[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]보금자리예요.[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_01_end]
+[title=answer_green_seer_0_begin]
+绿先知格里斯: 아, <b>평온</b>이라. 걸음을 늦추고 길가 풍경을 볼 줄 아는 이는 우리 중에도 별로 없지. 하지만…
+绿先知格里斯: …그렇게 생각하는 게 틀리진 않아도, 이 땅의 가장 참된 모습은 아니란다.[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_0_end]
+[title=answer_green_seer_1_begin]
+绿先知格里斯: 살다 보면 <b>따분한 일</b>이 많아. 그런 일상을 받아들일 줄 알아야 우리가 왜 여기에 있는지 잊지 않는단다.
+绿先知格里斯: 떠나서 돌아오지 않을 수는 있지. 하지만 그게 네가 진정으로 바라는 건 아니라고 본다.[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_1_end]
+[title=answer_green_seer_2_begin]
+绿先知格里斯: 지혜로운 대답이구나. <b>보금자리</b>는 너를 안심시키고 편히 쉬게 하며, 여기가 네 자리라고 느끼게 해야 하지.
+绿先知格里斯: 가 보렴. 옆 연못에서 초록 물을 한 병 길어 와. 다 했으면 나를 다시 찾아오고.
+[title=answer_green_seer_2_end]
+[title=green_seer_leave_begin]
+绿先知格里斯: 물을 얻었구나. 이제 동쪽 붉은 정화의 못으로 가렴.
+绿先知格里斯: <color=#e33424><b>빨간 문 열쇠</b></color>를 가져가. 그쪽 대문을 열 때 쓸 거다. 순조로운 여정이 되기를.
+[title=green_seer_leave_end]
+[title=green_water_1_begin]
+두 손을 모아 은은히 빛나는 초록 물에 조심히 담갔다.
+물이 손바닥에서 저절로 뭉치더니 병 모양이 됐다.
+[title=green_water_1_end]
+동쪽 문 대화
+[title=red_water_0_begin]
+은은히 빛나는 붉은 물이 고여 있다. 이유 없이 마음이 뒤숭숭하다.
+[question=8]연못의 물을 만질까?
+[choice]만진다.[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]만지지 않는다.[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=red_water_0_end]
+[title=red_seer_0_begin]
+红先知雷穆斯: 됐고, 뭘 원하느냐? 바쁘니 쓸데없는 잡담은 사양이다.
+红先知雷穆斯: [question=9]내 붉은빛 연못의 물을 길어 가려는 거라면 어림도 없다. 당장 내 앞에서 사라져라.
+[choice]죄, 죄송합니다.[newtalk start=answer_red_seer_0_begin break=answer_red_seer_0_end]
+[choice]비켜 주세요.[newtalk start=answer_red_seer_1_begin break=answer_red_seer_1_end]
+[title=red_seer_0_end]
+[title=answer_red_seer_0_begin]
+红先知雷穆斯: 흥. 말은 쉽지. 자기가 감히 이 성스러운 물에 손댈 자격이 있다고 생각하느냐?
+红先知雷穆斯: 이제 가 보아라. 참 쓸데없는 만남이었구나… 귀한 시간을 낭비할 여유가 없다.
+[title=answer_red_seer_0_end]
+[title=answer_red_seer_1_begin]
+红先知雷穆斯: 흠. 좋아… 그 배짱은 높이 사지. 줏대도 없는 녀석인 줄 알았는데.
+红先知雷穆斯: 좋다. 내 연못을 단 한 번만 쓰게 해 주지. 다만 한 번 더 자네의 식견을 보겠다.
+红先知雷穆斯: [question=10]말해 보아라. 제 소신을 굽히지 않으면 무엇을 얻지?
+[choice]아무것도 얻지 못해요.[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]자기만족이요.[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]품격이요.[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=answer_red_seer_1_end]
+[title=repeat_red_seer_0_begin]
+红先知雷穆斯: 흥. 물이 널 믿지 않는다고 해서 조금도 놀랍지 않다.
+红先知雷穆斯: [question=11]다시 한번 물으마… 제 소신을 굽히지 않으면 무엇을 얻지?
+[choice]아무것도 얻지 못해요.[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]자기만족이요.[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]품격이요.[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=repeat_red_seer_0_end]
+[title=answer_red_seer_2_begin]
+红先知雷穆斯: <b>아무것도 얻지 못한다고?</b> 흥! 무슨 얼빠진 소리냐… 안개 속에서 머리까지 뿌예졌나?
+红先知雷穆斯: 그럼 내가 어찌 이 자리에 왔겠느냐? 꺾이지 않는 기백이 오늘의 나를 만들고 학식도 깊게 했지.[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_2_end]
+[title=answer_red_seer_3_begin]
+红先知雷穆斯: <b>자기만족?</b> 그럴 수 있지. 하지만 이성이 조금이라도 있는 자라면 그게 한때의 보람일 뿐임을 알 텐데.
+红先知雷穆斯: 오래 남는 인품이야말로 값진 보상이지. 그렇게 얄팍한 것과는 비교할 수도 없다.[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_3_end]
+[title=answer_red_seer_4_begin]
+红先知雷穆斯: 식견이 있구나. <b>품격</b>이 우리와 다른 야만적인 종족을 가르는 것이다. 그 가치는 헤아릴 수 없지.
+红先知雷穆斯: 어서 연못에 가서 물 한 병 길어라. 마음이 바뀌기 전에 서둘러.[event=2]
+[title=answer_red_seer_4_end]
+[title=red_seer_leave_begin]
+红先知雷穆斯: 너와 할 말은 더 없다. 꺼져라.
+[title=red_seer_leave_end]
+[title=red_water_1_begin]
+두 손을 모아 은은히 빛나는 붉은 물에 조심히 담갔다.
+물이 손바닥에서 저절로 뭉치더니 병 모양이 됐다.
+[title=red_water_1_end]
+물의 신 · 결말
+[title=god_2_begin]
+水神阿尔索斯: 아, 작은 여행자가 드디어 돌아왔구나!
+水神阿尔索斯: 성스러운 물을 두 병 다 모은 모양이구나. 예언자들이 너무 곤란하게 굴지 않았기를 바란다.[event=3]
+水神阿尔索斯: 미약하나마 내 힘으로 물 안의 두 잔혼을 다시 합치겠다. 온전해져 본래 모습으로 돌아갈 게다.
+水神阿尔索斯: 이것을 가지고, 이것이 쫓겨났던 고향으로 돌려보내 주어라. 작은 친구여, 그대에게 작은 도움이 될 수 있어 영광이었다.
+水神阿尔索斯: 다만 경계를 늦추지 말거라. 어둠의 세력이 꿈틀대고 있음을 느낀다.
+水神阿尔索斯: 훗날 다시 볼 수 있기를. 잘 가거라.
+[title=god_2_end]
+숨겨진 내용
+[title=book_000_begin]
+기이한 오래된 책. 겉모습은 신비롭고, 표지는 두꺼운 먼지로 뒤덮였다.
+퀴퀴한 냄새가 나는 책에 손을 뻗었다. 손이 닿자 어지럼증이 몰려왔다.
+[title=book_000_end]
+[title=book_0_begin]
+기이한 오래된 책. 겉모습은 신비롭고, 표지는 두꺼운 먼지로 뒤덮였다.
+[question=12]묘한 유혹이 밀려온다. 책장을 열어 그 안의 비밀을 알아내고 싶다. 계속할까?
+[choice]물론.[newtalk start=book_yes_begin break=book_yes_end]
+[choice]그만두자…[newtalk start=book_no_begin break=book_no_end]
+[title=book_0_end]
+[title=book_yes_begin]
+퀴퀴한 냄새가 나는 책에 손을 뻗었다. 손이 닿자 어지럼증이 몰려왔다.[event=4]
+[title=book_yes_end]
+[title=book_no_begin]
+책을 펼치지 않기로 하고 돌아섰다.
+[title=book_no_end]
+[title=book_00_begin]
+기이한 오래된 책. 겉모습은 신비롭고, 표지는 두꺼운 먼지로 뒤덮였다.
+[question=12]묘한 유혹이 밀려온다. 책장을 열어 그 안의 비밀을 알아내고 싶다. 계속할까?
+[choice]물론.[newtalk start=book_yes1_begin break=book_yes1_end]
+[choice]그만두자…[newtalk start=book_no1_begin break=book_no1_end]
+[title=book_00_end]
+[title=book_yes1_begin]
+퀴퀴한 냄새가 나는 책에 손을 뻗었다. 손이 닿자 어지럼증이 몰려왔다.[event=10]
+[title=book_yes1_end]
+[title=book_no1_begin]
+책을 펼치지 않기로 하고 돌아섰다.
+[title=book_no1_end]
+숨은 물건
+[title=shard_no_begin]
+안전한 거리를 지켰다.
+[title=shard_no_end]
+[title=shard0_yes_begin]
+조심스럽게 조각에 손을 댔다.[event=5]
+어딘가에 새 길이 열린 느낌이 든다.
+[title=shard0_yes_end]
+[title=shard1_yes_begin]
+조심스럽게 조각에 손을 댔다.[event=6]
+어딘가에 새 길이 열린 느낌이 든다.
+[title=shard1_yes_end]
+[title=shard2_yes_begin]
+조심스럽게 조각에 손을 댔다.[event=7]
+어딘가에 새 길이 열린 느낌이 든다.
+[title=shard2_yes_end]
+[title=shard3_yes_begin]
+조심스럽게 조각에 손을 댔다.[event=8]
+어딘가에 새 길이 열린 느낌이 든다.
+[title=shard3_yes_end]
+[title=hiddenobject_0_begin]
+[question=14]빛나는 조각을 보자 <color=#3fd624><b>질투</b></color>가 인다. 이 묘한 조각을 만져 볼까?
+[choice]만진다.[newtalk start=shard0_yes_begin break=shard0_yes_end]
+[choice]내버려 둔다.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_0_end]
+[title=hiddenobject_1_begin]
+[question=14]빛나는 조각을 보자 <color=#d6244e><b>열정이 끓어오른다</b></color>. 이 묘한 조각을 만져 볼까?
+[choice]만진다.[newtalk start=shard1_yes_begin break=shard1_yes_end]
+[choice]내버려 둔다.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_1_end]
+[title=hiddenobject_2_begin]
+[question=14]빛나는 조각을 보자 <color=#5485ff><b>쓸쓸함</b></color>에 잠긴다. 이 묘한 조각을 만져 볼까?
+[choice]만진다.[newtalk start=shard2_yes_begin break=shard2_yes_end]
+[choice]내버려 둔다.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_2_end]
+[title=hiddenobject_3_begin]
+[question=14]빛나는 조각을 보자 <color=#a754ff><b>두려움과 불안</b></color>이 인다. 이 묘한 조각을 만져 볼까?
+[choice]만진다.[newtalk start=shard3_yes_begin break=shard3_yes_end]
+[choice]내버려 둔다.[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_3_end]
+석상 대화
+[title=statue_no_begin]
+기념비가 서 있다. 새겨진 글자는 하나도 알아볼 수 없다…
+[title=statue_no_end]
+[title=statue_0_begin]
+거대한 뱀 신을 모시는 기념비. 밑에 작은 명판이 박혀 있다.
+"<color=#3fd624><b>카토텔</b></color>, 질투의 여신. 남의 재물과 명성을 끝없이 좇았다고 전해진다."
+"신의 선물을 받으면 보상이 따르리라."
+[title=statue_0_end]
+[title=statue_1_begin]
+거대한 뱀 신을 모시는 기념비. 밑에 작은 명판이 박혀 있다.
+"<color=#d6244e><b>다가루스</b></color>, 열정의 신. 자신을 만족시킬 것을 끝없이 찾았다고 전해진다."
+"신의 선물을 받으면 보상이 따르리라."
+[title=statue_1_end]
+[title=statue_2_begin]
+거대한 뱀 신을 모시는 기념비. 밑에 작은 명판이 박혀 있다.
+"<color=#a754ff><b>욱스트리스</b></color>, 공포의 여신. 어울려 즐기는 것을 몹시 꺼렸다고 전해진다."
+"신의 선물을 받으면 보상이 따르리라."
+[title=statue_2_end]
+[title=statue_3_begin]
+거대한 뱀 신을 모시는 기념비. 밑에 작은 명판이 박혀 있다.
+"<color=#5485ff><b>바펜</b></color>, 슬픔의 신. 삶의 끝없는 고난과 함께했다고 전해진다."
+"신의 선물을 받으면 보상이 따르리라."
+[title=statue_3_end]
+숨은 곳에서 나온 뒤
+[title=althos_quit0_begin]
+阿尔索斯: 또 만났구나, 여행자여. 불안해 보이는구나. 몸이 안 좋은 것이냐?
+阿尔索斯: 낯선 물을 헤치며 너무 힘들지 않았기를 바란다. 다만… 깊은 물에는 가지 말거라.
+阿尔索斯: 긴말은 필요 없다. 그대와 물 밑에 도사린 미지의 것 사이를 막아 줄 수 있는 이는 나뿐이니…
+[title=althos_quit0_end]

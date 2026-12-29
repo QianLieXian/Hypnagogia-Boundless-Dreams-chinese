@@ -1,0 +1,82 @@
+Выбор сна
+[title=npc_0_begin]
+Привет, незнакомец. Добро пожаловать в зал выбора снов.
+Можешь вернуться в любой из основных снов, где уже побывал.
+Ищи места, которых ещё не видел, и секреты, которых не раскрыл.
+Захочешь уйти, выйди через меню паузы.
+[title=npc_0_end]
+[title=cave_begin]
+Этот портал ведёт в пещерный мир.
+[question=0]Войти в пещерный мир?
+[choice]Войти.[newtalk start=cave_yes_begin break=cave_yes_end]
+[choice]Не сейчас.[newtalk start=no_begin break=no_end]
+[title=cave_end]
+[title=mist_begin]
+Этот портал ведёт в туманный мир.
+[question=1]Войти в туманный мир?
+[choice]Войти.[newtalk start=mist_yes_begin break=mist_yes_end]
+[choice]Не сейчас.[newtalk start=no_begin break=no_end]
+[title=mist_end]
+[title=bamboo_begin]
+Этот портал ведёт в бамбуковую рощу.
+[question=2]Войти в бамбуковую рощу?
+[choice]Войти.[newtalk start=bamboo_yes_begin break=bamboo_yes_end]
+[choice]Не сейчас.[newtalk start=no_begin break=no_end]
+[title=bamboo_end]
+[title=ice_begin]
+Этот портал ведёт в ледяной мир.
+[question=3]Войти в ледяной мир?
+[choice]Войти.[newtalk start=ice_yes_begin break=ice_yes_end]
+[choice]Не сейчас.[newtalk start=no_begin break=no_end]
+[title=ice_end]
+[title=space_begin]
+Этот портал ведёт в космический мир.
+[question=4]Войти в космический мир?
+[choice]Войти.[newtalk start=space_yes_begin break=space_yes_end]
+[choice]Не сейчас.[newtalk start=no_begin break=no_end]
+[title=space_end]
+[title=haunted_begin]
+Этот портал ведёт в особняк с привидениями.
+[question=5]Войти в особняк с привидениями?
+[choice]Войти.[newtalk start=haunted_yes_begin break=haunted_yes_end]
+[choice]Не сейчас.[newtalk start=no_begin break=no_end]
+[title=haunted_end]
+[title=mall_begin]
+Этот портал ведёт в торговый центр.
+[question=6]Войти в торговый центр?
+[choice]Войти.[newtalk start=mall_yes_begin break=mall_yes_end]
+[choice]Не сейчас.[newtalk start=no_begin break=no_end]
+[title=mall_end]
+[title=tower_begin]
+Этот портал ведёт к башне.
+[question=6]Войти в башню?
+[choice]Войти.[newtalk start=tower_yes_begin break=tower_yes_end]
+[choice]Не сейчас.[newtalk start=no_begin break=no_end]
+[title=tower_end]
+[title=no_begin]
+Ты отходишь от портала.[event=0]
+[title=no_end]
+[title=cave_yes_begin]
+Переход в пещерный мир.[event=1]
+[title=cave_yes_end]
+[title=mist_yes_begin]
+Переход в туманный мир.[event=2]
+[title=mist_yes_end]
+[title=bamboo_yes_begin]
+Переход в бамбуковую рощу.[event=3]
+[title=bamboo_yes_end]
+[title=ice_yes_begin]
+Переход в ледяной мир.[event=4]
+[title=ice_yes_end]
+[title=space_yes_begin]
+Переход в космический мир.[event=5]
+[title=space_yes_end]
+[title=haunted_yes_begin]
+Переход в особняк с привидениями.[event=6]
+[title=haunted_yes_end]
+[title=mall_yes_begin]
+Переход в торговый центр.[event=7]
+[title=mall_yes_end]
+[title=tower_yes_begin]
+Переход к башне.[event=8]
+[title=tower_yes_end]

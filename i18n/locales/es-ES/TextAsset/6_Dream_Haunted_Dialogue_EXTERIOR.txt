@@ -1,0 +1,137 @@
+6_Dream_Haunted Dialogue EXTERIOR
+GOGI INTRO
+[title=Gogi_0_begin]
+"戈吉": ¡Hala, qué muerto está esto! Por mí, ¡menudo bajón!
+"戈吉": Más adelante veo un montón de cosas que dan tanto miedo que se me ponen los pelos de punta… ¡Qué yuyu!
+"戈吉": ¡Me asalta una crisis existencial cada vez que pienso en el abrazo frío e implacable de la muerte!\n¡No lo entiendo!
+"戈吉": Da igual, ja, ja, ja. Esto no es más que un sueño. ¡Eso, un sueño! ¡Que te [jitter=5 angle=0]diviertas![/jitter]
+[title=Gogi_0_end]
+HEADSTONES
+[title=grave0_begin]
+R. C. \n1990 - 2021 \nMurió por falta de sueño.
+[title=grave0_end]
+[title=grave1_begin]
+E. Frost \n1950 - 2020
+[title=grave1_end]
+[title=grave2_begin]
+G. Jackson \n1941 - 1999
+[title=grave2_end]
+[title=grave3_begin]
+E. Carney \n1850 - 1878
+[title=grave3_end]
+[title=grave4_begin]
+A. Matthews \n1898 - 1978
+[title=grave4_end]
+[title=grave5_begin]
+L. Walls \n1921 - 1931
+[title=grave5_end]
+[title=grave6_begin]
+P. Bruce \n2000 - 2009
+[title=grave6_end]
+[title=grave7_begin]
+T. Buckner \n1888 - 1932
+[title=grave7_end]
+[title=grave8_begin]
+I. Livingston \n1801 - 1880
+[title=grave8_end]
+[title=grave9_begin]
+C. Flynn \n1944 - 1978
+[title=grave9_end]
+[title=grave10_begin]
+S. Bryan \n1909 - 1950
+[title=grave10_end]
+[title=grave_blank_begin]
+Hay una lápida. La inscripción se ha borrado y no se distingue nada.
+[title=grave_blank_end]
+ROUND 1
+GRAVEDIGGER
+[title=digger_0_begin]
+守墓人格雷迪: Otra noche más. No tengo más compañía que esta niebla espesa y sucia.
+守墓人格雷迪: Todas las fosas las cavo igual de hondas. Al día siguiente, no sé cómo, siempre están más hondas.
+守墓人格雷迪: Aléjate de esa <color=#fcbe2b><b>casa</b></color>, chaval. A menos que quieras que algo salga de ella detrás de ti.
+[title=digger_0_end]
+[title=digger_repeat_begin]
+守墓人格雷迪: ¿Qué quieres, chaval? ¿No ves que estoy ocupado? Este trabajo no se acaba en toda una vida.
+[title=digger_repeat_end]
+[title=digger_repeat1_begin]
+守墓人格雷迪: ...
+(No te hace caso. Sigue cavando.)
+[title=digger_repeat1_end]
+[title=gate_0_begin]
+La verja del patio está cerrada con un viejo candado oxidado. Tiene que haber una llave.
+[title=gate_0_end]
+[title=cellar_0_begin]
+Parece la entrada al sótano de la casa. La puerta no se mueve.
+Quizás sea mejor así.
+[title=cellar_0_end]
+ROUND 2
+[title=digger_1_begin]
+守墓人格雷迪: Anda, ¿has probado a abrir la verja? ¿Creías que podías entrar como Pedro por su casa?
+守墓人格雷迪: Te hacía más espabilado. No es noche para venir aquí sin permiso. Si te empeñas en hacer una estupidez, tampoco voy a pararte.
+守墓人格雷迪: Toma la llave del patio. Espero que lo que hay dentro merezca lo que te espera, chaval.
+守墓人格雷迪: No me devuelvas la llave. No vivirás para hacerlo. Que pases buena noche.
+[title=digger_1_end]
+[title=gate_1_begin]
+Abres el pestillo chirriante con la llave del sepulturero.
+[title=gate_1_end]
+[title=well_0_begin]
+En este pozo de los deseos no hay ni una moneda…
+[title=well_0_end]
+[title=well_1_begin]
+La fuente está seca del todo. Hace mucho que no funciona.
+[title=well_1_end]
+[title=mansion_0_leave_begin]
+[question=0]¿Entras en la mansión? Algo te dice que, si cruzas esa puerta, no habrá vuelta atrás.
+[choice]Abrir y entrar.[newtalk start=answer_mansion_0_yes_begin break=answer_mansion_0_yes_end]
+[choice]Mejor no, de momento.[newtalk start=answer_mansion_0_no_begin break=answer_mansion_0_no_end]
+[title=mansion_0_leave_end]
+[title=answer_mansion_0_yes_begin]
+Te tragas el miedo y abres la puerta de la mansión. ¿Qué horrores te esperan dentro?[event=0]
+[title=answer_mansion_0_yes_end]
+[title=answer_mansion_0_no_begin]
+Te apartas de aquella entrada siniestra, aunque parece seguir llamándote.[event=1]
+[title=answer_mansion_0_no_end]
+[title=well_begin]
+En el pozo flota un papel extraño.
+Al fijar la vista en él, sientes como si algo hurgara dentro de tu cabeza.
+[title=well_end]
+[title=well_norm_begin]
+Hay un pozo. Nada de particular.
+[title=well_norm_end]
+[title=grave_secret_begin]
+Otra fosa abierta y a medio cavar. Pero esta tiene algo distinto…
+Al acercarte, te golpea una intensa peste a podrido.
+No puedes evitar preguntarte hasta dónde baja el agujero.
+[title=grave_secret_end]
+[title=gate_shadow_begin]
+...
+Esa sombra…
+[title=gate_shadow_end]
+[title=mansion_1_leave_begin]
+La puerta principal ya está abierta.
+[question=0]¿Entras en la mansión? Algo te dice que, si cruzas esa puerta, no habrá vuelta atrás.
+[choice]Abrir y entrar.[newtalk start=answer_mansion_1_yes_begin break=answer_mansion_1_yes_end]
+[choice]Mejor no, de momento.[newtalk start=answer_mansion_1_no_begin break=answer_mansion_1_no_end]
+[title=mansion_1_leave_end]
+[title=answer_mansion_1_yes_begin]
+Te tragas el miedo y abres la puerta de la mansión. ¿Qué horrores te esperan dentro?[event=0]
+[title=answer_mansion_1_yes_end]
+[title=answer_mansion_1_no_begin]
+Te apartas de aquella entrada siniestra, aunque parece seguir llamándote.[event=1]
+[title=answer_mansion_1_no_end]
+[title=mansion_locked_begin]
+Intentas abrir la puerta de la mansión, pero está bien cerrada.
+Debajo del picaporte hay una pequeña <color=#fcbe2b><b>cerradura dorada</b></color>.
+[title=mansion_locked_end]
+[title=key1_begin]
+De la farola caída cuelga una pequeña <color=#fcbe2b><b>llave dorada</b></color>.
+[question=000]¿Te llevas la llave?
+[choice]Cogerla.[newtalk start=answer_key_yes_begin break=answer_key_yes_end]
+[choice]Dejarla.[newtalk start=answer_key_no_begin break=answer_key_no_end]
+[title=key1_end]
+[title=answer_key_yes_begin]
+Consigues descolgar la llave de la farola y te la guardas.[event=2]
+[title=answer_key_yes_end]
+[title=answer_key_no_begin]
+Dejas la llave colgada donde estaba…
+[title=answer_key_no_end]

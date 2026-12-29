@@ -1,0 +1,48 @@
+Diálogos del cielo
+[title=0_begin]
+[title=0_end]
+[title=you_begin]
+Tras tanto andar, por fin estamos aquí. Está delante, casi al alcance de la mano. Si vamos juntos, llegaremos.
+Todos nos esperan. Llevan esperando más de lo que imaginábamos. No les hagamos esperar más.
+Vamos. Está ahí enfrente. Si vamos juntos no tendremos miedo.
+[title=you_end]
+[title=oldman_begin]
+Espero que el viaje te haya enseñado algo. ¡Sería absurdo venir de tan lejos y no haber aprendido nada!
+Pero sé que no es tu caso. Desde que te vi supe que lograrías grandes cosas. Tienes mucha más paciencia de la que yo tenía.
+Cuando llegues a mi edad aprenderás a saborear aquello por lo que los demás pasan de largo. Poco a poco, ¡no hay prisa!
+[title=oldman_end]
+[title=snake_begin]
+Al principio me apresuré a juzgarte. Me has hecho ver lo poco que sabía de ti. Eres capaz de mucho más que esto.
+Me creía un maestro al que no le faltaba saber nada. Tú me enseñaste a ponerme en el lugar de los demás. Te lo agradezco.
+Que las aguas tranquilas, las nuevas y las antiguas, te acojan con la misma dulzura que a mí y a cuantos llegaron antes. Gracias.
+[title=snake_end]
+[title=mushroom_begin]
+¡Sigues con las mismas ganas de siempre! Se veía que lo tuyo era la acción. ¡Me recuerdas a mí de joven!
+Pero que mis palabras no te hagan perder la cabeza. A veces hasta lo que está roto y perdido merece un poco de ternura.
+Esta vez, intenta mirar más hondo dentro de ti. A todos nos faltan piezas, pero todos podemos sanar.
+[title=mushroom_end]
+[title=ice_begin]
+Para protegerme, me obligué a ser distante con mucha gente a la que quería. Siempre viví con miedo.
+Tu presencia me arropó como una manta cálida. No conocía un consuelo tan delicado. Sé que puedo hacerlo mejor.
+En cierto modo, me soltaste de mis propias ataduras. No hay manera de devolverte el favor. Ojalá sigas dando luz a otros.
+[title=ice_end]
+[title=space_begin]
+A veces no pasa nada por vivir en tu mundo, aunque parezca un laberinto de pasillos sin fin. Nunca te has perdido de verdad.
+Tienes tiempo de parar, dibujar un mapa, buscar la solución, cambiar de rumbo y mirar atrás. Para decidir tienes todo el tiempo que quieras.
+El universo es un ciclo infinito de caos y locura. Todo sucede demasiado despacio para que merezca la pena agobiarse tanto. Intenta encontrar la calma ahí.
+[title=space_end]
+[title=king_begin]
+Nunca he entendido qué debían enseñarme los errores que he cometido. Los tenía delante como una barrera que no podía cruzar.
+Me pesaba pensar que aquellos errores quedarían fijos para siempre. Me enseñaste a seguir adelante y a hacer las paces con lo que ya pasó.
+Espero algún día perdonarme. Espero poder darme otra oportunidad. Esperaré con calma a que llegue ese día.
+[title=king_end]
+[title=rejected_begin]
+He sufrido mucho en mi vida, y sé que otros han sufrido más. He rezado tanto para que alguien venga a sacudirnos y despertarnos.
+¿Se han atendido nuestras súplicas? ¿Eres tú quien puede guiarnos para salir de la confusión y del dolor?
+Has devuelto a este lugar una vida que hacía mucho no sentíamos. Recordaremos para siempre esa sensación.
+[title=rejected_end]
+[title=child_begin]
+Me has tratado con cariño, y también a los demás y a ti. Mereces más de lo que crees. Nos pasa a todos.
+Pero ¿y si todo esto es un sueño? Lo que ocurre, lo que creamos, lo que sentimos, lo que nos une.
+Pase lo que pase, nunca te olvidaré. Prométeme que tú tampoco me olvidarás. Ahora te toca despertar.
+[title=child_end]

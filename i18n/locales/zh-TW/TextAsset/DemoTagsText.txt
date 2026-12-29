@@ -1,0 +1,37 @@
+[title=cutscene1-begin] 
+FunnyGuy: [dub=0]哼哼哼…… 哼哼哼…… \n 哼哼哼哼哼哼哼……
+*PlayerName*: [dub=1]咳，咳
+FunnyGuy: 哦，抱歉。 我沒看到你在這裡。 有什麼我能幫你的嗎？
+*PlayerName*: 我是來了解RPGTalk中標籤的用法的！
+FunnyGuy: 你已經用過一個啦！ 使用<b>dub</b>標籤就能播放音效！ 這要得益於[sprite=0] RPGTalkDubSounds組件。
+*PlayerName*: [dub=1]咳，咳…… \n 哇！ 真的可以！ 我剛還換了行！
+FunnyGuy: 另外，現在已經完全支持富文本了。 你可以把文字設為<b>粗體</b>、<i>斜體</i>, 調整文字<size=30>大小</size>, 甚至改變<color=red>顏色</color>
+*PlayerName*: <b><i><color=blue>太棒了</color></i></b>
+FunnyGuy: 你還可以在對話過程中更改文字速度，這樣我就能說出[speed=5]重點內容。[/speed] 看起來很重要，對吧？
+*PlayerName*: 沒錯！ [sprite=1] RPGTalk也太厲害了吧！ 等等…… 我剛剛在文字裡插入了[speed=5]精靈圖[/speed]?
+FunnyGuy: 當然！ 通過<b>sprite</b>標籤，你可以在文字中插入圖片佔位。 超酷的。
+FunnyGuy: 很適合做教程提示，比如"按下 [sprite=2]" 或者 "獲取 [sprite=3] 以繼續".
+*PlayerName*: 太酷了！ 那我們頭頂的對話氣泡…… 是通過腳本控制切換的嗎？
+FunnyGuy: 才不是呢！ RPGTalk會根據我們的名字來確定畫布該跟隨哪個角色！
+*PlayerName*: 厲害！ 要是能做選項或者切換語言就更完美了……
+FunnyGuy: 這個嘛…… 你怎麼不去隔壁房間找那個女孩聊聊？
+*PlayerName*: 你在開玩笑吧?!?
+FunnyGuy: [dub=0]哼哼哼…… 哼哼哼…… 哼哼哼哼哼哼哼……
+[title=cutscene1-end]
+[title=cutscene2-begin]
+*PlayerName*: 那個…… 我聽說你能講講選項和多語言的功能？
+Girl: 當然！ 你可以通過[sprite=0] RPGTalkLocalization輕鬆切換語言。
+Girl: 它甚至不侷限於RPGTalk內部！ 你可以用[sprite=1] RPGTalkLocalizationString來修改任意UI文本。
+*PlayerName*: [expression=surprised] 看起來好厲害！ 我要怎麼測試？ 等等，我的立繪會根據表情變化嗎？
+Girl: [question=0]你想了解選項功能？ 那來選擇你的語言吧:
+[choice]美式英語 [newtalk start=choseEnglish_begin break=choseEnglish_end]
+[choice]巴西葡萄牙語 [newtalk start=chosePortuguese_begin break=chosePortuguese_end]
+[title=cutscene2-end]
+[title=languageUI]
+当前语言: 美式英語
+[title=chosePortuguese_begin]
+Girl: 葡萄牙語？ 行！ 沒問題。 變變變，這段對話結束後，所有內容就都會切換成對應語言啦！
+[title=chosePortuguese_end]
+[title=choseEnglish_begin]
+Girl: 英語？ 可你現在用的就是英語啊！
+[title=choseEnglish_end]

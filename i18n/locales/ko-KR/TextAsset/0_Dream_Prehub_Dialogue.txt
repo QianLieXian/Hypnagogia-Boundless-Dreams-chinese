@@ -1,0 +1,47 @@
+DreamPreHub Dialogue
+
+[title=Gogi_0_begin]
+???: 안녕, 잠든 이여. 겁먹지 마.
+???: [question=1]길을 잃었니, 아니면 일부러 여기까지 왔니?
+[choice]누구세요?[newtalk start=answer3_begin break=answer3_end]
+[choice]여긴 어디죠?[newtalk start=answer4_begin break=answer4_end]
+[choice]제가 왜 여기 있죠?[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[title=Gogi_0_end]
+
+[title=answer3_begin]
+???: 나는 네 <color=#a141f0><b>기억</b></color>의 조각이야. 네 의식 깊은 곳에서 떠오른 그림자지.
+???: [question=4]어떤 기억이냐고… 한사코 잊으려던 기억? 아니면 필사적으로 떠올리려던 기억?
+[choice]계속 말씀해 주세요.[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]누구세요?[newtalk start=answer3_begin break=answer3_end]
+[choice]여긴 어디죠?[newtalk start=answer4_begin break=answer4_end]
+[title=answer3_end]
+
+[title=answer4_begin]
+???: 이곳은 <color=#a141f0><b>공허</b></color>야. 저 멀리 끝도 보이지 않고, 무슨 소리도 들리지 않지.
+???: [question=3]네 여정은 아직 시작되지 않았어. 첫발을 내디뎌야 이곳도 울리기 시작해.
+[choice]계속 말씀해 주세요.[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]누구세요?[newtalk start=answer3_begin break=answer3_end]
+[choice]여긴 어디죠?[newtalk start=answer4_begin break=answer4_end]
+[title=answer4_end]
+
+[title=Gogi_1_begin]
+???: 서두르지 마, 잠든 이여. 갈 길은 멀고, 네 눈으로 보아야 할 풍경도 있어.
+???: [question=0]조작법을 알려 줄까?
+[choice]괜찮아요.[newtalk start=answer2_begin break=answer2_end]
+[choice]네, 알려 주세요.[newtalk start=answer1_begin break=answer1_end]
+[title=Gogi_1_end]
+
+[title=answer1_begin]
+???: 처음인가 보구나? 그럼 잘 들어 봐.[event=0]
+???: 우선 <b>조작법</b>부터 볼까. 시야각을 비롯한 설정은 언제든 일시 정지 메뉴에서 바꿀 수 있어.[event=2]
+???: 참, 게임은 <color=#49FF1C><b>자동 저장</b></color>돼. 나가기 전에 왼쪽 아래에 뜨는 저장 아이콘을 확인해.[event=1]
+???: 길을 잃으면 <b>빛</b>이 있는 곳을 향해 걸어. 보면 알 거야.
+???: 잠든 이여, <b>기억해 둬</b>. 가는 길에 여러 사람을 만날 거야. 누가 말을 걸면 끝까지 찬찬히 들어 줘.
+???: 앞의 다리를 건너면 널 위해 열린 문이 보일 거야. 네가 어떤 길을 갈지 우리 모두 궁금하구나.
+[title=answer1_end]
+
+[title=answer2_begin]
+???: 그렇게 급하니? 뭐, 좋아. 그래도 <b>꿈</b>은 천천히 음미할 만해.
+???: 잠든 이여, 누가 길에서 널 부르면 멈춰서 들어 줘. <b>잊지 마.</b>
+???: 앞의 다리를 건너면 널 위해 열린 문이 보일 거야. 네가 어떤 길을 갈지 우리 모두 궁금하구나.
+[title=answer2_end]

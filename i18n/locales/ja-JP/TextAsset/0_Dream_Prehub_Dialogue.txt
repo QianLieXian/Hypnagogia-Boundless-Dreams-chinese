@@ -1,0 +1,47 @@
+DreamPreHub Dialogue
+
+[title=Gogi_0_begin]
+???: やあ、眠れる者よ。そう怖がらなくていい。
+???: [question=1]道に迷ったのかな？ それとも、ここを目指してきたのかい？
+[choice]あなたは誰？[newtalk start=answer3_begin break=answer3_end]
+[choice]ここはどこ？[newtalk start=answer4_begin break=answer4_end]
+[choice]どうしてここに？[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[title=Gogi_0_end]
+
+[title=answer3_begin]
+???: 私は君の<color=#a141f0><b>記憶</b></color>のかけら。意識の底から浮かび上がった影にすぎないよ。
+???: [question=4]さて、何の記憶だろうね……君が忘れたくて仕方のないこと？ それとも、必死に思い出そうとしていることかな？
+[choice]続きを聞かせて。[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]あなたは誰？[newtalk start=answer3_begin break=answer3_end]
+[choice]ここはどこ？[newtalk start=answer4_begin break=answer4_end]
+[title=answer3_end]
+
+[title=answer4_begin]
+???: ここは<color=#a141f0><b>虚無の地</b></color>。どこまでも果てがなく、物音ひとつ聞こえない。
+???: [question=3]君の旅は、まだ始まっていない。最初の一歩を踏み出して、ようやくここに音が響くんだ。
+[choice]続きを聞かせて。[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]あなたは誰？[newtalk start=answer3_begin break=answer3_end]
+[choice]ここはどこ？[newtalk start=answer4_begin break=answer4_end]
+[title=answer4_end]
+
+[title=Gogi_1_begin]
+???: そう急がないで、眠れる者よ。先は長い。君自身の目で見なくちゃいけない景色もあるんだ。
+???: [question=0]操作を教えようか？
+[choice]大丈夫。[newtalk start=answer2_begin break=answer2_end]
+[choice]お願い。[newtalk start=answer1_begin break=answer1_end]
+[title=Gogi_1_end]
+
+[title=answer1_begin]
+???: ここに来るのは初めてみたいだね。なら、教えてあげよう。[event=0]
+???: まずはこの<b>操作方法</b>を見てね。視野角やほかの設定はポーズメニューからいつでも変えられるよ。[event=2]
+???: そうそう、このゲームには<color=#49FF1C><b>オートセーブ</b></color>がある。やめる前には画面の左下のセーブアイコンに気をつけてね。[event=1]
+???: 迷ったら、<b>光</b>のあるほうへ進むんだ。見れば何のことか分かるよ。
+???: 眠れる者よ、<b>覚えておいて</b>。旅の途中では、いろんな人に出会う。声をかけられたら、最後まで話を聞いてあげてね。
+???: あの橋を渡れば、君のために開かれた扉が見えるはず。君がどんな道を歩むのか、みんな楽しみにしているよ。
+[title=answer1_end]
+
+[title=answer2_begin]
+???: そんなに急ぐのかい？ まあ、いいさ。でも、<b>夢</b>はゆっくり味わうものだよ。
+???: 眠れる者よ、途中で呼び止められたら、足を止めて話を聞くんだ。<b>忘れないでね。</b>
+???: あの橋を渡れば、君のために開かれた扉が見えるはず。君がどんな道を歩むのか、みんな楽しみにしているよ。
+[title=answer2_end]

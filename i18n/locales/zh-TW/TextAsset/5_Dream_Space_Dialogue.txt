@@ -1,0 +1,211 @@
+Dream_5_Space Dialogue
+NOTES:
+- whole concept involves exploring this derelict series of space tubes
+- there are weird looking space creatures called shapezoids that speak in gobbledy gook
+GOGI INTRO
+[title=Gogi_0_begin]
+"Gogi": [jitter=5 angle=0]哇——！[/jitter] 哪個天兵把重力調小了？ 我居然飄起來了！
+"Gogi": 你說不定也能到處飄！ 說不定還能飛得更高！
+"Gogi": 不管怎麼說，這裡所有東西都亂七八糟的，我可太不喜歡了！
+"Gogi": 唉算了……別掉進什麼奇怪的太空深淵裡啊！ 除非碎片在下面！
+"Gogi": 玩得[jitter=5 angle=0]開——心——哦！[/jitter]
+[title=Gogi_0_end]
+Dream_5_Space Dialogue DEMO
+JETPACK
+[title=jetpack_0_begin]
+這裡放著個看起來像<color=#fcbe2b><b>噴射背包</b></color>的東西。亮得發光的。你就喜歡亮閃閃的玩意。
+裝備上它，你就能輕鬆在這片區域裡飄浮移動了。
+[question=0]你要拿走這個背包嗎？
+[choice]啥？ 當然要！[newtalk start=jetpack_yes_begin break=jetpack_yes_end]
+[choice]想都別想。[newtalk start=jetpack_no_begin break=jetpack_no_end]
+[title=jetpack_0_end]
+JETPACK CHOICE YES
+[title=jetpack_yes_begin]
+你拿起並裝備了噴射背包。長按<b><color=#eded24>跳躍鍵</color></b>就能進行噴射加速！ [event=0]
+[title=jetpack_yes_end]
+JETPACK CHOICE NO
+[title=jetpack_no_begin]
+不知為啥你沒碰這個噴射背包。可它明明超酷的。
+[title=jetpack_no_end]
+LOCKED SPACE DOOR
+[title=lockeddoor_0_begin]
+這裡有扇厚重的虹膜式艙門，但打不開。有東西把它鎖死了。
+[title=lockeddoor_0_end]
+CODEX KEY
+[title=codex_0_begin]
+這部典籍記載著宇宙的奧秘，用的是你永遠也讀不懂的古老文字。
+儘管心存顧慮，你還是觸碰了它，隨即獲得了繼續前行的能力印記。
+[title=codex_0_end]
+SHAPEZOID 0
+[title=shape_0_begin]
+形族: Hmm. <i>怪了</i>. 真<i>有意思</i>. 好多門不知怎麼都自己鎖上了。以前從來沒出過這種事。
+形族: 不過我們全都能自由傳送，所以對我來說根本不算什麼。至於你嘛……
+形族: 你想穿牆而過估計有點難。所以……嗯。祝你好運，慢慢想辦法吧。
+形族: <color=#ae52b3><b>全視之眼</b></color>召我們過去，我得溜了。保重啊，肉包。
+[title=shape_0_end]
+SHAPEZOID 00
+[title=shape_00_begin]
+形族: 成天盯著這麼個了無生趣、全是單一概念的地方，太乏味了。我這隻獨眼都求著我把它摳出來算了。
+形族: 清清楚楚知道萬物運作的規律，也精準預知未來的走向，卻半句話都講不出來——這就是我的詛咒。
+形族: 別擺著那副傻樣了。開玩笑的。其實我啥也不知道，不過沒事，你也一樣。
+形族: 你現在在想什麼我只能猜，但<color=#ae52b3><b>全視之眼</b></color>不用猜。我們該知道什麼，它都會明明白白告訴我們。
+[title=shape_00_end]
+SHAPEZOID 1
+[title=shape_1_begin]
+形族: <i>呃啊……嗚啊……唔嗯</i>. 啊？ 啥？ 哦。我今天狀態不太好。估計是最近沒睡夠。
+形族: 我到處都能看見那些密集、重複的紋路。快把我逼瘋了，覺都睡不著。你看不見嗎？
+形族: 不光這樣，我還找不到辦法讓它們停下，哪怕慢一點都不行。要穩住這種東西……太難了。
+形族: 你還是……找別人聊去吧。<color=#ae52b3><b>全視之眼</b></color>在看著我們呢。趁它還沒發火，我得走了。
+[title=shape_1_end]
+SHAPEZOID 1.1
+[title=shape_11_begin]
+形族: 我發現好多人都莫名熱衷於粗暴又聒噪的破壞，挺讓人吃驚的。
+形族: 說實話，我偶爾也會有類似的念頭……破壞確實容易讓人亢奮。
+形族: 但搞多了就會發現，到最後全都索然無味。到那時候，一切都失去了意義。
+形族: 聊了這麼會兒，你看起來有點興奮起來啦。過幾分鐘再來，我給你準備了<color=#fcbe2b><b>好東西</b></color>。
+[title=shape_11_end]
+[title=shape_12_begin]
+形族: 你的專屬獎勵還沒備好，不過我已經擅自把你的不耐煩都記錄、分類、歸檔好了。
+形族: 我們引擎室的環形管道和渦輪機在召喚你呢。去那裡逛一圈再回來吧。
+[title=shape_12_end]
+SHAPEZOID 2
+[title=shape_2_begin]
+形族: 凡事都有界限。俗話說，每個美好的開端，終有一天都會迎來結局。
+形族: 但我覺得最重要的既不是開頭也不是結尾，而是中間的過程。每一步、每一個選擇都至關重要。
+形族: 無論好壞，你此刻正處在這個過程之中。就是現在。就在這一刻。
+形族: 我們能飛快地飄過這片奇異的虛空，也能同樣飛快地離開。看好了，我演示給你看。
+[title=shape_2_end]
+SHAPEZOID 2.1
+[title=shape_21_begin]
+形族: 覺得這地方已經有點無聊了？ 真可惜。無聊的事多了去了。<b>人生</b>本身就很無聊。
+形族: 你會抱怨個不停，直到時間的盡頭，然後還得繼續走下去。對著虛空大喊吧，它會假裝在聽的。
+形族: 看你這麼"辛苦", 我給你點東西吧。對一個這麼……沒耐心的人，我也就只能做到這份上了。
+形族: 轉過身去。按下那個按鈕。<color=#ae52b3><b>全視之眼</b></color>在召喚了，很遺憾，接下來發生的事我就不在場了。
+[title=shape_21_end]
+[title=button_begin]
+這裡有個又大又紅、亮閃閃的按鈕，你完全不記得之前見過。你很好奇它會啟動什麼東西？
+[question=06]它看起來很重要，你手癢得不行就想按下去。不過話說回來，也許不該按？
+[choice]按。[newtalk start=button_yes_begin break=button_yes_end]
+[choice]不碰。[newtalk start=button_no_begin break=button_no_end]
+[title=button_end]
+[title=button_yes_begin]
+你按下了按鈕……[event=1]
+[title=button_yes_end]
+[title=button_no_begin]
+你決定不做這種亂按按鈕的無聊事。
+[title=button_no_end]
+SHAPEZOID 3
+[title=shape_3_begin]
+形族: <i>嘿——</i>……是啊。就在這裡飄著唄。你懂的，人偶爾就這樣。你在這裡倒是挺得心應手的啊。
+形族: 能幫我個忙嗎？ 要是現在一切突然停了，我往下掉的話，你會接住我嗎？
+形族: 我超恐高的。其實吧，我怕的東西多了去了。但只要是高處，就能把我嚇得動彈不得。
+形族: <color=#ae52b3><b>全視之眼</b></color>知道我們所有人害怕什麼。它在召喚你我。不能讓它久等。
+[title=shape_3_end]
+SHAPEZOID 4
+[title=shape_4_begin]
+形族: 喂，這是<i>我的</i>房間。你不能就這麼飛進來，不經我允許就亂碰東西。瘋了嗎你？
+形族: 嘖，算了。我還有更煩心的事要煩呢。糟得多的事。你想都想不到的那種。
+形族: 很多事都在不停變，但有些事一直沒變。我就是甩不掉它們。
+形族: <color=#4d30db><b>全視之眼</b></color>……它就在我視線邊緣徘徊，監視著我們的一舉一動。別信它。
+[title=shape_4_end]
+BIG EVIL EYE MONSTER
+[title=eye_00_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 外來者，異數, <i>救贖者</i>. 你終於來到我們面前。是刻意的無知，還是愚蠢的倉促？ 你如約而至了。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 我們的存在比時間本身更久遠。是象徵一切物質形態的恆常符號。有形的，無形的。而你不一樣……
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 你踏上的是一場沒有終點的旅途。你走過的每一步，都鋪著上千名夢者被遺忘的夢境。可你依然在向前。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=00]你如此迫切追尋的，究竟是什麼？
+[choice]知識。[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]一枚夢之碎片。[newtalk start=eye_answer2_begin break=eye_answer2_end]
+[choice]勝利。[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[title=eye_00_end]
+[title=eye_answer1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 很好。[event=3]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 凝視這無盡時空之眼的深處吧。探尋你最深處的感知，最陰暗的慾望，最恐怖的夢魘。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=01]你想看到怎樣的幻象？
+[choice]混亂的景象。[newtalk start=eye_1_begin break=eye_1_end]
+[choice]詛咒的景象。[newtalk start=eye_2_begin break=eye_2_end]
+[choice]可愛的景象。[newtalk start=eye_3_begin break=eye_3_end]
+[choice]別的東西。[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_answer1_end]
+[title=eye_answer2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: <color=#03cffc><b>夢之碎片</b></color>……[event=4]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 曾是一件搏動著的活物神器的殘片。是半醒夢境之地的核心。在萬物的宏大格局中，渺小得難以言喻。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 我們飄蕩在無盡擴張的虛空中，回收對他人而言至關重要的物品。將它們存放在一座無人能逃脫的寶庫之中。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 這塊碎片就是其中之一。它失落於億萬年之前，同樣被遺棄在虛空之中。要取回它，你必須踏入一片無法想像的黑暗領域。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=02]若你的慾望壓過了恐懼，便躍入下方的深淵吧。深深凝視它，它也會回視你。除非……你另有所求。
+[choice]知識。[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]勝利。[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[choice]告辭。[newtalk start=eye_finish_begin break=eye_finish_end]
+[title=eye_answer2_end]
+[title=eye_answer3_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 你這蠢貨，追求著毫無意義的目標。你急於求取虛假的成功，終將自取滅亡。深淵將吞噬你，不留一絲痕跡……[event=2]
+[title=eye_answer3_end]
+[title=eye_finish_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 那就與下方的深淵融為一體吧。若你的慾望壓過恐懼，你便會在其中找到所求之物……[event=2]
+[title=eye_finish_end]
+[title=eye_repeat1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 很好。[event=5]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 你一直留在這裡，擾亂了宇宙原本的時間秩序。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=03]你如此迫切追尋的，究竟是什麼？
+[choice]知識。[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]一枚夢之碎片。[newtalk start=eye_answer2_begin break=eye_answer2_end]
+[choice]勝利。[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[title=eye_repeat1_end]
+[title=eye_1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 很好。[event=6]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 凝望這顆奇異小世界的眼眸吧。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 人口過剩。消費主義氾濫。數位資訊爆炸。戰爭。這些都是夢境之外世界的構成基石。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 混亂以不同規模、不同程度、不同形式存在於我們四周。它的慾望永遠不會被滿足。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=04]也許還有其他幻象是你想看到的……
+[choice]<b>詛咒</b>的景象。[newtalk start=eye_2_begin break=eye_2_end]
+[choice]<b>可愛</b>的景象。[newtalk start=eye_3_begin break=eye_3_end]
+[choice]別的東西。[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_1_end]
+[title=eye_2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 很好。[event=7]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 凝望這無數無眠夢者的夢魘之眼吧。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 抽象的湮滅。滔天的烈焰。潛伏的惡魔。百萬重現實交織扭曲，最終只剩往日的殘影。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 你的夢魘由何構成……又有何深意……只有你自己真正清楚。你的想像會填補所有空白。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=05]也許還有其他幻象是你想看到的……
+[choice]<b>混亂</b>的景象。[newtalk start=eye_1_begin break=eye_1_end]
+[choice]<b>可愛</b>的景象。[newtalk start=eye_3_begin break=eye_3_end]	
+[choice]別的東西。[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_2_end]
+[title=eye_3_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 很好。[event=8]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 凝望這純真化身的眼眸吧。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 在他們的世界裡，沒有墮落、仇恨、憤怒與物慾。他們純粹地活著。可他們會夢見什麼？ 他們的夢魘又是什麼？
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 沒有他們，虛空或許會更加深邃。有了他們，宇宙似乎都變得更美好。安寧。溫柔。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=05]也許還有其他幻象是你想看到的……
+[choice]<b>混亂</b>的景象。[newtalk start=eye_1_begin break=eye_1_end]
+[choice]<b>詛咒</b>的景象。[newtalk start=eye_2_begin break=eye_2_end]
+[choice]別的東西。[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_3_end]
+[title=eye_repeat2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 不要抗拒虛空的召喚。它的迴響會一直存在，直到召喚得到回應。
+[title=eye_repeat2_end]
+INSIDE THE BLACKHOLE
+[title=outro_0_begin]
+哇。不是吧，你怎麼真幹出這種瘋事？
+[title=outro_0_end]
+[title=outro_1_begin]
+一個詭異的太空神祇讓你跳黑洞，你……還真跳了？
+[title=outro_1_end]
+[title=outro_2_begin]
+別放在心上。人誰無過。正是這些經歷造就了……我們自己。
+[title=outro_2_end]
+[title=outro_3_begin]
+跌得多深都沒關係，哪怕是掉進黑洞裡。另一端總有新的事物在等著你。
+[title=outro_3_end]
+[title=outro_4_begin]
+聽著……找了好一會，我找到了<color=#03cffc><b>一樣東西</b></color>, 應該能讓你好受點。
+[title=outro_4_end]
+[title=outro_5_begin]
+就在附近。我一直把它好好保存在這裡。你回去的時候帶上它吧。
+[title=outro_5_end]
+[title=outro_6_begin]
+你做得真的很棒。每件事都做得很好。你根本想像不到自己有多值得被肯定。
+[title=outro_6_end]
+[title=outro_7_begin]
+永遠記住……你從不是孤身一人。我們會一直陪著你。
+[title=outro_7_end]

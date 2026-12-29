@@ -1,0 +1,585 @@
+15_Dream_Forest Dialogue
+NOTES
+- Парящий череп по имени Шарам? Возможно, проводник. Или маленький дикий гоблин с пылающим черепом на голове.
+- Странная Дверь — одушевлённый каменный голем по имени Тера (Thera).
+- В каждой комнате испытаний отдельный персонаж-дверь? Занден, Авиден, Онден, Руден.
+- Короткие диалоги, немного реплик персонажей и подсказок к загадкам.
+- Завязка: Здесь сон голема Странной Двери, в который ты вторгся. Она хочет, чтобы ты помог ей кое с чем.
+- Голем застряла среди корней, преграждающих путь к порталу в главном дворе. Каждое пройденное испытание освобождает один корень и меняет её реплики.
+- В конце каждой комнаты появляется руническая сфера, которую надо принести в главный двор.
+- В каждой комнате прыжки по платформам, ловушки, применение сфер и отдельная головоломка.
+- Комната испытаний 1: Обычные прыжки по платформам и движущиеся платформы.
+
+PICKUPS
+[title=pickup_hookshot_begin]
+В сундуке ты нашёл <color=#fcba03><b>крюк-кошку</b></color>!
+Нажимай X или RB, чтобы цепляться за особые точки на стенах.
+[title=pickup_hookshot_end]
+
+[title=pickup_map_begin]
+В сундуке ты нашёл <color=#fcba03><b>карту лабиринта</b></color>!
+Нажимай F или кнопку «Назад», чтобы открыть или скрыть карту. Теперь точно не заблудишься!
+[title=pickup_map_end]
+
+[title=pickup_ring0_begin]
+Здесь стоит огромный роскошный сундук, совсем не похожий на предыдущие.
+[question=50]Попробовать открыть его?
+[choice]Да.[newtalk start=ring0_yes_begin break=ring0_yes_end]
+[choice]Нет.[newtalk start=ring0_no_begin break=ring0_no_end]
+[title=pickup_ring0_end]
+
+[title=ring0_yes_begin]
+Ты пробуешь открыть сундук.[event=9]
+[title=ring0_yes_end]
+
+[title=ring0_no_begin]
+Ты не трогаешь сундук.[event=10]
+[title=ring0_no_end]
+
+[title=pickup_ring1_begin]
+Внутри лежит <color=#00b3ff><b>призматическая реликвия</b></color>.
+Изящное кольцо из разноцветных минералов излучает ослепительное сияние.
+Для пальца оно слишком велико, но ты всё равно забираешь его.
+[title=pickup_ring1_end]
+
+[title=pickup_bomb_begin]
+В сундуке ты нашёл <color=#fcba03><b>вишнёвую бомбу</b></color>!
+Нажми R или левый стик, чтобы бросить бомбу. Она взорвётся через 4 секунды. \n<color=#ff0000><b>ВНИМАНИЕ</b></color> — не есть.
+[title=pickup_bomb_end]
+
+[title=pickup_vinebomb_begin]
+В сундуке ты нашёл <color=#42f563><b>бомбу-уточку</b></color>! Вот это мощь!
+Нажми R или левый стик, чтобы бросить кассетную бомбу. Она взорвётся через 4 секунды. \n<color=#fcba03><b>ПРИМЕЧАНИЕ</b></color> — утка ненастоящая.
+[title=pickup_vinebomb_end]
+
+[title=pickup_key_white_begin]
+В сундуке ты нашёл <color=#81aee6><b>серебряный ключ</b></color>!
+Им можно открыть <b>один</b> серебряный замок.
+[title=pickup_key_white_end]
+
+[title=pickup_key_gallery_begin]
+В сундуке ты нашёл <color=#ff00d0><b>загадочный ключ</b></color>!
+Интересно, что им можно открыть?
+[title=pickup_key_gallery_end]
+
+ROUND 1
+GALLERY DOOR
+[title=door_gallery_begin]
+На шаткой решётчатой двери висит особый замок.
+[title=door_gallery_end]
+
+MID-ROOM
+[title=golem_0_begin]
+???: Уф, как же мне туда попасть? Вот бы кто-нибудь поменьше меня помог…
+[title=golem_0_end]
+
+[title=golem_1_begin]
+???: А? Кто здесь?[event=11]
+???: Ч-что?! Ты… тот самый из леса! Как ты сюда попал?!
+???: Сначала клеишься ко мне, а теперь забрался в мой <b>сон</b>? Ты с ума сошёл![event=12]
+???: А-а, поняла. Не можешь выкинуть меня из головы? Ну и странный же у тебя подход. <i>До ужаса странный</i>. Ладно, вот она я, собственной персоной.
+???: Тц. Тебе никто не объяснял, что такое личные границы? Ладно, некогда болтать, у меня дела.
+???: [question=0]Хотя… если подумать, ты очень вовремя. Может, поможешь мне с одной проблемкой?
+[choice]С какой?[newtalk start=golem_yes0_begin break=golem_yes0_end]
+[choice]Нет, спасибо.[newtalk start=golem_no0_begin break=golem_no0_end]
+[title=golem_1_end]
+
+[title=golem_yes0_begin]
+???: Ха! Знала, что заинтересуешься. Не только же ради моего внимания ты сюда забрался.[newtalk start=golem_2_begin break=golem_2_end]
+[title=golem_yes0_end]
+
+[title=golem_no0_begin]
+???: Тц. Слушай, ты ведь тоже тут застрял, и остаётся только идти вперёд. Можешь хотя бы <i>сделать вид</i>, что помогаешь?[newtalk start=golem_2_begin break=golem_2_end]
+[title=golem_no0_end]
+
+[title=golem_2_begin]
+???: Ну ладно, раз мы оба застряли, давай знакомиться. \nМеня зовут <color=#ed2d1f><b>Тера</b></color>.
+塞拉: [question=1]…а тебя?
+[choice]Э-э… ну… это…[newtalk start=golem_answer0_begin break=golem_answer0_end]
+[choice]Никто.[newtalk start=golem_answer1_begin break=golem_answer1_end]
+[choice](Продолжить флиртовать)[newtalk start=golem_answer2_begin break=golem_answer2_end]
+[title=golem_2_end]
+
+[title=golem_answer0_begin]
+塞拉: Что, от волнения язык отнялся? Не думала, что так смущаю тебя. Ты мне так скоро самооценку раздуешь.[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer0_end]
+
+[title=golem_answer1_begin]
+塞拉: Ой, какой <i>загадочный</i>, прям тайна за семью печатями. Хватит уже притворяться, меня не проведёшь.[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer1_end]
+
+[title=golem_answer2_begin]
+塞拉: Я твои приёмчики давно раскусила. Побереги силы, это старо как мир. Давай повзрослее, а?[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer2_end]
+
+[title=golem_3_begin]
+塞拉: Ладно, дело твоё. Не так уж важно, кто ты. Буду звать тебя как прежде — <i>чудак</i>.
+塞拉: Слушай, что-то нарушило покой этого священного храма, а я ищу… <color=#00b3ff><b>драгоценную реликвию</b></color>.
+塞拉: Вот только эти проклятые двери слишком узки для моей величественной фигуры. А вот ты как раз подходящего размера. Придётся тебе помочь.
+塞拉: Всё просто: надо добраться до главного двора, но на пути куча дурацких загадок. Уловил?
+塞拉: …По лицу вижу, что нет. Вздох. Придумай, как открыть дверь, потом возвращайся сюда. Справишься.
+[title=golem_3_end]
+
+[title=golem_repeat0_begin]
+塞拉: Серьёзно? Ещё толком не начали, а ты уже заблудился? Заглянуть в ту комнату не пробовал?
+塞拉: <i>(Уже предчувствую, сколько мне всего придётся вытерпеть.)</i>
+[title=golem_repeat0_end]
+
+MID-ROOM -------- LEFT ROOM
+MID-ROOM -------- RIGHT ROOM
+
+ROUND 2
+[title=golem_4_begin]
+塞拉: О, о…! Не ожидала, что ты так быстро найдёшь ключ. Неплохо, совсем неплохо.[event=12]
+塞拉: Кстати, слушай, кажется, главный двор где-то рядом. Я это чувствую.
+塞拉: Эта дверь для меня узковата, придётся найти другой путь.
+塞拉: Ладно, иди вперёд. Поскорее, пока мы тут не покрылись плесенью от скуки.
+[title=golem_4_end]
+
+[title=golem_4_repeat_begin]
+塞拉: Кстати, я тут вспомнила… Пока ты бродил, мне попалась <color=#fcba03><b>карта</b></color>.
+塞拉: [question=02]Тебе пригодится. Хочешь?
+[choice]Давай.[newtalk start=golem_map0_yes_begin break=golem_map0_yes_end]
+[choice]Нет, спасибо.[newtalk start=golem_map0_no_begin break=golem_map0_no_end]
+[title=golem_4_repeat_end]
+
+[title=golem_map0_no_begin]
+塞拉: Хм. Думаешь, без неё справишься? Мне-то какое дело…
+塞拉: …Ага, конечно.
+塞拉: Тц. Как хочешь, сам себе хуже делаешь. Передумаешь — скажи.
+[title=golem_map0_no_end]
+
+[title=golem_map0_yes_begin]
+塞拉: Эй-эй-эй, не торопись, нетерпеливый. Сперва отгадай маленькую загадку.
+塞拉: Угадаешь — сразу отдам. А если ошибёшься…
+塞拉: …То заберу себе![newtalk start=golem_map1_begin break=golem_map1_end]
+[title=golem_map0_yes_end]
+
+[title=golem_map1_begin]
+塞拉: Слушай внимательно. Для тебя это ведь несложно?
+塞拉: [question=03]Если <b>POST</b> соответствует 1234… \n…<b>FLIRT</b> — 56784… \n…то чему соответствует <b>FROST</b>?
+[choice]58243[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[choice]58234[newtalk start=map_answer_correct_begin break=map_answer_correct_end]
+[choice]52384[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[choice]43285[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[title=golem_map1_end]
+
+[title=map_answer_wrong_begin]
+塞拉: Хм…[event=8]
+塞拉: Неверно. За смелость плюсик! А я думала, ты силён в таких простых загадках.
+塞拉: Как жаль… Похоже, вещица будет моей! Хе-хе-хе.[event=5]
+[title=map_answer_wrong_end]
+
+[title=map_answer_correct_begin]
+塞拉: Хм…[event=7]
+塞拉: Ого, ты и вправду угадал! Тц, видимо, я совсем не умею загадывать загадки.
+塞拉: Молодец. Обещала — так держи.
+塞拉: Она в большом сундуке вон там. Удачи, чудак.[event=6]
+[title=map_answer_correct_end]
+
+[title=golem_map_wrong_begin]
+塞拉: Заблудился? Хм. Угадал бы загадку, не было бы такого.
+塞拉: Ладно, что упущено, то упущено. Такова жизнь. Иди вперёд, я найду другую дорогу.
+[title=golem_map_wrong_end]
+
+[title=golem_map_correct_begin]
+塞拉: Да знаю, знаю. Всего-то отгадал глупую загадку, чего хвастаться?
+塞拉: Скорее иди вперёд, ещё увидимся.
+[title=golem_map_correct_end]
+
+ROUND 3
+SHADOW ROOM
+[title=shadowroom_0_begin]
+Здесь древняя табличка, потёртая временем. \nНа ней начертано…
+«Дорога судьбы будет вымощена <color=#ebc934><b>десятью погребёнными осколками</b></color> вчерашнего дня».
+[title=shadowroom_0_end]
+
+BOULDER
+[title=boulder_0_begin]
+Огромный валун, видимо, рухнул сверху и перегородил путь.
+Обхода, похоже, нет…[event=0]
+[title=boulder_0_end]
+
+[title=golem_boulder0_begin]
+塞拉: Эй, чудак!
+塞拉: Ха-ха! Серьёзно, какой-то камень поставил тебя в тупик? Ну ты и беспомощный![event=0]
+塞拉: Отойди! Смотри и учись…
+[title=golem_boulder0_end]
+
+[title=golem_boulder1_begin]
+塞拉: Видел? Всё дело в работе ног. Повезло тебе, что я здесь и могу сделать за тебя тяжёлую работу, да?[event=0]
+塞拉: Н-не то чтобы мне хотелось тебе помогать…
+塞拉: Скорее… пойдём, двор уже впереди.[event=1]
+[title=golem_boulder1_end]
+
+COURTYARD
+[title=golem_5_begin]
+塞拉: Плохо дело…
+[title=golem_5_end]
+
+[title=golem_6_begin]
+塞拉: Это дерево… <color=#fcba03><b>Древо жизни</b></color>. Оно чрезвычайно важно для мира снов.
+塞拉: Недавние события лишили его красок и остановили рост. Бедняжка…[event=0][newtalk start=golem_6_1_begin break=golem_6_1_end]
+[title=golem_6_end]
+
+[title=golem_6_1_begin]
+塞拉: [question=2]Надо как-то его исцелить. Но я… ему нужно, чтобы я оставалась рядом. Одна не справлюсь.
+[choice]Я помогу.[newtalk start=golem_6_yes_begin break=golem_6_yes_end]
+[choice]Не моё дело.[newtalk start=golem_6_no_begin break=golem_6_no_end]
+[title=golem_6_1_end]
+
+[title=golem_6_no_begin]
+塞拉: Ого, можно быть ещё <i>черствее</i>? Бросить невинное страдающее существо на произвол судьбы — это жестоко.
+塞拉: Так моей симпатии не добьёшься. Нам всё равно отсюда не уйти, лучше ещё подумай.[event=1]
+[title=golem_6_no_end]
+
+[title=golem_6_yes_begin]
+塞拉: Хочешь помочь? Благородного рыцаря из себя строишь? Ну что ж, немного удивил.
+塞拉: [question=3]Хотя, раз уж добрался сюда, неудивительно. В тебе есть что-то от настоящего искателя приключений.
+[choice]Эм, ну…[newtalk start=golem_7_0_begin break=golem_7_0_end]
+[choice]Ещё бы.[newtalk start=golem_7_1_begin break=golem_7_1_end]
+[title=golem_6_yes_end]
+
+[title=golem_7_0_begin]
+塞拉: Ну не скромничай! Ты и в жизни так не любишь комплименты?[newtalk start=golem_7_begin break=golem_7_end]
+[title=golem_7_0_end]
+
+[title=golem_7_1_begin]
+塞拉: Хватит играть роль, от самомнения рано или поздно оступишься.[newtalk start=golem_7_begin break=golem_7_end]
+[title=golem_7_1_end]
+
+[title=golem_7_begin]
+塞拉: Ладно-ладно, слушай. Для меня это очень важно. Нужно отыскать <color=#00b3ff><b>реликвию</b></color>, а исцеление <color=#fcba03><b>Древа жизни</b></color> — первый шаг.
+塞拉: Пора вновь испытать твои навыки искателя приключений. Поищи подсказки в храме.
+塞拉: Я останусь здесь, рядом с <color=#fcba03><b>Древом жизни</b></color>.[event=2]
+[title=golem_7_end]
+
+REPEAT
+[title=golem_6_1_repeat_begin]
+塞拉: Тц, опять ты. Передумал? <color=#fcba03><b>Древу жизни</b></color> всё ещё нужна помощь.
+塞拉: [question=22]Надо как-то его исцелить. Но я… ему нужно, чтобы я оставалась рядом. Одна не справлюсь.
+[choice]Я помогу.[newtalk start=golem_6_yes1_begin break=golem_6_yes1_end]
+[choice]Не моё дело.[newtalk start=golem_6_no1_begin break=golem_6_no1_end]
+[title=golem_6_1_repeat_end]
+
+[title=golem_6_no1_begin]
+塞拉: Так моей симпатии не добьёшься. Нам всё равно отсюда не уйти, лучше ещё подумай.
+[title=golem_6_no1_end]
+
+[title=golem_6_yes1_begin]
+塞拉: Хочешь помочь? Благородного рыцаря из себя строишь? Ну что ж, немного удивил.
+塞拉: [question=33]Хотя, раз уж добрался сюда, неудивительно. В тебе есть что-то от настоящего искателя приключений.
+[choice]Эм, ну…[newtalk start=golem_7_0_begin break=golem_7_0_end]
+[choice]Ещё бы.[newtalk start=golem_7_1_begin break=golem_7_1_end]
+[title=golem_6_yes1_end]
+
+[title=golem_7_2_begin]
+塞拉: Да не скромничай ты так. Что плохого в комплиментах? Ну в самом деле.[newtalk start=golem_77_begin break=golem_77_end]
+[title=golem_7_2_end]
+
+[title=golem_7_3_begin]
+塞拉: Хватит играть роль, от самомнения рано или поздно оступишься.[newtalk start=golem_77_begin break=golem_77_end]
+[title=golem_7_3_end]
+
+[title=golem_77_begin]
+塞拉: Ладно-ладно, слушай. Для меня это очень важно. Нужно отыскать <color=#00b3ff><b>реликвию</b></color>, а исцеление <color=#fcba03><b>Древа жизни</b></color> — первый шаг.
+塞拉: Пора вновь испытать твои навыки искателя приключений. Поищи подсказки в храме.
+塞拉: Я останусь здесь, рядом с <color=#fcba03><b>Древом жизни</b></color>.[event=1]
+[title=golem_77_end]
+
+[title=golem_7_repeat_begin]
+塞拉: Опять заблудился? Не сдавайся, мы почти раскрыли тайну. Давай!
+[title=golem_7_repeat_end]
+
+ROUND 4 BALL 1
+[title=plaque_redroom_begin]
+Здесь древняя табличка, потёртая временем. \nНа ней начертано…
+«Три цвета, три формы, <color=#ebc934><b>не на своих местах</b></color>. Верни реликвию на место — предстанет забытый путь».
+[title=plaque_redroom_end]
+
+TALKHOLDER
+[title=golem_8_0_begin]
+塞拉: Смотри, смотри! У тебя получается! К <color=#fcba03><b>Древу жизни</b></color> возвращаются краски!
+塞拉: Так держать, чудачок!
+[title=golem_8_0_end]
+
+TALKTRIGGER
+[title=golem_8_0_repeat_begin]
+塞拉: С возвращением первой сферы питательные вещества, кажется, вновь текут к корням <color=#fcba03><b>Древа жизни</b></color>.
+塞拉: Но оно ещё слабо. Найди остальные сферы. Скорее!
+[title=golem_8_0_repeat_end]
+
+ROUND 5 BALL 2
+[title=plaque_greenroom_begin]
+Здесь древняя табличка, потёртая временем. \nНа ней начертано…
+«<color=#ebc934><b>Три погребённых пьедестала</b></color> пробудят спящий камень на дне вязкой бездны».
+[title=plaque_greenroom_end]
+
+TALKHOLDER
+[title=golem_8_1_begin]
+塞拉: <color=#fcba03><b>Древо жизни</b></color> понемногу оживает! Половина дела сделана.
+塞拉: Не сдавайся, я верю, что ты справишься!
+[title=golem_8_1_end]
+
+TALKTRIGGER
+[title=golem_8_1_repeat_begin]
+塞拉: Сколько себя помню, вижу этот храм во сне, но так и не могу найти свою потерянную <color=#00b3ff><b>реликвию</b></color>.
+塞拉: Она бесценна для меня. Если найдём её здесь, я наконец смогу оставить прошлое позади.
+[title=golem_8_1_repeat_end]
+
+ROUND 6 BALL 3
+[title=plaque_yellowroom_begin]
+Здесь древняя табличка, потёртая временем. \nНа ней начертано…
+«Быстрый ум, <color=#ebc934><b>стремительные стопы</b></color>. Обгони гору и войди в долину».
+[title=plaque_yellowroom_end]
+
+TALKHOLDER
+[title=golem_8_2_begin]
+塞拉: Ветви <color=#fcba03><b>Древа жизни</b></color> почти ожили!
+塞拉: Я даже чувствую, как воздух становится всё яснее и светлее.
+[title=golem_8_2_end]
+
+TALKTRIGGER
+[title=golem_8_2_repeat_begin]
+塞拉: Мрак во дворе постепенно рассеивается. Ты невероятен!
+塞拉: Но дело ещё не закончено… <color=#fcba03><b>Древу жизни</b></color> нужно последнее усилие.
+[title=golem_8_2_repeat_end]
+
+ROUND 7 ALL BALLS COLLECTED, CATHEDRAL
+[title=plaque_blueroom_begin]
+Здесь древняя табличка, потёртая временем. \nНа ней начертано…
+«Мелькающие руны явят ключ к воссоединению. Замёрзшие друзья <color=#ebc934><b>проложат дорогу</b></color>».
+[title=plaque_blueroom_end]
+
+TALKHOLDER (TRIGGER CUTSCENE AFTER THIS)
+[title=golem_8_3_begin]
+塞拉: У тебя получилось! Смотри, <color=#fcba03><b>Древо жизни</b></color> снова зеленеет![event=0]
+[title=golem_8_3_end]
+
+ROUND 8 --- CUTSCENE DIALOGUE
+[title=golem_cutscene0_begin]
+<color=#fcba03><b>Древо жизни</b></color> вновь обрело былое великолепие.
+[title=golem_cutscene0_end]
+
+[title=golem_cutscene1_begin]
+Я… хочу сказать тебе кое-что от сердца. Поначалу я особо ни на что не надеялась.
+[title=golem_cutscene1_end]
+
+[title=golem_cutscene2_begin]
+Ты сделал то, с чем я одна никогда не справилась бы. Похоже, ты… не такой уж и странный.
+[title=golem_cutscene2_end]
+
+[title=golem_cutscene22_begin]
+Эх, я не умею об этом говорить. В общем…
+[title=golem_cutscene22_end]
+
+[title=golem_cutscene23_begin]
+Никто никогда так мне не помогал. Поэтому… спасибо.
+[title=golem_cutscene23_end]
+
+[title=golem_cutscene3_begin]
+Странно, но ты кажешься мне таким знакомым. Будто мы знали друг друга всю жизнь.
+[title=golem_cutscene3_end]
+
+[title=golem_cutscene4_begin]
+Ладно, остался последний отрезок пути.
+[title=golem_cutscene4_end]
+
+[title=golem_cutscene5_begin]
+Погоди, что с деревом? Дверь всё ещё опутана корнями.
+[title=golem_cutscene5_end]
+
+[title=golem_cutscene6_begin]
+Не хватает ещё кое-чего… той <color=#00b3ff><b>реликвии</b></color>. Точно!
+[title=golem_cutscene6_end]
+
+[title=golem_cutscene7_begin]
+Так, всего один шаг! Установка сфер наверняка что-то изменила.
+[title=golem_cutscene7_end]
+
+[title=golem_cutscene8_begin]
+Реликвия должна быть где-то в храме. Поручаю это тебе!
+[title=golem_cutscene8_end]
+
+TALKTRIGGER (GOLEM WAITING IN FRONT OF TREE DOOR)
+[title=golem_wait_repeat_begin]
+塞拉: Нашёл <color=#00b3ff><b>реликвию</b></color>? Она наверняка где-то в храме.
+塞拉: Я тоже хотела бы пойти с тобой, но… <color=#fcba03><b>Древо жизни</b></color> по-прежнему велит мне остаться рядом.
+塞拉: Буду ждать твоего возвращения здесь.
+[title=golem_wait_repeat_end]
+
+RETURN TO TREE WITH RING
+[title=lifetree_0_begin]
+...
+<color=#fcba03><b>Древо жизни</b></color> тихо гудит, и сердце наполняется теплом.
+В ответ на зов древа <color=#00b3ff><b>призматическая реликвия</b></color> слабо светится.
+[title=lifetree_0_end]
+
+LOST WOODS
+[title=plaque_lostwoods_begin]
+Здесь древняя табличка, потёртая временем. \nНа ней начертано…
+«Лишь тот, кто следует за <color=#ebc934><b>мелодией леса</b></color>, узрит истинную судьбу».
+[title=plaque_lostwoods_end]
+
+FAIRY FOUNTAIN
+[title=fairy_0_begin]
+???: Привет! Уставший путник пришёл, кажется, заблудился!
+???: [question=00]Эй, ты заблудился? Правда ведь?
+[choice]Да, заблудился.[newtalk start=fairy_yes0_begin break=fairy_yes0_end]
+[choice]Нет.[newtalk start=fairy_no0_begin break=fairy_no0_end]
+[title=fairy_0_end]
+
+[title=fairy_no0_begin]
+???: Фу, врунишка! Врунишка! Уходи!
+[title=fairy_no0_end]
+
+[title=fairy_yes0_begin]
+???: О, и правда заблудился? Мы ничуть не удивлены, у тебя вид вечного растеряхи.
+???: [question=01]Тогда задам ещё вопросик. Ну-ка, подойди поближе…
+[choice]Подойти.[newtalk start=fairy_yes1_begin break=fairy_yes1_end]
+[choice]Отойти.[newtalk start=fairy_no1_begin break=fairy_no1_end]
+[title=fairy_yes0_end]
+
+[title=fairy_no1_begin]
+???: Фу, как скучно! Ску-у-учно!
+[title=fairy_no1_end]
+
+[title=fairy_yes1_begin]
+???: [question=02]<i>Псс-псс</i>… ещё поближе…
+[choice]Ещё ближе.[newtalk start=fairy_yes2_begin break=fairy_yes2_end]
+[choice]Отойти.[newtalk start=fairy_no1_begin break=fairy_no1_end]
+[title=fairy_yes1_end]
+
+[title=fairy_yes2_begin]
+???: <i>пс-с, пс-с</i> ... [event=3]
+???: [question=03]…Ты что-нибудь потерял?!!
+[choice]Д-да…[newtalk start=fairy_liar_begin break=fairy_liar_end]
+[choice]Н-нет…[newtalk start=fairy_true_begin break=fairy_true_end]
+[title=fairy_yes2_end]
+
+[title=fairy_liar_begin]
+???: Фу! Ты ужасно врёшь! Ненавижу врунишек!
+[title=fairy_liar_end]
+
+[title=fairy_true_begin]
+???: Хи-хи, знаем, что не потерял. Просто проверяли твою честность!
+???: За честность полагается награда! Забирай всё, что лежит в том сундуке!
+???: Ты совсем устал. Отдохни как следует.[event=4]
+Фея легонько целует тебя. Ты получил <color=#7deb34><b>+15 магической энергии</b></color>, по крайней мере так кажется.
+[title=fairy_true_end]
+
+/////// NEED TO COMPLETE
+GOLEM CHAPEL FINAL DIALOGUE
+[title=golem_final0_begin]
+塞拉: Наконец-то ты здесь… конец пути. Всё встало на свои места.
+塞拉: Я знала, что ты оказался здесь не случайно. Преодолел все препятствия в храмовых коридорах… Ты и впрямь молодец.
+塞拉: Ты нашёл <color=#00b3ff><b>кольцо</b></color>, которое я потеряла так давно… Спасибо, что приложил столько усилий ради меня.
+塞拉: Хотя мы лишь немного поговорили в бамбуковом лесу, кажется, что знакомы всю жизнь.
+塞拉: Есть в тебе что-то невыразимое, что вдохновляет меня стать лучше.
+塞拉: С самого начала мне казалось, что ты не такой, как другие. Да, мне кажется, что ты, возможно, тот самый…
+塞拉: Поэтому… мне хочется узнать… хочу спросить тебя…
+塞拉: [question=04]Ты хотел бы стать тем, кто сделает меня счастливой?
+[choice]Да, хотел бы.[newtalk start=golem_good0_begin break=golem_good0_end]
+[choice]Прости.[newtalk start=golem_bad0_begin break=golem_bad0_end]
+[title=golem_final0_end]
+
+GOOD END
+[title=golem_good0_begin]
+Ты достаёшь <color=#00b3ff><b>реликвию</b></color>.[event=0]
+塞拉: Это <color=#00b3ff><b>призматическое кольцо</b></color>… я искала его во снах так долго, что словами не передать.[event=5]
+塞拉: Всё ждала… когда кто-нибудь поможет мне найти его. И вот этот человек наконец появился.
+塞拉: Пускай немного странный, ничего страшного. У каждого есть свои странности.
+塞拉: Тебе предстоит ещё столько важных дел, столько людей ждут твоего спасения.[event=4]
+塞拉: Хочу лишь, чтобы ты знал: ты изменил мою жизнь.
+塞拉: Ты сделал меня невероятно…
+塞拉: Счастливой.[event=1]
+[title=golem_good0_end]
+
+BAD END
+[title=golem_bad0_begin]
+塞拉: Я…[event=2]
+塞拉: Всё хорошо, не извиняйся.
+塞拉: Извиниться должна… я.
+塞拉: Какая же я глупая, раз поверила… что такое возможно.
+塞拉: Теперь понимаю, как несправедливо было ни с того ни с сего взваливать эту ношу на тебя…
+塞拉: Может, я увидела в тебе слабый огонёк, решила, что ты сделаешь меня счастливой, сделаешь меня целой.
+塞拉: Жизнь…
+塞拉: Вечно такая нелепая.
+塞拉: Даже теперь пытаюсь себя обмануть… будто ты всего лишь сон.
+塞拉: Но в глубине души я знаю…
+塞拉: …все мы лишь сон.[event=3]
+[title=golem_bad0_end]
+
+GOOD ENDING AFTER SCENE
+[title=gardener_begin]
+Не беспокойся обо мне. В роще в конце тропинки тебя кто-то ждёт.
+Пожалуйста, не топчи цветы.
+[title=gardener_end]
+
+[title=elder_good0_begin]
+???: Ох ты! Смотрите, кто вернулся.[event=0]
+莫雷尔镇长: Молодой человек, мы уже думали, что ты не вернёшься! Столько всего изменилось с твоего ухода.
+莫雷尔镇长: Кто бы подумал, что в зарослях старых кустов на горе скрывается такой необыкновенный сад! Вот уж неожиданность!
+莫雷尔镇长: Наверное, тебе довелось пережить там что-то особенное. Чудесно, просто чудесно.
+莫雷尔镇长: Ах, кстати! Другой исследователь принёс какой-то разбитый <color=#03cffc><b>осколок</b></color>, не знаем, что это.
+莫雷尔镇长: Выглядит важным, мы подумали, что он может быть твоим. Не забудь взять с собой.
+莫雷尔镇长: [question=97]Ну как, юноша? Готов продолжить путешествие?
+[choice]Вперёд![newtalk start=elder_good0_yes_begin break=elder_good0_yes_end]
+[choice]Подожди немного.[newtalk start=elder_good0_no_begin break=elder_good0_no_end]
+[title=elder_good0_end]
+
+[title=elder_good0_yes_begin]
+莫雷尔镇长: Ха, вот это настрой! Завидую энергии молодых. Выше голову и шагай вперёд! Уверен, доберёшься куда захочешь.
+莫雷尔镇长: Ах да, я помогу починить тот осколок. В твоих руках с ним всё будет в порядке.
+莫雷尔镇长: Надеюсь, ещё увидимся. Прощай![event=2]
+[title=elder_good0_yes_end]
+
+[title=elder_good0_no_begin]
+莫雷尔镇长: Конечно, конечно, спешить некуда. Не торопись.[event=1]
+[title=elder_good0_no_end]
+
+[title=elder_good0_repeat_begin]
+莫雷尔镇长: Свежий ветер, деревья, тёплое солнце… Стоит нам заботиться о себе, и всё вокруг станет прекраснее и светлее, верно?
+莫雷尔镇长: [question=97]Ну как, юноша? Готов продолжить путешествие?
+[choice]Вперёд![newtalk start=elder_good0_yes_begin break=elder_good0_yes_end]
+[choice]Подожди немного.[newtalk start=elder_good0_no_begin break=elder_good0_no_end]
+[title=elder_good0_repeat_end]
+
+BAD ENDING AFTER SCENE
+[title=statue_bad0_begin]
+Здесь древняя табличка, истёртая временем, надпись едва различима…
+«Её осколок давно утрачен. Рана, нанесённая временем, не заживёт.
+Никто не искал, не помогал, не любил. Отдай её <color=#03cffc><b>сердце</b></color> за покой навеки».[newtalk start=elder0_begin break=elder0_end]
+[title=statue_bad0_end]
+
+[title=elder0_begin]
+???: Ах, помню тебя… молодой человек.[event=0]
+???: Ты вернулся туда, откуда начинал путь, хотя не скажу, сколько времени минуло.
+???: Помню, как… ты ушёл в заросли. Должно быть, долго плутал.
+???: Но взгляни вокруг — похоже, не только ты заблудился.
+???: Хм. Наверное, для некоторых ещё не настало время столкнуться кое с чем. С важными решениями, способными изменить жизнь.
+???: Но это не страшно, впереди у тебя долгий путь. Всем приходится идти дальше и делать новый выбор.
+???: Вопрос в том, какое решение действительно всё изменит? И как узнать, какие имеют значение?[event=1]
+???: [question=99]Важно выбрать и продолжать путь. Как думаешь?
+[choice]Принести жертву.[newtalk start=elder0_yes_begin break=elder0_yes_end]
+[choice]Ничего не делать.[newtalk start=elder0_no_begin break=elder0_no_end]
+[title=elder0_end]
+
+[title=elder0_yes_begin]
+Ты кладёшь <color=#00b3ff><b>призматическую реликвию</b></color> на пьедестал.[event=2]
+[title=elder0_yes_end]
+
+[title=elder0_no_begin]
+Ты решаешь ещё побродить. Но что теперь осталось делать?[event=3]
+[title=elder0_no_end]
+
+[title=elder0_repeat_begin]
+???: Пышный лес из наших воспоминаний давно увял. Здесь уже почти ничего не осталось.[event=1]
+???: [question=98]Тебе нужно идти дальше. Итак, что скажешь?
+[choice]Принести жертву.[newtalk start=elder0_yes_begin break=elder0_yes_end]
+[choice]Остаться ещё ненадолго.[newtalk start=elder0_no_begin break=elder0_no_end]
+[title=elder0_repeat_end]
+
+[title=elder0_exit_begin]
+Прощай, молодой человек…
+[title=elder0_exit_end]

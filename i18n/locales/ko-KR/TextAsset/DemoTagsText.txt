@@ -1,0 +1,37 @@
+[title=cutscene1-begin] 
+FunnyGuy: [dub=0]흠흠흠… 흠흠흠… \n 흠흐흠흐흠흐흠…
+*PlayerName*: [dub=1]흠, 흠.
+FunnyGuy: 아, 미안. 여기 있는 줄 몰랐어. 무슨 일인데?
+*PlayerName*: RPGTalk에서 태그 쓰는 법을 배우러 왔어요!
+FunnyGuy: 벌써 하나 썼잖아! <b>dub</b> 태그를 쓰면 소리를 틀 수 있어. [sprite=0] RPGTalkDubSounds 컴포넌트 덕분이지.
+*PlayerName*: [dub=1]흠, 흠… \n 와! 진짜네요! 방금 줄까지 바뀌었어요!
+FunnyGuy: 이제 서식 있는 텍스트도 전부 지원해. <b>굵게</b>, <i>기울임</i>, <size=30>글자 크기</size> 조절부터 <color=red>색</color> 변경까지 할 수 있지.
+*PlayerName*: <b><i><color=blue>멋져요</color></i></b>
+FunnyGuy: 대화 중에 글자가 찍히는 속도도 바꿀 수 있어. 이러면 [speed=5]강조하고 싶은 말[/speed]을 할 수 있지. 중요해 보이지?
+*PlayerName*: 그러네요! [sprite=1] RPGTalk 진짜 대단해요! 잠깐… 방금 글 속에 [speed=5]스프라이트[/speed]를 넣었나요?
+FunnyGuy: 물론! <b>sprite</b> 태그를 쓰면 글 속에 이미지를 넣을 수 있어. 꽤 근사하지.
+FunnyGuy: 튜토리얼 안내에 제격이야. "[sprite=2] 버튼을 누르세요"라든가 "[sprite=3] 아이템을 얻으면 계속할 수 있어요"처럼.
+*PlayerName*: 와! 저희 머리 위에 뜨는 말풍선은… 스크립트로 어느 쪽을 따라갈지 바꾸나요?
+FunnyGuy: 아니! RPGTalk가 우리 이름을 보고 캔버스가 따라갈 대상을 정해!
+*PlayerName*: 굉장하네요! 선택지도 되고 언어도 바꿀 수 있으면 더 좋을 텐데…
+FunnyGuy: 그거라면… 옆방에 있는 여자애한테 얘기해 보는 건 어때?
+*PlayerName*: 농담하는 거죠?!?
+FunnyGuy: [dub=0]흠흠흠… 흠흠흠… 흠흐흠흐흠흐흠…
+[title=cutscene1-end]
+[title=cutscene2-begin]
+*PlayerName*: 저기… 선택지와 다국어 기능을 알려 주신다고 들었어요.
+Girl: 물론이지! [sprite=0] RPGTalkLocalization으로 쉽게 언어를 전환할 수 있어.
+Girl: RPGTalk 안에서만 되는 것도 아니야! [sprite=1] RPGTalkLocalizationString을 쓰면 어떤 UI 문구든 바꿀 수 있지.
+*PlayerName*: [expression=surprised] 대단해요! 어떻게 시험해 보죠? 잠깐, 저도 표정에 따라 초상화가 바뀌어요?
+Girl: [question=0]선택지 기능이 궁금해? 그럼 언어를 골라 봐:
+[choice]미국 영어 [newtalk start=choseEnglish_begin break=choseEnglish_end]
+[choice]브라질 포르투갈어 [newtalk start=chosePortuguese_begin break=chosePortuguese_end]
+[title=cutscene2-end]
+[title=languageUI]
+현재 언어: 미국 영어
+[title=chosePortuguese_begin]
+Girl: 포르투갈어? 좋아! 문제없어. 얍! 이 대화가 끝나면 전부 그 언어로 바뀔 거야!
+[title=chosePortuguese_end]
+[title=choseEnglish_begin]
+Girl: 영어? 지금도 영어로 말하고 있잖아!
+[title=choseEnglish_end]

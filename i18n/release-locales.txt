@@ -1,0 +1,5 @@
+zh-TW
+ja-JP
+ko-KR
+ru-RU
+es-ES

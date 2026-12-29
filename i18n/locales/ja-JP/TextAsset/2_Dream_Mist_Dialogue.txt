@@ -1,0 +1,336 @@
+2：霧の世界・会話
+メモ：
+・このステージは会話が多く、道のりも入り組んでいる。
+・進行がゆっくりなので、2面ではなく3面に移すことも検討。
+・設定：ひとつの夢のかけらが割れ、半分ずつ別々の池に落ちた。
+・水神は二つの池の水がそろうと、かけらを元に戻す（先には明かさない）。
+・ほかに、ステージ内をランダムに移動するミミズのような生き物（？）と話せてもいい。
+ゴギ登場
+[title=Gogi_0_begin]
+"Gogi": あっ、やあ！ また会うなんて奇遇だね！ ここ、[jitter=5 angle=0]じめじめ[/jitter]してるなあ！
+"Gogi": さっき<i>妙な</i>生き物に会ったんだ。<i>ちんぷんかんぷん</i>なことを言ってたよ！ そうそう、水が大きなかたまりになって回ってた！
+"Gogi": 夢の<color=#03cffc><b>かけら</b></color>があの下にないといいね！ 忘れないで。あれは大事なものだから、早く見つけなくちゃ！
+"Gogi": うーん……まあ、行ってみないと分かんないか！ 楽し[jitter=5 angle=0]んでね！[/jitter]
+[title=Gogi_0_end]
+門
+[title=gate_green_locked_begin]
+飾りのついた鉄の門だ。柵には<color=#24d62a><b>緑色の</b></color>南京錠がしっかりとかかっている。
+[title=gate_green_locked_end]
+[title=gate_red_locked_begin]
+飾りのついた鉄の門だ。柵には<color=#d63924><b>赤色の</b></color>南京錠がしっかりとかかっている。
+[title=gate_red_locked_end]
+[title=gate_unlock_begin]
+門の鍵で南京錠を開けた。
+[title=gate_unlock_end]
+青い装置：停止中
+[title=obj_blue_0_begin]
+奇妙な青い物体が台座の上に浮かんでいる。古い操作盤のように見える。
+[question=0]台座には怪しい記号が刻まれている。物体に触れてみる？
+[choice]もちろん。[newtalk start=answer_blue_yes0_begin break=answer_blue_yes0_end]
+[choice]うーん……やめておく。[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_0_end]
+[title=answer_blue_yes0_begin]
+何も起こらなかった……
+[title=answer_blue_yes0_end]
+[title=answer_blue_no0_begin]
+台座から離れた。
+[title=answer_blue_no0_end]
+水神：依頼前
+[title=god_00_begin]
+渦の上に立つと、巨大な蛇が目の前に現れた。[newtalk start=god_0_begin break=god_0_end]
+[title=god_00_end]
+[title=god_0_begin]
+???: ようこそ、小さき旅人。どうやら道に迷ったようだね。
+???: [question=1]何か力になれることはあるかい？
+[choice]言葉が分からない。
+[choice]好きに言ってて。
+???: どうやら言葉が通じぬようだ。
+???: 北へ行き、そこにある古い操作盤を起動してごらん。
+[title=god_0_end]
+[title=god_after_begin]
+渦の中の者が何か語っているが、分からない。話を通じさせる方法があるはずだ。
+[title=god_after_end]
+巡回する蛇：依頼前
+[title=snake_move0_begin]
+???: 失敬、失敬！ 今ちょっと手が離せなくてね。これにて失礼！
+???: どうやら私の言葉が分からないようだ。残念！
+[title=snake_move0_end]
+青い装置：起動済み
+[title=obj_blue_1_begin]
+奇妙な青い物体が台座の上に浮かんでいる。どうにか起動できそうだ。
+[question=3]台座に刻まれた妙な記号がかろうじて読める。直感が、この物体に触れろと告げている……
+[choice]触れる。[newtalk start=answer_blue_yes1_begin break=answer_blue_yes1_end]
+[choice]後にする。[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_blue_1_end]
+[title=answer_blue_yes1_begin]
+足場がひとりでに動き出した。[event=0]
+[title=answer_blue_yes1_end]
+赤い装置：起動済み
+[title=obj_red_0_begin]
+別の奇妙な物体が石の台座に浮かんでいる。不吉な気配が漂う。
+表面は鏡のように磨かれ、周囲の景色を映し出している。
+[question=4]この物体に触れてみる？
+[choice]触れなければ。[newtalk start=answer_red_yes0_begin break=answer_red_yes0_end]
+[choice]やめておく。[newtalk start=answer_blue_no0_begin break=answer_blue_no0_end]
+[title=obj_red_0_end]
+[title=answer_red_yes0_begin]
+おそるおそる物体に触れた……[event=9]
+指先が少ししびれた。しびれは全身に広がり、ふっと消えた。
+記憶にないほどの安らぎが訪れる。それまで<b>聞き慣れなかった</b>ものが、今は理解できる。[event=1]
+物体はゆっくり消えていく。けれど、その姿は脳裏にはっきりと残っている。
+[title=answer_red_yes0_end]
+水神：依頼後
+[title=god_1_begin]
+???: ああ、なるほど。新たな理解を得て戻ったのだね。私は蛇神アルソス。この霊水を司る者だ。
+水神阿尔索斯: ようこそ、我らのふるさとへ。広い世界の片隅に過ぎないがね。
+水神阿尔索斯: [question=5]さて、小さき者よ……私のところまで来た理由を聞かせておくれ。
+[choice]夢のかけら？[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]助言が欲しい。[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]どう思う？[newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_end]
+[title=god_1_repeat_begin]
+水神阿尔索斯: [question=5]ほかに何か尋ねたいことはあるかい？
+[choice]夢のかけら？[newtalk start=answer_god_0_begin break=answer_god_0_end]
+[choice]助言が欲しい。[newtalk start=answer_god_1_begin break=answer_god_1_end]
+[choice]どう思う？[newtalk start=answer_god_2_begin break=answer_god_2_end]
+[title=god_1_repeat_end]
+[title=answer_god_0_begin]
+水神阿尔索斯: <color=#03cffc><b>夢のかけら</b></color>……ああ、かすかに聞き覚えがある。すまないね。昔ほど物覚えが良くなくて。
+水神阿尔索斯: ずっと昔、何かのかけらがこの地に現れた。二つに割れて、元の姿はなかったよ。
+水神阿尔索斯: やがて形が失われ、本質だけが我らの水に溶け込んだのだ。
+水神阿尔索斯: それを探しに来たのなら、形のあるかけらは見つからないかもしれない……だが、望みはある。[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_0_end]
+[title=answer_god_1_begin]
+水神阿尔索斯: うむ、助言か。同じことを尋ねた者は幾人もいた。私はいつも、思い当たる中でいちばん素直な答えを返す。
+水神阿尔索斯: この世には、ときに足を止め、半歩も先に進ませまいとする力が現れる。
+水神阿尔索斯: だがその力は、自分が作ったものだ。自分で道を塞ぐから、そこにあり続ける。
+水神阿尔索斯: そんな壁の上に立ち、一時の妨げにすぎないと自分に言い聞かせるのだ。苦しみを流れる水だと思えば、向こう岸への渡り方は見つかる。[newtalk start=god_1_repeat_begin break=god_1_repeat_end]
+[title=answer_god_1_end]
+[title=answer_god_2_begin]
+水神阿尔索斯: ああ、そうとも。あてもなくさまようときには、誰かに道を示してもらうだけでいいこともある。
+水神阿尔索斯: かけらの本質は今もこの水に溶けている。東と西に、聖なる鏡の池がひとつずつあるよ。
+水神阿尔索斯: それぞれの池から水をひと瓶ずつ取っておいで。先に、そこにいる預言者と話をすることになるかもしれない。
+水神阿尔索斯: もっとも、門はしばらく閉ざされたままだ。近くに<color=#fcbe2b><b>会計係のシラス</b></color>がいれば、開け方を知っているだろう。
+水神阿尔索斯: 二色の水がそろったら、私のところへ戻っておいで。ここで待っているよ。
+[title=answer_god_2_end]
+巡回する蛇：依頼後
+[title=snake_move1_begin]
+???: 失敬！ 今日は立て込んでいてね。水路の点検をせねば。ああ、仕事が多すぎる。どうかお許しを。 
+司库西勒斯: 初対面かね。私は<color=#fcbe2b><b>会計係のシラス</b></color>だ。よほど急ぎの用なら、あとで出直してきてくれたまえ！
+司库西勒斯: では失礼。水路の巡回に戻らないと。それでは！
+[title=snake_move1_end]
+[title=snake_move2_begin]
+司库西勒斯: 今日はどうも考えがまとまらないが……話を聞くくらいの辛抱強さはあるよ。何かご用かな？
+司库西勒斯: 分かったぞ。池の水の本質が君に響いたんだ！ これは驚いた。すぐに預言者たちへ知らせてくれたまえ。
+司库西勒斯: 西の中庭の緑の池に行ってみるといい。あそこの預言者が導いてくれる。この<color=#3aeb34><b>緑の門の鍵</b></color>を持っていきたまえ。
+司库西勒斯: おっと、時間があれば四柱の色の神にもぜひお参りを。それぞれが祝福を授けてくれるよ。どうも。
+司库西勒斯: では失礼。水路の巡回に戻らないと。それでは！
+[title=snake_move2_end]
+西の門：会話
+[title=green_water_0_begin]
+淡い光を放つ緑の液体が池を満たしている。なぜか心が落ち着く。
+[question=6]池の水に触れる？
+[choice]触れる。[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]触れない。[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=green_water_0_end]
+[title=answer_water_yes0_begin]
+手を伸ばしたが、何にも触れなかった。これは幻だったのだろうか？
+[title=answer_water_yes0_end]
+[title=answer_water_no0_begin]
+池の水には触れずにおいた。
+[title=answer_water_no0_end]
+[title=green_seer_0_begin]
+绿先知格里斯: ようこそ、小さき者よ。私の緑の鏡の池から水を持ち帰りたいのだね。
+绿先知格里斯: ああ、かまわない。だが、この世界の者でない君には、水はただの幻にすぎない。
+绿先知格里斯: 持ち帰るには、まず池の信頼を得ることだ。ひとつ聞かせておくれ。
+绿先知格里斯: [question=7]旅人よ、この地をこの地たらしめるものは何かな？
+[choice]安らぎ。[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]退屈。[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]帰る場所であること。[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_0_end]
+[title=green_seer_01_begin]
+绿先知格里斯: すまないね、旅人。池はまだ君を信じていない。もう一度聞くよ。
+绿先知格里斯: [question=71]この地をこの地たらしめるものは何かな？
+[choice]安らぎ。[newtalk start=answer_green_seer_0_begin break=answer_green_seer_0_end]
+[choice]退屈。[newtalk start=answer_green_seer_1_begin break=answer_green_seer_1_end]
+[choice]帰る場所であること。[newtalk start=answer_green_seer_2_begin break=answer_green_seer_2_end]
+[title=green_seer_01_end]
+[title=answer_green_seer_0_begin]
+绿先知格里斯: ああ、<b>安らぎ</b>。歩みを緩めて景色を眺められる者は、我らの中にもそう多くない。だが……
+绿先知格里斯: ……答えとしては分かるが、この地がどんな場所かという問いには少し違うのだよ。[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_0_end]
+[title=answer_green_seer_1_begin]
+绿先知格里斯: 生きていれば<b>退屈な</b>ことは多い。当たり前のことを受け入れなければ、なぜ自分がここにいるのかを忘れてしまう。
+绿先知格里斯: 立ち去って二度と戻らないことだってできる。だが、それが本当に望んでいることかい？[newtalk start=green_seer_01_begin break=green_seer_01_end]
+[title=answer_green_seer_1_end]
+[title=answer_green_seer_2_begin]
+绿先知格里斯: よく分かっているね。<b>帰る場所</b>とは、心が落ち着いて、自分がここにいていいと思えるところだ。
+绿先知格里斯: さあ、そこの池から緑の水をひと瓶取っておいで。取れたらまた声をかけておくれ。
+[title=answer_green_seer_2_end]
+[title=green_seer_leave_begin]
+绿先知格里斯: 水は取れたね。それでは東にある赤の鏡の池へお行き。
+绿先知格里斯: この<color=#e33424><b>赤い門の鍵</b></color>を持っていくといい。あちらの門を開けるのに使えるよ。ご無事で。
+[title=green_seer_leave_end]
+[title=green_water_1_begin]
+両手を器の形にして、淡く光る緑の水にそっと差し入れた。
+液体が手のひらに集まり、ひとりでに瓶の形になった。
+[title=green_water_1_end]
+東の門：会話
+[title=red_water_0_begin]
+淡い光を放つ赤い液体が池を満たしている。なぜか落ち着かない。
+[question=8]池の水に触れる？
+[choice]触れる。[newtalk start=answer_water_yes0_begin break=answer_water_yes0_end]
+[choice]触れない。[newtalk start=answer_water_no0_begin break=answer_water_no0_end]
+[title=red_water_0_end]
+[title=red_seer_0_begin]
+红先知雷穆斯: ああもう、何の用だ？ 忙しい。くだらない話を聞く暇はないぞ。
+红先知雷穆斯: [question=9]私の赤の鏡の池から水を取りたいなら、断る。さっさと立ち去れ。
+[choice]ご、ごめんなさい。[newtalk start=answer_red_seer_0_begin break=answer_red_seer_0_end]
+[choice]どいて。[newtalk start=answer_red_seer_1_begin break=answer_red_seer_1_end]
+[title=red_seer_0_end]
+[title=answer_red_seer_0_begin]
+红先知雷穆斯: ふん、口では何とでも言える。お前にこの聖水に触れる資格があると思うのか？
+红先知雷穆斯: 今すぐ帰れ。無駄な面会だった……貴重な時間を使わせるな。
+[title=answer_red_seer_0_end]
+[title=answer_red_seer_1_begin]
+红先知雷穆斯: ふむ、悪くない……その度胸はほめてやろう。てっきり腰抜けかと思ったぞ。
+红先知雷穆斯: よし、一度だけ許そう。ただし、お前がどれだけ分かっているか、さらに試させてもらう。
+红先知雷穆斯: [question=10]自分の立場を貫けば、何が得られる？
+[choice]何も得られない。[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]自己満足。[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]品格。[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=answer_red_seer_1_end]
+[title=repeat_red_seer_0_begin]
+红先知雷穆斯: ふん。池がお前を信用しないのも当然だ。
+红先知雷穆斯: [question=11]もう一度聞く……自分の立場を貫けば、何が得られる？
+[choice]何も得られない。[newtalk start=answer_red_seer_2_begin break=answer_red_seer_2_end]
+[choice]自己満足。[newtalk start=answer_red_seer_3_begin break=answer_red_seer_3_end]
+[choice]品格。[newtalk start=answer_red_seer_4_begin break=answer_red_seer_4_end]
+[title=repeat_red_seer_0_end]
+[title=answer_red_seer_2_begin]
+红先知雷穆斯: <b>何も得られないだと？</b> ふん！ 霧で頭までぼんやりしてるんじゃないのか？
+红先知雷穆斯: なら、私が今の地位を得たのはなぜだ？ 物おじしないからここまで来られたし、知識も豊かになった。[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_2_end]
+[title=answer_red_seer_3_begin]
+红先知雷穆斯: <b>自己満足？</b> そうかもしれん。だが少しでも考えれば、それがその場かぎりだと分かる。
+红先知雷穆斯: 長く身につく品性のほうがずっと価値がある。あんな浅い満足より、よほど報いと呼ぶにふさわしい。[newtalk start=repeat_red_seer_0_begin break=repeat_red_seer_0_end]
+[title=answer_red_seer_3_end]
+[title=answer_red_seer_4_begin]
+红先知雷穆斯: よく分かっている。<b>品格</b>こそが我らと蛮族を分けるもの。その価値は測り知れん。
+红先知雷穆斯: さあ、池の水をひと瓶持っていけ。早く行け、気が変わる前に。[event=2]
+[title=answer_red_seer_4_end]
+[title=red_seer_leave_begin]
+红先知雷穆斯: もう話すことはない。失せろ。
+[title=red_seer_leave_end]
+[title=red_water_1_begin]
+両手を器の形にして、淡く光る赤い水にそっと差し入れた。
+液体が手のひらに集まり、ひとりでに瓶の形になった。
+[title=red_water_1_end]
+水神：結末
+[title=god_2_begin]
+水神阿尔索斯: ああ、小さき旅人が帰ってきたね！
+水神阿尔索斯: 聖水が二瓶そろったようだ。預言者たちは、あまり君を困らせなかったかい。[event=3]
+水神阿尔索斯: 私のささやかな力で、二つに分かれた水の魂を結び直そう。ひとつになれば、元の姿に戻るよ。
+水神阿尔索斯: さあ、これを持って、かけらが追われた故郷へ戻るんだ。小さき者よ、君の力になれて光栄だ。
+水神阿尔索斯: だが、気をつけておくれ。闇の力がうごめいているのを感じる。
+水神阿尔索斯: いつかまた会えるといいね。それでは。
+[title=god_2_end]
+隠し要素
+[title=book_000_begin]
+古びた妙な本がある。不思議な装丁に厚くほこりが積もっている。
+かび臭い本へ手を伸ばした。指が触れた途端、目が回り始める。
+[title=book_000_end]
+[title=book_0_begin]
+古びた妙な本がある。不思議な装丁に厚くほこりが積もっている。
+[question=12]妙に心を引かれる。ページをめくり、隠された秘密を知りたくなる。続ける？
+[choice]もちろん。[newtalk start=book_yes_begin break=book_yes_end]
+[choice]やっぱりやめる……[newtalk start=book_no_begin break=book_no_end]
+[title=book_0_end]
+[title=book_yes_begin]
+かび臭い本へ手を伸ばした。指が触れた途端、目が回り始める。[event=4]
+[title=book_yes_end]
+[title=book_no_begin]
+本を開かず、背を向けて立ち去った。
+[title=book_no_end]
+[title=book_00_begin]
+古びた妙な本がある。不思議な装丁に厚くほこりが積もっている。
+[question=12]妙に心を引かれる。ページをめくり、隠された秘密を知りたくなる。続ける？
+[choice]もちろん。[newtalk start=book_yes1_begin break=book_yes1_end]
+[choice]やっぱりやめる……[newtalk start=book_no1_begin break=book_no1_end]
+[title=book_00_end]
+[title=book_yes1_begin]
+かび臭い本へ手を伸ばした。指が触れた途端、目が回り始める。[event=10]
+[title=book_yes1_end]
+[title=book_no1_begin]
+本を開かず、背を向けて立ち去った。
+[title=book_no1_end]
+隠しアイテム
+[title=shard_no_begin]
+距離を置いたままにした。
+[title=shard_no_end]
+[title=shard0_yes_begin]
+そっとかけらに触れた。[event=5]
+どこかに新しい道が開いた気がした。
+[title=shard0_yes_end]
+[title=shard1_yes_begin]
+そっとかけらに触れた。[event=6]
+どこかに新しい道が開いた気がした。
+[title=shard1_yes_end]
+[title=shard2_yes_begin]
+そっとかけらに触れた。[event=7]
+どこかに新しい道が開いた気がした。
+[title=shard2_yes_end]
+[title=shard3_yes_begin]
+そっとかけらに触れた。[event=8]
+どこかに新しい道が開いた気がした。
+[title=shard3_yes_end]
+[title=hiddenobject_0_begin]
+[question=14]光るかけらを見つめると、<color=#3fd624><b>嫉妬</b></color>が込み上げる。この奇妙なかけらに触れる？
+[choice]触れる。[newtalk start=shard0_yes_begin break=shard0_yes_end]
+[choice]触れない。[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_0_end]
+[title=hiddenobject_1_begin]
+[question=14]光るかけらを見つめると、<color=#d6244e><b>血がたぎる</b></color>。この奇妙なかけらに触れる？
+[choice]触れる。[newtalk start=shard1_yes_begin break=shard1_yes_end]
+[choice]触れない。[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_1_end]
+[title=hiddenobject_2_begin]
+[question=14]光るかけらを見つめると、<color=#5485ff><b>喪失感</b></color>が込み上げる。この奇妙なかけらに触れる？
+[choice]触れる。[newtalk start=shard2_yes_begin break=shard2_yes_end]
+[choice]触れない。[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_2_end]
+[title=hiddenobject_3_begin]
+[question=14]光るかけらを見つめると、<color=#a754ff><b>不安とおそれ</b></color>が込み上げる。この奇妙なかけらに触れる？
+[choice]触れる。[newtalk start=shard3_yes_begin break=shard3_yes_end]
+[choice]触れない。[newtalk start=shard_no_begin break=shard_no_end]
+[title=hiddenobject_3_end]
+彫像：会話
+[title=statue_no_begin]
+記念碑が立っている。刻まれた文字はひとつも読めない……
+[title=statue_no_end]
+[title=statue_0_begin]
+大蛇の神をかたどった碑。その下に小さな銘板が埋め込まれている。
+「<color=#3fd624><b>カトテル</b></color>、嫉妬の女神。人の富と名声を飽くことなく欲することで知られる」
+「神の贈り物を受け取れば、報いがあるだろう」
+[title=statue_0_end]
+[title=statue_1_begin]
+大蛇の神をかたどった碑。その下に小さな銘板が埋め込まれている。
+「<color=#d6244e><b>ダガルス</b></color>、情熱の神。ひたすら己の満足を追い求めることで知られる」
+「神の贈り物を受け取れば、報いがあるだろう」
+[title=statue_1_end]
+[title=statue_2_begin]
+大蛇の神をかたどった碑。その下に小さな銘板が埋め込まれている。
+「<color=#a754ff><b>ウクストリス</b></color>、恐れの女神。交わりや遊興を恐れることで知られる」
+「神の贈り物を受け取れば、報いがあるだろう」
+[title=statue_2_end]
+[title=statue_3_begin]
+大蛇の神をかたどった碑。その下に小さな銘板が埋め込まれている。
+「<color=#5485ff><b>ヴァフェン</b></color>、悲しみの神。人生の果てしない苦しみとともにあることで知られる」
+「神の贈り物を受け取れば、報いがあるだろう」
+[title=statue_3_end]
+隠しエリアから戻った後
+[title=althos_quit0_begin]
+阿尔索斯: また会ったね、旅人。心が乱れているようだ。気分が悪いのかい？
+阿尔索斯: 見知らぬ水域を歩き回って、疲れすぎていないといいが。だが……深みには近寄らないほうがいい。
+阿尔索斯: 多くは語るまい。水の底の得体の知れぬものと君のあいだに立てるのは、私だけなのだ……
+[title=althos_quit0_end]

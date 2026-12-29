@@ -1,0 +1,211 @@
+Dream_5_Space Dialogue
+NOTES:
+- whole concept involves exploring this derelict series of space tubes
+- there are weird looking space creatures called shapezoids that speak in gobbledy gook
+GOGI INTRO
+[title=Gogi_0_begin]
+"Gogi": [jitter=5 angle=0]으아아![/jitter] 어떤 얼간이가 중력을 줄였어? 나 떠 있잖아!
+"Gogi": 너도 여기저기 둥둥 떠다닐 수 있을지도 몰라! 더 높이 날 수도 있고!
+"Gogi": 어쨌든 여긴 다 뒤죽박죽이야. 완전 마음에 안 들어!
+"Gogi": 에휴, 됐어… 이상한 우주 구렁텅이로 떨어지지나 마! 조각이 아래에 있으면 몰라도!
+"Gogi": [jitter=5 angle=0]재애밌게 노올아![/jitter]
+[title=Gogi_0_end]
+Dream_5_Space Dialogue DEMO
+JETPACK
+[title=jetpack_0_begin]
+<color=#fcbe2b><b>제트팩</b></color>처럼 생긴 물건이 놓여 있다. 번쩍번쩍한다. 반짝이는 물건은 좋지.
+장착하면 이곳에서 쉽게 떠다닐 수 있겠다.
+[question=0]배낭을 가져갈까?
+[choice]뭐? 당연하지![newtalk start=jetpack_yes_begin break=jetpack_yes_end]
+[choice]꿈도 꾸지 마.[newtalk start=jetpack_no_begin break=jetpack_no_end]
+[title=jetpack_0_end]
+JETPACK CHOICE YES
+[title=jetpack_yes_begin]
+제트팩을 주워 장착했다. <b><color=#eded24>점프 키</color></b>를 길게 누르면 분사해 가속할 수 있다! [event=0]
+[title=jetpack_yes_end]
+JETPACK CHOICE NO
+[title=jetpack_no_begin]
+어째선지 제트팩에 손대지 않았다. 더없이 멋진 물건인데.
+[title=jetpack_no_end]
+LOCKED SPACE DOOR
+[title=lockeddoor_0_begin]
+육중한 조리개식 해치가 있지만 열리지 않는다. 무언가 단단히 잠가 놓았다.
+[title=lockeddoor_0_end]
+CODEX KEY
+[title=codex_0_begin]
+이 고문서에는 네가 절대 읽을 수 없는 옛 문자로 우주의 비밀이 새겨져 있다.
+불안했지만 손을 댔다. 곧 더 나아갈 수 있는 능력의 표식이 생겼다.
+[title=codex_0_end]
+SHAPEZOID 0
+[title=shape_0_begin]
+形族: 흠. <i>이상하군</i>. 정말 <i>흥미로워</i>. 어째선지 문이 여럿 저절로 잠겼어. 이런 일은 한 번도 없었는데.
+形族: 물론 우린 자유롭게 순간 이동을 하니까 내게는 별일 아니야. 너라면…
+形族: 벽을 통과하기는 어려울 것 같으니… 흠. 알아서 길을 찾아 봐. 행운을 빌지.
+形族: <color=#ae52b3><b>모든 것을 보는 눈</b></color>이 우리를 부른다. 가 봐야겠어. 잘 있으라고, 살덩이.
+[title=shape_0_end]
+SHAPEZOID 00
+[title=shape_00_begin]
+形族: 생기라곤 없고 개념이 하나뿐인 이런 데를 온종일 바라보다니, 심심해 죽겠군. 이 외눈알이 그냥 빼 달라고 빌 지경이야.
+形族: 만물이 돌아가는 법을 헤아리고 미래를 낱낱이 보면서도, 반 마디도 말할 수 없어. 그게 내 저주야.
+形族: 그 얼빠진 표정은 그만 둬. 농담이야. 실은 아무것도 몰라. 괜찮아, 너도 모르잖아.
+形族: 난 네가 무슨 생각을 하는지 짐작할 뿐이지만, <color=#ae52b3><b>모든 것을 보는 눈</b></color>은 그럴 필요가 없어. 우리가 알아야 할 것은 분명히 일러 주거든.
+[title=shape_00_end]
+SHAPEZOID 1
+[title=shape_1_begin]
+形族: <i>으아… 우어… 으음</i>. 응? 뭐? 아. 오늘 상태가 영 별로야. 요즘 잠을 잘 못 자서 그런가 봐.
+形族: 어딜 봐도 빽빽하고 되풀이되는 무늬가 보여. 미치겠어. 잠도 안 와. 넌 안 보여?
+形族: 그뿐만이 아니야. 멈추게 할 방법도, 속도를 늦출 방법도 없어. 그런 걸 가만히 붙드는 건… 너무 어려워.
+形族: 그냥… 딴 사람한테 가 봐. <color=#ae52b3><b>모든 것을 보는 눈</b></color>이 우릴 보고 있어. 화내기 전에 가야겠어.
+[title=shape_1_end]
+SHAPEZOID 1.1
+[title=shape_11_begin]
+形族: 웬일인지 거칠고 시끄러운 파괴를 좋아하는 이들이 아주 많아. 놀랍지.
+形族: 솔직히 나도 가끔 비슷한 생각은 들지만… 뭐든 부수면 흥분이 되잖아.
+形族: 그것도 자주 하다 보면 결국 아무 재미가 없어. 그때는 전부 의미를 잃지.
+形族: 잠깐 말했을 뿐인데 좀 달아오른 얼굴이군. 몇 분 뒤에 와 봐. <color=#fcbe2b><b>좋은 것</b></color>을 준비해 놨어.
+[title=shape_11_end]
+[title=shape_12_begin]
+形族: 네 전용 보상은 아직 준비가 안 됐지만, 참을성 없는 모습은 내 재량으로 기록하고 분류해서 보관했어.
+形族: 기관실의 고리 모양 관과 터빈이 널 부르잖아. 한 바퀴 둘러보고 오라고.
+[title=shape_12_end]
+SHAPEZOID 2
+[title=shape_2_begin]
+形族: 모든 일에는 끝이 있어. 흔한 말처럼 좋은 시작도 언젠가는 결말을 맞지.
+形族: 하지만 내게 중요한 건 시작도 끝도 아니라 그 사이의 과정이야. 한 걸음, 한 번의 선택이 다 중요해.
+形族: 좋든 싫든 너도 지금 그 과정 안에 있어. 바로 지금. 바로 이 순간.
+形族: 우리라면 이 기묘한 공허를 재빨리 지나, 그만큼 재빨리 떠날 수 있어. 잘 봐. 보여 줄게.
+[title=shape_2_end]
+SHAPEZOID 2.1
+[title=shape_21_begin]
+形族: 벌써 좀 지루해? 안됐네. 지루한 일이야 얼마든지 있잖아. <b>삶</b>부터가 지루한걸.
+形族: 시간이 끝날 때까지 줄창 불평하겠지만, 그래도 계속 가야 할 거야. 공허에 대고 외쳐 봐. 듣는 척은 해 줄 테니까.
+形族: 그렇게 ‘고생’했으니 뭔가를 주지. 이렇게… 참을성 없는 상대에게 해 줄 수 있는 건 이 정도야.
+形族: 뒤돌아. 저 버튼을 눌러 봐. <color=#ae52b3><b>모든 것을 보는 눈</b></color>이 나를 부른다. 안타깝게도 다음에 일어날 일은 함께 못 보겠군.
+[title=shape_21_end]
+[title=button_begin]
+크고 새빨갛고 반짝이는 버튼이 있다. 전에 본 기억이 전혀 없다. 이걸 누르면 뭐가 작동할까?
+[question=06]중요해 보여서 당장 누르고 싶어 손이 근질근질하다. 그렇지만 아무래도 누르면 안 되려나?
+[choice]누른다.[newtalk start=button_yes_begin break=button_yes_end]
+[choice]건드리지 않는다.[newtalk start=button_no_begin break=button_no_end]
+[title=button_end]
+[title=button_yes_begin]
+버튼을 눌렀다…[event=1]
+[title=button_yes_end]
+[title=button_no_begin]
+함부로 버튼을 누르는 시시한 짓은 하지 않기로 했다.
+[title=button_no_end]
+SHAPEZOID 3
+[title=shape_3_begin]
+形族: <i>어이…</i> 응. 그냥 떠 있는 중이야. 가끔은 그렇잖아. 넌 여기서 움직이는 게 꽤 능숙하네.
+形族: 부탁 하나 할 수 있어? 지금 전부 갑자기 멈춰 내가 떨어지면, 날 받아 줄래?
+形族: 높은 데는 너무 무서워. 뭐, 무서운 게 한두 가지는 아니지만. 높은 곳에만 가면 무서워서 꼼짝도 못 해.
+形族: <color=#ae52b3><b>모든 것을 보는 눈</b></color>은 우리가 뭘 무서워하는지 다 알아. 너와 나를 부르고 있어. 오래 기다리게 하지 말자.
+[title=shape_3_end]
+SHAPEZOID 4
+[title=shape_4_begin]
+形族: 이봐, 여긴 <i>내</i> 방이라고. 맘대로 날아 들어와 허락도 없이 이것저것 만지면 안 되지. 미친 거야?
+形族: 쳇, 됐어. 훨씬 골치 아픈 일이나 걱정해야지. 훨씬 나쁜 일. 네가 상상도 못 할 일.
+形族: 많은 것이 계속 변하는데 어떤 것들은 변하지 않아. 아무리 해도 떨칠 수가 없는 것들이야.
+形族: <color=#4d30db><b>모든 것을 보는 눈</b></color>… 내 시야 끝을 맴돌며 우리를 하나하나 감시하고 있어. 믿지 마.
+[title=shape_4_end]
+BIG EVIL EYE MONSTER
+[title=eye_00_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 외부인, 이변, <i>구원자</i>여. 마침내 우리 앞에 섰구나. 일부러 눈을 감았느냐, 아니면 어리석게 서둘렀느냐? 약속대로 왔구나.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 우리는 시간보다 오래되었다. 형태가 있든 없든, 모든 물질의 형상을 나타내는 영원한 기호다. 하지만 너는 다르다…
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 네가 디딘 길에는 끝이 없다. 네가 밟는 발밑마다 천 명의 꿈꾸는 이들이 잊은 꿈이 깔려 있다. 그런데도 계속 걷는구나.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=00]그토록 간절히 찾는 것은 무엇인가?
+[choice]지식.[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]꿈의 조각.[newtalk start=eye_answer2_begin break=eye_answer2_end]
+[choice]승리.[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[title=eye_00_end]
+[title=eye_answer1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 좋다.[event=3]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 끝없는 시공을 품은 이 눈의 깊은 곳을 보라. 가장 깊이 숨은 감각과 가장 어두운 욕망, 가장 두려운 악몽을 더듬어 보거라.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=01]어떤 환상을 보고 싶으냐?
+[choice]혼란의 광경.[newtalk start=eye_1_begin break=eye_1_end]
+[choice]저주의 광경.[newtalk start=eye_2_begin break=eye_2_end]
+[choice]귀여운 광경.[newtalk start=eye_3_begin break=eye_3_end]
+[choice]다른 것.[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_answer1_end]
+[title=eye_answer2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: <color=#03cffc><b>꿈의 조각</b></color>이라…[event=4]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 한때 맥박이 뛰는 살아 있는 유물의 일부였지. 온전히 깨지 않은 꿈의 땅의 핵심이었다. 만물의 거대한 얼개에서는 말 못 하게 작은 것이었지만.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 우리는 끝없이 벌어지는 공허를 떠다니며 남들이 귀중히 여기는 물건을 거두어, 아무도 빠져나올 수 없는 보고에 넣어 둔다.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 이 조각도 그중 하나다. 억겁 전에 사라져 공허에 버려졌다. 되찾으려면 상상도 할 수 없는 어둠 속으로 들어가야 한다.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=02]바라는 마음이 두려움보다 크다면 아래의 심연으로 뛰어들어라. 깊이 들여다보면 심연도 너를 보리라. 아니면… 다른 바람이라도 있느냐?
+[choice]지식.[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]승리.[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[choice]이만 가겠습니다.[newtalk start=eye_finish_begin break=eye_finish_end]
+[title=eye_answer2_end]
+[title=eye_answer3_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 어리석은 자여, 아무 의미 없는 목표에 매달리는구나. 헛된 성공에 급급하다 스스로 무너질 것이다. 심연이 흔적도 없이 널 삼키리라…[event=2]
+[title=eye_answer3_end]
+[title=eye_finish_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 그럼 아래의 심연과 하나가 되거라. 바라는 마음이 두려움보다 크다면 그 안에서 찾는 물건을 얻으리라…[event=2]
+[title=eye_finish_end]
+[title=eye_repeat1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 좋다.[event=5]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 네가 여기 오래 머물러 우주의 시간 질서가 흐트러졌다.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=03]그토록 간절히 찾는 것은 무엇인가?
+[choice]지식.[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]꿈의 조각.[newtalk start=eye_answer2_begin break=eye_answer2_end]
+[choice]승리.[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[title=eye_repeat1_end]
+[title=eye_1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 좋다.[event=6]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 기이하고 작은 세계를 담은 이 눈을 보라.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 인구 과잉. 넘치는 소비. 디지털 정보의 폭발. 전쟁. 그런 것들이 꿈 바깥 세계의 토대를 이룬다.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 여러 규모와 깊이와 형태의 혼란이 사방에 있다. 혼란의 욕망은 영원히 차지 않는다.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=04]다른 환상도 보고 싶을지 모르겠구나…
+[choice]<b>저주</b>의 광경.[newtalk start=eye_2_begin break=eye_2_end]
+[choice]<b>귀여운</b> 광경.[newtalk start=eye_3_begin break=eye_3_end]
+[choice]다른 것.[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_1_end]
+[title=eye_2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 좋다.[event=7]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 잠들지 못하는 무수한 이들의 악몽을 담은 눈을 보라.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 형체 없는 소멸. 하늘을 덮는 불길. 숨어 있는 악마. 백만 겹의 현실이 뒤틀리고 뒤엉켜 결국 옛 그림자만 남는다.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 네 악몽은 무엇으로 이루어져 있고… 무엇을 뜻하는지… 너만이 제대로 안다. 상상력이 빈 곳을 모두 채울 것이다.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=05]다른 환상도 보고 싶을지 모르겠구나…
+[choice]<b>혼란</b>의 광경.[newtalk start=eye_1_begin break=eye_1_end]
+[choice]<b>귀여운</b> 광경.[newtalk start=eye_3_begin break=eye_3_end]	
+[choice]다른 것.[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_2_end]
+[title=eye_3_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 좋다.[event=8]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 순수함의 화신을 담은 눈을 바라보아라.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 그들의 세계에는 타락도 증오도 분노도 탐욕도 없다. 순수하게 살아간다. 하지만 그들은 무슨 꿈을 꾸는가? 무엇이 그들의 악몽인가?
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 그들이 없었다면 공허는 더 깊었을지도 모른다. 그들이 있어 우주는 더 아름답고, 고요하며, 다정해지는 듯한데.
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=05]다른 환상도 보고 싶을지 모르겠구나…
+[choice]<b>혼란</b>의 광경.[newtalk start=eye_1_begin break=eye_1_end]
+[choice]<b>저주</b>의 광경.[newtalk start=eye_2_begin break=eye_2_end]
+[choice]다른 것.[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_3_end]
+[title=eye_repeat2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 공허의 부름을 거스르지 마라. 답을 들을 때까지 그 울림은 계속될 게다.
+[title=eye_repeat2_end]
+INSIDE THE BLACKHOLE
+[title=outro_0_begin]
+와. 아니, 어떻게 진짜 그런 미친 짓을 했어?
+[title=outro_0_end]
+[title=outro_1_begin]
+이상한 우주 신이 블랙홀로 뛰어들라고 해서… 뛰어들었다고?
+[title=outro_1_end]
+[title=outro_2_begin]
+마음에 담지 마. 누구나 실수는 해. 바로 그런 경험이… 우리를 만드는 거니까.
+[title=outro_2_end]
+[title=outro_3_begin]
+아무리 깊이 떨어져도 괜찮아. 블랙홀에 빠져도 말이야. 반대편에는 언제나 새로운 게 기다리거든.
+[title=outro_3_end]
+[title=outro_4_begin]
+있지… 한참 찾다가 <color=#03cffc><b>뭔가</b></color>를 발견했어. 네 기분을 좀 나아지게 할 수 있을 거야.
+[title=outro_4_end]
+[title=outro_5_begin]
+근처에 있어. 내가 여기 잘 갖다 두었어. 돌아갈 때 가져가.
+[title=outro_5_end]
+[title=outro_6_begin]
+정말 잘했어. 하나하나 잘 해냈어. 네가 얼마나 인정받을 만한지 너는 상상도 못 할 거야.
+[title=outro_6_end]
+[title=outro_7_begin]
+언제나 기억해… 넌 한 번도 혼자가 아니었어. 우리가 줄곧 함께할 테니까.
+[title=outro_7_end]

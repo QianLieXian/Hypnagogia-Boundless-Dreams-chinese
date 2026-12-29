@@ -1,0 +1,37 @@
+[title=cutscene1-begin]
+FunnyGuy: [dub=0]hum hum hummm... hum hum humm... hum hum huhum hum hummmm...
+*PlayerName*: [dub=1]Ejem, ejem.
+FunnyGuy: Perdona, no te había visto. ¿Puedo ayudarte?
+*PlayerName*: ¡Quiero aprender a usar las etiquetas de RPGTalk!
+FunnyGuy: Bueno, ¡ya has usado una! La etiqueta <b>dub</b> reproduce un sonido, gracias al componente [sprite=0] RPGTalkDubSounds.
+*PlayerName*: [dub=1]Ejem, ejem… ¡Anda, es verdad!
+FunnyGuy: Además, ya tenemos compatibilidad con texto enriquecido. Puedes poner <b>negrita</b> y <i>cursiva</i>, cambiar el <size=30>tamaño</size> y hasta el <color=red>color</color>.
+*PlayerName*: <b><i><color=blue>¡Qué pasada!</color></i></b>
+FunnyGuy: También puedes variar la velocidad a la que aparece el texto para dar [speed=5]énfasis[/speed]. Suena importante, ¿verdad?
+*PlayerName*: ¡Qué bueno! [sprite=1] ¡Cada vez mola más RPGTalk! Un momento… ¿hace un segundo he puesto un [speed=5]sprite[/speed] en el texto?
+FunnyGuy: ¡Claro! La etiqueta <b>sprite</b> mete imágenes entre las letras. Está muy bien.
+FunnyGuy: Viene de perlas para un tutorial: «Pulsa [sprite=2]» o «Recoge [sprite=3] para seguir».
+*PlayerName*: ¡Me encanta! Entonces estos bocadillos que salen encima de nosotros… ¿los cambia un script?
+FunnyGuy: ¡Qué va! RPGTalk usa nuestros nombres para saber a quién debe seguir el panel.
+*PlayerName*: ¡Genial! Solo faltaría poder elegir qué decir o cambiar de idioma…
+FunnyGuy: Pues mira… ¿por qué no vas a ver a la chica de la habitación de al lado?
+*PlayerName*: ¡¿Lo dices en serio?!
+FunnyGuy: [dub=0]hum hum hummm... hum hum humm... hum hum huhum hum hummmm...
+[title=cutscene1-end]
+[title=cutscene2-begin]
+*PlayerName*: Esto… Me han dicho que puedes explicarme más sobre las opciones y el cambio de idioma.
+Girl: ¡Por supuesto! Puedes cambiar el idioma fácilmente con [sprite=0] RPGTalkLocalization.
+Girl: ¡Y no solo en RPGTalk! Puedes usar [sprite=1] RPGTalkLocalizationString para cambiar cualquier texto de la interfaz.
+*PlayerName*: [expression=surprised] ¡Tiene buena pinta! ¿Cómo lo pruebo? Un momento… ¿mi retrato cambia de expresión?
+Girl: [question=0] ¿Quieres ver cómo funcionan las opciones? Elige un idioma:
+[choice]Inglés de EE. UU. [newtalk start=choseEnglish_begin break=choseEnglish_end]
+[choice]Portugués de Brasil [newtalk start=chosePortuguese_begin break=chosePortuguese_end]
+[title=cutscene2-end]
+[title=languageUI]
+当前语言: Portugués de Brasil
+[title=chosePortuguese_begin]
+Girl: ¿Portugués? ¡Pero si ya estás hablando en portugués!
+[title=chosePortuguese_end]
+[title=choseEnglish_begin]
+Girl: ¿Inglés? ¡Vale! Bada-bín, bada-bum… En cuanto acabe la conversación, todo cambiará de idioma.
+[title=choseEnglish_end]

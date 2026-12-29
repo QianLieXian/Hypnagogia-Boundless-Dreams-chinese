@@ -1,0 +1,215 @@
+洞窟の会話・体験版
+依頼前：
+[title=Scroblin_0_begin]
+工人斯克罗布林: ん？ 誰だ？ 新入りか？ ふん、<b>現場監督のフラン</b>がまた運の悪いやつを捕まえてきたな。
+工人斯克罗布林: ここで突っ立って話をしてると、二人ともクビだ。給料まで引かれるかもしれないぞ。
+工人斯克罗布林: 仕事が欲しけりゃ監督のところへ行け。この辺をうろついてるはずだ。
+[title=Scroblin_0_end]
+[title=pickaxe_0_begin]
+你: 誰かが<color=yellow>つるはし</color>を置き忘れたらしい。
+你: 岩から引き抜こうとしたが、固く挟まっていて抜けなかった。今は放っておこう。
+[title=pickaxe_0_end]
+[title=Stegz_0_begin]
+工人斯泰格兹: ひとりの作業員があそこを下ってから、どういうわけか閉じ込められたらしい。
+工人斯泰格兹: あのバカ！ 緩んだ石を落として、自分が下敷きになったんだろう。
+工人斯泰格兹: 早く石を砕けるやつを探さないと！ くそ、次から次へと面倒なことが……
+[title=Stegz_0_end]
+[title=rockwall_0_begin]
+你: でこぼこの大岩が不安定に積み重なっている。どれほど危ないか分からないので、ひとまず触らなかった。
+[title=rockwall_0_end]
+[title=Og_0_begin]
+监工奥格: <i>おい、こら！</i> 勤務中におしゃべりするな。仕事に戻れ、痛い目に遭うぞ！
+监工奥格: フラン監督からお前ら怠け者を見張れと言われてるんだ。手加減はしないぞ！
+监工奥格: あと30分で昼飯だ。キリキリ働け！
+[title=Og_0_end]
+[title=worker1_0_begin]
+工人: もう11時間もぶっ通しで掘ってる。2分休めるなら天国みたいなもんだ。
+[title=worker1_0_end]
+[title=worker2_0_begin]
+工人: 監督があの島の高いところで変な遺物を見たらしいぞ。俺たちには手が届かないし、どうでもいいけどな。
+[title=worker2_0_end]
+[title=worker3_0_begin]
+工人: ひでえ仕事だが、うちは代々ここで働いてきた。俺にはほかに取り柄がないんだ。
+[title=worker3_0_end]
+[title=Fran_0_begin]
+工头弗兰: ん？ おい、お前だよ！ ここまでの怠け者は見たことがない！  <b>シャキッと</b>しな。大事な仕事がある！
+工头弗兰: あの派手な浮き足場が見えるだろ？ 上にとんでもない神器がある。
+工头弗兰: [question=00]今日は機嫌がいい。何をしてもらうか当ててみな！
+[choice]休憩する？ [newtalk start=answer0_Fran_begin break=answer0_Fran_end]
+[choice]家に帰る？ [newtalk start=answer1_Fran_begin break=answer1_Fran_end]
+[choice]取ってくる…… [newtalk start=answer2_Fran_begin break=answer2_Fran_end]
+[title=Fran_0_end]
+[title=Fran_01_begin]
+工头弗兰: [question=01]もう一回だ、チビ！
+[choice]休憩する？ [newtalk start=answer0_Fran_begin break=answer0_Fran_end]
+[choice]家に帰る？ [newtalk start=answer1_Fran_begin break=answer1_Fran_end]
+[choice]取ってくる…… [newtalk start=answer2_Fran_begin break=answer2_Fran_end]
+[title=Fran_01_end]
+[title=answer0_Fran_begin]
+工头弗兰: あはは！ <b>よく言うよ！</b> 笑っちゃうね！ やれる「休み」は顔面パンチだけだ！ [newtalk start=Fran_01_begin break=Fran_01_end]
+[title=answer0_Fran_end]
+[title=answer1_Fran_begin]
+工头弗兰: 家？ ここがお前の家だよ、恩知らず！ これ以上の家はないんだ。さっさと慣れな！ [newtalk start=Fran_01_begin break=Fran_01_end]
+[title=answer1_Fran_end]
+[title=answer2_Fran_begin]
+工头弗兰: 正解！ ただし条件がある……向こうに渡るには、古い洞窟魔法を使わないと。
+工头弗兰: 使えない洞窟の賢者<b>バーナード</b>がどこにもいない。どうせ鉱山の奥のどこかで寝てるんだろう！
+工头弗兰: すぐ連れてきて、あの神器まで橋をかけさせろ！
+[title=answer2_Fran_end]
+--------------------
+依頼後：
+[title=Fran_1_begin]
+工头弗兰: まだぼさっとしてるのか？！ 洞窟の賢者を探しに行け！
+[title=Fran_1_end]
+[title=Stegz_Pickaxe_begin]
+工人斯泰格兹: つるはし、つるはし……あの忌々しいつるはしはどこへ行った……？ 次から次へと面倒なことだ。
+[title=Stegz_Pickaxe_end]
+[title=pickaxe_1_begin]
+你: 岩に食い込んだ<color=yellow>つるはし</color>をこじってみた。錆びてはいるが、まだ使い道がありそうだ。
+你: 大岩に固く挟まっていたが、引き抜いて持っていくことにした。
+[title=pickaxe_1_end]
+[title=Busy_1_begin]
+工人: （みんな必死で掘っている。）
+[title=Busy_1_end]
+[title=Og_1_begin]
+监工奥格: 監督が口を開けば話してるあの謎の遺物、分け前が欲しいもんだ。
+监工奥格: 俺はあいつの一週間分を一日でやってる。で？ もらえるもんは何もない。
+监工奥格: [question=01]ちっ、どうでもいいか。手に入れたら大もうけだろうな。運のいいクソばばあ。……いや、結構なことだ。
+[choice]あなたのほうが立派だ。[newtalk start=answer_1_og_begin break=answer_1_og_end]
+[choice]我慢するしかないね。[newtalk start=answer_2_og_begin break=answer_2_og_end]
+[title=Og_1_end]
+[title=answer_1_og_begin]
+监工奥格: <i>ああ……</i> そのとおりだ！ 俺のほうが有能に決まってる。あのでかいクソばばあ、いつか目にもの見せてやる……
+监工奥格: そのときは俺が監督だ！ ここの決まりを変えて、一日の採掘量を倍にするぞ。完璧だ。[event=9]
+[title=answer_1_og_end]
+[title=answer_2_og_begin]
+监工奥格: な、何だと？ てめえに何が分かる？ 無名の下っ端のくせに。忙しくなけりゃ、きっちり教えてやるところだ！
+监工奥格: あっち行け、チビ！ どいつもこいつも口出しばかり……息つく暇もない。[event=8]
+[title=answer_2_og_end]
+[title=og_bad_begin]
+监工奥格: どけ、チビ！ お前に使う時間はない。
+[title=og_bad_end]
+[title=og_good_begin]
+监工奥格: 見どころがあるな。覚えといてやる。気が変わる前に仕事に戻れ。
+[title=og_good_end]
+[title=Scroblin_1_begin]
+工人斯克罗布林: ふう。あとでこっそり休むか。このつるはし、見た目よりずっと重い。
+工人斯克罗布林: [question=00]仕事が終わったら一杯どうだ？
+[choice]いいね。[newtalk start=answer_1_scroblin_begin break=answer_1_scroblin_end]
+[choice]つまらなそう。[newtalk start=answer_2_scroblin_begin break=answer_2_scroblin_end]
+[title=Scroblin_1_end]
+[title=answer_1_scroblin_begin]
+工人斯克罗布林: そうこなくちゃ。毎日誘ってるけど、乗ってくれたのはお前が初めてだ。
+工人斯克罗布林: 監督が何と言おうと、お前はいいやつだよ。[event=11]
+[title=answer_1_scroblin_end]
+[title=answer_2_scroblin_begin]
+工人斯克罗布林: ちっ、偉そうに。そんな態度じゃここでは長く続かないぞ。
+工人斯克罗布林: 安月給なら我慢するが、同僚までろくでなしじゃやってられない。ほかを当たるよ。[event=10]
+[title=answer_2_scroblin_end]
+[title=scroblin_bad_begin]
+工人斯克罗布林: !@#$ 欲深いクソったれめ……
+[title=scroblin_bad_end]
+[title=scroblin_good_begin]
+工人斯克罗布林: そうだな！ あと数時間で仕事が終わるぞ。
+[title=scroblin_good_end]
+[title=Stegz_1_begin]
+工人斯泰格兹: おい、そのつるはしどこで拾った？ 俺がなくしたやつに似てるな。ふん、いいや。石くずを掘る名人を探すつもりだったが、お前でいい。
+工人斯泰格兹: そうだな……あの岩を力いっぱい叩いて、割れるか試してくれ。俺は後ろにいるから……
+[title=Stegz_1_end]
+[title=rockwall_1_begin]
+你: 重いつるはしを肩に担ぎ、振り下ろす構えを取る。見た目よりもずっと重い。[event=2]
+你: ……そして、<i>渾身の力で振り下ろした！</i>
+你: 岩はひとたまりもなかった。予想どおり、錆びたつるはしも真っ二つだ。やったね。
+你: まあいい。これでトロッコに乗って鉱山の奥へ行ける。
+[title=rockwall_1_end]
+[title=Stegz_2_begin]
+工人斯泰格兹: まあ、こんなもんか。もう少し細かく砕けただろうに。監督に伝えとく。
+工人斯泰格兹: 坑道の奥をうろつくなよ。誰がいるにせよ、そこまでして探す価値はない。
+[title=Stegz_2_end]
+[title=minecart_go_begin]
+矿车: [question=1]古いトロッコが停まっている。乗って坑道を下る？
+[choice]面白そう。 [newtalk start=answer_yes_minecart_0_begin break=answer_yes_minecart_0_end]
+[choice]正気じゃないよ。 [newtalk start=answer_no_minecart_begin break=answer_no_minecart_end]
+[title=minecart_go_end]
+[title=answer_yes_minecart_0_begin]
+矿车: 今にも外れそうな古い車輪が回り出す。しっかりつかまって！[event=0]
+[title=answer_yes_minecart_0_end]
+[title=minecart_back_begin]
+矿车: [question=1]トロッコで戻る？
+[choice]もちろん。 [newtalk start=answer_yes_minecart_1_begin break=answer_yes_minecart_1_end]
+[choice]やめておく。 [newtalk start=answer_no_minecart_begin break=answer_no_minecart_end]
+[title=minecart_back_end]
+[title=answer_yes_minecart_1_begin]
+矿车: トロッコが軋みながら発車する。今にもばらばらになりそうだ…… [event=1]
+[title=answer_yes_minecart_1_end]
+[title=answer_no_minecart_begin]
+矿车: トロッコには触らなかった。
+[title=answer_no_minecart_end]
+[title=minecart_broken_begin]
+矿车: ぼろぼろに錆びた相棒は、もう動かない。よく働いたな、トロッコ。
+[title=minecart_broken_end]
+[title=Bernard_1_begin]
+贤者伯纳德: おや、こんにちは！ この結晶の光、見事だろう？ わしはいつも見とれてしまうんじゃ。
+贤者伯纳德: [question=2]どうしてここへ？ お前さんもあのいかれた監督から逃げてきたのかい？
+[choice]石を眺めに来た。[newtalk start=answer_sage_1_begin break=answer_sage_1_end]
+[choice]魔法を使ってほしい！[newtalk start=answer_sage_0_begin break=answer_sage_0_end]
+[title=Bernard_1_end]
+[title=answer_sage_1_begin]
+贤者伯纳德: そうじゃ、毎年この時期にはことさらよく光る。上にある変な遺物ほどじゃないが、見事なもんじゃ。
+贤者伯纳德: 一緒に眺めよう。悩みなんてすぐ溶けてなくなる。隣に溶岩もあることだしな。[event=4]
+[title=answer_sage_1_end]
+[title=Bernard_repeat_begin]
+贤者伯纳德: [question=3]ん？ ほかに何かあるのかい？ 監督の話なら、ごめんじゃぞ。
+[choice]きれいな石だね！[newtalk start=answer_sage_1_begin break=answer_sage_1_end]
+[choice]監督がね……[newtalk start=answer_sage_0_begin break=answer_sage_0_end]
+[title=Bernard_repeat_end]
+[title=answer_sage_0_begin]
+贤者伯纳德: はあ。フラン監督が上に来いと？ あの妙に人をひきつけるかけらのことじゃろう。
+贤者伯纳德: あれを監督に渡したら災いを呼ぶに決まっとる。わしも賢者の端くれ。あのかけらは厄介ごとの種じゃ。
+贤者伯纳德: [question=4]わしも歳じゃ。もう疲れた。あのでかいいかれたやつのために働く気はない。ただ……
+[choice]ただ、何？ [newtalk start=answer_sage_yes_begin break=answer_sage_yes_end]
+[choice]好きにして。 [newtalk start=answer_sage_no_begin break=answer_sage_no_end]
+[title=answer_sage_0_end]
+[title=answer_sage_0_repeat_begin]
+贤者伯纳德: [question=4]わしも歳じゃ。もう疲れた。あのでかいいかれたやつのために働く気はない。ただ……
+[choice]ただ、何？ [newtalk start=answer_sage_yes_begin break=answer_sage_yes_end]
+[choice]好きにして。 [newtalk start=answer_sage_no_begin break=answer_sage_no_end]
+[title=answer_sage_0_repeat_end]
+[title=answer_sage_yes_begin]
+贤者伯纳德: ただ……あいつより先に、お前さんがかけらを取るなら話は別じゃ！ かけらを持ってこの穴から出て、二度と戻るんじゃない。
+贤者伯纳德: それで決まりか？ よし、フランにひとつ教えてやろう。欲しいものが何でも自分のものになると思っちゃいかん。
+贤者伯纳德: よし、決まりじゃ。上で会おう。帰りはあの熱いところに気をつけろよ。分かったか？ 
+贤者伯纳德: 溶岩の池の中には、日に日に熱くなる場所もあるそうじゃ……[event=3]
+[title=answer_sage_yes_end]
+[title=answer_sage_no_begin]
+贤者伯纳德: どうも、どうも……願ったりかなったりじゃ！ つるはしがカンカン鳴らんと、下はずいぶん静かじゃな。[event=5]
+[title=answer_sage_no_end]
+--------------------
+最後の依頼：（作業員と賢者はフラン監督の周りに集まっている。怠け者のギブはいなくなった。）
+[title=Workers_0_begin]
+工人们: （みんな待ちくたびれている。）
+[title=Workers_0_end]
+[title=Fran_2_begin]
+工头弗兰: <b>ついにこのときが来た！</b> あの宙に浮いた貴重なかけらが手に入るよ。
+工头弗兰: 現れてからってもの、ずっと心を奪われてた。ついに私のものになるんだ。
+工头弗兰: 賢者！ さっさと魔法で橋をかけな！
+[title=Fran_2_end]
+[title=Bernard_2_begin]
+贤者伯纳德: （意識を集中させている。）
+贤者伯纳德: しっ、しっ。（こんなことでわざわざ登ってくるとはな！ 変わった仕事を選ぶと苦労するわい。）
+贤者伯纳德: （はあ、まあいい。いいか、橋が現れたら飛び渡って、かけらを持っていくんじゃ！）
+贤者伯纳德: （どう使ってもいい。だが監督に渡すのだけは絶対によすんじゃぞ。）
+贤者伯纳德: （ふん。この変な騒ぎが済んだら引退して落ち着くとしよう。この老いぼれもそろそろ休みたいわい。） [event=6]
+工头弗兰: 早く橋を出しな、バーナード！ お前を待つ暇はないんだよ、このじいさん！ [event=7]
+贤者伯纳德: こ、こほん。は、はい！ 魔法の足場よ、現れよ！ アラカザーム！
+[title=Bernard_2_end]
+[title=Fran_03_begin]
+工头弗兰: お、おい！ あれは私の神器だ！ あいつらを止めろ！  [jitter=5 angle=0]やめろおおお！！[/jitter]
+[title=Fran_03_end]
+隠しステージから戻った後
+[title=bernard_quit_begin]
+贤者伯纳德: おい、大丈夫か？ 溶岩に飛び込むのが見えて、一瞬で溶けたと思ったぞ！
+贤者伯纳德: 運がいいな、何ともないようじゃ。おかしなやつだねえ。さて……本題に戻ろう。
+贤者伯纳德: フラン監督が、わしがあの妙なかけらを降ろすのを待っておる。約束を忘れとらんだろう？
+贤者伯纳德: よし、決まりじゃ。上で会おう。もう熱いところに落ちるんじゃないぞ。分かったか？ [event=3]
+[title=bernard_quit_end]

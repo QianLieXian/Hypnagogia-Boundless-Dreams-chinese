@@ -1,0 +1,176 @@
+Main Hub Dialogue
+MAIN HUB 00
+HYPNO INTRO
+[title=hypno_0_intro_begin]
+???: 嗯……你一頭撞進了個不得了的夢裡。真有意思。怎麼偏偏……這麼巧呢？[event=1]
+???: 歡迎來到夢境樞紐。你所熟悉的一切都在這裡交匯。可惜嘛……眼下你熟悉的東西還真不多。
+???: 眼下出了點亂子。等你弄清來龍去脈，也許能幫上忙。
+Hypno: 瞧我，都忘了自我介紹。我叫<color=#b642f5><b>希普諾</b></color>，是這裡的<i>守護者</i>。
+Hypno: [question=0]想問什麼就問吧。要是沒什麼想問的，我們就往下說。
+[choice]這是哪裡？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]出什麼事了？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]我沒有其他問題了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_0_intro_end]
+HYPNO CHOICE 1 WHERE
+[title=hypno_choice_1_begin]
+Hypno: 這裡當然是<color=#fffc36><b>夢境樞紐</b></color>。它是怎麼來的，你暫時不用操心。你會經常從這裡經過。
+Hypno: [question=1]打個比方，每個世界都伸出一條隧道，而這些隧道恰好在你腳下交匯。想去別處，得先到這裡轉一趟。
+[choice]出什麼事了？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]我沒有其他問題了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_1_end]
+[title=hypno_choice_2_begin]
+Hypno: [question=2]珍貴的<color=#42f5e6><b>夢境水晶</b></color>出了點意外……它碎了。碎片散落在意識各處。沒了它，一切都亂了套。
+[choice]夢境……水晶？[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]這是哪裡？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]我沒有其他問題了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_end]
+HYPNO CHOICE 2-1 CRYSTAL
+[title=hypno_choice_2_1_begin]
+Hypno: 瞧，就懸在我們頭頂。<color=#42f5e6><b>夢境水晶</b></color>就像一顆跳動的心臟。你想像過的一切，甚至還沒來得及想像的，都藏在裡面。
+Hypno: [question=3]它完好時，意識和潛意識都在它的調節下運轉。一旦碎裂，一切就會失去約束，任意生長。
+[choice]碎片呢？[newtalk start=hypno_choice_2_2_begin break=hypno_choice_2_2_end]
+[choice]這是哪裡？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]我沒有其他問題了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_1_end]
+HYPNO CHOICE 2-2 REMNANTS
+[title=hypno_choice_2_2_begin]
+Hypno: 沒錯……有了你的幫助，我們就能把<color=#42f5e6><b>夢境水晶</b></color>的碎片帶回樞紐，讓這個世界恢復<i>平衡</i>。
+Hypno: [question=4]穿過傳送門，到各個夢境裡找回水晶碎片。這就是我要託付給你的事。
+[choice]能再說一遍嗎？[newtalk start=hypno_choice_2_3_begin break=hypno_choice_2_3_end]
+[choice]這是哪裡？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]我準備好了。[newtalk start=hypno_choice_33_begin break=hypno_choice_33_end]
+[title=hypno_choice_2_2_end]
+HYPNO CHOICE 2-3 REPEAT
+[title=hypno_choice_2_3_begin]
+Hypno: 嗯？剛才走神了？我可以再講一次，可這地方撐不了多久。聽好了……
+Hypno: [question=5]珍貴的<color=#42f5e6><b>夢境水晶</b></color>出了點意外……它碎了。碎片散落在意識各處。沒了它，一切都亂了套。
+[choice]夢境……水晶？[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]這是哪裡？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]我沒有其他問題了。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_3_end]
+HYPNO CHOICE 3 PASS
+[title=hypno_choice_3_begin]
+Hypno: 好，好，誰也不願在這裡久留。你有不少地方要去，不少人要見，還有些東西……得替我取回來。
+Hypno: 還有件事。去我指給你的那幾個夢境就夠了。不過，某些光照不到的角落……還<color=#fffc36><b>藏著</b></color>別的夢。
+Hypno: 所以嘛，別<i>太早</i>收起你的好奇心。去吧，我們都看著呢……[event=0]
+[title=hypno_choice_3_end]
+[title=hypno_choice_33_begin]
+Hypno: 一點時間都不肯浪費，很好。你學得很快。但願上了路，還有這股衝勁……[event=2]
+Hypno: 還有件事。去我指給你的那幾個夢境就夠了。不過，某些光照不到的角落……還<color=#fffc36><b>藏著</b></color>別的夢。
+Hypno: 所以嘛，別<i>太早</i>收起你的好奇心。去吧，我們都看著呢……[event=0]
+[title=hypno_choice_33_end]
+HYPNO CHOICE 3 PASS AGAIN
+[title=hypno_choice_3_1_begin]
+Hypno: 很好。找到碎片就趕緊回來。每耽擱一秒，這個世界就虛弱一分。
+[title=hypno_choice_3_1_end]
+HYPNO TALK AGAIN
+[title=hypno_0_repeat_begin]
+Hypno: [question=6]嗯？還有什麼想問的？我可是巴不得你早點動身呢。
+[choice]這是哪裡？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]出什麼事了？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]沒事了。[newtalk start=hypno_choice_3_1_begin break=hypno_choice_3_1_end]
+[title=hypno_0_repeat_end]
+----------------
+[title=hypno_choice_no_begin]
+Hypno: 哎，瞧我這記性。年紀大了，竟忘了你能在這裡待的時間有限。路上小心……
+[title=hypno_choice_no_end]
+MAIN HUB 02
+[title=hypno_mist_begin]
+Hypno: 第一塊碎片到手了？不錯……很好。看來我沒挑錯人。
+Hypno: 不過，你恐怕還沒想過，自己究竟到了個什麼地方。跟這裡的其他人一樣，到這裡來，就一路待到現在了。
+Hypno: [question=7]說起來，你覺得這一路碰見的人怎麼樣？
+[choice]滿友善的。[newtalk start=hypno_mist_choice0_begin break=hypno_mist_choice0_end]
+[choice]滿討人厭的。[newtalk start=hypno_mist_choice1_begin break=hypno_mist_choice1_end]
+[choice]總愛管別人。[newtalk start=hypno_mist_choice2_begin break=hypno_mist_choice2_end]
+[choice]我得走了。[newtalk start=hypno_choice_no_begin break=hypno_choice_no_end]
+[title=hypno_mist_end]
+[title=hypno_mist_choice0_begin]
+Hypno: 哼，<b>友善</b>？這麼簡單的生靈，配這麼簡單的評語，倒也合適。至於準不準嘛……
+Hypno: 有人會笑你天真。畢竟他們使起壞來，可比行善勤快多了。
+Hypno: 你倒是肯幫我找回碎片，算得上好心。還是說……我也太早下結論了？
+Hypno: 好了，路上多留心。我會看著你的。
+[title=hypno_mist_choice0_end]
+[title=hypno_mist_choice1_begin]
+Hypno: <b>討人厭？</b>哈哈，你可真敢說。不過他們對身邊的事漠不關心，待人也沒什麼禮數。倒也不冤。
+Hypno: 抱歉，扯遠了。說到這些，想必你心裡早有一把尺。
+Hypno: 糾結太久也沒什麼意義，不過……我也只是聽別人這麼說而已。
+Hypno: 好了，路上多留心。我會看著你的。
+[title=hypno_mist_choice1_end]
+[title=hypno_mist_choice2_begin]
+Hypno: 你說他們<b>愛管閒事</b>？有意思。依我看，他們個個都巴不得別人少管自己，好落個清靜。
+Hypno: 可一轉身，自己又忍不住對旁人指手畫腳。你管我，我管你，誰也不得清靜。真夠傻的。
+Hypno: 真要聰明，就別讓旁人的閒話替你拿主意。當然，這話也是別人教我的。
+Hypno: 好了，路上多留心。我會看著你的。
+[title=hypno_mist_choice2_end]
+MAIN HUB 03
+[title=hypno_bamboo_begin]
+Hypno: 第二塊也找到了？手腳真快。能耐著性子熬過那一關，更不容易。
+Hypno: 要不是被困在這所謂的「夢境樞紐」裡，我也能幫上忙。你瞧，這地方如今只剩個空殼，一碰就碎……
+Hypno: 樞紐越來越虛弱，我也一樣。再拖下去，就只剩一片虛空，連夢裡都空無一物了。你得快點。
+Hypno: 好了，路上多留心。我會看著你的。
+[title=hypno_bamboo_end]
+MAIN HUB 05
+[title=hypno_space_begin]
+Hypno: 這麼快就回來了？我一直看著呢。走完一半了，幹得漂亮。
+Hypno: 夢一眨眼就散了。可每當你離開一個夢，前往下一個，總有一部分的你會留在那裡。還有件事，你得小心……
+Hypno: [question=8]許多傢伙都藏著另一副面孔。信任這東西，在哪裡都金貴。你信得過誰？
+[choice]你。[newtalk start=hypno_space_choice0_begin break=hypno_space_choice0_end]
+[choice]戈吉。[newtalk start=hypno_space_choice1_begin break=hypno_space_choice1_end]
+[choice]我自己。[newtalk start=hypno_space_choice2_begin break=hypno_space_choice2_end]
+[choice]誰都不信。[newtalk start=hypno_space_choice3_begin break=hypno_space_choice3_end]
+[title=hypno_space_end]
+[title=hypno_space_choice0_begin]
+Hypno: <b>我？</b>承蒙厚愛。可我們才認識多久，你就敢把身家性命交給我了？
+Hypno: 不過，也難怪。我走到哪裡都討人喜歡。畢竟，誰不想跟在場最不好惹的那個交個朋友呢？
+Hypno: 今天就聊到這裡。多留心，我會看著你的。
+[title=hypno_space_choice0_end]
+[title=hypno_space_choice1_begin]
+Hypno: <b>戈吉？</b>最需要他的時候，他倒一走了之。這樣的守護者，你還信得過？
+Hypno: 他做事馬虎，又不肯擔責任。我勸你別把他的話當真。不過……信誰隨你。
+Hypno: 今天就聊到這裡。多留心，我會看著你的。
+[title=hypno_space_choice1_end]
+[title=hypno_space_choice2_begin]
+Hypno: 只信<b>自己</b>？這樣也能走出不少路來。只是有些路，走上去可就來不及後悔了。
+Hypno: 記住，真要把自己逼進了死路，到時候還得靠你自己走出來。
+Hypno: 今天就聊到這裡。多留心，我會看著你的。
+[title=hypno_space_choice2_end]
+[title=hypno_space_choice3_begin]
+Hypno: 看得倒是透徹。可誰都不信，就真的比較聰明嗎？你是不會失望了，可要是把誰都擋在門外……
+Hypno: ……遲早有一天，你會遇上獨自應付不了的事。到時候，可得看準了再放心把背後交給對方。
+Hypno: 今天就聊到這裡。多留心，我會看著你的。
+[title=hypno_space_choice3_end]
+MAIN HUB 06
+[title=hypno_mansion_begin]
+Hypno: 感覺到了嗎？好強的波動……<color=#42f5e6><b>碎片</b></color>正一點點把力量還給水晶。
+Hypno: [question=9]水晶遲遲拼不回去，夢境就越發不穩。接下來你要見到的東西，恐怕會越來越嚇人。
+[choice]我有點怕。[newtalk start=hypno_mansion_afraid_begin break=hypno_mansion_afraid_end]
+[choice]我能應付。[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[choice]你的帽子真好看。[newtalk start=hypno_mansion_hat_begin break=hypno_mansion_hat_end]
+[title=hypno_mansion_end]
+[title=hypno_mansion_afraid_begin]
+Hypno: 怕是人之常情。越往夢境深處走，你就越害怕。能不能走到最後，就看你敢不敢接著往前了……[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[title=hypno_mansion_afraid_end]
+[title=hypno_mansion_hat_begin]
+Hypno: 謝謝。都這時候了，你還有心思看我的帽子？……正好，提醒你一句，別分心。[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[title=hypno_mansion_hat_end]
+[title=hypno_mansion0_begin]
+Hypno: 接下來的路，光有膽量還不夠。你能撐多久，能不能咬牙走到底，很快就知道了。
+Hypno: 不過，夢境裡或許還<color=#fffc36><b>藏著</b></color>幾處局勢尚在掌控之中的地方。
+Hypno: 祝你好運……
+[title=hypno_mansion0_end]
+MAIN HUB 08
+[title=hypno_tower_begin]
+Hypno: 時候快到了。<color=#42f5e6><b>水晶</b></color>就要復原，這場入睡前的幻夢也將落幕。力量終將歸來……這一切都得感謝你。
+Hypno: 沒想到你真能堅持到這一步。了不起。可還差最後一程，記住……
+Hypno: 那些卑微的傢伙只想獨佔夢境。他們為了騙你，什麼鬼話都說得出口。可別傻到信了他們。
+Hypno: 到了最後一刻，看清你自己。克服軟弱，接受救贖，迎接終局。
+[title=hypno_tower_end]
+[title=guide_0_begin]
+???: 哇，你打完了<b>整個遊戲</b>是嗎？ 至少是打完了主線關卡。 不管怎樣，歡迎來到<i>夢境選擇樞紐！</i>
+???: 在這裡你不僅可以隨意重訪任意主線世界，還能瞭解每個世界的幕後設定！
+???: 所以，要是你之前錯過了<color=#fffc36><b>隱藏關卡</b></color>或者其他有意思的內容，現在正好可以補玩。 很酷吧？
+???: 哦，差點忘了！ 老大偷偷跟我說了個內部消息。 據說這裡還有一個埋得很深的<b>祕密</b>...
+???: <i>(這話可不是我告訴你的啊.)</i> 
+
+玩得開心！
+[title=guide_0_end]

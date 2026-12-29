@@ -1,0 +1,585 @@
+15_Dream_Forest Dialogue
+NOTES
+- 浮遊する頭蓋骨、名前はシャラム？ 案内役にしてもいいし、野生の小さなゴブリンでもいい。燃えるドクロを頭に乗せたゴブリンかも。
+- 変な扉は擬人化された石のゴーレム。名前はセラ（Thera）。
+- 各試練の部屋に専用の扉NPC？ ザンデン、アヴィデン、オンデン、ルーデン。
+- 会話は簡潔に。NPCの台詞と謎解きのヒントを少しだけ。
+- シナリオ全体：ここは変な扉のゴーレムの夢。君はそこに迷い込み、彼女は何かを手伝ってほしいと思っている。
+- ゴーレムの変な扉は木の根に絡まり、中庭のポータルをふさいでいる。試練をひとつ終えるごとに根が一本消え、彼女の台詞も変わる。
+- 各部屋の最後にルーンの球が現れ、中庭に持ち帰る必要がある。
+- どの部屋にもジャンプ足場や落とし穴、球を使う仕掛けと専用の謎解きがある。
+- 試練の部屋1：基本の足場ジャンプと動く足場。
+
+PICKUPS
+[title=pickup_hookshot_begin]
+宝箱の中から<color=#fcba03><b>グラップリングフック</b></color>を見つけた！
+XキーかRBで、壁の特定のポイントに引っかけられる。
+[title=pickup_hookshot_end]
+
+[title=pickup_map_begin]
+宝箱の中から<color=#fcba03><b>迷宮の地図</b></color>を見つけた！
+Fキーか戻るボタンで地図の表示を切り替えられる。これでもう迷わないね！
+[title=pickup_map_end]
+
+[title=pickup_ring0_begin]
+これまでのものとはまるで違う、豪華で大きな宝箱がある。
+[question=50]開けてみる？
+[choice]開ける。[newtalk start=ring0_yes_begin break=ring0_yes_end]
+[choice]やめておく。[newtalk start=ring0_no_begin break=ring0_no_end]
+[title=pickup_ring0_end]
+
+[title=ring0_yes_begin]
+宝箱を開けようとした。[event=9]
+[title=ring0_yes_end]
+
+[title=ring0_no_begin]
+宝箱には触れなかった。[event=10]
+[title=ring0_no_end]
+
+[title=pickup_ring1_begin]
+中には<color=#00b3ff><b>虹色の聖遺物</b></color>が入っている。
+色とりどりの鉱石で作られた美しい指輪だ。まばゆいエネルギーの光を放っている。
+大きすぎて指にはめられないが、とりあえずしまっておいた。
+[title=pickup_ring1_end]
+
+[title=pickup_bomb_begin]
+宝箱の中から<color=#fcba03><b>チェリーボム</b></color>を見つけた！
+Rキーか左スティックで投げると、4秒後に爆発する。 \n<color=#ff0000><b>警告</b></color>：食べないでください。
+[title=pickup_bomb_end]
+
+[title=pickup_vinebomb_begin]
+宝箱の中から<color=#42f563><b>アヒルボム</b></color>を見つけた！ 強力だ！
+Rキーか左スティックで投げると、4秒後に爆発するクラスター爆弾だ。 \n<color=#fcba03><b>注意</b></color>：本物のアヒルではありません。
+[title=pickup_vinebomb_end]
+
+[title=pickup_key_white_begin]
+宝箱の中から<color=#81aee6><b>銀の鍵</b></color>を見つけた！
+好きな銀の錠を<b>ひとつ</b>開けられる。
+[title=pickup_key_white_end]
+
+[title=pickup_key_gallery_begin]
+宝箱の中から<color=#ff00d0><b>不思議な鍵</b></color>を見つけた！
+いったい何を開ける鍵だろう？
+[title=pickup_key_gallery_end]
+
+ROUND 1
+GALLERY DOOR
+[title=door_gallery_begin]
+今にも崩れそうな格子扉に、特別な錠前がかかっている。
+[title=door_gallery_end]
+
+MID-ROOM
+[title=golem_0_begin]
+???: うーん、どうやって中に入ろう？ 私より小さい誰かが手伝ってくれたらなあ……
+[title=golem_0_end]
+
+[title=golem_1_begin]
+???: ん？ 誰そこ？[event=11]
+???: な、何？ あなた……森で会った人じゃない！ なんでここにいるの！？
+???: ナンパしてきたと思ったら、今度は私の<b>夢</b>にまで入り込んで！ 正気なの！？[event=12]
+???: ああ、そういうこと。私のことが忘れられないんでしょ？ それにしても変なやり方ね。<i>変すぎる。</i> まあ、ほら。本人がここにいますよー。
+???: ちょっとは人との距離感を考えなさいよ。もういい、話してる暇はないの。やることがあるし。
+???: [question=0]でも……そういえば、ちょうどいいところに来たわね。ちょっと困ってることがあるんだけど。
+[choice]何を手伝うの？[newtalk start=golem_yes0_begin break=golem_yes0_end]
+[choice]遠慮しておく。[newtalk start=golem_no0_begin break=golem_no0_end]
+[title=golem_1_end]
+
+[title=golem_yes0_begin]
+???: ははっ！ 興味あると思った。まさか私の気を引くためだけに忍び込んだわけじゃないわよね。[newtalk start=golem_2_begin break=golem_2_end]
+[title=golem_yes0_end]
+
+[title=golem_no0_begin]
+???: ちぇっ。いい？ あなたもここに閉じ込められて、先へ進むしかないの。だからせめて<i>手伝うふり</i>くらいしてくれない？[newtalk start=golem_2_begin break=golem_2_end]
+[title=golem_no0_end]
+
+[title=golem_2_begin]
+???: まあ、せっかく一緒に閉じ込められたし、自己紹介くらいはしようか。 \n私は<color=#ed2d1f><b>セラ</b></color>。
+塞拉: [question=1]……あなたは？
+[choice]え、えっと、その……[newtalk start=golem_answer0_begin break=golem_answer0_end]
+[choice]名もなき者。[newtalk start=golem_answer1_begin break=golem_answer1_end]
+[choice]（ナンパを続ける）[newtalk start=golem_answer2_begin break=golem_answer2_end]
+[title=golem_2_end]
+
+[title=golem_answer0_begin]
+塞拉: どうしたの、緊張で声が出ない？ 私にそんなにドキドキしてたなんてね。これじゃどんどん自信がついちゃうなあ。[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer0_end]
+
+[title=golem_answer1_begin]
+塞拉: おお、なんて<i>ミステリアス</i>。謎多き人なのね。はいはい、気取っても無駄だよ。[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer1_end]
+
+[title=golem_answer2_begin]
+塞拉: その手はもうお見通し。いい加減にして、古臭いんだから。もう少し大人になれない？[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer2_end]
+
+[title=golem_3_begin]
+塞拉: まあ、好きにすれば。あなたが誰かなんて知る必要もないし。今まで通り、<i>変な人</i>って呼ぶわ。
+塞拉: いい？ この神聖な神殿が何かの力で荒らされてて、私は……<color=#00b3ff><b>大事な聖遺物</b></color>を探してるの。
+塞拉: 残念ながら、あの忌々しい通路はどれも狭すぎて、私の立派な体は通れない。でもあなたならぴったり。だからちょっとお願い。
+塞拉: 簡単なことよ。先にある中庭に着けばいいんだけど、途中にくだらない謎がいっぱい。分かるでしょ？
+塞拉: ……きょとんとしてる。はあ、とにかくこの扉を開けて、ここに戻ってきて。あなたならできるはず。
+[title=golem_3_end]
+
+[title=golem_repeat0_begin]
+塞拉: うそでしょ？ まだ始まったばかりなのに迷ったの？ 向こうの部屋は見てみた？
+塞拉: <i>（先が思いやられるなあ……）</i>
+[title=golem_repeat0_end]
+
+MID-ROOM -------- LEFT ROOM
+MID-ROOM -------- RIGHT ROOM
+
+ROUND 2
+[title=golem_4_begin]
+塞拉: お、おお……！ こんなに早く鍵を見つけるなんて……やるじゃん、やるじゃん。[event=12]
+塞拉: ところでね。中庭はもうすぐそこな気がする。そう感じるの。
+塞拉: この扉は狭くて通れないから、別の道を探すわ。
+塞拉: じゃあ先に行ってて。早くしないと、二人ともここで退屈してカビが生えちゃうよ。
+[title=golem_4_end]
+
+[title=golem_4_repeat_begin]
+塞拉: そうだ、今思い出した……あなたがうろうろしてたとき、<color=#fcba03><b>地図</b></color>を拾ったの。
+塞拉: [question=02]役に立つと思うけど。欲しい？
+[choice]ちょうだい。[newtalk start=golem_map0_yes_begin break=golem_map0_yes_end]
+[choice]遠慮しておく。[newtalk start=golem_map0_no_begin break=golem_map0_no_end]
+[title=golem_4_repeat_end]
+
+[title=golem_map0_no_begin]
+塞拉: ふん。必要ないと思ってるのね？ 別にどうでもいいけど……
+塞拉: ……なわけないでしょ。
+塞拉: もう、勝手にすれば。困るのはあなたなんだから。気が変わったら言って。
+[title=golem_map0_no_end]
+
+[title=golem_map0_yes_begin]
+塞拉: おっとっと、待ちなさい、せっかちね。まずちょっとしたなぞなぞに答えて。
+塞拉: 正解したらすぐあげる。でも間違ったら……
+塞拉: ……これは私のものね！[newtalk start=golem_map1_begin break=golem_map1_end]
+[title=golem_map0_yes_end]
+
+[title=golem_map1_begin]
+塞拉: よーく聞いて。これはさすがに簡単でしょ？
+塞拉: [question=03]<b>POST</b>が1234…… \n……<b>FLIRT</b>が56784…… \n……なら、<b>FROST</b>は何？
+[choice]58243[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[choice]58234[newtalk start=map_answer_correct_begin break=map_answer_correct_end]
+[choice]52384[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[choice]43285[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[title=golem_map1_end]
+
+[title=map_answer_wrong_begin]
+塞拉: うーん……[event=8]
+塞拉: 違う。勇気は認めるわ！ こんな簡単な謎なら得意かと思ったのに。
+塞拉: 残念でした……どうやらこれは私のものね！ へへへ。[event=5]
+[title=map_answer_wrong_end]
+
+[title=map_answer_correct_begin]
+塞拉: うーん……[event=7]
+塞拉: わ、本当に当てた！ ちぇっ、なぞなぞ作るの下手だなあ、私。
+塞拉: やるじゃん。約束は約束、持ってっていいよ。
+塞拉: 向こうの大きな宝箱に入ってる。がんばってね、変な人。[event=6]
+[title=map_answer_correct_end]
+
+[title=golem_map_wrong_begin]
+塞拉: 迷ったの？ ふん。さっきのなぞなぞに正解してれば、こんなことにはならなかったのに。
+塞拉: まあ、逃したものは仕方ないよね。人生ってそんなもの。先に行って、私は別の道を探すわ。
+[title=golem_map_wrong_end]
+
+[title=golem_map_correct_begin]
+塞拉: はいはい、分かったって。たかがなぞなぞを一問解いただけで自慢しないで。
+塞拉: さっさと先に進みなよ。またあとでね。
+[title=golem_map_correct_end]
+
+ROUND 3
+SHADOW ROOM
+[title=shadowroom_0_begin]
+長い歳月を経た古い銘板が立っている。 \nそこには……
+「運命への道は、昨日の<color=#ebc934><b>埋もれし十のかけら</b></color>で敷かれん」
+[title=shadowroom_0_end]
+
+BOULDER
+[title=boulder_0_begin]
+上の岩壁から落ちたらしい巨大な岩が、道をふさいでいる。
+他に回り道はなさそうだ……[event=0]
+[title=boulder_0_end]
+
+[title=golem_boulder0_begin]
+塞拉: おーい、変な人！
+塞拉: あはは！ うそでしょ、こんな石ころひとつに手こずってるの？ はあ、もう、役に立たないなあ！[event=0]
+塞拉: どいて！ 見てて……
+[title=golem_boulder0_end]
+
+[title=golem_boulder1_begin]
+塞拉: どう？ コツは脚の力よ。重い仕事をやってくれる私がいて運がよかったね？[event=0]
+塞拉: べ、別にあなたのためにやったんじゃないからね……
+塞拉: さっさと……先に行くよ、中庭はもうすぐそこ。[event=1]
+[title=golem_boulder1_end]
+
+COURTYARD
+[title=golem_5_begin]
+塞拉: まずいな……
+[title=golem_5_end]
+
+[title=golem_6_begin]
+塞拉: この木……<color=#fcba03><b>生命の樹</b></color>よ。夢の世界ではとても大切な存在なの。
+塞拉: 最近の異変で色を失って、成長が止まってしまった。かわいそうに……[event=0][newtalk start=golem_6_1_begin break=golem_6_1_end]
+[title=golem_6_end]
+
+[title=golem_6_1_begin]
+塞拉: [question=2]なんとか元気にしてあげないと。でも私は……そばにいてあげなくちゃ。一人じゃどうにもならないの。
+[choice]手伝うよ。[newtalk start=golem_6_yes_begin break=golem_6_yes_end]
+[choice]関係ない。[newtalk start=golem_6_no_begin break=golem_6_no_end]
+[title=golem_6_1_end]
+
+[title=golem_6_no_begin]
+塞拉: ええ、もっと<i>冷たく</i>できないものかね？ 何の罪もない苦しんでる命を見捨てるなんて、ひどいじゃない。
+塞拉: そんなことじゃ好感度は上がらないよ。どうせどこにも行けないんだし、よく考えなさい。[event=1]
+[title=golem_6_no_end]
+
+[title=golem_6_yes_begin]
+塞拉: 手伝ってくれるの？ 勇敢な騎士のつもり？ まあ、ちょっと意外だったよ。
+塞拉: [question=3]でもここまで来たんだし、不思議でもないか。あなた、冒険者の素質があるね。
+[choice]えっと、それは……[newtalk start=golem_7_0_begin break=golem_7_0_end]
+[choice]もちろん！[newtalk start=golem_7_1_begin break=golem_7_1_end]
+[title=golem_6_yes_end]
+
+[title=golem_7_0_begin]
+塞拉: あら、謙遜しなくても！ いつも褒められるの苦手なの？[newtalk start=golem_7_begin break=golem_7_end]
+[title=golem_7_0_end]
+
+[title=golem_7_1_begin]
+塞拉: はいはい、気取らないの。自信過剰だといつか痛い目にあうよ。[newtalk start=golem_7_begin break=golem_7_end]
+[title=golem_7_1_end]
+
+[title=golem_7_begin]
+塞拉: はいはい、聞いて。私にとって大事なことなの。あの<color=#00b3ff><b>聖遺物</b></color>を絶対に見つける。まず<color=#fcba03><b>生命の樹</b></color>を癒すことが第一歩。
+塞拉: もう一度、冒険者の腕の見せどころね。神殿の周りで手がかりを探して。
+塞拉: 私はここに残って、<color=#fcba03><b>生命の樹</b></color>のそばで見守るから。[event=2]
+[title=golem_7_end]
+
+REPEAT
+[title=golem_6_1_repeat_begin]
+塞拉: ちぇ、またあなた。気が変わった？ <color=#fcba03><b>生命の樹</b></color>がまだ助けを待ってるよ。
+塞拉: [question=22]なんとか元気にしてあげないと。でも私は……そばにいてあげなくちゃ。一人じゃどうにもならないの。
+[choice]手伝うよ。[newtalk start=golem_6_yes1_begin break=golem_6_yes1_end]
+[choice]関係ない。[newtalk start=golem_6_no1_begin break=golem_6_no1_end]
+[title=golem_6_1_repeat_end]
+
+[title=golem_6_no1_begin]
+塞拉: そんなことじゃ好感度は上がらないよ。どうせどこにも行けないんだし、よく考えなさい。
+[title=golem_6_no1_end]
+
+[title=golem_6_yes1_begin]
+塞拉: 手伝ってくれるの？ 勇敢な騎士のつもり？ まあ、ちょっと意外だったよ。
+塞拉: [question=33]でもここまで来たんだし、不思議でもないか。あなた、冒険者の素質があるね。
+[choice]えっと、それは……[newtalk start=golem_7_0_begin break=golem_7_0_end]
+[choice]もちろん！[newtalk start=golem_7_1_begin break=golem_7_1_end]
+[title=golem_6_yes1_end]
+
+[title=golem_7_2_begin]
+塞拉: あら、謙遜しなくても。たまには褒め言葉を素直に受け取ればいいのに。まったく。[newtalk start=golem_77_begin break=golem_77_end]
+[title=golem_7_2_end]
+
+[title=golem_7_3_begin]
+塞拉: はいはい、気取らないの。自信過剰だといつか痛い目にあうよ。[newtalk start=golem_77_begin break=golem_77_end]
+[title=golem_7_3_end]
+
+[title=golem_77_begin]
+塞拉: はいはい、聞いて。私にとって大事なことなの。あの<color=#00b3ff><b>聖遺物</b></color>を絶対に見つける。まず<color=#fcba03><b>生命の樹</b></color>を癒すことが第一歩。
+塞拉: もう一度、冒険者の腕の見せどころね。神殿の周りで手がかりを探して。
+塞拉: 私はここに残って、<color=#fcba03><b>生命の樹</b></color>のそばで見守るから。[event=1]
+[title=golem_77_end]
+
+[title=golem_7_repeat_begin]
+塞拉: また迷ったの？ 諦めないで、もうすぐ謎が解けるんだから。一緒に頑張ろう。
+[title=golem_7_repeat_end]
+
+ROUND 4 BALL 1
+[title=plaque_redroom_begin]
+長い歳月を経た古い銘板が立っている。 \nそこには……
+「三つの色、三つの形、<color=#ebc934><b>ずれた配置</b></color>。聖なる物を元に戻し、失われた道を示せ」
+[title=plaque_redroom_end]
+
+TALKHOLDER
+[title=golem_8_0_begin]
+塞拉: 見て見て！ 効果が出てるよ！ <color=#fcba03><b>生命の樹</b></color>に色が戻ってきた！
+塞拉: その調子だよ、ちっちゃな変な人！
+[title=golem_8_0_end]
+
+TALKTRIGGER
+[title=golem_8_0_repeat_begin]
+塞拉: 最初の球を取り戻したら、<color=#fcba03><b>生命の樹</b></color>の根にまた養分が流れ始めたみたい。
+塞拉: でもまだ弱ってる。残りの球も探して。急いで！
+[title=golem_8_0_repeat_end]
+
+ROUND 5 BALL 2
+[title=plaque_greenroom_begin]
+長い歳月を経た古い銘板が立っている。 \nそこには……
+「<color=#ebc934><b>埋もれし三つの台座</b></color>、粘液の深淵に眠る石を目覚めさせよ」
+[title=plaque_greenroom_end]
+
+TALKHOLDER
+[title=golem_8_1_begin]
+塞拉: <color=#fcba03><b>生命の樹</b></color>がゆっくり元気を取り戻してる！ あと半分ね。
+塞拉: 諦めないで、あなたならできるよ！
+[title=golem_8_1_end]
+
+TALKTRIGGER
+[title=golem_8_1_repeat_begin]
+塞拉: 物心ついた頃から、ずっとこの神殿の夢を見てきたの。でも失くした<color=#00b3ff><b>聖遺物</b></color>はどうしても見つからなかった。
+塞拉: 私にとって何よりも大事なものなの。ここで見つけられたら、やっと過去に区切りをつけられる。
+[title=golem_8_1_repeat_end]
+
+ROUND 6 BALL 3
+[title=plaque_yellowroom_begin]
+長い歳月を経た古い銘板が立っている。 \nそこには……
+「冴える思考、<color=#ebc934><b>風のごとき足取り</b></color>。山と速さを競い、深き谷へ」
+[title=plaque_yellowroom_end]
+
+TALKHOLDER
+[title=golem_8_2_begin]
+塞拉: <color=#fcba03><b>生命の樹</b></color>の枝はすっかり元気になりつつあるね！
+塞拉: 空気が澄んで明るくなってきたのが分かるよ。
+[title=golem_8_2_end]
+
+TALKTRIGGER
+[title=golem_8_2_repeat_begin]
+塞拉: 中庭の暗がりが少しずつ晴れていくね。すごいじゃない！
+塞拉: でもまだ終わりじゃない……<color=#fcba03><b>生命の樹</b></color>には最後のひと手間が必要なの。
+[title=golem_8_2_repeat_end]
+
+ROUND 7 ALL BALLS COLLECTED, CATHEDRAL
+[title=plaque_blueroom_begin]
+長い歳月を経た古い銘板が立っている。 \nそこには……
+「見え隠れするルーン、再会の鍵を示せ。凍てつく友が<color=#ebc934><b>道を開かん</b></color>」
+[title=plaque_blueroom_end]
+
+TALKHOLDER (TRIGGER CUTSCENE AFTER THIS)
+[title=golem_8_3_begin]
+塞拉: やったね！ 見て、<color=#fcba03><b>生命の樹</b></color>の枝にまた葉が茂ってる！[event=0]
+[title=golem_8_3_end]
+
+ROUND 8 --- CUTSCENE DIALOGUE
+[title=golem_cutscene0_begin]
+<color=#fcba03><b>生命の樹</b></color>はすっかり見事な姿を取り戻した。
+[title=golem_cutscene0_end]
+
+[title=golem_cutscene1_begin]
+私……本音を話してもいい？ 最初は正直、あまり期待してなかった。
+[title=golem_cutscene1_end]
+
+[title=golem_cutscene2_begin]
+私一人じゃ絶対にできなかったことをやってくれた。あなたって……そんなに変な人じゃないのかも。
+[title=golem_cutscene2_end]
+
+[title=golem_cutscene22_begin]
+はあ、こういうの苦手なんだよね。つまりね……
+[title=golem_cutscene22_end]
+
+[title=golem_cutscene23_begin]
+こんなふうに誰かに助けてもらったことなんてなかった。だから……ありがとう。
+[title=golem_cutscene23_end]
+
+[title=golem_cutscene3_begin]
+不思議だけど、あなたにはなんだか懐かしい感じがするの。ずっと昔から知ってるみたい。
+[title=golem_cutscene3_end]
+
+[title=golem_cutscene4_begin]
+よし、残るは最後の道のりね。
+[title=golem_cutscene4_end]
+
+[title=golem_cutscene5_begin]
+待って、この木、どうしちゃったの？ 扉にまだ根が絡まってる。
+[title=golem_cutscene5_end]
+
+[title=golem_cutscene6_begin]
+何かひとつ足りない……あの<color=#00b3ff><b>聖遺物</b></color>だ。そうよ！
+[title=golem_cutscene6_end]
+
+[title=golem_cutscene7_begin]
+よし、あと一歩！ 球を置いたことで、きっと何か変化が起きてるわ。
+[title=golem_cutscene7_end]
+
+[title=golem_cutscene8_begin]
+聖遺物は神殿のどこかにあるはず。これはあなたに任せた！
+[title=golem_cutscene8_end]
+
+TALKTRIGGER (GOLEM WAITING IN FRONT OF TREE DOOR)
+[title=golem_wait_repeat_begin]
+塞拉: あの<color=#00b3ff><b>聖遺物</b></color>は見つかった？ きっと神殿の中にあるよ。
+塞拉: 私も一緒に行きたいんだけど……<color=#fcba03><b>生命の樹</b></color>がまだここにいてほしいって。
+塞拉: ここで帰りを待ってるね。
+[title=golem_wait_repeat_end]
+
+RETURN TO TREE WITH RING
+[title=lifetree_0_begin]
+...
+<color=#fcba03><b>生命の樹</b></color>が穏やかに鳴り響き、心に温かさが広がる。
+樹に呼応して、<color=#00b3ff><b>虹色の聖遺物</b></color>が淡く輝き始めた。
+[title=lifetree_0_end]
+
+LOST WOODS
+[title=plaque_lostwoods_begin]
+長い歳月を経た古い銘板が立っている。 \nそこには……
+「<color=#ebc934><b>森の旋律</b></color>をたどる者のみが、真の運命を垣間見ん」
+[title=plaque_lostwoods_end]
+
+FAIRY FOUNTAIN
+[title=fairy_0_begin]
+???: こんにちはー！ お疲れのちびっこが来たよ。道に迷ったみたいだね！
+???: [question=00]ねえ、迷ったの？ 迷ったんでしょ？
+[choice]うん、迷った。[newtalk start=fairy_yes0_begin break=fairy_yes0_end]
+[choice]違うよ。[newtalk start=fairy_no0_begin break=fairy_no0_end]
+[title=fairy_0_end]
+
+[title=fairy_no0_begin]
+???: ふん、うそつき！ うそつき！ あっち行って！
+[title=fairy_no0_end]
+
+[title=fairy_yes0_begin]
+???: おお、本当に迷ったの？ 驚かないよ、いかにもよく迷ってそうな顔だもん。
+???: [question=01]じゃあ、あと一つ質問するね。ほら、こっち来て……
+[choice]近づく。[newtalk start=fairy_yes1_begin break=fairy_yes1_end]
+[choice]離れる。[newtalk start=fairy_no1_begin break=fairy_no1_end]
+[title=fairy_yes0_end]
+
+[title=fairy_no1_begin]
+???: ふん、つまんない！ つまんなーい！
+[title=fairy_no1_end]
+
+[title=fairy_yes1_begin]
+???: [question=02]<i>ねえねえ</i>……もっとこっち来て……
+[choice]もっと近づく。[newtalk start=fairy_yes2_begin break=fairy_yes2_end]
+[choice]離れる。[newtalk start=fairy_no1_begin break=fairy_no1_end]
+[title=fairy_yes1_end]
+
+[title=fairy_yes2_begin]
+???: <i>psst psst</i> ... [event=3]
+???: [question=03]……何か失くしちゃったの！？
+[choice]う、うん……[newtalk start=fairy_liar_begin break=fairy_liar_end]
+[choice]う、ううん……[newtalk start=fairy_true_begin break=fairy_true_end]
+[title=fairy_yes2_end]
+
+[title=fairy_liar_begin]
+???: ふん！ うそ下手すぎ！ うそつきなんて大嫌い！
+[title=fairy_liar_end]
+
+[title=fairy_true_begin]
+???: へへ、失くしてないの知ってたよ。正直かどうか試しただけ！
+???: 正直な子にはご褒美！ あっちの宝箱の中身は君のものだよ！
+???: くたくたみたいだね。ゆっくり休んで。[event=4]
+妖精がそっとキスをしてくれた。<color=#7deb34><b>魔力が15アップ</b></color>した……ような気がする。
+[title=fairy_true_end]
+
+/////// NEED TO COMPLETE
+GOLEM CHAPEL FINAL DIALOGUE
+[title=golem_final0_begin]
+塞拉: やっと来たね……ゴールに着いた。何もかも、本来の姿に戻ったわ。
+塞拉: ここに来たのは偶然じゃないって分かってた。神殿の通路で数々の困難を乗り越えて……あなたって本当にすごいね。
+塞拉: ずっと失くしてた<color=#00b3ff><b>指輪</b></color>を見つけてくれて……私のためにあんなに頑張ってくれて、本当にありがとう。
+塞拉: 竹林で少し話しただけなのに、一生の付き合いみたいに感じるわ。
+塞拉: あなたには何か言葉にできない魅力があるの。私をもっといい自分になろうと思わせてくれる。
+塞拉: 最初から他の人とは違うって感じたの。そう、もしかしたらあなたこそ、その人なのかも……
+塞拉: だから……知りたいの……聞きたいことがあって……
+塞拉: [question=04]……私を幸せにしてくれる人になってくれる？
+[choice]うん、なりたい。[newtalk start=golem_good0_begin break=golem_good0_end]
+[choice]ごめん。[newtalk start=golem_bad0_begin break=golem_bad0_end]
+[title=golem_final0_end]
+
+GOOD END
+[title=golem_good0_begin]
+<color=#00b3ff><b>聖遺物</b></color>を取り出した。[event=0]
+塞拉: この<color=#00b3ff><b>虹色の指輪</b></color>……夢の中で本当に長いこと探し続けてきた。言葉にできないくらい長くね。[event=5]
+塞拉: ずっと待ってたの……私と一緒に見つけてくれる誰かを。ようやくその人が現れたね。
+塞拉: ちょっと変わってるけど、大丈夫。誰にだって変なところはあるんだから。
+塞拉: あなたにはまだ大切な仕事がたくさんある。救いを待ってる人もたくさん。[event=4]
+塞拉: これだけは知ってほしい。あなたは私の人生を変えてくれた。
+塞拉: あなたのおかげで、とてつもなく……
+塞拉: 幸せ。[event=1]
+[title=golem_good0_end]
+
+BAD END
+[title=golem_bad0_begin]
+塞拉: 私……[event=2]
+塞拉: 大丈夫、謝らなくていいの。
+塞拉: 謝るべきは……私のほうね。
+塞拉: 本当にバカだな、こんなことが……ありえるなんて思ってた。
+塞拉: 分かったよ。こんな重荷をいきなりあなたに背負わせるなんて、不公平だった……
+塞拉: あなたの中に小さな光を見つけて、私を幸せにして、足りないものを埋めてくれるって思ったのかも。
+塞拉: 人生って……
+塞拉: いつもこんなにおかしいよね。
+塞拉: 今でも自分を騙そうとしてる……あなたはただの夢なんだって。
+塞拉: でも本当は分かってる……
+塞拉: ……私たちはみんな、ただの夢にすぎないんだ。[event=3]
+[title=golem_bad0_end]
+
+GOOD ENDING AFTER SCENE
+[title=gardener_begin]
+私のことはいいから。小道の先の林で、誰かが待っているよ。
+花を踏まないでね。
+[title=gardener_end]
+
+[title=elder_good0_begin]
+???: おやおや！ 誰が帰ってきたかと思えば！[event=0]
+莫雷尔镇长: お若いの、もう帰ってこないかと思ったぞ！ 行ってから、ここも色々と変わったもんじゃ。
+莫雷尔镇长: 山の茂みにあんな変わった庭が隠れていたとはな。驚いたものじゃ！
+莫雷尔镇长: 中では貴重な経験をしたんじゃろうな。実にめでたい、めでたい。
+莫雷尔镇长: そうそう、ついでに……別の探検家が壊れた<color=#03cffc><b>かけら</b></color>を持ち帰ってきたんじゃが、何か分からんくてな。
+莫雷尔镇长: 大事そうな物で、おぬしのものかもしれんと思ってな。出発する時に持って行くといい。
+莫雷尔镇长: [question=97]さて！ どうじゃ、お若いの？ 旅を続ける準備はできたかな？
+[choice]出発！[newtalk start=elder_good0_yes_begin break=elder_good0_yes_end]
+[choice]もう少し待って。[newtalk start=elder_good0_no_begin break=elder_good0_no_end]
+[title=elder_good0_end]
+
+[title=elder_good0_yes_begin]
+莫雷尔镇长: はは、いいぞ！ 若さゆえのその元気がうらやましい。胸を張って前に進むんじゃ！ きっと望む場所にたどり着く。
+莫雷尔镇长: そうじゃ、あのかけらは直しておいてやろう。おぬしの手にあれば安心じゃ。
+莫雷尔镇长: またいつか会えるといいな。さらばじゃ！[event=2]
+[title=elder_good0_yes_end]
+
+[title=elder_good0_no_begin]
+莫雷尔镇长: もちろんもちろん、急がんでいい。ゆっくりおし。[event=1]
+[title=elder_good0_no_end]
+
+[title=elder_good0_repeat_begin]
+莫雷尔镇长: そよ風、木々、暖かい日差し……自分を大切にすれば、すべてはより美しく、明るくなるものじゃろう？
+莫雷尔镇长: [question=97]さて！ どうじゃ、お若いの？ 旅を続ける準備はできたかな？
+[choice]出発！[newtalk start=elder_good0_yes_begin break=elder_good0_yes_end]
+[choice]もう少し待って。[newtalk start=elder_good0_no_begin break=elder_good0_no_end]
+[title=elder_good0_repeat_end]
+
+BAD ENDING AFTER SCENE
+[title=statue_bad0_begin]
+長い歳月を経た古い銘板が立っている。文字はほとんど読めない……
+「かの者のかけら、とうに失われたり。時の傷、癒すことかなわず。
+探す者なく、助くる者なく、愛する者なく。その<color=#03cffc><b>心</b></color>をもって永遠の安らぎを得ん」[newtalk start=elder0_begin break=elder0_end]
+[title=statue_bad0_end]
+
+[title=elder0_begin]
+???: ああ、覚えているとも……お若いの。[event=0]
+???: 出発した場所に戻ってきたんじゃな。どれほどの時が過ぎたのか、わしには分からんが。
+???: 確か……あの茂みに入っていったのう。その後長いこと迷い続けていたのじゃろう。
+???: じゃが、周りを見渡してみれば、迷っていたのはおぬしだけではなさそうじゃな。
+???: うむ。ある人にとってはまだ向き合うべき時ではないこともある。人生を大きく変えてしまう選択のことじゃ。
+???: だが大丈夫、旅はまだまだ長い。誰しも前に進み、新たな選択に直面するものじゃ。
+???: では、一体どんな選択がすべてを変えるのか？ どうすれば本当に大切な選択が分かるのじゃろう？[event=1]
+???: [question=99]大切なのは、選択をして前へ進み続けること。どう思うかの？
+[choice]供物を捧げる。[newtalk start=elder0_yes_begin break=elder0_yes_end]
+[choice]何もしない。[newtalk start=elder0_no_begin break=elder0_no_end]
+[title=elder0_end]
+
+[title=elder0_yes_begin]
+<color=#00b3ff><b>虹色の聖遺物</b></color>を台座に置いた。[event=2]
+[title=elder0_yes_end]
+
+[title=elder0_no_begin]
+もう少し辺りを歩き回ることにした。しかし今となって、何ができるだろう？[event=3]
+[title=elder0_no_end]
+
+[title=elder0_repeat_begin]
+???: 記憶の中のあの生い茂った森はとうに枯れ、しおれてしまった。ここにはもう何も残っておらん。[event=1]
+???: [question=98]前へ進むのじゃ。さて、どうする？
+[choice]供物を捧げる。[newtalk start=elder0_yes_begin break=elder0_yes_end]
+[choice]もう少しここにいる。[newtalk start=elder0_no_begin break=elder0_no_end]
+[title=elder0_repeat_end]
+
+[title=elder0_exit_begin]
+さらばじゃ、お若いの……
+[title=elder0_exit_end]

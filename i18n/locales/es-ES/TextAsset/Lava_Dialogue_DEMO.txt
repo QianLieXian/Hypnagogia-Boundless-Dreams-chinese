@@ -1,0 +1,273 @@
+Diálogos del sueño oculto de la lava
+Ronda 1
+Llovizna: apertura
+[title=devil_0_begin]
+细雨: ¿Hola? ¡¿Hola?! Joder, aquí abajo la cobertura va de pena.
+细雨: Bueno, ¿qué quieres? ¿Te acabas de caer? ¿Vienes por el puesto?
+细雨: He tenido que escaparme hasta aquí a buscar cobertura. Tengo una reunión en línea muy importante.
+细雨: Mi jefe <b>Chet</b> lleva todo el día detrás de mí. Quiere un informe detallado de la evolución de las acciones de las nuevas redes.
+细雨: Si lo buscas, está arriba en nuestro despacho, dando vueltas como un loco. Venga, déjame sitio.
+[title=devil_0_end]
+[title=devil_0_repeat_begin]
+细雨: Las cotizaciones de estos NFT de la cadena de bloques me están matando. Como no lo resuelva, ese pelmazo de Chet me pone otra vez a hacer llamadas de venta…
+[title=devil_0_repeat_end]
+Chet, el demonio
+[title=chet_0_begin]
+股东切特: Sí, sí. ¿Y ahora qué quieres? ¡¿Por qué no descuelgas?! ¡Estamos perdiendo ventas y dinero a carretadas, joder!
+股东切特: Ah, espera. Tú eres el fichaje del director general. Llegas dos minutos tarde a la entrevista. Lo de siempre.
+股东切特: El puesto es de vital importancia: becario principal de televenta en Taistar. ¡No me hagas perder el tiempo!
+股东切特: Si de verdad quieres el trabajo, habla con el <b>director general</b> en la cima. Pero primero te hace falta un permiso.
+股东切特: Búscate al jefe de seguridad, <b>Heckler</b>. Estará escaqueándose en la garita del oeste. Tiene un genio de perros. Suerte, novato.
+[title=chet_0_end]
+[title=chet_0_repeat_begin]
+股东切特: ¡¿Qué pasa?! Sin el visto bueno del <b>director general</b> no hay entrevista. No me hagas perder el tiempo, inútil.
+[title=chet_0_repeat_end]
+Heckler
+[title=heckler_0_begin]
+赫克勒: Zzz… Zzz… Zzz…
+你: (¿Se… ha dormido?)
+你: [question=0]No puedes perder más tiempo. ¿Qué vas a hacer?
+[choice]Gritar.[newtalk start=heckler_answer1_begin break=heckler_answer1_end]
+[choice]Darle un toque.[newtalk start=heckler_answer2_begin break=heckler_answer2_end]
+[choice]Irme.[newtalk start=heckler_answer3_begin break=heckler_answer3_end]
+[title=heckler_0_end]
+[title=heckler_answer1_begin]
+你: Intentas despertar a Heckler a gritos. No parece haber servido de nada.
+赫克勒: Zzz…
+[title=heckler_answer1_end]
+[title=heckler_answer2_begin]
+你: Das un golpecito a Heckler para despertarlo. No parece servir de nada.
+赫克勒: [question=1]Mmm… Zzz… Zzz…
+[choice]Darle un buen empujón.[newtalk start=heckler_answer4_begin break=heckler_answer4_end]
+[choice]Irme.[newtalk start=heckler_answer3_begin break=heckler_answer3_end]
+[title=heckler_answer2_end]
+[title=heckler_answer3_begin]
+你: Decides dejar que el grandullón siga durmiendo.
+[title=heckler_answer3_end]
+[title=heckler_answer4_begin]
+你: Le das un buen empujón a Heckler.[event=2]
+赫克勒: Mmm… <i>¡¿Eh?!</i> ¡¿Qué?! ¡Tendrás cara! ¡Qué descaro! ¡¿Qué quieres, mocoso?!
+赫克勒: ¿Te atreves a despertarme? ¡Debería aplastarte aquí mismo! ¡O mandarte a volar con el láser de mi ojo!
+赫克勒: Espera, ¿quieres subir a ver al <b>director general</b>? ¡¿Te crees que voy a dejar que una mosca tan pesada pida cita?!
+赫克勒: Argh… Tienes suerte: ya llevo tres avisos por aplastar a los nuevos que me sacan de quicio. ¡Hala, sube! Aparecerá el puente.
+赫克勒: Largo de mi garita antes de que cambie de idea. Si vuelves a molestarme, te pongo a tiro de láser…[event=1]
+[title=heckler_answer4_end]
+[title=heckler_0_repeat_begin]
+赫克勒: Zzz… Zzz… Zzz…
+你: (Sigue dormido. No lo molestes más. Ve a ver al <b>director general</b>).
+[title=heckler_0_repeat_end]
+Llovizna: senda de la montaña
+[title=devil_1_begin]
+细雨: Otra vez tú… ¿Sigues escaqueándote y dando vueltas como un loco? El pez gordo de arriba vigila cada paso que damos, novato.
+细雨: Yo me esfuerzo en cumplir con lo que me mandan, así que haz lo que quieras. Aquí vas a durar poco. Je.
+细雨: Mmm, ¿y si hacemos un trato? Sé que tienes prisa por subir. Puedo ayudarte. El camino es todo un laberinto.
+细雨: Si quieres, te planto en la cima en un instante. Sin letra pequeña. Bueno, solo te pido un cachitín de alma.
+细雨: [question=2]¿Qué me dices? ¿Un poco de alma a cambio de un atajo hasta la cima? <b>Solo te lo ofrezco una vez, je.</b>
+[choice]Claro que sí.[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]Ni hablar.[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_1_end]
+[title=devil_1_repeat_begin]
+细雨: [question=3]¿Un poco de alma por un atajo directo hasta la cima?
+[choice]Claro que sí.[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]Ni hablar.[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_1_repeat_end]
+[title=devil_1_answer_no_begin]
+细雨: Como quieras, renacuajo. Las vistas de camino a la cima no están mal. No te caigas en nada que queme, eso sí. Je.
+[title=devil_1_answer_no_end]
+[title=devil_1_answer_yes_begin]
+细雨: Buena elección. Ah… Sí, sí, qué bien sienta un alma fresca. Espera aquí, que te subo en un segundo, vago.[event=0]
+[title=devil_1_answer_yes_end]
+[title=satan_0_begin]
+???: ¿Quién osa estropearme este bañito relajante en lava…?
+总裁斯坦: ¡Eh, hola! ¿Qué tal? Tú serás el novato que sube de abajo. Vienes empapado en sudor, colega. ¿Te traigo una toalla?
+总裁斯坦: Pasa, pasa. Todo cuanto ves es mío. También esos lloricas de ahí abajo que andan buscando trabajo. Lo heredé de… ejem, me lo gané a pulso.
+总裁斯坦: Me han dicho que buscamos a un becario para Taistar. ¿Te ves a la altura? Espero grandes cosas de ese puesto.
+总裁斯坦: Tengo que ver si merece la pena invertir en ti, así que te dejo un encarguito. Últimamente mis empleados están un poco… vagos.
+总裁斯坦: <b>Chet, el accionista</b>, se cree que puede mangonear todo y a todos. Últimamente me tiene hartito. Eso no puede ser.
+总裁斯坦: Mi jefe de seguridad, <b>Heckler</b>, echa cabezadas en el trabajo en cuanto tiene ocasión. Un inútil y un despilfarro de recursos.
+总裁斯坦: Quiero a esos dos fuera. Acabados. Borrados. <color=#f52a2a>Despedidos</color>. Te concedo autoridad provisional para despedirlos. Baja y quítame de encima a esos idiotas.
+总裁斯坦: Vuelve cuando hayas acabado. ¿Entendido?
+[title=satan_0_end]
+Ronda 2
+[title=satan_0_repeat_begin]
+总裁斯坦: Colega… Con solo estar ahí me cambias el ambiente, ¿sabes? A peor, quiero decir.
+总裁斯坦: Parece que mis empleados inútiles todavía andan por ahí ocupando espacio de mi fantástico infierno.
+总裁斯坦: Si no puedes con ellos, encontraré a alguien que pueda. Baja ya y demuestra lo que vales. ¿Entendido?
+[title=satan_0_repeat_end]
+[title=heckler_00_begin]
+赫克勒: Zzzz… Zzz…
+你: (Duerme como un tronco. No hay quien lo despierte. Quizá sea mejor volver más tarde…)
+[title=heckler_00_end]
+Prueba de Chet
+[title=chet_1_begin]
+股东切特: Ya era hora. Desde la última vez, las acciones han bajado otro 0,001 %. Tengo el visto bueno del director general. Pasemos a lo siguiente.
+股东切特: Aunque… estaba raro. Me ha soltado «espero que sepas nadar». A saber qué quería decir. Ese imbécil no tiene ni idea de lo que hace. Idiota. ¡Son todos idiotas!
+股东切特: [question=4]Bah. Eh… ¿Todo listo para el dichoso examen de ingreso?
+[choice]Todo listo.[newtalk start=chet_1_answer1_begin break=chet_1_answer1_end]
+[choice]Todavía no.[newtalk start=chet_1_answer2_begin break=chet_1_answer2_end]
+[title=chet_1_end]
+[title=chet_1_answer1_begin]
+股东切特: Bueno. Empecemos, que no se nos acumulen más llamadas pendientes…[newtalk start=chet_quiz_0_begin break=chet_quiz_0_end]
+[title=chet_1_answer1_end]
+[title=chet_quiz_0_begin]
+股东切特: [question=5]¿Por qué quieres trabajar aquí?
+[choice]Por vocación.[newtalk start=chet_love_begin break=chet_love_end]
+[choice]Por despecho.[newtalk start=chet_spite_begin break=chet_spite_end]
+[choice]Por dinero.[newtalk start=chet_money_begin break=chet_money_end]
+[title=chet_quiz_0_end]
+[title=chet_wrong_begin]
+股东切特: Como me imaginaba, has suspendido. ¿Todavía quieres el trabajo? Deja de ir como pollo sin cabeza y quizá la próxima tengas suerte. Largo.[event=6]
+[title=chet_wrong_end]
+[title=chet_win_begin]
+股东切特: Vale, no sé de dónde has sacado tanta potra, pero has aprobado. ¡Enhorabuena, ya eres oficialmente becario de televenta en Taistar![newtalk start=chet_final_begin break=chet_final_end]
+[title=chet_win_end]
+[title=chet_final_begin]
+老板切特: [question=8]¿Qué haces ahí plantado? ¡Busca una mesa libre y al tajo! Y tráeme un café. Con mucho azúcar. Rapidito.
+[choice]¡E-enseguida, jefe![newtalk start=chet_work_begin break=chet_work_end]
+[choice]Estás <color=#f52a2a>despedido</color>.[newtalk start=chet_1_answer3_begin break=chet_1_answer3_end]
+[title=chet_final_end]
+[title=chet_work_begin]
+老板切特: ¿Por qué no te has puesto a trabajar? ¡¿Y mi café?![event=7]
+[title=chet_work_end]
+[title=chet_love_begin]
+股东切特: ¿<b>Vocación</b>? Aquí no tenemos sitio para eso, paleto mugriento. Trabajamos porque hay que hacerlo, no por amor al arte. ¿Se puede ser más inútil?[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_love_end]
+[title=chet_spite_begin]
+股东切特: ¡<b>Despecho</b>! ¡Eso es! Nada te hace trabajar con más energía ni eficacia que el rencor. Compite con tus compañeros por pura rabia, ¡y aplástalos![event=4][newtalk start=chet_right0_begin break=chet_right0_end]
+[title=chet_spite_end]
+[title=chet_money_begin]
+股东切特: ¿<b>Dinero</b>? Solo un pringado trabajaría por algo tan vulgar e inútil. Aquí somos una familia. No hay mejor paga que el trabajo bien hecho.[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_money_end]
+[title=chet_right0_begin]
+股东切特: [question=6]¿Cómo es para ti el entorno de trabajo ideal?
+[choice]Pulcro.[newtalk start=chet_clean_begin break=chet_clean_end]
+[choice]Relajado.[newtalk start=chet_relaxed_begin break=chet_relaxed_end]
+[choice]Frenético.[newtalk start=chet_hectic_begin break=chet_hectic_end]
+[title=chet_right0_end]
+[title=chet_clean_begin]
+股东切特: ¿<b>Pulcro</b>? Aquí hay que acostumbrarse al hollín, al polvo y a toda clase de mierda. Si no acabas cubierto de porquería, ¿a eso lo llamas trabajar?[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_clean_end]
+[title=chet_relaxed_begin]
+股东切特: ¿<b>Relajado</b>? Aquí hay que ir siempre tenso y tieso. Como te relajes, se te cuelan los vagos. ¡Ni hablar![event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_relaxed_end]
+[title=chet_hectic_begin]
+股东切特: ¡<b>Frenético</b>! ¡Eso es! Solo con un caos absoluto y haciendo un montón de cosas a la vez llegaremos a todas las metas de los accionistas. ¡Que lo disfrutes![event=4][newtalk start=chet_right1_begin break=chet_right1_end]
+[title=chet_hectic_end]
+[title=chet_right1_begin]
+股东切特: [question=7]Última pregunta. ¿Dónde te ves dentro de cinco años?
+[choice]De jubilación.[newtalk start=chet_retire_begin break=chet_retire_end]
+[choice]En el otro barrio.[newtalk start=chet_dead_begin break=chet_dead_end]
+[choice]En tu puesto.[newtalk start=chet_job_begin break=chet_job_end]
+[title=chet_right1_end]
+[title=chet_retire_begin]
+股东切特: ¿<b>De jubilación</b>? ¿Y eso qué narices es? ¿Vivir sin dar palo al agua hasta el día que te mueras? ¡Ya te gustaría! Ni lo sueñes, imbécil.[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_retire_end]
+[title=chet_dead_begin]
+股东切特: ¿<b>En el otro barrio</b>? Ja, ja, tienes gracia. Una de nuestras ventajas es la vida eterna. ¡Para trabajar y hacer la pelota eternamente![event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_dead_end]
+[title=chet_job_begin]
+股东切特: ¡¿<b>En mi puesto</b>?! Vale, para decir eso hay que tener valor. Si crees que vas a pasarme por encima, estás soñando. ¡Pero me gusta tu ambición![event=4][newtalk start=chet_win_begin break=chet_win_end]
+[title=chet_job_end]
+[title=chet_1_answer2_begin]
+股东切特: Joder, qué mosca cojonera eres. Por suerte para ti, no hay cola para este puesto. Vuelve cuando puedas empezar.
+[title=chet_1_answer2_end]
+[title=chet_1_answer3_begin]
+老板切特: Espera, ¿q-qué? ¿Despedido yo? ¡No me hagas reír! ¡No puedes despedirme! ¡No tienes autoridad! ¡¿Quién te crees que eres?!
+老板切特: ¡Llevo siglos aquí, dirigiendo día tras día a un ejército de imbéciles! ¡Siempre vigilando que esos descerebrados trabajen!
+老板切特: ¡Si merezco que me despidan, que el abismo de lava me trague ahora mismo y me hunda en este maldito lago!
+老板切特: ¿Ves? Aquí no pintas nada, inútil. Cuando me haga con el puesto del director general, a ti te pondré el primero a vender por teléfono y a apilar papeles para toda la eternidad. ¡Ja, ja, ja![event=3]
+[title=chet_1_answer3_end]
+[title=chet_final_2_begin]
+老板切特: ¿Eh…? ¡E-espera! ¡Imposible! ¡No me puedes hacer esto! ¡Soy la columna vertebral de la empresa! ¡Aaaaaaaah…!
+[title=chet_final_2_end]
+Ronda 2: enfrentamiento con Heckler
+[title=heckler_1_begin]
+赫克勒: Eh, <i>¡tú!</i> ¡Pequeño <i>cabrón</i>! Estaba despertándome de la siesta, he oído un estruendo y, al volverme, ¡he visto uno de nuestros despachos caer a la lava!
+赫克勒: Quería intervenir, pero… Bueno, ¿sabes? ¡Estaba durmiendo! Em, sí… ¡Seguro que tienes algo que ver!
+赫克勒: [question=000]Como abnegado jefe de seguridad de Taistar, ¡quedas bajo arresto! ¿Algo que alegar?
+[choice]P-perdón.[newtalk start=heckler_sorry_begin break=heckler_sorry_end]
+[choice]Estás <color=#f52a2a>despedido</color>.[newtalk start=heckler_fired_begin break=heckler_fired_end]
+[title=heckler_1_end]
+[title=heckler_sorry_begin]
+赫克勒: Ah, ¿que lo sientes? Pues vale, no pasa nada. ¡Adelante, amigo! Qué más quisieras. Pedazo de imbécil.
+赫克勒: ¡Aquí las disculpas no compran el perdón! ¡Lo que toca es darte una buena lección de modales!
+赫克勒: ¿Crees que puedes hacer lo que quieras con nuestros accionistas? ¡Ahora tendrás que pasar por encima de mí! Te voy a fulminar con la mirada hasta que te rindas.
+[title=heckler_sorry_end]
+[title=heckler_fired_begin]
+赫克勒: ¡¿<b>Despedido</b>?! ¡No puedes echarme! ¡Soy el mejor y único jefe de seguridad de la historia de esta empresa! ¡Ya está bien de tonterías, imbécil!
+赫克勒: Cuando termine contigo, el director general me ascenderá sin pensarlo. ¡Eso por cortarme la siesta!
+[title=heckler_fired_end]
+[title=heckler_2_begin]
+赫克勒: <i>¡¡¡Aaah!!!</i> Tú… Tú… ¡Esto no se acaba aquí! No te quitaré el ojo de encima…
+[title=heckler_2_end]
+Ronda 3
+Llovizna: senda de la montaña 2
+[title=devil_01_begin]
+细雨: Nos cruzamos a cada rato, ¿eh? Últimamente trabajas bastante rápido, je.
+细雨: Dicen que el pez gordo de arriba quiere hablar contigo. No sé qué trama, pero con lo bien que haces la pelota seguro que te lo ganas.
+细雨: En fin, si te corre prisa subir o te da pereza trepar, puedo llevarte. Las mismas condiciones de antes.
+细雨: [question=2]¿Qué me dices? ¿Un poco de alma a cambio de un atajo hasta la cima? <b>Última oportunidad, je.</b>
+[choice]Claro que sí.[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]Ni hablar.[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_01_end]
+[title=devil_01_repeat_begin]
+细雨: [question=3]¿Un poco de alma por un atajo directo hasta la cima?
+[choice]Claro que sí.[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]Ni hablar.[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_01_repeat_end]
+[title=devil_01_answer_no_begin]
+细雨: Como quieras, renacuajo. Las vistas de camino a la cima no están mal. No te caigas en nada que queme, eso sí. Je.
+[title=devil_01_answer_no_end]
+[title=devil_01_answer_yes_begin]
+细雨: Buena elección. Ah… Sí, sí, qué bien sienta un alma fresca. Espera aquí, que te subo en un segundo, vago.[event=0]
+[title=devil_01_answer_yes_end]
+Final de Satán
+[title=satan_1_begin]
+总裁斯坦: ¡Yuju! ¡Por fin vuelves!
+总裁斯坦: Vaya, vaya… Si es mi nuevo empleado estrella. Últimamente me has hecho un gran favor.
+总裁斯坦: Si Chet y Heckler hubieran sido la mitad de eficaces que tú, no habrían acabado chamuscados en la lava.
+总裁斯坦: Tengo muchos planes para ti, amigo. Se abre un mundo de posibilidades. Serás mi ilustre mozo de cuerda.
+总裁斯坦: Si trabajas a todas horas, si te dejas la piel y no te distraes, a lo mejor un día puedes comprarme otra montaña para disfrutar de la vida.[event=8]
+总裁斯坦: [question=9]Tengo una oferta que no puedes rechazar. ¿Qué me dices? ¿Aceptas o aceptas?
+[choice]Rechazar.[newtalk start=satan_refuse_begin break=satan_refuse_end]
+[choice]Estás <color=#f52a2a>despedido</color>.[newtalk start=satan_fired_begin break=satan_fired_end]
+[title=satan_1_end]
+[title=satan_refuse_begin]
+总裁斯坦: ¿Tienes ceniza en las orejas? He dicho que no puedes rechazarla. Te lo pregunto otra vez…
+总裁斯坦: [question=09]¿Quieres seguir en mi grandiosa y narcisista aventura para conquistar el mundo?
+[choice]Rechazar.[newtalk start=satan_refuse_begin break=satan_refuse_end]
+[choice]Estás <color=#f52a2a>despedido</color>.[newtalk start=satan_fired_begin break=satan_fired_end]
+[title=satan_refuse_end]
+[title=satan_fired_begin]
+总裁斯坦: <i>Ah.</i> Eres más listo de lo que pareces. Nunca te retiré la autorización provisional para despedir…
+总裁斯坦: Ya noto que se esfuma todo el poder que he amasado. Todo lo que conseguí pisoteando a los de abajo.
+总裁斯坦: Poder sobre miles de mundos, cientos de millones de personas. Todo concentrado en mi avaricia insaciable. Y ahora se desploma desde lo más alto.
+普通人斯坦: En fin, que me quiten lo bailado. Todo lo que arrebaté es tuyo. A lo mejor no somos tan distintos, ¿eh? Ja, ja, ja.
+普通人斯坦: Cúrratelo, chaval. Tienes un futuro prometedor…
+[title=satan_fired_end]
+[title=satan_dead_begin]
+普通人斯坦: Argh…
+[title=satan_dead_end]
+Llovizna: final del nivel
+[title=drizzle_ending0_begin]
+主管细雨: Mmm, ja, ja, ja. Muy bien, sí señor. Seguro que sabía que se le acababa el reinado. Ningún rey dura para siempre. Qué pena.
+主管细雨: Bueno, gracias a ti esto va a estar algo más tranquilo. Tan eficaz como siempre.
+主管细雨: Se te da bien poner las cosas en orden, y con bastante estilo, además. ¿Te lo habían dicho? Je.
+主管细雨: En fin, no te entretengo más. Si quieres que te lleve a casa, dímelo.
+[title=drizzle_ending0_end]
+[title=drizzle_ending1_begin]
+主管细雨: [question=10]¿Volvemos al <b>mundo de los vivos</b>?
+[choice]Sí.[newtalk start=drizzle_ending_yes_begin break=drizzle_ending_yes_end]
+[choice]Espera…[newtalk start=drizzle_ending_no_begin break=drizzle_ending_no_end]
+[title=drizzle_ending1_end]
+[title=drizzle_ending_yes_begin]
+主管细雨: Hasta la vista…[event=9]
+[title=drizzle_ending_yes_end]
+[title=drizzle_ending_no_begin]
+主管细雨: Aquí estaré esperando…
+[title=drizzle_ending_no_end]
+Cartel
+[title=signpost_begin]
+路标: Hay un cartel con tres flechas. Apenas se distingue la letra chamuscada.
+路标: «<b>Camino oeste</b>: despacho de Heckler, jefe de seguridad» \n«<b>Camino norte</b>: despacho del director general de Taistar, en la cima» \n«<b>Camino este</b>: central de atención telefónica de Taistar»
+[title=signpost_end]

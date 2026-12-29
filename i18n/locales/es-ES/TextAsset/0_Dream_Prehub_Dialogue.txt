@@ -1,0 +1,47 @@
+DreamPreHub Dialogue
+
+[title=Gogi_0_begin]
+???: Hola, durmiente. No tengas miedo.
+???: [question=1]¿Te has perdido o has venido a propósito?
+[choice]¿Quién eres?[newtalk start=answer3_begin break=answer3_end]
+[choice]¿Dónde estoy?[newtalk start=answer4_begin break=answer4_end]
+[choice]¿Cómo he llegado aquí?[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[title=Gogi_0_end]
+
+[title=answer3_begin]
+???: Soy un fragmento de tu <color=#a141f0><b>memoria</b></color>, una sombra que emerge de lo hondo de tu conciencia.
+???: [question=4]¿De qué recuerdo? Del que ansías olvidar o del que te mueres por recuperar. ¿Tú qué crees?
+[choice]Sigue.[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]¿Quién eres?[newtalk start=answer3_begin break=answer3_end]
+[choice]¿Dónde estoy?[newtalk start=answer4_begin break=answer4_end]
+[title=answer3_end]
+
+[title=answer4_begin]
+???: Estás en el <color=#a141f0><b>Vacío</b></color>. No tiene fin y no se oye nada.
+???: [question=3]Tu viaje aún no ha comenzado. Aquí no resonará nada hasta que des el primer paso.
+[choice]Sigue.[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]¿Quién eres?[newtalk start=answer3_begin break=answer3_end]
+[choice]¿Dónde estoy?[newtalk start=answer4_begin break=answer4_end]
+[title=answer4_end]
+
+[title=Gogi_1_begin]
+???: Con calma, durmiente. El camino es largo y hay paisajes que has de ver con tus propios ojos.
+???: [question=0]¿Quieres que te enseñe los controles?
+[choice]No hace falta.[newtalk start=answer2_begin break=answer2_end]
+[choice]Claro.[newtalk start=answer1_begin break=answer1_end]
+[title=Gogi_1_end]
+
+[title=answer1_begin]
+???: ¿Es tu primera vez aquí? Deja que te explique.[event=0]
+???: Echa un vistazo a los <b>controles</b>. Puedes cambiar el campo visual y otros ajustes en el menú de pausa.[event=2]
+???: Ah, y la partida <color=#49FF1C><b>se guarda sola</b></color>. Antes de salir, fíjate en el icono de guardado de la esquina inferior izquierda.[event=1]
+???: Si te pierdes, camina hacia la <b>luz</b>. En cuanto la veas, lo entenderás.
+???: Durmiente, <b>recuerda</b> que vas a encontrarte con gente de todo tipo. Si alguien te dirige la palabra, deja que acabe.
+???: Al otro lado del puente hay una puerta abierta para ti. A todos nos intriga qué camino tomarás.
+[title=answer1_end]
+
+[title=answer2_begin]
+???: ¿Cuánta prisa tienes? Bueno, pero los <b>sueños</b> merecen que te tomes tu tiempo.
+???: Durmiente, si alguien te llama, párate a escuchar. <b>Que no se te olvide.</b>
+???: Al otro lado del puente hay una puerta abierta para ti. A todos nos intriga qué camino tomarás.
+[title=answer2_end]

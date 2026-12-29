@@ -1,0 +1,109 @@
+name: Build or publish multilingual patch
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish a formal GitHub Release after Windows fixture validation
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hypnagogia-i18n-release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify baseline and build patch
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p baseline out
+          git fetch --depth=1 https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese.git refs/tags/Chinese-v0.4.4
+          base=$(git rev-parse 'FETCH_HEAD^{commit}')
+          [[ "$base" == "8032e763204139c34b95497373ac99c08de87d81" ]]
+          git archive "$base" | tar -x -C baseline
+          curl --fail --location --retry 3 --output baseline.zip \
+            https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases/download/Chinese-v0.4.4/DreamCN-v0.4.4.zip
+          python3 -m pip install 'fonttools==4.61.1'
+          mapfile -t languages < <(grep -Ex '[a-z]{2}-[A-Z]{2}' i18n/release-locales.txt)
+          [[ ${#languages[@]} -gt 0 ]]
+          if printf '%s\n' "${languages[@]}" | grep -Fxq 'ko-KR'; then
+            curl --fail --location --retry 3 --output galmuri.zip \
+              https://github.com/quiple/galmuri/releases/download/v2.40.4/Galmuri-v2.40.4.zip
+            python3 i18n/extract_ko_font.py galmuri.zip i18n/locales/ko-KR
+          fi
+          python3 i18n/build_release.py --base baseline --baseline-zip baseline.zip \
+            --locales i18n/locales --readme i18n/INSTALL.txt --include "${languages[@]}" \
+            --out out/DreamLanguages-v0.5.0.zip
+          (cd out && sha256sum DreamLanguages-v0.5.0.zip > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: dream-languages-release
+          path: out/
+          if-no-files-found: error
+
+  windows-fixture:
+    needs: build
+    runs-on: windows-2022
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: dream-languages-release
+          path: out/
+      - name: Run actual BAT with Windows PowerShell 5.1
+        shell: powershell
+        run: |
+          python i18n/installer_fixture.py out/DreamLanguages-v0.5.0.zip
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+  release:
+    if: inputs.publish && github.ref == 'refs/heads/main'
+    needs: [build, windows-fixture]
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: dream-languages-release
+          path: out/
+      - name: Verify and publish formal release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v0.5.0-i18n
+          (cd out && sha256sum --check SHA256SUMS.txt)
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release $tag already exists; refusing to overwrite it."; exit 1
+          fi
+          gh release create "$tag" out/DreamLanguages-v0.5.0.zip out/SHA256SUMS.txt \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft \
+            --title 'Hypnagogia 多语言补丁 / Multilingual Patch v0.5.0' --notes-file i18n/RELEASE.md
+          mkdir release-verify
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" \
+            --dir release-verify --pattern 'DreamLanguages-v0.5.0.zip' --pattern 'SHA256SUMS.txt'
+          cmp out/SHA256SUMS.txt release-verify/SHA256SUMS.txt
+          (cd release-verify && sha256sum --check SHA256SUMS.txt)
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false --latest
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" \
+            --json url,isDraft,isPrerelease,assets --jq 'if .isDraft or .isPrerelease or (.assets|length)!=2 then error("unexpected release status") else .url end'

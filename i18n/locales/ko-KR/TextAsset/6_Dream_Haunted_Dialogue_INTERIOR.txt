@@ -1,0 +1,335 @@
+6_유령 저택 실내 대화
+[title=door_front_begin]
+뚫리지 않는 벽이다.
+[title=door_front_end]
+---------------
+1차
+---------------
+중앙 홀
+[title=door_dining_begin]
+형체 없는 영혼의 힘이 문을 잠그고 있다.
+[title=door_dining_end]
+[title=door_cellar_begin]
+문에 다가가니 뒷목의 털이 곤두서고 팔에 소름이 돋는다.
+마침 문이 잠겨 있어 다행이다.
+[title=door_cellar_end]
+유령왕
+[title=ghost_king_0_begin]
+幽灵国王：오… 방문객이라. 나와 비슷하면서도 다르군. 살과 피로 된 육체는 없지만 무언가에 마음을 빼앗겼구나.
+幽灵国王：아니면 너도 나처럼 목적 없이 떠도는 중인가. 보아라. 아주 오래전 나는 <color=#db3630><b>심장</b></color>을 잃었다. 이제 거기에는 구멍만 뚫려 있지.
+幽灵国王：그것을 찾을 의지마저 잃었어. 하지만 넌… 남을 돕는 데 익숙한 모양이구나.
+幽灵国王：[question=00]어떠냐… 길을 잘못 든 낯선 영혼이여. 그것을 되찾아 주겠느냐?
+[choice]도와드리겠습니다.[newtalk start=king_yes_begin break=king_yes_end]
+[choice]그러지는 않겠습니다.[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_0_end]
+[title=king_yes_begin]
+幽灵国王：엘리베이터로 지하 저장고까지 내려가거라. 잃어버린 <color=#db3630><b>심장</b></color>을 마지막으로 본 곳이다. 내 <i>지하실 밑의 지하실</i>이지. 다시 들어갈 엄두가 나지 않는다.
+幽灵国王：아, 그 문 열쇠까지 어디서 잃어버렸는지 모르겠구나… 가련해라. 그것부터 찾아야 한다. 가거라.[event=7]
+[title=king_yes_end]
+[title=king_no_begin]
+幽灵国王：이미 잊힌 죄로 영원한 형벌을 계속 받겠노라. 다시 돌아오기를 바란다.[event=8]
+[title=king_no_end]
+[title=ghost_king_00_begin]
+幽灵国王：냉담한 침입자가 돌아왔군… 아직 저택에 먹히지 않았나? 그때가 점점 가까워지는데…
+幽灵国王：[question=00]후회하는 왕에게 오래전에 잃어버린 <color=#db3630><b>심장</b></color>을 되찾아 주겠느냐?
+[choice]도와드리겠습니다.[newtalk start=king_yes_begin break=king_yes_end]
+[choice]그러지는 않겠습니다.[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_00_end]
+유령왕(반복 대화)
+[title=ghost_king_0_repeat_begin]
+幽灵国王：빈손으로 돌아왔구나. 잃어버린 <color=#db3630><b>심장</b></color>이 돌아올 때까지 나는 계속 기다리마.
+[title=ghost_king_0_repeat_end]
+탁상시계
+[title=clock_0_begin]
+먼지가 수북한 시계는 째깍거리지만 바늘도 추도 꿈쩍하지 않는다.
+[title=clock_0_end]
+평범한 책장
+[title=bookshelf_0_begin]
+평범한 책장이다. 별다른 것은 없다.
+[title=bookshelf_0_end]
+왼쪽 침실
+[title=ghost_0_begin]
+幽灵：나… 지금 말을 못 해. 집중… 집중해야 돼. 머릿속이 온통 뒤죽박죽이야.
+幽灵：나… 너무 오래 미뤘어. 몇 년째였지…? 더 되었나?
+幽灵：그냥… 집중하기만 하면 돼. 머리가 계속 아파. 터질 것 같아.
+<color=#e0d33f><b>책</b></color> 같은 걸 끝까지 쓰려는 모양이다.
+[title=ghost_0_end]
+[title=ghost_0_repeat_begin]
+유령이 기계처럼 머리를 탁자에 계속 찧고 있다. 네가 온 줄도 모른다.
+탁자에 <color=#e0d33f><b>책</b></color> 한 권이 펴져 있다. 몇 구절이 눈에 들어온다.
+《그림손의 황홀》 \n제1장 - 2쪽
+"‘혼자선 나약하고, 떼를 지어도 한 주먹거리다. 그리고 나는 너희 모두다. 내 의지는 꺾이지 않으며, 죄 없는 자들의 모든 꿈에 스미리라.’"
+"아래의 작은 존재는 하늘을 뒤덮는 끔찍한 어둠의 소용돌이를 보고 가련한 표정을 지었다."
+"그 존재가 말했다. ‘타락한 네 의지에 나는 굴복하나, 네가 부수려는 모든 것 앞에서 결코 무릎 꿇지 않겠다—’"
+나머지 페이지는 없어졌다.
+[title=ghost_0_repeat_end]
+오른쪽 침실
+[title=lockeddoor_0_begin]
+"냉혹한 헬름스필드 여공작"
+"그 영혼이 헬름스필드 저택 아래서 \n영원히 잠들기를"
+[title=lockeddoor_0_end]
+[title=ghost_1_begin]
+沉睡的幽灵：드르렁… 영원히… 못 찾을걸… 헤헤…
+沉睡的幽灵：드르렁… <color=#e0d33f><b>비밀 통로…</b></color>
+[title=ghost_1_end]
+[title=ghost_1_repeat1_begin]
+沉睡的幽灵：드르렁… 숨겨 놨어… 흔적도 없어… 쿨…
+沉睡的幽灵：쿨… 책… 장…
+沉睡的幽灵：드르렁… 드르렁…
+[title=ghost_1_repeat1_end]
+[title=ghost_sleeping_begin]
+不安的幽灵：드르렁… 나갈 수 없어…
+(유령이 잠결에 엎치락뒤치락한다.)
+不安的幽灵：드르렁… 바로 여기…
+不安的幽灵：드르렁… <color=#e0d33f><b>다른 방…</b></color>
+[title=ghost_sleeping_end]
+장치가 있는 책장
+[title=bookshelf_1_begin]
+가까이 가서 보니 책장 뒤로 시원한 바람이 살짝 새어 나온다.
+책 한 권이 살짝 튀어나와 있다. 처음부터 저기 있었나?
+[question=0]이 책을 안쪽으로 눌러 볼까?
+[choice]누른다.[newtalk start=answer_book_yes_begin break=answer_book_yes_end]
+[choice]누르지 않는다.[newtalk start=answer_book_no_begin break=answer_book_no_end]
+[title=bookshelf_1_end]
+책장 · 누르지 않음
+[title=answer_book_no_begin]
+책장에 손대지 않았다.
+[title=answer_book_no_end]
+책장 · 누르기
+[title=answer_book_yes_begin]
+튀어나온 책을 눌러 넣었다. 장치가 맞물리는 작은 소리가 났다.[event=0]
+[title=answer_book_yes_end]
+서재
+[title=ghost_maid_0_begin]
+幽灵：어머, 안녕, 작은 친구야. 깜짝 놀랐잖니. 이렇게 늦게 누가 올 줄 몰랐어.
+幽灵：아이고, 미안해라. 요즘 서재를 제대로 못 돌봤거든. 봐, 완전히 난장판이야.
+幽灵：이것저것 어디에나 굴러다니지. 뭘 찾는다면 여기 있을지도 몰라.
+幽灵：이만 실례, 이 귀여운 잡동사니를 치워야지. 쓰러진 책장 조심하렴, 알았지?
+[title=ghost_maid_0_end]
+[title=note_begin]
+탁자에 구겨진 종이가 있다. 일기의 한 페이지다.
+<i>6--월 1일\n자리에서 물러나기 전 마지막 일기가 될 거다. 머리가 어지럽다.</i>
+<i>오늘 여공작이 외출을 허락했다. 아직 목줄은 차야 하지만, 날씨는 꽤 괜찮았다.</i>
+<i>왕과 말도 섞지 않게 된 뒤로 여공작은 지하실에 틀어박혔다.</i>
+<i>정원사에게 시체를 지하 저장고 문으로 옮기라 시킨다. 왜 그러는지 모르겠다.</i>
+<i>그 조각이 여공작에게도 영향을 준 듯하다. 시간 문제일 뿐이다. 그전에—</i>
+더 이상 적힌 것이 없다.
+[title=note_end]
+열쇠
+[title=key_0_begin]
+낡은 황동 열쇠다. 이런 곳에 이게 어쩌다 떨어졌는지는 알 길이 없다.
+[question=001]열쇠에 "지하 저장고 문 - 분실 금지"라는 꼬리표가 달려 있다.\n주울까?
+[choice]줍는다.[newtalk start=answer_key0_yes_begin break=answer_key0_yes_end]
+[choice]줍지 않는다.[newtalk start=answer_key0_no_begin break=answer_key0_no_end]
+[title=key_0_end]
+[title=answer_key0_yes_begin]
+열쇠를 챙겼다.[event=11]
+[title=answer_key0_yes_end]
+[title=answer_key0_no_begin]
+열쇠를 가져가지 않았다.
+[title=answer_key0_no_end]
+------
+2차
+------
+냉장고 1
+[title=fridge_0_begin]
+썩은 내가 나는 냉장고가 있다. 걸쇠에 자물쇠 하나가 걸렸다.
+주운 황동 열쇠를 다시 보니 작은 꼬리표에는 이제 "냉장고"라고만 쓰여 있다.
+[question=1]이 열쇠로 열어 볼까?
+[choice]열어 본다.[newtalk start=answer_fridge_yes_begin break=answer_fridge_yes_end]
+[choice]열지 않는다.[newtalk start=answer_fridge_no_begin break=answer_fridge_no_end]
+[title=fridge_0_end]
+냉장고 · 열기
+[title=answer_fridge_yes_begin]
+황동 열쇠를 냉장고 자물쇠에 넣었다. 한 걸음 물러나자 구역질이 날 만한 악취가 흘러나왔다.[event=1]
+[title=answer_fridge_yes_end]
+냉장고 · 그대로 두기
+[title=answer_fridge_no_begin]
+냉장고에 손대지 않았다. 하지만 언젠가 궁금증을 못 참고 열어 볼 것 같다.
+[title=answer_fridge_no_end]
+심장 1
+[title=heart_0_begin]
+농구공만 한 <color=#db3630><b>심장</b></color>이 쿵쿵 뛰고 있다. 저마다 의식이 있는 것처럼 몸을 울컥울컥 뒤척인다.
+심장을 주워 챙겼다.
+[title=heart_0_end]
+심장 괴물 1
+[title=monster_0_begin]
+[jitter=5 angle=0]도망쳐.[/jitter]
+[title=monster_0_end]
+유령왕
+[title=ghost_king_1_begin]
+幽灵国王：아, 마침내 돌아왔군. 잃었던 <color=#db3630><b>심장</b></color>도 가져왔구나.
+幽灵国王：덕분에 다시 온전해질 수 있겠어. 찾아오는 길에 너무 큰 고생은 하지 않았으면 하는데.
+幽灵国王：진심 어린 감사의 뜻으로 이 가보를 주고 싶구나. 그 물건의 저주는 이제 나에게 듣지 않는다.
+幽灵国王：오래도록 잊힌 땅 아래 깊이 묻혔던 것으로, 우리 가문에 대대로 전해져 왔지.
+幽灵国王：분명 쓸 데가 있을 거다. 저주가 아직 남았는지는 장담 못 하겠구나. 다시 한 번 감사한다… 내 집 문은 언제나 너를 위해 열려 있을 게다.
+[title=ghost_king_1_end]
+[title=ghost_king_11_begin]
+幽灵国王：냉담한 여행자가 아직도 이 역겨운 집을 떠도는군. 무엇 때문일까.
+幽灵国王：영원히 감사하며, 이 저주받은 집에 머물러도 좋다. 이곳에서 받을 만한 위안은 가여울 만큼 적겠지만.
+幽灵国王：충분히 오래 있다 보면 홀의 유령들도 길 잃은 이들과 친구가 된다…
+[title=ghost_king_11_end]
+사탕 스테이지 이후의 유령왕
+[title=ghost_king_2_begin]
+幽灵国王：응? 귀신이라도 본 얼굴이구나. 한때 화려했으나 이제는 빈 껍데기만 남은 이 저택이 너무 괴롭히지 않았기를.
+幽灵国王：예전에도 방문객이 있었지. 나중에는 너무 편안하다며 떠나려 하지 않았어… 이 음산함에 끌리는 이가 있지.
+幽灵国王：아, 딴 얘기를 했군. 심장에 다시 생명이 들어왔다. 찾아 준 것에 다시 한 번 고맙다고 말해야겠어.
+幽灵国王：다시 만나자… 여행자여.
+[title=ghost_king_2_end]
+미술관의 잠긴 문
+[title=secret_door0_begin]
+잠긴 문이 있다. 다른 문들과 조금 달라 보인다…
+<color=#e0d33f><b>열쇠</b></color> 없이는 열 수 없다.
+[title=secret_door0_end]
+[title=secret_key_begin]
+서재의 유령이 <color=#e0d33f><b>어디에 쓰는지 알 수 없는 열쇠</b></color>를 떨어뜨렸다.
+꼬리표에는 아무것도 적혀 있지 않다. 뭔가를 열 수 있을지도 모르니 챙겼다.
+[title=secret_key_end]
+[title=secret_door1_begin]
+유령이 떨어뜨린 <color=#e0d33f><b>열쇠</b></color>로 문을 열었다.
+[title=secret_door1_end]
+피아노 퍼즐
+[title=piano_0_begin]
+악보는 빛이 바래 알아볼 수 없다. 모퉁이에 글 한 줄이 휘갈겨 쓰여 있다.
+"<color=#e0d33f><b>망자 의회</b></color>의 순서를 바로잡으면 앞길이 열리리라."
+[question=2]건반을 눌러 볼까?
+[choice]눌러 본다.[newtalk start=answer_piano_yes_begin break=answer_piano_yes_end]
+[choice]누르지 않는다.[newtalk start=answer_piano_no_begin break=answer_piano_no_end]
+[title=piano_0_end]
+[title=answer_piano_yes_begin]
+[question=3]어떤 건반을 누를까?
+[choice]F 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A 건반.[newtalk start=piano_key_correct0_begin break=piano_key_correct0_end]
+[choice]B 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=answer_piano_yes_end]
+[title=answer_piano_no_begin]
+피아노에는 손대지 않기로 했다. 안에 무슨 영혼이 깃들어 있을지 알 수 없으니.
+[title=answer_piano_no_end]
+[title=piano_key_wrong_begin]
+건반을 눌렀다.[event=6]
+이게 아닌 것 같다…
+[title=piano_key_wrong_end]
+[title=piano_key_correct0_begin]
+건반을 눌렀다.[event=10]
+[question=4]다음 건반을 누를까?
+[choice]F 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G 건반.[newtalk start=piano_key_correct1_begin break=piano_key_correct1_end]
+[choice]A 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct0_end]
+[title=piano_key_correct1_begin]
+건반을 눌렀다.[event=9]
+[question=5]다음 건반을 누를까?
+[choice]F 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B 건반.[newtalk start=piano_key_correct2_begin break=piano_key_correct2_end]
+[choice]C 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct1_end]
+[title=piano_key_correct2_begin]
+건반을 눌렀다.[event=5]
+[question=55]다음 건반을 누를까?
+[choice]F 건반.[newtalk start=piano_key_correct22_begin break=piano_key_correct22_end]
+[choice]G 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct2_end]
+[title=piano_key_correct22_begin]
+건반을 눌렀다.[event=4]
+[question=55]다음 건반을 누를까?
+[choice]F 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B 건반.[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C 건반.[newtalk start=piano_key_correct3_begin break=piano_key_correct3_end]
+[title=piano_key_correct22_end]
+[title=piano_key_correct3_begin]
+건반을 눌렀다.[event=3]
+방 어딘가에서 금속이 딸깍하는 작은 소리가 났다…[event=2]
+[title=piano_key_correct3_end]
+[title=piano_done_begin]
+건반을 만져도 더 이상 눌리지 않는다.
+[title=piano_done_end]
+책
+[title=book_0_begin]
+탁자에 <color=#e0d33f><b>책</b></color> 한 권이 펴져 있다. 몇 구절이 눈에 들어온다.
+《그림손의 황홀》 \n제1장 - 1쪽
+"그 작은 존재는 위대한 그림자를 끌어내리려 했다. 결국 남에게 교훈만 남겼다. 실패는 그림자처럼 따라붙었다."
+"위대한 그림자가 더없이 위엄 있게 대답했다. ‘너와 나는 애초에 같은 세계의 것이 아니다. 이 존재의 주인은 하나뿐이어야 한다.’"
+"칠흑 같은 형상이 앞으로 툭 튀어나온 네 겹의 턱을 크게 벌려 거칠고 귀에 거슬리는 <b>거꾸로 된</b> 말로 무언가 계속 말했다."
+나머지 페이지는 없어졌다.
+[title=book_0_end]
+[title=book_2_begin]
+탁자에 <color=#e0d33f><b>책</b></color> 한 권이 펴져 있다. 몇 구절이 눈에 들어온다.
+《그림손의 황홀》 \n제1장 - 3쪽
+"—눈앞의 세계는 한 주먹거리일지언정 내 의지는 네가 결코 흔들 수 없다. 네가 태어난 비참한 곳, 그 더러운 심연으로 돌려보내 주마."
+"그림자는 고통에 몸을 비틀었다. 썩은 살과 곪은 상처와 이름 붙일 수 없는 것들이 뭉친 고깃덩이가 들썩였다. 그림자는 몸을 숙여 작은 적에게 다가갔다."
+"메아리가 일더니 하늘을 덮는 끝없는 포효가 터졌다. 그림자는 말로 옮길 수 없을 만큼 끔찍한 모양으로 변해 있었다."
+나머지 페이지는 없어졌다.
+[title=book_2_end]
+[title=book_3_begin]
+탁자에 <color=#e0d33f><b>책</b></color> 한 권이 펴져 있다. 몇 구절이 눈에 들어온다.
+《그림손의 황홀》 \n제1장 - 4쪽
+"이를 불길하게 갈고 번뜩이는 발톱을 세웠다. 순수한 분노가 형체를 얻었다. 어둠과 악몽의 바다가 몸을 얻어 작은 존재 앞을 덮었다."
+"가시 돋친 커다란 손이 공허에서 뻗어 나왔다. 손가락 끝은 기괴하게 뒤얽히며 나선으로 벌어져, 땅에 남은 모든 것을 덮었다."
+"어둠에서 거의 들리지 않을 만큼 여린 방울 소리가 났다. 그 존재의 목에 걸린 방울 안에는 우주의 모든 생명이 담겨 있었다."
+나머지 페이지는 없어졌다.
+[title=book_3_end]
+[title=book_4_begin]
+탁자에 <color=#e0d33f><b>책</b></color> 한 권이 펴져 있다. 몇 구절이 눈에 들어온다.
+《그림손의 황홀》 \n제1장 - 5쪽
+"우주를 뒤흔드는 빛의 힘이 터져 장엄하게 길게 울었다. 좁혀 오는 어둠을 삼키고 하늘을 훤히 밝혔다."
+"그림자의 피와 살이 강렬한 빛에 타들어 가자 참혹한 비명이 났다. 무수한 마물로 이뤄진 존재는 수많은 눈으로 눈부신 광경을 바라보았다."
+"운명이 정해졌다. 타서 검게 그을린 몸이 그 존재 앞에 쓰러졌다. 찬란한 성스러운 빛에 잠긴 존재가 입을 열었다. ‘나는 죽어 사라지지만, 네 꿈속에서 영원히 살 것이다.’"
+더 이상 적힌 것이 없다.
+[title=book_4_end]
+그림
+[title=painting_0_begin]
+《야심 찬 형제》
+[title=painting_0_end]
+[title=painting_1_begin]
+《모임의 밤》
+[title=painting_1_end]
+[title=painting_2_begin]
+"브램버트의 <color=#ebe72a><b>A</b></color>lexander Marple"
+[title=painting_2_end]
+[title=painting_3_begin]
+"고드리치의 Lucille Lockwood"
+[title=painting_3_end]
+[title=painting_33_begin]
+《맑은 형상》
+[title=painting_33_end]
+[title=painting_4_begin]
+"그리넘의 <color=#ebe72a><b>G</b></color>orgio Bryton"
+[title=painting_4_end]
+[title=painting_5_begin]
+《버림받고 싶은 욕망》
+[title=painting_5_end]
+[title=painting_6_begin]
+"페어버러의 Lorcan Anworth"
+[title=painting_6_end]
+[title=painting_7_begin]
+"웨스홀의 Spencer Allencourt"
+[title=painting_7_end]
+[title=painting_8_begin]
+"앰버퍼드의 Clarice Barnes"
+[title=painting_8_end]
+[title=painting_9_begin]
+"로스웬의 Oscar Brimsey"
+[title=painting_9_end]
+[title=painting_10_begin]
+"파키트의 <color=#ebe72a><b>F</b></color>rancis Remington"
+[title=painting_10_end]
+[title=painting_11_begin]
+"..."
+[title=painting_11_end]
+[title=painting_12_begin]
+"브라이턴의 <color=#ebe72a><b>C</b></color>hristopher Rennoch"
+[title=painting_12_end]
+[title=painting_13_begin]
+"앤도어의 <color=#ebe72a><b>B</b></color>ranlen Wilford"
+[title=painting_13_end]

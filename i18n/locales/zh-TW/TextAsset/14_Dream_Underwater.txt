@@ -1,0 +1,488 @@
+水之神殿夢境對話
+<color=#fcbe2b><b>工頭弗蘭的</b></color>
+<color=#03cffc><b>更亮眼的</b></color>
+備註
+- 多為謎題雕像的隱晦對話
+- 需拾取大量物品放入雕像手中
+- 潛水員正在執行探險任務，對一切事物都充滿好奇
+- 巨型鰻魚古老而友善，守護著寶藏，通過它的考驗即可獲取
+- 巨型琵琶鯊看似無辜、急需幫助，實則極度飢餓（會吃掉鰻魚）
+其名吾等不敢言
+其聲吾等不敢聞
+其形吾等不敢觀
+第0輪
+入口雕像·外側
+[title=hologram_0_begin]
+???: 又一顆從上方世界墜落的卵石，激起一圈影響尚不可知的漣漪。你會來到這裡，全因一時誤入歧途的好奇心。
+???: 切勿重蹈先前來者的覆轍。踏入此地，便是將無盡的恐懼引入你的世界。
+???: 若你執意要與我們共命運，便要承擔起重塑錯位形體的職責。現在離開吧。這是我等唯一的警告……
+[title=hologram_0_end]
+[title=cube_yes_red_begin]
+你從雕像手中取下<color=#f54242><b>紅色方塊</b></color>，收入囊中。[event=0]
+[title=cube_yes_red_end]
+[title=cube_yes_yellow_begin]
+你從雕像手中取下<color=#f5e042><b>黃色方塊</b></color>，收入囊中。[event=1]
+[title=cube_yes_yellow_end]
+[title=cube_no_0_begin]
+你沒有觸碰方塊。
+[title=cube_no_0_end]
+[title=cube_yellow_0_begin]
+一座造型怪異的雕像矗立在你面前。它的手中緊握著一塊發光的<color=#f5e042><b>黃色方塊</b></color>。
+[question=0]你要取出這塊方塊嗎？
+[choice]是的。[newtalk start=cube_yes_yellow_begin break=cube_yes_yellow_end]
+[choice]不了。[newtalk start=cube_no_0_begin break=cube_no_0_end]
+[title=cube_yellow_0_end]
+[title=cube_red_0_begin]
+一座造型怪異的雕像矗立在你面前。它的手中緊握著一塊發光的<color=#f54242><b>紅色方塊</b></color>。
+[question=1]你要取出這塊方塊嗎？
+[choice]是的。[newtalk start=cube_yes_red_begin break=cube_yes_red_end]
+[choice]不了。[newtalk start=cube_no_0_begin break=cube_no_0_end]
+[title=cube_red_0_end]
+入口雕像·內側
+[title=cube_mid_no_0_begin]
+你沒有觸碰雕像。
+[title=cube_mid_no_0_end]
+[title=cube_statue_yellow_begin]
+又一座詭異的雕像陰森佇立，空著的雙手向前伸出。
+[question=2]你要試著放上找到的<color=#f5e042><b>黃色方塊</b></color>嗎？
+[choice]是的。[newtalk start=cube_yellow_1_begin break=cube_yellow_1_end]
+[choice]不了。[newtalk start=cube_mid_no_0_begin break=cube_mid_no_0_end]
+[title=cube_statue_yellow_end]
+[title=cube_yellow_1_begin]
+你將<color=#f5e042><b>黃色方塊</b></color>放入雕像手中。[event=3]
+剛好合上，一點縫也沒有。你聽見輕輕的冒泡聲。
+[title=cube_yellow_1_end]
+[title=cube_statue_red_begin]
+又一座詭異的雕像陰森佇立，空著的雙手向前伸出。
+[question=3]你要試著放上找到的<color=#f54242><b>紅色方塊</b></color>嗎？
+[choice]是的。[newtalk start=cube_red_1_begin break=cube_red_1_end]
+[choice]不了。[newtalk start=cube_mid_no_0_begin break=cube_mid_no_0_end]
+[title=cube_statue_red_end]
+[title=cube_red_1_begin]
+你將<color=#f54242><b>紅色方塊</b></color>放入雕像手中。[event=4]
+剛好合上，一點縫也沒有。你聽見輕輕的冒泡聲。
+[title=cube_red_1_end]
+潛水裝備
+[title=gear_0_begin]
+這裡有一套<color=#fcbe2b><b>外星潛水裝備</b></color>。它很沉重，但穿上它就能在水下區域通行。
+[question=4]你要裝備這套潛水服嗎？
+[choice]下水吧。[newtalk start=gear_yes_begin break=gear_yes_end]
+[choice]不太可信。[newtalk start=gear_no_begin break=gear_no_end]
+[title=gear_0_end]
+[title=gear_yes_begin]
+你拿起了裝備。身後傳來一扇閘門開啟的聲響。[event=2]
+[title=gear_yes_end]
+[title=gear_no_begin]
+你不確定使用這套<color=#fcbe2b><b>外星潛水設備</b></color>是否妥當，於是沒有觸碰它。
+[title=gear_no_end]
+第1輪
+鯊魚之門雕像·外側
+[title=shark_statue_middle0_begin]
+這座雕像面露懼色，似乎被某種不可言說的事物震懾。\n碑文寫道——
+"她的壽命超越所有物種，身形勝過所有居所，吞噬所有仇敵。她的真名永不可被提及。"
+[title=shark_statue_middle0_end]
+[title=shark_button_no_begin]
+你沒有觸碰面板。
+[title=shark_button_no_end]
+[title=shark_statue_red0_begin]
+一排造型各異的雕像坐落於此。這座雕像空著雙手向前伸出，彷彿在祈求什麼。\n碑文寫道——
+"獻上谷蛇的饋贈，女神的道路將進一步開啟。"
+[question=99]地板上有一塊<color=#f54242><b>紅色面板</b></color>。你要按下它嗎？
+[choice]是的。[newtalk start=shark_button_yes_red_begin break=shark_button_yes_red_end]
+[choice]不了。[newtalk start=shark_button_no_begin break=shark_button_no_end]
+[title=shark_statue_red0_end]
+[title=shark_button_yes_red_begin]
+你按下了面板。傳來石門緩緩關閉的聲響。你覺得自己得加快腳步了……[event=5]
+[title=shark_button_yes_red_end]
+[title=shark_statue_yellow0_begin]
+一排造型各異的雕像坐落於此。這座雕像空著雙手向前伸出，彷彿在祈求什麼。\n碑文寫道——
+"將巨石的寶藏歸還於水，女神的道路將進一步開啟。"
+[question=98]地板上有一塊<color=#f5e042><b>黃色面板</b></color>。你要按下它嗎？
+[choice]是的。[newtalk start=shark_button_yes_yellow_begin break=shark_button_yes_yellow_end]
+[choice]不了。[newtalk start=shark_button_no_begin break=shark_button_no_end]
+[title=shark_statue_yellow0_end]
+[title=shark_button_yes_yellow_begin]
+你按下了面板。傳來石門緩緩關閉的聲響。你覺得自己得加快腳步了……[event=6]
+[title=shark_button_yes_yellow_end]	
+鰻魚房間
+寶箱·已鎖定
+[title=chest_locked_begin]
+這裡有一隻鮮亮的藍色寶箱。意外的是，它表面沒有半點汙泥。箱蓋鎖得嚴嚴實實。
+[title=chest_locked_end]
+[title=eel_0_begin]
+???: 是誰在我的住處外面游來游去？ 哦，你好，有什麼我能幫忙的嗎……?
+???: 哦，真不錯。居然有訪客來看我這個老傢伙。希望我沒嚇到你，親愛的。
+???: 看你的樣子，定是個好奇心很重的人。我也很好奇，你大老遠跑到這底下來做什麼。
+伊登: [question=5]哦，真是抱歉——我叫<color=#eda540><b>伊登</b></color>。那麼，有什麼我能為你效勞的嗎？
+[choice]那個寶箱？[newtalk start=eel_treasure0_begin break=eel_treasure0_end]
+[choice]我該走了。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_0_end]
+[title=eel_leave0_begin]
+伊登: 哦，那好吧，親愛的。要是你再來的話，我就在這個角落裡待著。保重啊。[event=7]
+[title=eel_leave0_end]
+[title=eel_0_repeat_begin]
+伊登: [question=6]哦，又見面了，孩子。有什麼我能為你效勞的嗎？
+[choice]那個寶箱？[newtalk start=eel_treasure0_begin break=eel_treasure0_end]
+[choice]我該走了。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_0_repeat_end]
+[title=eel_treasure0_begin]
+伊登: 你是說那邊長滿苔蘚的柱子上的那個盒子？ 那東西在我來之前就在這裡了，說不定比我還古老。
+伊登: 不用多說了——你想看看裡面有什麼，對吧？ 哎，沒事的，親愛的。
+伊登: [question=7]不過呢，我們還不算熟，我當然想多瞭解你一點。你能陪陪我這個老太婆聊聊天嗎？
+[choice]當然可以。[newtalk start=eel_quiz_yes_begin break=eel_quiz_yes_end]
+[choice]不了。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_treasure0_end]
+[title=eel_quiz_yes_begin]
+伊登: 哦，太讓人高興了。好久沒有路人願意耐著性子陪我聊天了。別擔心，答案沒有對錯之分。[newtalk start=eel_quiz0_begin break=eel_quiz0_end]
+[title=eel_quiz_yes_end]
+鰻魚問答
+[title=eel_quiz0_begin]
+伊登: [question=8]跟我說說你那邊的事吧。過日子，你心裡最<i>盼著</i>的是什麼？
+[choice]能過得知足自在。[newtalk start=eden_content_begin break=eden_content_end]
+[choice]有人真心愛我。[newtalk start=eden_loved_begin break=eden_loved_end]
+[choice]能得到別人的認可。[newtalk start=eden_praised_begin break=eden_praised_end]
+[choice]我該走了。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_quiz0_end]
+[title=eden_content_begin]
+伊登: 想過得<b>知足自在</b>呀。要是伸手就能撈到這樣的日子，該多好。
+伊登: 腳下暗流湧動、漩渦不斷，還能保持知足，是難得的幸事。不過要我說，沒了這些波瀾，生活也就沒那麼精彩了。[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_content_end]
+[title=eden_loved_begin]
+伊登: 盼著<b>有人愛你</b>啊。孩子，你有顆柔軟的心，可別光顧著等別人來疼你，把自己給忘了。
+伊登: 我們都有人愛，你尤其如此。可你自己呢？你愛惜自己嗎？這就得問你了。[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_loved_end]
+[title=eden_praised_begin]
+伊登: 想<b>得到認可</b>呀。唉，如今有多少人做了那麼多事，就盼著能聽見一句「你做得真好」。
+伊登: 與其執著於讚譽本身，不如專注於贏得讚譽的過程。等你做到了，會為自己感到驕傲的。[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_praised_end]
+[title=eel_right0_begin]
+伊登: [question=9]再問你一句，孩子。什麼讓你一直走到今天，值得你<i>好好珍惜</i>？
+[choice]我的夢想。[newtalk start=eden_faith_begin break=eden_faith_end]
+[choice]我的朋友。[newtalk start=eden_friends_begin break=eden_friends_end]
+[choice]我的愛好。[newtalk start=eden_hobbies_begin break=eden_hobbies_end]
+[choice]我該走了。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_right0_end]
+[title=eden_faith_begin]
+伊登: 是你的<b>夢想</b>嗎？ 在夢境之界，我們是一條奔湧不息的生命之河的旁觀者，它孕育著所有超乎想像的靈感。
+伊登: 珍視你的夢想，它們便永遠不會辜負你，永遠為你帶來靈感。[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_faith_end]
+[title=eden_friends_begin]
+伊登: 是你的<b>朋友</b>嗎？ 孩子，你如此信任他人，真是難能可貴。
+伊登: 你以誠待人，人便以誠待你，危難之時你們會成為彼此的依靠。[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_friends_end]
+[title=eden_hobbies_begin]
+伊登: 是你的<b>愛好</b>啊。難得有人忙著忙著，還記得自己喜歡做什麼。
+伊登: 哪怕身處最黑暗的水域，一點小小的消遣也能安定思緒，讓心神保持專注。[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_hobbies_end]
+[title=eel_right1_begin]
+伊登: [question=10]最後一問了。容我多嘴，你最<i>怕</i>什麼？
+[choice]不知道前面有什麼。[newtalk start=eden_unknown_begin break=eden_unknown_end]
+[choice]這個說變就變的世界。[newtalk start=eden_world_begin break=eden_world_end]
+[choice]得知真相。[newtalk start=eden_truth_begin break=eden_truth_end]
+[choice]我該走了。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_right1_end]
+[title=eden_unknown_begin]
+伊登: 浩瀚的<b>未知</b>。這份恐懼，沒有哪個生靈能否認它的真切。
+伊登: 敬畏未探之境，它便不再令你生畏。昂首闊步踏入其中，不要躊躇，它亦會回你同等的敬意。[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_unknown_end]
+[title=eden_world_begin]
+伊登: 變幻莫測的<b>世界</b>。世間值得恐懼的事物繁多，而世界本身，會將這些恐懼放大千萬倍迴響。
+伊登: 你剛摸清它的規律，它便又改頭換面。保持本心，是戰勝恐懼的關鍵。世界不會向你學習，那你何不向世界學習呢？[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_world_end]
+[title=eden_truth_begin]
+伊登: 難以言喻的<b>真相</b>。它是言語的天平，一端承載愛與希望，另一端卻盛滿痛苦與折磨。
+伊登: 與時間不同，它是一團混沌、瞬息萬變的球體。當我們直面內心的真相，它便會收縮；當我們選擇緘默不言，它便會向外膨脹。[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_truth_end]
+[title=eel_win_begin]
+伊登: 哦，真開心，你可真是個有意思的人。謝謝你願意陪我這個海中老婦聊天。在這孤寂的深海，能找個人好好聊聊可太不容易了。
+伊登: 我的<color=#fcbe2b><b>寶藏</b></color>歸你了。反正比起裡面的小玩意，我更中意這箱子本身，所以你不用覺得不好意思。
+伊登: 聽著，旅人——這座神殿絕非安寧祥和之地。深海之中沉睡著一個被永世封印的邪物。
+伊登: 待在淺灘的安全區才是明智之舉。再會，保重。[event=8]
+[title=eel_win_end]
+寶箱·已開啟
+[title=chest_open_begin]
+原本緊閉的寶箱已經打開。裡面放著一塊看著陌生，卻又似曾相識的<color=#f54242><b>紅色方塊</b></color>。\n你將它收入囊中。
+[title=chest_open_end]
+巨石房間·鯊魚區域前
+[title=wark_0_begin]
+沃克研究员: 不久前總部派我們駐守在這片偏遠海域，調查另一支隊伍的失蹤事件。
+沃克研究员: 很遺憾，一直沒找到他們。傳言說他們被巨型烏賊之類的怪物捲走了。誰知道呢。
+沃克研究员: 想來做<i>海洋考察</i>工作，總得承擔些風險吧。
+[title=wark_0_end]
+[title=briles_0_begin]
+布莱尔斯研究员: 嘿，你看著不像是總部派來的後援隊員啊。是自費考察的研究員路過嗎？
+布莱尔斯研究员: 其他好多房間不知怎麼都被封住了，我們還沒搞清楚原因。你要是需要指引，可以去找羅爾克談談。
+[title=briles_0_end]
+[title=scotch_0_begin]
+斯科奇研究员: 我們發掘出的這塊巨型巨石真是不可思議。根據我們的推算，它可能誕生於<b>原始史</b>時期。
+斯科奇研究员: 想想看……一個文明被埋葬在未知海洋的數千英里之下，歷經上萬年才緩緩浮出水面。
+[title=scotch_0_end]
+[title=meg_0_begin]
+梅格研究员: 我成功破譯了這些符文的一小部分，內容非常詭異。
+梅格研究员: "<b>埃達克斯</b>"這個名字反覆出現，每次出現都伴隨著災難性的事件。
+梅格研究员: 太讓人著迷了。
+[title=meg_0_end]
+[title=rolk_0_begin]
+罗尔克队长: 嗯？ 你是替補隊員？ 不對……但看你的裝備，應該是總部派來協助我們的吧。
+罗尔克队长: 跟你直說吧，新人——我們最近發掘出了這塊巨石，但一直搞不懂它的用途。
+罗尔克队长: 它給我一種很詭異的感覺……肯定有什麼名堂。可惜我們人手不太夠。
+罗尔克队长: 要是你方便的話，不妨幫幫忙。換個新視角總能有新發現。你要是能找到什麼線索，我肯定會向總部給你請功。
+[title=rolk_0_end]
+羅爾克對話後（離開房間觸發？）
+[title=rolk_1_begin]
+罗尔克队长: 嘿，小心！ 支架塌了！ 保護好掃描設備！
+[title=rolk_1_end]
+[title=rolk_2_begin]
+罗尔克队长: 呼，好險。巨石差點就被弄壞了！ 我們必須保證它完好無損，一秒都不能大意。
+罗尔克队长: 總之，看樣子沒出什麼問題。關於巨石我們還沒找到新線索，繼續搜索吧。
+[title=rolk_2_end]
+[title=scotch_1_begin]
+斯科奇研究员: 你敢信嗎？ 這次探險撥了數百萬經費用於保護古代遺蹟，結果在支撐支架上偷工減料。
+[title=scotch_1_end]
+[title=briles_1_begin]
+布莱尔斯研究员: 典型的公司預算削減。就連我們的設備都不夠先進，解析不了這些數據。我們到底來這裡幹嘛的？
+[title=briles_1_end]
+[title=meg_1_begin]
+梅格研究员: 我用掃描設備又破譯了一些符文，說實話，內容越來越不祥了。
+梅格研究员: 這個"<b>埃達克斯</b>"似乎是某種神祇，或者半神之類的……說不清是不是邪惡的……
+梅格研究员: 我要繼續深入研究，看看還能發現什麼。
+[title=meg_1_end]
+[title=neolith_0_begin]
+在巨石頂端，你發現了一塊看著陌生，卻又似曾相識的<color=#f5e042><b>黃色方塊</b></color>。你將它收入囊中。
+[title=neolith_0_end]
+取得巨石方塊後
+[title=scotch_11_begin]
+斯科奇研究员: 這根破柱子給我的感覺太不對勁了。它發出的聲音……簡直讓人脊背發涼。
+斯科奇研究员: 你沒聽見嗎？ 聽起來像是個信標，在向<i>深海</i>裡蟄伏的什麼東西發送信號……
+[title=scotch_11_end]
+[title=briles_11_begin]
+布莱尔斯研究员: 怎麼我們在這裡找到的全是些瘮人的古物？ 跟你說，這工作真是糟心。
+布莱尔斯研究员: 不是巨型石碑就是怪物。我就想找只友善的好鰻魚之類的，就一次！ 什麼都行！
+[title=briles_11_end]
+[title=meg_11_begin]
+梅格研究员: 好了，我差不多破譯完了……根據符文記載，這個"<b>埃達克斯</b>"是海洋中吞噬一切的邪物。
+梅格研究员: 上面還說，它被囚禁在一座永恆孤寂的牢籠裡，以防它逃回到世間。
+梅格研究员: 謝天謝地。真是太不可思議了。
+[title=meg_11_end]
+[title=rolk_3_begin]
+罗尔克队长: 我看見你在損壞的支撐支架上跳來跳去了。這嚴重違反安全規定，新人！ 不過既然你藉此登上了巨石頂，這次我就不追究了。
+罗尔克队长: [question=11]所以，上面有什麼發現嗎？ 還是說我們一直在白費功夫？
+[choice]有東西。[newtalk start=rolk_yes_begin break=rolk_yes_end]
+[choice]沒什麼。[newtalk start=rolk_no_begin break=rolk_no_end]
+[title=rolk_3_end]
+[title=rolk_no_begin]
+罗尔克队长: 什麼都沒有？ 該死！ 我們花了好幾個月把這塊破石頭翻了個遍，連根有用的毛都沒找到。
+罗尔克队长: 好吧，還是謝謝你。要是你打算繼續探查這座巨型建築，有任何發現都歡迎告訴我。
+[title=rolk_no_end]
+[title=rolk_yes_begin]
+罗尔克队长: 真的?! 是什麼?! 快給我看看……
+（羅爾克看著你收集的<color=#f5e042><b>古物</b></color>，用掃描儀仔細檢查。）
+罗尔克队长: 嗯。初步掃描沒有讀數。奇怪……好吧，我會把這個消息轉告給其他隊員。你先保管好這件古物。
+罗尔克队长: 從現在起，要是你再發現任何異常，直接向我彙報。
+[title=rolk_yes_end]
+鯊魚外側雕像·完成後
+[title=shark_statue_red11_begin]
+又一座詭異的雕像陰森佇立，空著的雙手向前伸出。
+[question=33]你要試著放上收集到的<color=#f54242><b>紅色方塊</b></color>嗎？
+[choice]是的。[newtalk start=cube_red_11_begin break=cube_red_11_end]
+[choice]不了。[newtalk start=cube_no_1_begin break=cube_no_1_end]
+[title=shark_statue_red11_end]
+[title=shark_statue_yellow11_begin]
+又一座詭異的雕像陰森佇立，空著的雙手向前伸出。
+[question=33]你要試著放上收集到的<color=#f5e042><b>黃色方塊</b></color>嗎？
+[choice]是的。[newtalk start=cube_yellow_11_begin break=cube_yellow_11_end]
+[choice]不了。[newtalk start=cube_no_1_begin break=cube_no_1_end]
+[title=shark_statue_yellow11_end]
+[title=cube_no_1_begin]
+你從雕像旁退開。
+[title=cube_no_1_end]
+[title=cube_red_11_begin]
+你將<color=#f54242><b>紅色方塊</b></color>放入雕像手中。[event=10]
+嚴絲合縫，完美契合。你聽見了細微的石塊摩擦聲。
+[title=cube_red_11_end]
+[title=cube_yellow_11_begin]
+你將<color=#f5e042><b>黃色方塊</b></color>放入雕像手中。[event=9]
+嚴絲合縫，完美契合。你聽見了細微的石塊摩擦聲。
+[title=cube_yellow_11_end]
+鯊魚內側雕像
+[title=shark_statue_middle1_begin]
+這座雕像一臉茫然，彷彿快被什麼震耳欲聾的聲音逼瘋了。下方刻著一行小字——
+"我們聽不見她的言語，因為她從不開口。她致命的召喚會蠱惑脆弱的心靈，因此我們不敢聆聽。"
+[question=90]碑文繼續寫道，並提出一個問題——"你害怕嗎？"
+[choice]不怕。[newtalk start=shark_middle1_no_begin break=shark_middle1_no_end]
+[choice]害怕。[newtalk start=shark_middle1_yes_begin break=shark_middle1_yes_end]
+[title=shark_statue_middle1_end]
+[title=shark_middle1_yes_begin]
+現在回頭吧，否則便會墜入萬劫不復的迴響深淵。
+[title=shark_middle1_yes_end]
+[title=shark_middle1_no_begin]
+繼續前行，知曉恐懼無法掌控一切，你將獲得力量。[event=19]
+[title=shark_middle1_no_end]
+[title=shark_statue_side0_begin]
+"<color=#89c45e><b>凱爾德拉絲</b></color> // 消逝於時光之中，命運成謎。他們已與海水融為一體。"
+[title=shark_statue_side0_end]
+[title=shark_statue_side1_begin]
+"齊奧德斯 // 因真相的許諾屈服於她。他們已與她融為一體。"
+[title=shark_statue_side1_end]
+[title=shark_statue_side2_begin]
+"紹克朱 // 因恐懼屈服於她。他們已與她融為一體。"
+[title=shark_statue_side2_end]
+[title=shark_statue_side3_begin]
+"維瑟利 // 因順從屈服於她。他們已與她融為一體。"
+[title=shark_statue_side3_end]
+鯊魚房間·前置任務
+[title=shark_statue_middle2_begin]
+這座雕像面露痛苦，似乎因目睹了不堪承受的恐怖景象而失明。下方刻著一行小字——
+"她的雙眼比至暗虛空還要漆黑，能洞穿最堅韌的靈魂。成為合格者，不靠雙眼，而靠<b>感知</b>。"
+[title=shark_statue_middle2_end]
+巨型鯊魚房間·進入
+[title=shark_0_begin]
+是誰擅闖這片聖地……\n我好餓……好餓……
+[title=shark_0_end]
+[title=shark_1_begin]
+???: 一個迷途者……漂泊到了我的十字路口……你是來獻祭的嗎？ 還是來解放我的？
+???: 還是說你迷路了？ 害怕了？ 不對……千年以來，我第一次感受到了新鮮的……與眾不同的氣息。
+???: 我獨自熬過了無數紀元，在這具無法掙脫的腐朽石殼中忍飢挨餓。
+???: 遠古的文明判處我永恆監禁……這刑期漫漫無期，我永遠等不到重見天日的那天。
+???: 我現在虛弱不堪，飢腸轆轆……我只想回到最深的海原，再飽餐一頓。
+???: [question=97]我問你……你願意賜予我掙脫束縛的力量嗎？ 還是要對我可悲的處境置之不理……?
+[choice]不……[newtalk start=shark_no0_begin break=shark_no0_end]
+[choice]我幫你。[newtalk start=shark_yes0_begin break=shark_yes0_end]
+[choice]解釋一下。[newtalk start=shark_exp0_begin break=shark_exp0_end]
+[title=shark_1_end]
+[title=shark_no0_begin]
+???: 我會繼續忍受這飢餓又虛無的孤寂……滾吧……[event=13]
+[title=shark_no0_end]
+[title=shark_repeat0_begin]
+???: [question=97]我問你……你願意賜予我掙脫束縛的力量嗎？ 還是要對我可悲的處境置之不理……?
+[choice]不……[newtalk start=shark_no0_begin break=shark_no0_end]
+[choice]我幫你。[newtalk start=shark_yes0_begin break=shark_yes0_end]
+[choice]解釋一下。[newtalk start=shark_exp0_begin break=shark_exp0_end]
+[title=shark_repeat0_end]
+[title=shark_yes0_begin]
+???: 終於來了，一個願意糾正歷史錯誤的善良靈魂……
+???: 飢餓的痛苦日復一日，愈發難以忍受。幫我解除飢餓，我就有力量逃出去。
+???: 給我帶一份像樣的<color=#fcbe2b><b>食物</b></color>來，總比你這瘦巴巴的身子強，到時候我們再談……[event=14]
+[title=shark_yes0_end]
+[title=shark_exp0_begin]
+???: 在深淵囚籠的歲月裡，我一直與自己的本能抗爭，身軀卻愈發龐大，食慾愈發貪婪。
+???: 我無止境地吞噬，直到萬物殆盡……嚴苛的頭足類族群將我囚禁在這深海牢籠之中。
+???: 可他們也被我吞噬了。許多生靈都葬身於此，永眠於此，以同樣的方式被囚禁。說起來，我也不該全怪他們。
+???: 從那以後，再沒有活物敢踏入此地。直到你出現。你知道這些就夠了……[newtalk start=shark_repeat0_begin break=shark_repeat0_end]
+[title=shark_exp0_end]
+第3輪
+鰻魚房間
+[title=eden_final0_begin]
+伊登: 嗯……哦，又見面了，我的小寶貝。我剛才打了個盹，沒事的。
+伊登: [question=95]你那天生的好奇心，有沒有得到更多滿足呀？
+[choice]還在探索。[newtalk start=eden_final_no_begin break=eden_final_no_end]
+[choice]有個奇怪的生物？[newtalk start=eden_final_yes_begin break=eden_final_yes_end]
+[title=eden_final0_end]
+[title=eden_final_no_begin]
+伊登: 那好吧，小不點。想聊天的話就來找我。
+[title=eden_final_no_end]
+[title=eden_final_yes_begin]
+伊登: 我的老天爺啊，孩子——你該不會跑到神殿深處那邪物的巢穴裡去了吧！
+伊登: 那隻可怕的巨獸被封印是有原因的，而且原因極其恐怖。要是放她出來，我們全都得完蛋！
+伊登: 我求你了，小不點。快離開這裡，永遠別回來！[event=12]
+[title=eden_final_yes_end]
+潛水員房間
+[title=rolk_4_begin]
+罗尔克队长: 嘿——你去哪裡了？ 你之前離開房間後，我們還以為再也見不到你了。
+罗尔克队长: 總部傳來消息，探險經費大幅削減，所以他們要調我們回去了。
+罗尔克队长: 我倒是無所謂。我再幹一天就正式退休了。
+罗尔克队长: [question=96]對了，我們出發前，你還有什麼事嗎？
+[choice]發現了些東西。[newtalk start=rolk_yes1_begin break=rolk_yes1_end]
+[choice]我忘了。[newtalk start=rolk_no1_begin break=rolk_no1_end]
+[title=rolk_4_end]
+[title=rolk_no1_begin]
+罗尔克队长: 哼，好吧。我們還要在這裡待一下清點物資，你要是想起來了就過來。
+[title=rolk_no1_end]
+[title=rolk_yes1_begin]
+罗尔克队长: 你說你發現了東西?! 聽起來好像值得去看看。
+罗尔克队长: 布萊爾斯，把剩下的裝備裝好。我去看看這個新發現，馬上就回來。[event=11]
+布莱尔斯研究员: 是，隊長。最好快點，潛水艇馬上就要開了。
+[title=rolk_yes1_end]
+鯊魚房間最終遭遇
+[title=shark_final_0_begin]
+???: 多麼……美妙的……能量奔湧啊……美味……這濃郁的赤紅之血，讓我在漫長歲月後重獲新生……
+???: 現在……祭品的遺骸必須與神殿融為一體。那個基座……按下基座。
+???: 做完這件事，我逃脫的大門就會徹底開啟。這是你為我完成的最後一項任務。
+[title=shark_final_0_end]
+[title=button_0_begin]
+[question=95]祭祀基座上嵌著一塊巨大的圓形面板。要按下它嗎？
+[choice]按下。[newtalk start=button_0_yes_begin break=button_0_yes_end]
+[choice]不按。[newtalk start=button_0_no_begin break=button_0_no_end]
+[title=button_0_end]
+[title=button_0_yes_begin]
+你按下了面板。[event=16][newtalk start=shark_final_1_begin break=shark_final_1_end]
+[title=button_0_yes_end]
+[title=button_0_no_begin]
+你從面板旁退開。
+[title=button_0_no_end]
+[title=shark_final_1_begin]
+???: 啊……你可真是幫了我大忙。合格的信徒…… 
+???: 你啟用了神殿所有的神器，為我獻上了美味的祭品，現在終於賜予了我夢寐以求的東西……自由。
+???: ...現在，我要……[event=17]
+伊登: 夠了！\n立刻停下這幼稚的鬧劇！
+???: 啊……<color=#eda540><b>伊登</b></color>...真高興你能在我這不公監禁的最後時刻到場。
+伊登: <b>不公？</b> 你竟敢說不公。無數生靈親眼見證你給這個世界帶來的災難……你就該被關在這裡！
+???: 你的話真傷人啊，老朋友……當我的飢餓失控時，我給了反對者公平的逃生機會。
+???: 可他們還是永遠長眠於此了。很快就輪到你了……等我回到深海平原，我會繼續成長。
+伊登: 我不會讓你得逞的！ 這個孩子不懂內情，別把他捲進來。想動他，先過<b>我這關！</b>[event=15]
+???: 樂意之至，親愛的<color=#eda540><b>伊登</b></color>...[event=18]
+[title=shark_final_1_end]
+[title=shark_eat_begin]
+可憐又愚蠢的鰻魚……竟以為自己能保護你……
+...終於……又嚐到了久違的開闊海水的滋味……
+最後一口，結束這三道大餐……
+對不起，小不點……
+...但我的飢餓必須得到滿足。
+[title=shark_eat_end]
+[title=squid_0_begin]
+???: 我們是最後的倖存者。在無數被吞噬的生靈中，只有我們活了下來。你所知的世界已經不復存在，被整個吃掉了。
+???: 我是<color=#89c45e><b>凱爾德拉絲</b></color>。或者……曾經是？ 我早該消逝了……但她留著我的命。她知道，沒了我，就再也沒人陪她了。
+凯尔德拉丝: 你太天真了，根本不知道那古老石殿裡藏著怎樣的恐怖。就算不是你，也會有別人來做同樣的事。
+凯尔德拉丝: 噓……聽。你聽見了嗎？ 她睡得正香。在我們永遠無法觸及的海面之下，數千英里深的某處。
+凯尔德拉丝: 是啊……會沒事的。等時機一到，你我就交換位置，我終於能離開這座牢籠了。
+凯尔德拉丝: [question=91]你看起來很困惑。不然你為什麼會在這裡？ 你是天使派來拯救我的，拯救我們所有人的。不是嗎？
+[choice]我同意。[newtalk start=squid_yes_begin break=squid_yes_end]
+[choice]我拒絕。[newtalk start=squid_no_begin break=squid_no_end]
+[title=squid_0_end]
+[title=squid_yes_begin]
+凯尔德拉丝: 你是聖人，是值得銘記的犧牲者。當洪水再次降臨時，我的罪孽將被洗清。[event=0]
+[title=squid_yes_end]
+[title=squid_no_begin]
+凯尔德拉丝: 不……不會的，那些聲音早就預言了，我聽了那麼久的聲音，它們不會騙我的。求求你……[event=1]
+[title=squid_no_end]
+[title=squid_1_begin]
+凯尔德拉丝: [question=89]在這巨獸肚子裡待久了，身子還撐得住，人先瘋了。找我有事？
+[choice]沒事。[newtalk start=squid_yes1_begin break=squid_yes1_end]
+[choice]我要走了。[newtalk start=squid_no1_begin break=squid_no1_end]
+[title=squid_1_end]
+[title=squid_yes1_begin]
+凯尔德拉丝: 好……那就好。仔細聽，巨獸一發出低沉悠長的吼聲，就趕緊找地方躲。洪水馬上就到。
+[title=squid_yes1_end]
+[title=squid_no1_begin]
+凯尔德拉丝: 我算是明白了……你跟他們沒兩樣。難怪當年他們一個不剩，全被吞了。
+凯尔德拉丝: 大魚吃小魚，我們的世界也沒逃過這一口。如今，那條大魚<i>就是</i>我們的整個世界。
+凯尔德拉丝: 哼。滾吧。回到你的夢境裡去，但願你想起我時，心中只剩嫉妒。
+[title=squid_no1_end]
+[title=pillar_0_begin]
+這裡有一根搖搖欲墜的巨大石柱。看起來很不穩固，推一下可能就會倒塌。
+[question=88]要試著推倒石柱嗎？
+[choice]推……[newtalk start=pillar_yes_begin break=pillar_yes_end]
+[choice]不推……[newtalk start=pillar_no_begin break=pillar_no_end]
+[title=pillar_0_end]
+[title=pillar_yes_begin]
+你用力推了石柱一把。[event=2]
+[title=pillar_yes_end]
+[title=pillar_no_begin]
+你沒有觸碰石柱。
+[title=pillar_no_end]
+[title=squid_crazy_begin]
+凯尔德拉丝: 不！ 住手！ 你的愚蠢會提前驚醒她！ 洪水會把我們倆都毀掉的！
+[title=squid_crazy_end]
+[title=squid_crazy1_begin]
+凯尔德拉丝: 別出聲……別走……都消失了……那些聲音……那些聲音……讓聲音停下……
+[title=squid_crazy1_end]

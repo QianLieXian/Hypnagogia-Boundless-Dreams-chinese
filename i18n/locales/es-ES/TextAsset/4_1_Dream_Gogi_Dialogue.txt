@@ -1,0 +1,67 @@
+Prueba de Gogi: diálogos
+Cristal de los Sueños: introducción a la tarea
+[title=gem_int0_begin]
+Un <color=#03cffc><b>Cristal de los Sueños</b></color> perdido hace mucho… Ha enmudecido, desprovisto de su poder.
+De otro lugar, de otro tiempo… otro hacedor de sueños. La libertad de volver a soñar se oculta entre dos sendas puras.
+[title=gem_int0_end]
+Cristal de los Sueños de la derecha
+[title=gem_right0_begin]
+Un <color=#03cffc><b>Cristal de los Sueños</b></color> corroído por visiones de una pesadilla abrumadora.
+Ha causado incontables noches en vela. Mezcla el sueño con la realidad, y la realidad con el sueño.
+Se le agotaron hace tiempo las ganas de vivir. Todavía puede recuperar su pureza.
+[question=0]¿Purificar este cristal?
+[choice]Sí.[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]No.[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_end]
+Cristal derecho: sí
+[title=gem_right0_yes_begin]
+Has puesto todo tu empeño en purificar el cristal. Le llevará tiempo recuperarse.[event=0]
+[title=gem_right0_yes_end]
+Cristal derecho: no
+[title=gem_right0_no_begin]
+Te apartas de un salto del cristal corrompido.[event=2]
+[title=gem_right0_no_end]
+Cristal derecho: repetición del diálogo
+[title=gem_right0_repeat_begin]
+[question=0]¿Purificar este cristal?
+[choice]Sí.[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]No.[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_repeat_end]
+Cristal de los Sueños de la izquierda
+[title=gem_left0_begin]
+Un <color=#03cffc><b>Cristal de los Sueños</b></color> agrietado y abandonado. Solo y sin vida.
+Antes repartía amor y alegría sin fin. Hoy solo le queda tristeza.
+Dentro de ese cascarón hueco queda una chispa de esperanza. Puede recuperar su luz.
+[question=0]¿Purificar este cristal?
+[choice]Sí.[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]No.[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_end]
+Cristal izquierdo: sí
+[title=gem_left0_yes_begin]
+Has puesto todo tu empeño en purificar el cristal. Le llevará tiempo recuperarse.[event=1]
+[title=gem_left0_yes_end]
+Cristal izquierdo: no
+[title=gem_left0_no_begin]
+Te apartas de un salto del cristal corrompido.[event=3]
+[title=gem_left0_no_end]
+Cristal izquierdo: repetición del diálogo
+[title=gem_left0_repeat_begin]
+[question=0]¿Purificar este cristal?
+[choice]Sí.[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]No.[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_repeat_end]
+Cristal de los Sueños: después de la tarea
+[title=gem_int1_begin]
+El <color=#03cffc><b>Cristal de los Sueños</b></color> vuelve a latir débilmente. Tardará mucho en recobrar todas sus fuerzas.
+A medida que recobra la vida, se aleja de este lugar peligroso y emprende el regreso a casa. Quizá tu camino sea parecido.
+[title=gem_int1_end]
+Estatua del demonio
+[title=statue_begin]
+Un monumento a cuanto desearías no volver a soñar. A cuanto puede volverse pesadilla.
+Desea arrebatarte tu ambición, tu imaginación, lo que te inspira… Jamás se saciará.
+[title=statue_end]
+Espejo
+[title=mirror_begin]
+El reflejo de quien crees que eres. Pero ¿eres tú de verdad? ¿Qué se esconde al otro lado del cristal?
+Un mundo paralelo en un tiempo paralelo. A un lado, la realidad; al otro, la pesadilla. \nMira de frente a tu verdadero yo.
+[title=mirror_end]

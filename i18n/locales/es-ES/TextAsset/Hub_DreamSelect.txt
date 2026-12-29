@@ -1,0 +1,82 @@
+Diálogos del selector de sueños
+[title=npc_0_begin]
+Hola, visitante. Te doy la bienvenida al selector de sueños.
+Puedes volver en cualquier momento a los sueños principales que ya hayas visitado.
+Aventúrate por lo que te falta por ver. Todavía quedan secretos por descubrir.
+Si quieres irte, sal desde el menú de pausa.
+[title=npc_0_end]
+[title=cave_begin]
+Este portal lleva al Mundo de la cueva.
+[question=0]¿Entrar en la cueva?
+[choice]Entrar.[newtalk start=cave_yes_begin break=cave_yes_end]
+[choice]Ahora no.[newtalk start=no_begin break=no_end]
+[title=cave_end]
+[title=mist_begin]
+Este portal lleva al Mundo de la niebla.
+[question=1]¿Entrar en la niebla?
+[choice]Entrar.[newtalk start=mist_yes_begin break=mist_yes_end]
+[choice]Ahora no.[newtalk start=no_begin break=no_end]
+[title=mist_end]
+[title=bamboo_begin]
+Este portal lleva al Mundo del bambú.
+[question=2]¿Entrar en el bambú?
+[choice]Entrar.[newtalk start=bamboo_yes_begin break=bamboo_yes_end]
+[choice]Ahora no.[newtalk start=no_begin break=no_end]
+[title=bamboo_end]
+[title=ice_begin]
+Este portal lleva al Mundo helado.
+[question=3]¿Entrar en el Mundo helado?
+[choice]Entrar.[newtalk start=ice_yes_begin break=ice_yes_end]
+[choice]Ahora no.[newtalk start=no_begin break=no_end]
+[title=ice_end]
+[title=space_begin]
+Este portal lleva al Mundo espacial.
+[question=4]¿Entrar en el espacio?
+[choice]Entrar.[newtalk start=space_yes_begin break=space_yes_end]
+[choice]Ahora no.[newtalk start=no_begin break=no_end]
+[title=space_end]
+[title=haunted_begin]
+Este portal lleva al Mundo de la mansión.
+[question=5]¿Entrar en la mansión?
+[choice]Entrar.[newtalk start=haunted_yes_begin break=haunted_yes_end]
+[choice]Ahora no.[newtalk start=no_begin break=no_end]
+[title=haunted_end]
+[title=mall_begin]
+Este portal lleva al centro comercial.
+[question=6]¿Entrar en el centro comercial?
+[choice]Entrar.[newtalk start=mall_yes_begin break=mall_yes_end]
+[choice]Ahora no.[newtalk start=no_begin break=no_end]
+[title=mall_end]
+[title=tower_begin]
+Este portal lleva al Mundo de la torre.
+[question=6]¿Entrar en la torre?
+[choice]Entrar.[newtalk start=tower_yes_begin break=tower_yes_end]
+[choice]Ahora no.[newtalk start=no_begin break=no_end]
+[title=tower_end]
+[title=no_begin]
+Te apartas del portal.[event=0]
+[title=no_end]
+[title=cave_yes_begin]
+Entrando en el Mundo de la cueva.[event=1]
+[title=cave_yes_end]
+[title=mist_yes_begin]
+Entrando en el Mundo de la niebla.[event=2]
+[title=mist_yes_end]
+[title=bamboo_yes_begin]
+Entrando en el Mundo del bambú.[event=3]
+[title=bamboo_yes_end]
+[title=ice_yes_begin]
+Entrando en el Mundo helado.[event=4]
+[title=ice_yes_end]
+[title=space_yes_begin]
+Entrando en el Mundo espacial.[event=5]
+[title=space_yes_end]
+[title=haunted_yes_begin]
+Entrando en el Mundo de la mansión.[event=6]
+[title=haunted_yes_end]
+[title=mall_yes_begin]
+Entrando en el centro comercial.[event=7]
+[title=mall_yes_end]
+[title=tower_yes_begin]
+Entrando en el Mundo de la torre.[event=8]
+[title=tower_yes_end]

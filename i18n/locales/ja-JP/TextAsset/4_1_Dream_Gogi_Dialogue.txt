@@ -1,0 +1,67 @@
+ゴギの試練：会話
+夢の結晶：試練の前
+[title=gem_int0_begin]
+長いあいだ失われていた<color=#03cffc><b>夢の結晶</b></color>……沈黙し、力を失っている。
+異なる場所、異なる時……もうひとりの夢の作り手。夢の自由を取り戻す道は、二つの清らかな道のあいだに隠れている。
+[title=gem_int0_end]
+右の夢の結晶
+[title=gem_right0_begin]
+荒れ狂う悪夢の幻に侵された<color=#03cffc><b>夢の結晶</b></color>。
+数え切れない眠れぬ夜のもと。夢を現実に混ぜ、現実を夢に溶かした。
+生きようとする力はとうに尽きている。それでも、もう一度清らかになれる。
+[question=0]この結晶を浄化する？
+[choice]はい。[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]いいえ。[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_end]
+右の夢の結晶：はい
+[title=gem_right0_yes_begin]
+力を振り絞って結晶を浄化した。回復には時間がかかりそうだ。[event=0]
+[title=gem_right0_yes_end]
+右の夢の結晶：いいえ
+[title=gem_right0_no_begin]
+蝕まれた結晶のそばから飛び退いた。[event=2]
+[title=gem_right0_no_end]
+右の夢の結晶：再確認
+[title=gem_right0_repeat_begin]
+[question=0]この結晶を浄化する？
+[choice]はい。[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]いいえ。[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_repeat_end]
+左の夢の結晶
+[title=gem_left0_begin]
+割れたまま捨てられた<color=#03cffc><b>夢の結晶</b></color>。ひとり、生命の気配もない。
+かつて人々に尽きることのない愛と喜びを与えたが、残ったのは悲しみだけだ。
+空っぽの殻の奥に、かすかな希望の火が残っている。魂の光は、まだ取り戻せる。
+[question=0]この結晶を浄化する？
+[choice]はい。[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]いいえ。[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_end]
+左の夢の結晶：はい
+[title=gem_left0_yes_begin]
+力を振り絞って結晶を浄化した。回復には時間がかかりそうだ。[event=1]
+[title=gem_left0_yes_end]
+左の夢の結晶：いいえ
+[title=gem_left0_no_begin]
+蝕まれた結晶のそばから飛び退いた。[event=3]
+[title=gem_left0_no_end]
+左の夢の結晶：再確認
+[title=gem_left0_repeat_begin]
+[question=0]この結晶を浄化する？
+[choice]はい。[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]いいえ。[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_repeat_end]
+夢の結晶：試練のあと
+[title=gem_int1_begin]
+<color=#03cffc><b>夢の結晶</b></color>が再びかすかに脈を打つ。完全に回復するには、まだ長くかかりそうだ。
+命を取り戻した結晶は、危うい地を離れ、帰路につく。あなたの道も、たぶん同じようなものだ。
+[title=gem_int1_end]
+悪魔の像
+[title=statue_begin]
+もう夢に見たくないものを刻んだ記念碑。悪夢になるものすべてが記されている。
+あなたの野心も、空想も、ひらめきも奪いたがっている……その渇きが癒えることはない。
+[title=statue_end]
+鏡
+[title=mirror_begin]
+自分だと思っているものの映し身。けれど、それは本当にあなたなのだろうか。鏡の向こうには何が隠れている？
+並行する時間に、並行する世界。片方には現実、もう片方には悪夢。 \n本当の自分と向き合うんだ。
+[title=mirror_end]

@@ -1,0 +1,37 @@
+[title=cutscene1-begin]
+FunnyGuy: [dub=0]Тра-ла-ла… Тра-ла-ла… Тра-ла-ла-ла-ла…
+*PlayerName*: [dub=1]Кхе-кхе.
+FunnyGuy: О, извини. Не заметил тебя. Чем помочь?
+*PlayerName*: Я пришёл узнать, как в RPGTalk пользоваться тегами!
+FunnyGuy: Ну, одним ты уже воспользовался! Тег <b>dub</b> воспроизводит звук. Это умеет компонент [sprite=0] RPGTalkDubSounds.
+*PlayerName*: [dub=1]Кхе-кхе… Ого! И правда!
+FunnyGuy: А ещё поддерживается форматирование. Можно сделать текст <b>жирным</b>, <i>курсивным</i>, изменить <size=30>размер</size> и даже <color=red>цвет</color>.
+*PlayerName*: <b><i><color=blue>Класс</color></i></b>
+FunnyGuy: А по ходу диалога можно менять скорость текста, чтобы сказать что-то [speed=5]с особым нажимом[/speed]. Важно звучит, правда?
+*PlayerName*: Здорово! [sprite=1] RPGTalk становится всё круче. Погоди… Это я только что вставил [speed=5]спрайт[/speed]?
+FunnyGuy: Конечно! Тег <b>sprite</b> вставляет изображения прямо в текст. Здорово.
+FunnyGuy: Подходит для подсказок: «Нажми [sprite=2]» или «Подбери [sprite=3], чтобы продолжить».
+*PlayerName*: Ух ты! А окна с репликами у нас над головами… Это скрипт решает, где им быть?
+FunnyGuy: Нет! RPGTalk находит персонажа для канвы по имени.
+*PlayerName*: Вот это да! А вот бы ещё варианты ответа или выбор языка…
+FunnyGuy: Хм… Почему бы не спросить девушку в соседней комнате?
+*PlayerName*: Ты серьёзно?!
+FunnyGuy: [dub=0]Тра-ла-ла… Тра-ла-ла… Тра-ла-ла-ла-ла…
+[title=cutscene1-end]
+[title=cutscene2-begin]
+*PlayerName*: Эм… Говорят, ты можешь рассказать про варианты ответа и выбор языка?
+Girl: Конечно! Язык легко переключается через [sprite=0] RPGTalkLocalization.
+Girl: И это не только для RPGTalk! Через [sprite=1] RPGTalkLocalizationString меняется любой текст интерфейса.
+*PlayerName*: [expression=surprised] Отлично! Как это проверить? Погоди… Мой портрет меняется вместе с выражением?
+Girl: [question=0]Хочешь проверить варианты ответа? Выбирай язык:
+[choice]Американский английский [newtalk start=choseEnglish_begin break=choseEnglish_end]
+[choice]Бразильский португальский [newtalk start=chosePortuguese_begin break=chosePortuguese_end]
+[title=cutscene2-end]
+[title=languageUI]
+Текущий язык: бразильский португальский
+[title=chosePortuguese_begin]
+Girl: Португальский? Сейчас и так португальский!
+[title=chosePortuguese_end]
+[title=choseEnglish_begin]
+Girl: Английский? Хорошо! Абракадабра, и после разговора всё переключится на него!
+[title=choseEnglish_end]

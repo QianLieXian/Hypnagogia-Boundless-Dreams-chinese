@@ -1,0 +1,273 @@
+숨겨진 용암의 꿈 NPC 대화
+1차
+이슬비 등장
+[title=devil_0_begin]
+细雨: 여보세요? 여보세요?! 젠장, 이 아래는 신호가 영 엉망이네.
+细雨: 음, 뭐야? 방금 떨어진 거야? 면접 보러 왔어?
+细雨: 곧 중요한 화상 회의가 있는데, 신호 좀 잡으려고 여기까지 몰래 나왔지.
+细雨: 상사 <b>체트</b>가 하루 종일 닦달하네. 뉴미디어 주식 동향 분석 보고서를 자세히 쓰라나.
+细雨: 그 사람 찾는 거면 위쪽 사무실에 있어. 미친 사람처럼 서성거리고 있거든. 이제 좀 비켜 줄래?
+[title=devil_0_end]
+[title=devil_0_repeat_begin]
+细雨: 이 NFT 블록체인 주가 때문에 죽겠어. 해결 못 하면 그 성가신 체트가 다시 판촉 전화를 돌리게 할 텐데…
+[title=devil_0_repeat_end]
+악마 체트
+[title=chet_0_begin]
+股东切特: 그래, 그래, 또 뭐야? 왜 전화를 안 받아?! 실적도 돈도 줄줄 새잖아, 미치겠네.
+股东切特: 아, 잠깐. 사장님이 말씀하신 신입이구나. 면접에 2분 지각했네. 역시나.
+股东切特: 타이싱 전화 영업부 수석 인턴이라는 중요한 자리야. 내 시간 낭비하지 마!
+股东切特: 정말 이 일을 하고 싶으면 산꼭대기에 올라가서 <b>사장님</b>께 말씀드려. 하지만 먼저 통행 허가를 받아야 해.
+股东切特: 보안 책임자 <b>헤클러</b>를 찾아가. 서쪽 초소에서 농땡이 피우고 있을 거야. 성질이 더러우니 행운을 빈다, 신참.
+[title=chet_0_end]
+[title=chet_0_repeat_begin]
+股东切特: 뭐야?! 아직 <b>사장님</b>이 면접을 시작하라는 허락을 안 하셨어. 시간 낭비하지 마, 쓸모없는 놈아.
+[title=chet_0_repeat_end]
+헤클러
+[title=heckler_0_begin]
+赫克勒: 드르렁… 드르렁… 드르렁…
+你: (저 녀석… 자고 있나?)
+你: [question=0]꾸물거릴 시간이 없다. 어떻게 할까?
+[choice]크게 소리친다.[newtalk start=heckler_answer1_begin break=heckler_answer1_end]
+[choice]쿡 찔러 본다.[newtalk start=heckler_answer2_begin break=heckler_answer2_end]
+[choice]떠난다.[newtalk start=heckler_answer3_begin break=heckler_answer3_end]
+[title=heckler_0_end]
+[title=heckler_answer1_begin]
+你: 헤클러에게 크게 소리쳐 봤다. 깨어나지 않는 모양이다.
+赫克勒: 드르렁…
+[title=heckler_answer1_end]
+[title=heckler_answer2_begin]
+你: 헤클러를 가볍게 두드려 깨우려 했다. 소용없는 듯하다.
+赫克勒: [question=1]으음… 드르렁… 드르렁…
+[choice]밀어 본다.[newtalk start=heckler_answer4_begin break=heckler_answer4_end]
+[choice]떠난다.[newtalk start=heckler_answer3_begin break=heckler_answer3_end]
+[title=heckler_answer2_end]
+[title=heckler_answer3_begin]
+你: 깊이 잠든 덩치 큰 녀석을 방해하지 않기로 했다.
+[title=heckler_answer3_end]
+[title=heckler_answer4_begin]
+你: 헤클러를 힘껏 밀었다.[event=2]
+赫克勒: 으음… <i>뭐?!</i> 뭐야?! 간도 크네! 감히! 뭘 원하는 거야, 이 귀찮은 꼬맹이야?!
+赫克勒: 감히 날 깨워? 당장 짓눌러 버릴까! 아니면 눈에서 레이저를 쏴 날려 버릴까!
+赫克勒: 잠깐, 위에 계신 <b>사장님</b>을 만나겠다고? 너 같은 성가신 파리 녀석에게 면담을 잡아 줄 것 같아?!
+赫克勒: 으아… 운 좋은 줄 알아. 성가시게 한 신입들을 눌러 죽였다가 벌써 세 번이나 경고받았다고. 올라가. 다리가 생길 거야!
+赫克勒: 마음이 바뀌기 전에 내 초소에서 꺼져. 또 귀찮게 하면 바로 눈 레이저 사정거리에 들게 될 거다…[event=1]
+[title=heckler_answer4_end]
+[title=heckler_0_repeat_begin]
+赫克勒: 드르렁… 드르렁… 드르렁…
+你: (자고 있다… 더는 방해하지 말고 곧장 <b>사장님</b>을 만나러 가자.)
+[title=heckler_0_repeat_end]
+이슬비 산길
+[title=devil_1_begin]
+细雨: 또 만났네… 여전히 농땡이 피우며 미친 듯이 돌아다니는 거야? 위에 계신 높으신 분이 우리 일거수일투족을 지켜보고 있다고, 신입.
+细雨: 난 시키는 대로 열심히 일하는 직원이니까 네가 뭘 하든 상관없어. 넌 여기 오래 못 버티겠지만. 흐흐.
+细雨: 음, 거래 하나 할까. 얼른 올라가고 싶은 거 알아. 도와줄 수 있지. 앞쪽 길은 꽤 빙 돌아가거든.
+细雨: 네가 원하면 순식간에 산꼭대기로 보내 줄게. 별다른 조건은 없어. 음, 영혼을 아주 조금만 빼고.
+细雨: [question=2]어때? 영혼 조금을 주고 꼭대기까지 지름길로 갈래? <b>딱 한 번만 제안하는 거야. 흐흐.</b>
+[choice]물론이지.[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]절대 싫어.[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_1_end]
+[title=devil_1_repeat_begin]
+细雨: [question=3]영혼 조금을 주고 산꼭대기까지 지름길로 갈래?
+[choice]물론이지.[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]절대 싫어.[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_1_repeat_end]
+[title=devil_1_answer_no_begin]
+细雨: 그래, 마음대로 해, 꼬마야. 산길 경치는 나쁘지 않아. 그 뜨거운 것들에 빠지지만 않으면 돼. 흐흐.
+[title=devil_1_answer_no_end]
+[title=devil_1_answer_yes_begin]
+细雨: 잘 골랐어. 아… 맞아, 바로 이거야. 신선한 영혼. 여기서 기다려, 이 게으름뱅이를 당장 위로 보내 줄게.[event=0]
+[title=devil_1_answer_yes_end]
+[title=satan_0_begin]
+???: 누가 감히 내 편안한 용암 목욕을 방해해…
+总裁斯坦: 오, 안녕! 잘 지내? 아래에서 온 신입이 틀림없군. 친구, 땀을 뻘뻘 흘리네. 수건이라도 줄까?
+总裁斯坦: 어서 와, 어서 와. 네 눈에 보이는 건 전부 내 거야. 밑에서 울며 일자리를 구걸하는 놈들도 다. 물려받은… 크흠, 내가 힘써 일군 거지.
+总裁斯坦: 부하들한테 들었네. 타이싱 새 인턴을 뽑는다면서. 자네가 적임자인가? 난 이 자리에 거는 기대가 아주 크다네.
+总裁斯坦: 투자할 가치가 있는지 봐야겠으니, 작은 일 하나 맡기지. 말하자면 내 직원들이 요즘 좀… 일을 땡땡이쳐.
+总裁斯坦: <b>주주 체트</b>는 자기가 관여할 권한이 엄청난 줄 알아. 요즘 자꾸 나를 화나게 해. 용납 못 하지.
+总裁斯坦: 내 보안 책임자 <b>헤클러</b>는 기회만 나면 근무 시간에 잠들어. 자원만 축내는 쓰레기야.
+总裁斯坦: 둘 다 내쫓고 싶어. 끝장. 소멸. <color=#f52a2a>해고</color>. 임시 해고 권한을 주지. 내려가서 그 멍청이들을 처리해.
+总裁斯坦: 임무를 끝내면 돌아와. 알겠나?
+[title=satan_0_end]
+2차
+[title=satan_0_repeat_begin]
+总裁斯坦: 이봐, 친구… 자네가 그냥 서 있기만 해도 분위기가 싸늘해지는 거 알아? 나쁜 쪽으로 말이지.
+总裁斯坦: 쓸모없는 직원들이 아직도 팔팔하게 돌아다니면서 내 멋진 지옥의 소중한 자리를 차지하고 있군.
+总裁斯坦: 자네가 처리 못 하면 할 수 있는 사람을 찾겠어. 빨리 내려가서 자네의 가치를 증명해. 알겠나?
+[title=satan_0_repeat_end]
+[title=heckler_00_begin]
+赫克勒: 드르렁… 드르렁…
+你: (곤히 잠들어서 도무지 깨울 수 없다. 나중에 다시 와야겠다…)
+[title=heckler_00_end]
+체트의 시험
+[title=chet_1_begin]
+股东切特: 드디어 왔군. 지난번 대화 이후 주가가 또 0.001% 떨어졌어. 좋아, 사장님 연락은 받았으니 다음 단계로 가지.
+股东切特: 그런데… 아까 좀 이상하더라고. '수영할 줄 알면 좋겠군'이라는데, 뭔 소린지. 그 멍청이는 자기가 뭘 하는지도 몰라. 바보. 죄다 바보야!
+股东切特: [question=4]흠. 크흠… 좋아, 이 빌어먹을 입사 시험을 시작할 준비는 됐나?
+[choice]준비됐어요.[newtalk start=chet_1_answer1_begin break=chet_1_answer1_end]
+[choice]아직요.[newtalk start=chet_1_answer2_begin break=chet_1_answer2_end]
+[title=chet_1_end]
+[title=chet_1_answer1_begin]
+股东切特: 좋아. 다시 걸어야 할 전화가 더 쌓이기 전에 시작하자…[newtalk start=chet_quiz_0_begin break=chet_quiz_0_end]
+[title=chet_1_answer1_end]
+[title=chet_quiz_0_begin]
+股东切特: [question=5]왜 우리 회사에서 일하고 싶지?
+[choice]열정.[newtalk start=chet_love_begin break=chet_love_end]
+[choice]악에 받쳐서.[newtalk start=chet_spite_begin break=chet_spite_end]
+[choice]돈을 벌려고.[newtalk start=chet_money_begin break=chet_money_end]
+[title=chet_quiz_0_end]
+[title=chet_wrong_begin]
+股东切特: 예상대로 불합격이야. 그래도 이 일이 하고 싶나? 다음에는 헤매지 말고 머리 좀 써 봐. 운이 좋을지도 모르지. 꺼져.[event=6]
+[title=chet_wrong_end]
+[title=chet_win_begin]
+股东切特: 뭐, 무슨 운이 따랐는지는 몰라도 합격이군. 축하한다. 이제 정식으로 타이싱 전화 영업부 인턴이 됐어![newtalk start=chet_final_begin break=chet_final_end]
+[title=chet_win_end]
+[title=chet_final_begin]
+老板切特: [question=8]응? 빈자리를 찾아서 일해! 그리고 커피 한 잔 가져와. 설탕 듬뿍. 빨리.
+[choice]네, 네! 바로 가겠습니다, 사장님![newtalk start=chet_work_begin break=chet_work_end]
+[choice]당신은 <color=#f52a2a>해고</color>입니다.[newtalk start=chet_1_answer3_begin break=chet_1_answer3_end]
+[title=chet_final_end]
+[title=chet_work_begin]
+老板切特: 왜 아직 일 안 해?! 내 커피는 또 어디 있고?![event=7]
+[title=chet_work_end]
+[title=chet_love_begin]
+股东切特: <b>열정?</b> 여기는 열정 따위가 있을 곳이 못 돼, 이 더러운 촌뜨기야. 해야 하니까 일하지, 좋아서 하는 게 아니야. 진짜 쓸모없군.[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_love_end]
+[title=chet_spite_begin]
+股东切特: <b>악에 받쳐서!</b> 그래! 악에 받쳐 일할 때 집중력과 효율이 최고지. 동료들을 악착같이 이기려고 일하고, 그놈들을 압도해![event=4][newtalk start=chet_right0_begin break=chet_right0_end]
+[title=chet_spite_end]
+[title=chet_money_begin]
+股东切特: <b>돈을 벌려고?</b> 쓸모없는 속세의 물건을 위해 일하는 건 불쌍한 놈들뿐이야. 여긴 가족 같은 회사라고. 일을 제대로 해내는 것 자체가 최고의 보상이야.[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_money_end]
+[title=chet_right0_begin]
+股东切特: [question=6]네가 생각하는 이상적인 업무 환경은?
+[choice]깔끔한 곳.[newtalk start=chet_clean_begin break=chet_clean_end]
+[choice]편안한 곳.[newtalk start=chet_relaxed_begin break=chet_relaxed_end]
+[choice]바쁜 곳.[newtalk start=chet_hectic_begin break=chet_hectic_end]
+[title=chet_right0_end]
+[title=chet_clean_begin]
+股东切特: <b>깔끔하다고?</b> 여기서 일할 거면 검댕, 재, 온갖 더러운 것에 익숙해져야 해. 몸에 먼지 한 점 안 묻었는데 일했다고 할 수 있나?[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_clean_end]
+[title=chet_relaxed_begin]
+股东切特: <b>편안한 곳?</b> 우리는 매일 신경을 곤두세우고 꼿꼿하게 있어야 해. 조금만 느슨해지면 게으른 놈들이 우릴 깔볼 거야. 절대 안 돼![event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_relaxed_end]
+[title=chet_hectic_begin]
+股东切特: <b>바쁜 곳!</b> 맞아! 완전한 혼란 속에서 여러 일을 동시에 처리해야 주주들이 세운 목표를 다 이룰 수 있지. 마음껏 즐기라고![event=4][newtalk start=chet_right1_begin break=chet_right1_end]
+[title=chet_hectic_end]
+[title=chet_right1_begin]
+股东切特: [question=7]마지막 질문, 5년 뒤에 뭘 하고 있을 것 같나?
+[choice]은퇴.[newtalk start=chet_retire_begin break=chet_retire_end]
+[choice]죽어 있을 거예요.[newtalk start=chet_dead_begin break=chet_dead_end]
+[choice]당신 자리에 앉아 있겠죠.[newtalk start=chet_job_begin break=chet_job_end]
+[title=chet_right1_end]
+[title=chet_retire_begin]
+股东切特: <b>은퇴?</b> 그게 무슨 소리야? 일 안 하고 남은 인생 내내 빈둥거린다고? 꿈 깨! 어림없어, 바보야.[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_retire_end]
+[title=chet_dead_begin]
+股东切特: <b>죽는다고?</b> 하하, 제법 유머 감각이 있군. 다행히 우리 복지 중 하나가 불멸이야. 영원히 일하고 아부해야 하지만![event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_dead_end]
+[title=chet_job_begin]
+股东切特: <b>내 자리에 앉겠다고?!</b> 배짱 하나는 좋구만! 나보다 높이 올라설 수 있다는 건 꿈에 불과하지만, 그 야망은 꽤 마음에 들어![event=4][newtalk start=chet_win_begin break=chet_win_end]
+[title=chet_job_end]
+[title=chet_1_answer2_begin]
+股东切特: 나 참, 눈엣가시 같은 놈이네. 이 자리에 지원자가 별로 없는 걸 다행으로 여겨. 준비되면 다시 와.
+[title=chet_1_answer2_end]
+[title=chet_1_answer3_begin]
+老板切特: 잠깐, 뭐, 뭐라고? 내가 해고라고? 웃기지 마! 넌 나를 해고할 수 없어! 그런 권한 따윈 없다고! 어떻게 네가 그럴 수 있다고 생각하는 거야?!
+老板切特: 여기서 수백 년 일하면서 너 같은 수많은 멍청이들을 관리해 왔다고! 매일 이 머리 빈 놈들을 감시하며!
+老板切特: 내가 해고당해야 한다면 절망의 용암 심연이 날 지금 당장 삼켜서 이 빌어먹을 용암 호수로 끌고 가 보라지!
+老板切特: 봤냐? 여기선 네 말이 통하지 않아, 쓸모없는 놈아. 내가 사장 자리를 차지하면 너부터 매일 판촉 전화를 걸게 하고 영원히 서류를 쌓게 해 주지! 하하하!!![event=3]
+[title=chet_1_answer3_end]
+[title=chet_final_2_begin]
+老板切特: 어…? 잠, 잠깐만! 말도 안 돼! 어떻게?! 이럴 수는 없어! 내가 이 회사의 기둥이라고! 으아아아아아……
+[title=chet_final_2_end]
+2차 헤클러 대결
+[title=heckler_1_begin]
+赫克勒: 이봐, <i>너!</i> 이 작은 <i>망할 놈아!</i> 낮잠에서 막 깼는데 쿵 하는 소리가 들려서 돌아봤더니 우리 사무실 하나가 용암으로 떨어지고 있더라!
+赫克勒: 내가 막으려고는 했는데… 음, 알잖아, 자고 있었단 말이야! 으, 음, 이게 너랑 관련 있다는 건 알아!
+赫克勒: [question=000]타이싱의 성실한 보안 책임자로서 널 구금하겠다! 마지막으로 할 말 있나?!
+[choice]죄, 죄송해요.[newtalk start=heckler_sorry_begin break=heckler_sorry_end]
+[choice]당신은 <color=#f52a2a>해고</color>입니다.[newtalk start=heckler_fired_begin break=heckler_fired_end]
+[title=heckler_1_end]
+[title=heckler_sorry_begin]
+赫克勒: 오, 미안하다고? 그래, 그럼 됐어. 가도 좋아, 친구! 그럴 리가 있냐. 이 완전한 멍청이야!
+赫克勒: 여기서는 사과로 죄를 씻을 수 없다고! 예의가 뭔지 제대로 가르쳐 주마!
+赫克勒: 네가 마음대로 우리 회사의 주주를 건드릴 수 있을 줄 알았나?! 이제 나부터 상대해야 해! 굴복할 때까지 똑바로 노려봐 주마!
+[title=heckler_sorry_end]
+[title=heckler_fired_begin]
+赫克勒: <b>해고?!</b> 회사 역사상 최고이자 유일한 보안 책임자를 해고할 수는 없어! 네 장난질은 지긋지긋해, 멍청이야!
+赫克勒: 널 처리하고 나면 사장님께서 분명 날 승진시켜 주실 거야. 내 낮잠을 깨운 벌이다!
+[title=heckler_fired_end]
+[title=heckler_2_begin]
+赫克勒: <i>으아아아!!!</i> 너… 너… 이걸로 끝이 아니야! 두고 보자…
+[title=heckler_2_end]
+3차
+이슬비 산길 2
+[title=devil_01_begin]
+细雨: 우리 참 인연이 깊네, 그렇지? 요즘 일 좀 제법 처리한다며. 흐흐.
+细雨: 위의 높으신 분이 너랑 얘기하고 싶으시대. 무슨 속셈인지 모르지만, 네 아부 실력이면 분명 좋아하시겠지.
+细雨: 좋아, 위에 급히 가야 한다거나 오르기 귀찮으면 또 한 번 보내 줄게. 지난번이랑 같은 조건이야.
+细雨: [question=2]어때? 영혼 조금을 주고 산꼭대기까지 지름길로 갈래? <b>마지막 기회다. 흐흐.</b>
+[choice]물론이지.[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]절대 싫어.[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_01_end]
+[title=devil_01_repeat_begin]
+细雨: [question=3]영혼 조금을 주고 산꼭대기까지 지름길로 갈래?
+[choice]물론이지.[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]절대 싫어.[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_01_repeat_end]
+[title=devil_01_answer_no_begin]
+细雨: 그래, 마음대로 해, 꼬마야. 산길 경치는 나쁘지 않아. 그 뜨거운 것들에 빠지지만 않으면 돼. 흐흐.
+[title=devil_01_answer_no_end]
+[title=devil_01_answer_yes_begin]
+细雨: 잘 골랐어. 아… 맞아, 바로 이거야. 신선한 영혼. 여기서 기다려, 이 게으름뱅이를 당장 위로 보내 줄게.[event=0]
+[title=devil_01_answer_yes_end]
+사탄 결말
+[title=satan_1_begin]
+总裁斯坦: 예~ 드디어 돌아왔군!
+总裁斯坦: 오호라… 내 최고의 신입이잖아. 요즘 큰 도움을 줬어.
+总裁斯坦: 있잖나, 체트와 헤클러가 자네 절반만 유능했어도 용암에 바싹 익어 버리는 신세는 면했을 텐데.
+总裁斯坦: 자네를 위해 여러 계획을 세워 놨네, 친구. 앞길이 창창해. 나의 영광스러운 일꾼이 되게나.
+总裁斯坦: 열심히 일하고 야근하고 집중하면 언젠가 자네도 내게 또 다른 산을 사 줄 수 있겠지. 내가 마음껏 쉴 곳 말이야.[event=8]
+总裁斯坦: [question=9]그래서 거절할 수 없는 제안이 있네. 어떻나? 수락하겠나, 아니면 수락하겠나?
+[choice]거절한다.[newtalk start=satan_refuse_begin break=satan_refuse_end]
+[choice]당신은 <color=#f52a2a>해고</color>입니다.[newtalk start=satan_fired_begin break=satan_fired_end]
+[title=satan_1_end]
+[title=satan_refuse_begin]
+总裁斯坦: 귀에 재가 들어가서 잘 안 들리나? 거절할 수 없다고 했잖아. 다시 묻지…
+总裁斯坦: [question=09]내 오만하고 자기애 넘치는 세계 정복 여정에 계속 함께할 텐가?
+[choice]거절한다.[newtalk start=satan_refuse_begin break=satan_refuse_end]
+[choice]당신은 <color=#f52a2a>해고</color>입니다.[newtalk start=satan_fired_begin break=satan_fired_end]
+[title=satan_refuse_end]
+[title=satan_fired_begin]
+总裁斯坦: <i>아.</i> 보이는 것보다 똑똑한 모양이군. 자네의 임시 해고 권한을 회수하지 않았구나…
+总裁斯坦: 쌓아 온 권력이 사라지는 게 벌써 느껴진다. 내가 평생 아랫사람들을 밟고 올라서서 얻은 모든 권력이.
+总裁斯坦: 천 개의 세계와 수억 명을 지배하는 힘, 끝없이 갈망해서 얻은 모든 것이 이제 구름 위에서 떨어지고 있어.
+普通人斯坦: 뭐, 적어도 한때는 잘나갔지. 이제 내가 빼앗은 모든 건 자네 거야. 우리 둘, 그다지 다르지 않은 모양이지? 하하하.
+普通人斯坦: 열심히 하게. 자네 앞날이 창창하군, 꼬맹이…
+[title=satan_fired_end]
+[title=satan_dead_begin]
+普通人斯坦: 으아…
+[title=satan_dead_end]
+이슬비 스테이지 결말
+[title=drizzle_ending0_begin]
+主管细雨: 음, 하하하. 제법이네, 아주 잘했어. 자기 지배가 끝날 걸 진작 알았겠지. 영원한 왕은 없는 법이니까. 안됐어.
+主管细雨: 그래도 네 덕에 여기는 드디어 조용해지겠네. 언제나처럼 훌륭했어.
+主管细雨: 뒤엉킨 일을 언제나 잘 풀어내네. 수완도 대단하고. 그런 말 들어 본 적 있어? 흐흐.
+主管细雨: 그만 시간을 뺏을게. 집에 가는 길에 도움이 필요하면 말해 줘.
+[title=drizzle_ending0_end]
+[title=drizzle_ending1_begin]
+主管细雨: [question=10]<b>인간 세계</b>로 돌아갈래?
+[choice]응.[newtalk start=drizzle_ending_yes_begin break=drizzle_ending_yes_end]
+[choice]잠깐만…[newtalk start=drizzle_ending_no_begin break=drizzle_ending_no_end]
+[title=drizzle_ending1_end]
+[title=drizzle_ending_yes_begin]
+主管细雨: 잘 가…[event=9]
+[title=drizzle_ending_yes_end]
+[title=drizzle_ending_no_begin]
+主管细雨: 여기서 기다릴게…
+[title=drizzle_ending_no_end]
+이정표
+[title=signpost_begin]
+路标: 화살표가 세 개 달린 이정표가 서 있다. 검게 탄 글씨를 간신히 읽을 수 있다.
+路标: "<b>서쪽 길</b>: 보안 책임자 헤클러 사무실" \n"<b>북쪽 길</b>: 타이싱 사장 산꼭대기 사무실" \n"<b>동쪽 길</b>: 타이싱 콜센터"
+[title=signpost_end]

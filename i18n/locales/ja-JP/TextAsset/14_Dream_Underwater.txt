@@ -1,0 +1,488 @@
+水の神殿の夢・会話
+<color=#fcbe2b><b>現場監督のフランの</b></color>
+<color=#03cffc><b>もっと目立つもの</b></color>
+メモ
+・石像は思わせぶりな言葉で謎解きを示す。
+・さまざまなアイテムを拾い、像の手に載せる。
+・調査中の潜水士たちは、とにかく好奇心旺盛。
+・長く生きてきた人なつっこい大ウナギが宝を守っている。試練を越えれば宝が手に入る。
+・巨大なアンコウザメは無害で助けが必要に見えるが、実はひどく飢えている（ウナギを食べる）。
+その名を口にすることなかれ。
+その声に耳を傾けることなかれ。
+その姿を目にすることなかれ。
+第0段階
+入口の石像・外側
+[title=hologram_0_begin]
+???: 上の世界からまた小石がひとつ落ちてきた。起きた波紋がどこまで広がるか、まだ知れぬ。道を誤った一瞬の好奇心が、そなたをここへ連れてきた。
+???: 先に来た者と同じ過ちを犯すな。ここへ踏み込めば、尽きぬ恐怖をそなたの世界へ持ち込むことになる。
+???: 我らと運命を共にするというなら、形を失ったものを元の姿に戻す務めを負うことになる。立ち去れ。警告はこれきりだ……
+[title=hologram_0_end]
+[title=cube_yes_red_begin]
+像の手から<color=#f54242><b>赤い立方体</b></color>を外し、しまいこんだ。[event=0]
+[title=cube_yes_red_end]
+[title=cube_yes_yellow_begin]
+像の手から<color=#f5e042><b>黄色い立方体</b></color>を外し、しまいこんだ。[event=1]
+[title=cube_yes_yellow_end]
+[title=cube_no_0_begin]
+立方体には触れなかった。
+[title=cube_no_0_end]
+[title=cube_yellow_0_begin]
+奇怪な像が前にそびえている。その手には、光る<color=#f5e042><b>黄色い立方体</b></color>が握られている。
+[question=0]立方体を取る？
+[choice]はい。[newtalk start=cube_yes_yellow_begin break=cube_yes_yellow_end]
+[choice]いいえ。[newtalk start=cube_no_0_begin break=cube_no_0_end]
+[title=cube_yellow_0_end]
+[title=cube_red_0_begin]
+奇怪な像が前にそびえている。その手には、光る<color=#f54242><b>赤い立方体</b></color>が握られている。
+[question=1]立方体を取る？
+[choice]はい。[newtalk start=cube_yes_red_begin break=cube_yes_red_end]
+[choice]いいえ。[newtalk start=cube_no_0_begin break=cube_no_0_end]
+[title=cube_red_0_end]
+入口の石像・内側
+[title=cube_mid_no_0_begin]
+石像には触れなかった。
+[title=cube_mid_no_0_end]
+[title=cube_statue_yellow_begin]
+また奇妙な像だ。不気味なたたずまいで、何もない両手を前へ差し出している。
+[question=2]拾った<color=#f5e042><b>黄色い立方体</b></color>を載せてみる？
+[choice]はい。[newtalk start=cube_yellow_1_begin break=cube_yellow_1_end]
+[choice]いいえ。[newtalk start=cube_mid_no_0_begin break=cube_mid_no_0_end]
+[title=cube_statue_yellow_end]
+[title=cube_yellow_1_begin]
+拾った<color=#f5e042><b>黄色い立方体</b></color>を像の手に載せた。[event=3]
+隙間なくぴたりとはまった。かすかに泡の音がする。
+[title=cube_yellow_1_end]
+[title=cube_statue_red_begin]
+また奇妙な像だ。不気味なたたずまいで、何もない両手を前へ差し出している。
+[question=3]拾った<color=#f54242><b>赤い立方体</b></color>を載せてみる？
+[choice]はい。[newtalk start=cube_red_1_begin break=cube_red_1_end]
+[choice]いいえ。[newtalk start=cube_mid_no_0_begin break=cube_mid_no_0_end]
+[title=cube_statue_red_end]
+[title=cube_red_1_begin]
+拾った<color=#f54242><b>赤い立方体</b></color>を像の手に載せた。[event=4]
+隙間なくぴたりとはまった。かすかに泡の音がする。
+[title=cube_red_1_end]
+潜水装備
+[title=gear_0_begin]
+ここに<color=#fcbe2b><b>異星人の潜水装備</b></color>が一式ある。重いが、身につければ水中を進めそうだ。
+[question=4]この潜水装備を身につける？
+[choice]潜ってみる。[newtalk start=gear_yes_begin break=gear_yes_end]
+[choice]やめておく。[newtalk start=gear_no_begin break=gear_no_end]
+[title=gear_0_end]
+[title=gear_yes_begin]
+装備を手に取った。背後で水門が開く音がする。[event=2]
+[title=gear_yes_end]
+[title=gear_no_begin]
+この<color=#fcbe2b><b>異星人の潜水装備</b></color>を使っていいものか分からず、触らないでおいた。
+[title=gear_no_end]
+第1段階
+サメの門の石像・外側
+[title=shark_statue_middle0_begin]
+像はおびえている。言葉にできない何かを見てすくんだようだ。\n碑文には、こうある。
+「彼女はあらゆる種より長く生き、いかなる住まいより大きな体で、すべての敵を飲み込んだ。その真の名を口にしてはならぬ」
+[title=shark_statue_middle0_end]
+[title=shark_button_no_begin]
+板には触れなかった。
+[title=shark_button_no_end]
+[title=shark_statue_red0_begin]
+さまざまな姿の像が列をなしている。この像は、何かを求めるように、何もない両手を前へ差し出している。\n碑文には、こうある。
+「谷の蛇の贈り物を捧げよ。女神へ続く道はさらに開かれる」
+[question=99]床に<color=#f54242><b>赤い板</b></color>がある。押してみる？
+[choice]はい。[newtalk start=shark_button_yes_red_begin break=shark_button_yes_red_end]
+[choice]いいえ。[newtalk start=shark_button_no_begin break=shark_button_no_end]
+[title=shark_statue_red0_end]
+[title=shark_button_yes_red_begin]
+板を押した。石の扉がゆっくり閉まる音がする。急いだほうがよさそうだ……[event=5]
+[title=shark_button_yes_red_end]
+[title=shark_statue_yellow0_begin]
+さまざまな姿の像が列をなしている。この像は、何かを求めるように、何もない両手を前へ差し出している。\n碑文には、こうある。
+「巨石の宝を水へ返せ。女神へ続く道はさらに開かれる」
+[question=98]床に<color=#f5e042><b>黄色い板</b></color>がある。押してみる？
+[choice]はい。[newtalk start=shark_button_yes_yellow_begin break=shark_button_yes_yellow_end]
+[choice]いいえ。[newtalk start=shark_button_no_begin break=shark_button_no_end]
+[title=shark_statue_yellow0_end]
+[title=shark_button_yes_yellow_begin]
+板を押した。石の扉がゆっくり閉まる音がする。急いだほうがよさそうだ……[event=6]
+[title=shark_button_yes_yellow_end]	
+ウナギの部屋
+宝箱・鍵付き
+[title=chest_locked_begin]
+鮮やかな青い宝箱がある。不思議なことに、表面には泥ひとつついていない。蓋にはしっかり鍵がかかっている。
+[title=chest_locked_end]
+[title=eel_0_begin]
+???: 家の外を泳ぎ回ってるのは誰かしら？ あら、こんにちは。何かお手伝いできることは……？
+???: まあ、うれしいねえ。こんなおばあちゃんを訪ねてくれるなんて。怖がらせてなければいいけど。
+???: ずいぶん好奇心が旺盛そうね。私も気になるわ。こんな深いところまで何をしに来たのかしら。
+伊登: [question=5]ああ、ごめんなさい。私は<color=#eda540><b>エデン</b></color>。それで、何かお手伝いできることは？
+[choice]あの宝箱は？[newtalk start=eel_treasure0_begin break=eel_treasure0_end]
+[choice]そろそろ失礼します。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_0_end]
+[title=eel_leave0_begin]
+伊登: そう。また来るなら、この隅っこにいるわね。気をつけて。[event=7]
+[title=eel_leave0_end]
+[title=eel_0_repeat_begin]
+伊登: [question=6]あら、また来てくれたのね。何かお手伝いできることは？
+[choice]あの宝箱は？[newtalk start=eel_treasure0_begin break=eel_treasure0_end]
+[choice]そろそろ失礼します。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_0_repeat_end]
+[title=eel_treasure0_begin]
+伊登: 苔むした柱に載っているあの箱のこと？ 私が来る前からここにあるの。私より年寄りかもしれないわ。
+伊登: 分かってるわ。中身が気になるんでしょう？ いいのよ、いいのよ。
+伊登: [question=7]でも、初対面ですもの。少しあなたのことが知りたいの。このおばあちゃんにおしゃべりを付き合ってくれる？
+[choice]喜んで。[newtalk start=eel_quiz_yes_begin break=eel_quiz_yes_end]
+[choice]いいえ。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_treasure0_end]
+[title=eel_quiz_yes_begin]
+伊登: まあ、うれしい。ゆっくり話をしてくれる方は久しぶりでね。正しい答えも間違った答えもないから、気にしないで。[newtalk start=eel_quiz0_begin break=eel_quiz0_end]
+[title=eel_quiz_yes_end]
+ウナギとの問答
+[title=eel_quiz0_begin]
+伊登: [question=8]あなたのことを聞かせて。毎日の暮らしで、何をいちばん<i>望んで</i>いるの？
+[choice]心穏やかに過ごしたい。[newtalk start=eden_content_begin break=eden_content_end]
+[choice]心から愛されたい。[newtalk start=eden_loved_begin break=eden_loved_end]
+[choice]人に認められたい。[newtalk start=eden_praised_begin break=eden_praised_end]
+[choice]そろそろ失礼します。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_quiz0_end]
+[title=eden_content_begin]
+伊登: そう、<b>穏やかな暮らし</b>がほしいのね。手を伸ばすだけでつかめたら、どんなにいいかしら。
+伊登: 足元に流れや渦があっても、心が満たされているなら幸せよ。でも私は、その波がなければ生きる楽しみも減ると思うわ。[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_content_end]
+[title=eden_loved_begin]
+伊登: ああ、<b>愛されたい</b>のね。あなたには優しい心がある。だれかに大事にされるのを待つあまり、自分のことまで忘れないで。
+伊登: みんな誰かに愛されている。あなたも、もちろんね。でも自分はどうかしら？ 自分を大事にしているか、それはあなたにしか分からないわ。[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_loved_end]
+[title=eden_praised_begin]
+伊登: うん、<b>認められたい</b>のね。たくさん頑張った人が、たった一言「よくやった」と言ってもらいたい。そういう時代よね。
+伊登: 褒め言葉そのものより、そこへたどり着くまでの努力を大切にするといいわ。やり遂げたときは、きっと自分を誇りに思えるから。[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_praised_end]
+[title=eel_right0_begin]
+伊登: [question=9]もうひとつ、聞かせて。今日まであなたを支えてきた、<i>大事にしたい</i>ものは何？
+[choice]自分の夢。[newtalk start=eden_faith_begin break=eden_faith_end]
+[choice]友達。[newtalk start=eden_friends_begin break=eden_friends_end]
+[choice]好きなこと。[newtalk start=eden_hobbies_begin break=eden_hobbies_end]
+[choice]そろそろ失礼します。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_right0_end]
+[title=eden_faith_begin]
+伊登: それは<b>あなたの夢</b>なの？ 夢の世界にいる私たちは、流れ続ける生命の川を見物しているだけ。その川から、想像もできないひらめきが生まれるのね。
+伊登: 夢を大切にしてね。そうすれば、夢は裏切らないし、いろんなものを思いつかせてくれるわ。[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_faith_end]
+[title=eden_friends_begin]
+伊登: それは<b>お友達</b>なの？ 人をそこまで信じられるのは、すてきなことね。
+伊登: 誠実に接すれば、相手も誠実に応えてくれるわ。困ったときには、お互いに支え合えるよ。[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_friends_end]
+[title=eden_hobbies_begin]
+伊登: それは<b>好きなこと</b>なのね。忙しさの中でも、好きなことを忘れずにいるなんて、なかなかできないことよ。
+伊登: いちばん暗い海の底でも、ちょっとした楽しみがあれば、気持ちが落ち着いて考えをまとめられるものよ。[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_hobbies_end]
+[title=eel_right1_begin]
+伊登: [question=10]最後の質問ね。おせっかいついでに、何がいちばん<i>怖い</i>かしら？
+[choice]先が見えないこと。[newtalk start=eden_unknown_begin break=eden_unknown_end]
+[choice]すぐに姿を変える世界。[newtalk start=eden_world_begin break=eden_world_end]
+[choice]真実を知ること。[newtalk start=eden_truth_begin break=eden_truth_end]
+[choice]そろそろ失礼します。[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_right1_end]
+[title=eden_unknown_begin]
+伊登: 広がる<b>未知</b>ね。その恐ろしさを否定できる生き物なんていないわ。
+伊登: 知らないものに敬意を持てば、恐れは薄れるもの。胸を張ってためらわずに進めば、向こうも同じ敬意を返してくれるわ。[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_unknown_end]
+[title=eden_world_begin]
+伊登: 移ろう<b>世界</b>ね。恐ろしいものは数え切れないほどある。そして世界そのものが、それらの恐れを幾千倍にも響かせるのよ。
+伊登: 決まりが分かったと思ったら、また姿を変える。恐れに勝つには、自分を見失わないこと。この世界があなたから学ばないのなら、あなたが世界から学べばいいのよ。[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_world_end]
+[title=eden_truth_begin]
+伊登: 言葉にできない<b>真実</b>ね。言葉の天秤の片方には愛と希望が、もう片方には痛みと苦しみが載っている。
+伊登: 時間と違って、真実は絶えず形を変える混沌の球なの。心の真実と向き合うと縮まり、黙っていると膨れ上がるのよ。[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_truth_end]
+[title=eel_win_begin]
+伊登: ああ、楽しかった。あなたは話しがいのある方ね。海のおばあちゃんに付き合ってくれてありがとう。この深い海では、ちゃんと話ができる人になかなか会えないのよ。
+伊登: 私の<color=#fcbe2b><b>宝物</b></color>はあなたにあげる。もともと中身より、この箱のほうが気に入ってるの。遠慮はしないでね。
+伊登: よく聞いて、旅人さん。この神殿は穏やかな場所じゃないのよ。深海には、永遠に封じられた邪悪な生き物が眠っている。
+伊登: 浅瀬の安全なところにいるのが賢明よ。さようなら。お元気で。[event=8]
+[title=eel_win_end]
+宝箱・開封後
+[title=chest_open_begin]
+固く閉じていた箱が開いた。初めて見るはずなのに、どこか見覚えのある<color=#f54242><b>赤い立方体</b></color>が入っている。\n懐にしまいこんだ。
+[title=chest_open_end]
+巨石の部屋・サメの区域の手前
+[title=wark_0_begin]
+沃克研究员: 少し前に、本部からこの遠い海域に派遣された。別の班が行方不明になったと聞いてな。
+沃克研究员: 残念だが、まだ見つかっていない。大イカか何かに引きずり込まれたって噂だ。真相は知らんが。
+沃克研究员: まあ、<i>海洋調査</i>をするなら、それなりの危険はつきものか。
+[title=wark_0_end]
+[title=briles_0_begin]
+布莱尔斯研究员: おい、本部がよこした応援には見えないな。自費で調査してる人が通りがかったのか？
+布莱尔斯研究员: なぜかほかの部屋の多くが閉ざされたままだ。理由はまだ分からない。案内が要るならロークに聞いてみな。
+[title=briles_0_end]
+[title=scotch_0_begin]
+斯科奇研究员: 発掘したこの巨石、信じられないだろ。計算では、<b>原始時代</b>のものかもしれない。
+斯科奇研究员: 考えてもみろ……未踏の海の何千マイルも下に文明が埋もれてた。万年単位の時を経て、やっと表に出てきたんだ。
+[title=scotch_0_end]
+[title=meg_0_begin]
+梅格研究员: ルーン文字の一部を解読した。内容がどうにも不気味でな。
+梅格研究员: 「<b>エダクス</b>」という名が何度も出てくる。出るたびに、何か破滅的な出来事が起こっている。
+梅格研究员: 実に興味深い。
+[title=meg_0_end]
+[title=rolk_0_begin]
+罗尔克队长: ん？ 交代要員か？ いや……その装備からすると、本部がよこした応援か？
+罗尔克队长: 単刀直入に言うぞ、新入り。この巨石を掘り出したはいいが、何のためのものか、さっぱり分からない。
+罗尔克队长: 妙な感じがするんだ。何かあるに違いないが、人手が足りなくてな。
+罗尔克队长: よかったら手伝ってくれ。新しい視点なら新しい発見があるかもしれん。手がかりを見つけたら、本部には君の手柄だと伝えよう。
+[title=rolk_0_end]
+ロークとの会話後（退室が条件？）
+[title=rolk_1_begin]
+罗尔克队长: おい、危ない！ 足場が崩れた！ 計測機器を守れ！
+[title=rolk_1_end]
+[title=rolk_2_begin]
+罗尔克队长: ふう、危ないところだった。巨石が壊れる寸前だったぞ！ 無傷で保つのが務めだ。一瞬たりとも気を抜くな。
+罗尔克队长: とりあえず、何ともなさそうだ。巨石についてはまだ手がかりがない。調査を続けよう。
+[title=rolk_2_end]
+[title=scotch_1_begin]
+斯科奇研究员: 信じられるか？ 遺跡を守るための探検に何百万も予算をつけておいて、支えの足場で手を抜くなんてな。
+[title=scotch_1_end]
+[title=briles_1_begin]
+布莱尔斯研究员: いかにも会社がやる予算カットだ。こっちの機材ときたら、データの解析にすら足りない。何をしに来たんだ、俺たちは。
+[title=briles_1_end]
+[title=meg_1_begin]
+梅格研究员: スキャナーでルーン文字をいくらか解読したが、正直、どんどん不吉な内容になってきた。
+梅格研究员: この「<b>エダクス</b>」は神か半神のようだ……邪悪かどうかまでは分からないがな……
+梅格研究员: もう少し調べてみる。ほかに何が分かるか。
+[title=meg_1_end]
+[title=neolith_0_begin]
+巨石のてっぺんに、初めて見るはずなのにどこか見覚えのある<color=#f5e042><b>黄色い立方体</b></color>を見つけた。懐にしまいこんだ。
+[title=neolith_0_end]
+巨石の立方体を取った後
+[title=scotch_11_begin]
+斯科奇研究员: この柱、どうにもおかしい。鳴り響く音が……ぞっとするんだ。
+斯科奇研究员: 聞こえないか？ あれは目印の合図みたいだ。<i>深海</i>に潜む何かに信号を送っているような……
+[title=scotch_11_end]
+[title=briles_11_begin]
+布莱尔斯研究员: どうしてここで見つかるのは薄気味悪い古代のものばっかりなんだ？ 本当にひどい仕事だよ。
+布莱尔斯研究员: 巨大な碑か怪物だ。一度くらい、優しいウナギでも見つけられればな！ 何でもいいから！
+[title=briles_11_end]
+[title=meg_11_begin]
+梅格研究员: よし、あらかた解読できた……このルーンによると、「<b>エダクス</b>」は海にいるものを何でも飲み込む災いだ。
+梅格研究员: 世界に戻らないよう、永遠に孤独な牢に閉じ込められた、とも書いてある。
+梅格研究员: ありがたい話だ。まったく信じられないな。
+[title=meg_11_end]
+[title=rolk_3_begin]
+罗尔克队长: 壊れた足場をひょいひょい飛び移ってるのが見えたぞ。安全規則違反だ、新入り！ まあ、巨石のてっぺんに登れたんだから、今回は目をつぶる。
+罗尔克队长: [question=11]それで、上で何か見つけたのか？ それとも今までの苦労は水の泡か？
+[choice]何かあった。[newtalk start=rolk_yes_begin break=rolk_yes_end]
+[choice]何もなかった。[newtalk start=rolk_no_begin break=rolk_no_end]
+[title=rolk_3_end]
+[title=rolk_no_begin]
+罗尔克队长: 何もないだと？ くそっ！ 何か月もあの石をすみずみまで調べて、手がかりひとつ出やしない。
+罗尔克队长: まあ、ありがとう。まだこの遺跡を調べるなら、気づいたことは何でも教えてくれ。
+[title=rolk_no_end]
+[title=rolk_yes_begin]
+罗尔克队长: 本当か？！ どんなものだ？！ 早く見せてくれ……
+（ロークはこちらが集めた<color=#f5e042><b>遺物</b></color>を眺め、スキャナーで細かく調べた。）
+罗尔克队长: ううむ、さっと見たところ、数値が出ないな。妙だ……まあ、ほかの隊員には伝えておく。遺物は預かっておいてくれ。
+罗尔克队长: これから別の異変があったら、じかに私へ報告してくれ。
+[title=rolk_yes_end]
+サメの門の石像・外側、完了後
+[title=shark_statue_red11_begin]
+また奇妙な像だ。不気味なたたずまいで、何もない両手を前へ差し出している。
+[question=33]拾った<color=#f54242><b>赤い立方体</b></color>を載せてみる？
+[choice]はい。[newtalk start=cube_red_11_begin break=cube_red_11_end]
+[choice]いいえ。[newtalk start=cube_no_1_begin break=cube_no_1_end]
+[title=shark_statue_red11_end]
+[title=shark_statue_yellow11_begin]
+また奇妙な像だ。不気味なたたずまいで、何もない両手を前へ差し出している。
+[question=33]拾った<color=#f5e042><b>黄色い立方体</b></color>を載せてみる？
+[choice]はい。[newtalk start=cube_yellow_11_begin break=cube_yellow_11_end]
+[choice]いいえ。[newtalk start=cube_no_1_begin break=cube_no_1_end]
+[title=shark_statue_yellow11_end]
+[title=cube_no_1_begin]
+像から離れた。
+[title=cube_no_1_end]
+[title=cube_red_11_begin]
+拾った<color=#f54242><b>赤い立方体</b></color>を像の手に載せた。[event=10]
+隙間なくぴたりとはまった。かすかに石がこすれる音がする。
+[title=cube_red_11_end]
+[title=cube_yellow_11_begin]
+拾った<color=#f5e042><b>黄色い立方体</b></color>を像の手に載せた。[event=9]
+隙間なくぴたりとはまった。かすかに石がこすれる音がする。
+[title=cube_yellow_11_end]
+サメの門の石像・内側
+[title=shark_statue_middle1_begin]
+像の顔はぼんやりしている。耳をつんざく音で、気が狂いそうな様子だ。下部に小さく文字が刻まれている。
+「我らは彼女の言葉を聞かない。彼女は口を開かぬ。その死を招く呼び声は弱い心を惑わすゆえ、耳を傾けてはならぬ」
+[question=90]碑文は問いかけを残している。「恐ろしいか？」
+[choice]怖くない。[newtalk start=shark_middle1_no_begin break=shark_middle1_no_end]
+[choice]怖い。[newtalk start=shark_middle1_yes_begin break=shark_middle1_yes_end]
+[title=shark_statue_middle1_end]
+[title=shark_middle1_yes_begin]
+今ならまだ引き返せる。さもなくば、こだまの深淵へ永遠に落ちてゆく。
+[title=shark_middle1_yes_end]
+[title=shark_middle1_no_begin]
+進め。恐れが何もかもを支配するわけではないと知れば、力を得るだろう。[event=19]
+[title=shark_middle1_no_end]
+[title=shark_statue_side0_begin]
+「<color=#89c45e><b>ケルドラス</b></color>  // 時の中へ消え、行方は知れず。海の水とひとつになった」
+[title=shark_statue_side0_end]
+[title=shark_statue_side1_begin]
+「キオドス // 真実の約束に屈した。彼女とひとつになった」
+[title=shark_statue_side1_end]
+[title=shark_statue_side2_begin]
+「ショクジュ // 恐れに屈した。彼女とひとつになった」
+[title=shark_statue_side2_end]
+[title=shark_statue_side3_begin]
+「ヴィセリ // 服従によって屈した。彼女とひとつになった」
+[title=shark_statue_side3_end]
+サメの部屋・依頼前
+[title=shark_statue_middle2_begin]
+像は苦しげな顔をしている。耐えがたい光景を見て目を失ったようだ。下に小さな文字が刻まれている。
+「彼女の両眼は深い虚無より黒く、最も強い魂さえ貫く。選ばれるには、目ではなく<b>感覚</b>を頼りとせよ」
+[title=shark_statue_middle2_end]
+巨獣の部屋に入る
+[title=shark_0_begin]
+何者だ、この聖域に足を踏み入れるのは……\n飢えた……腹が減った……
+[title=shark_0_end]
+[title=shark_1_begin]
+???: 迷い人がひとり……私のところへ流れ着いたか……生贄になりに来た？ それとも私を解き放ちに？
+???: 道を見失ったのか？ 怖いのか？ いや……千年ぶりに、新鮮な……ひと味違う気配を感じる。
+???: 数えきれぬ歳月、この抜け出せない朽ちた石の殻に、たったひとりで飢えをこらえてきた。
+???: 古い文明が私を永久に閉じ込めた……刑期は永遠で、二度と日の光は見られぬ。
+???: 今の私は弱り果て、ひどく腹を空かせている。ただ深い海へ帰って、もう一度おなかいっぱい食べたいだけなのだ……
+???: [question=97]さあ、尋ねよう……この枷を外す力を私にくれるか？ それとも、みじめな私を見捨てていくつもりか？
+[choice]いや……[newtalk start=shark_no0_begin break=shark_no0_end]
+[choice]手を貸そう。[newtalk start=shark_yes0_begin break=shark_yes0_end]
+[choice]何があったの？[newtalk start=shark_exp0_begin break=shark_exp0_end]
+[title=shark_1_end]
+[title=shark_no0_begin]
+???: では、これからも飢えと空虚な孤独に耐え続けよう……うせろ……[event=13]
+[title=shark_no0_end]
+[title=shark_repeat0_begin]
+???: [question=97]さあ、尋ねよう……この枷を外す力を私にくれるか？ それとも、みじめな私を見捨てていくつもりか？
+[choice]いや……[newtalk start=shark_no0_begin break=shark_no0_end]
+[choice]手を貸そう。[newtalk start=shark_yes0_begin break=shark_yes0_end]
+[choice]何があったの？[newtalk start=shark_exp0_begin break=shark_exp0_end]
+[title=shark_repeat0_end]
+[title=shark_yes0_begin]
+???: ようやく来たか。歴史の過ちを正そうとする、優しい魂が……
+???: 日が経つほど、飢えが耐えがたくなる。空腹を満たしてくれ。そうすれば逃れる力が湧く。
+???: まともな<color=#fcbe2b><b>食べ物</b></color>を持ってこい。お前のやせた体よりはましなやつだ。話はそれからだ……[event=14]
+[title=shark_yes0_end]
+[title=shark_exp0_begin]
+???: 深淵の檻で過ごしてきた長い間、自分の本能にあらがってきた。だが体は大きくなるばかり、食欲は強まるばかりだった。
+???: 何も残らないほど、あらゆるものを食い尽くした……厳格な頭足人たちは、私を海の底の牢へと閉じ込めた。
+???: だが、彼らも食べた。多くの命がここで死に、永い眠りについた。私と同じように閉じ込められたのだ。思えば、全部が彼らのせいでもない。
+???: それ以降、ここへ来る命知らずはひとりもいなかった。お前が来るまでは。もう分かっただろう……[newtalk start=shark_repeat0_begin break=shark_repeat0_end]
+[title=shark_exp0_end]
+第3段階
+ウナギの部屋
+[title=eden_final0_begin]
+伊登: ううん……あら、また来たのね、おちびさん。ちょっとうとうとしただけだから、大丈夫よ。
+伊登: [question=95]その旺盛な好奇心は、少しは満たされたかしら？
+[choice]調査中だよ。[newtalk start=eden_final_no_begin break=eden_final_no_end]
+[choice]変な生き物を見た。[newtalk start=eden_final_yes_begin break=eden_final_yes_end]
+[title=eden_final0_end]
+[title=eden_final_no_begin]
+伊登: そう。また話がしたくなったら来てね。
+[title=eden_final_no_end]
+[title=eden_final_yes_begin]
+伊登: なんてこと、おちびさん……まさか、神殿の奥の、あのおぞましいものの巣に行ったんじゃないでしょうね！
+伊登: あの恐ろしい巨獣が封じられたのには、ぞっとする事情があるの。放したら、私たちはみんなおしまいよ！
+伊登: お願いだから。ここを出て、二度と戻ってこないで！[event=12]
+[title=eden_final_yes_end]
+潜水士の部屋
+[title=rolk_4_begin]
+罗尔克队长: おい、どこへ行っていた？ 部屋を出ていったきり、もう会えないかと思ったぞ。
+罗尔克队长: 本部から連絡があった。探検の予算が大幅に削られて、呼び戻されることになった。
+罗尔克队长: 私としてはかまわないがね。あと一日働いたら正式に引退だ。
+罗尔克队长: [question=96]それで、出発前にほかに何かあるか？
+[choice]発見があった。[newtalk start=rolk_yes1_begin break=rolk_yes1_end]
+[choice]忘れた。[newtalk start=rolk_no1_begin break=rolk_no1_end]
+[title=rolk_4_end]
+[title=rolk_no1_begin]
+罗尔克队长: ふむ、そうか。しばらくはここで在庫を数えている。思い出したら来てくれ。
+[title=rolk_no1_end]
+[title=rolk_yes1_begin]
+罗尔克队长: 何か発見したって？！ 確かめる価値がありそうだ。
+罗尔克队长: ブレアーズ、残りの機材を積んでおいてくれ。発見したものを見て、すぐ戻る。[event=11]
+布莱尔斯研究员: 了解です、隊長。急いでください、潜水艇を出します。
+[title=rolk_yes1_end]
+サメの部屋・最後の遭遇
+[title=shark_final_0_begin]
+???: ああ……素晴らしい……力があふれてくる……うまい……この濃く赤い血が、長い歳月を経て私を生き返らせる……
+???: さて……生贄のなきがらは神殿とひとつにならねばならぬ。あの台座だ……台座を押すのだ。
+???: それで私を逃がす門が完全に開く。お前が私のために果たす、最後の仕事だ。
+[title=shark_final_0_end]
+[title=button_0_begin]
+[question=95]祭壇に大きな円い板がはめ込まれている。押してみる？
+[choice]押す。[newtalk start=button_0_yes_begin break=button_0_yes_end]
+[choice]押さない。[newtalk start=button_0_no_begin break=button_0_no_end]
+[title=button_0_end]
+[title=button_0_yes_begin]
+板を押した。[event=16][newtalk start=shark_final_1_begin break=shark_final_1_end]
+[title=button_0_yes_end]
+[title=button_0_no_begin]
+板から離れた。
+[title=button_0_no_end]
+[title=shark_final_1_begin]
+???: ああ……大いに役立ってくれた。見込みのある信徒だ…… 
+???: 神殿の神器をすべて起こし、美味い生贄を捧げ、ようやく私が夢にまで見たものをくれた……自由だ。
+???: ……さて、今から……[event=17]
+伊登: もうたくさん！\n今すぐこんなくだらない茶番はおやめ！
+???: ああ……<color=#eda540><b>エデン</b></color>……この不当な投獄が終わる瞬間に立ち会ってもらえて、うれしいよ。
+伊登: <b>不当？</b> よく言うわ。あなたが世界にどんな厄災をもたらしたか、大勢が目の当たりにしたのよ……ここに閉じ込められて当然よ！
+???: ひどいことを言う、旧友よ……私が飢えを抑えられなくなったとき、反対する者にも公平に逃げる機会をやった。
+???: それでも皆、ここで永い眠りについた。次はお前だ……深海の平原へ戻れば、私はさらに大きくなる。
+伊登: そうはさせない！ 何も知らないこの子まで巻き込まないで。手を出すなら、まず<b>私を倒してからよ！</b>[event=15]
+???: 望むところだ、愛しい<color=#eda540><b>エデン</b></color>よ……[event=18]
+[title=shark_final_1_end]
+[title=shark_eat_begin]
+哀れで愚かなウナギよ……お前を守れると思っていたとは。
+……ようやく……久しぶりに広い海の水を味わえた……
+最後のひと口で、三皿仕立てのごちそうもおしまいだ……
+悪いな、小さき者よ……
+……だが、私の飢えを満たさねばならぬ。
+[title=shark_eat_end]
+[title=squid_0_begin]
+???: 私たちは最後の生き残りだ。数え切れない命が飲み込まれて、無事なのは私たちだけ。君の知る世界はもうない。丸ごと食われた。
+???: 私は<color=#89c45e><b>ケルドラス</b></color>。いや……そうだった、というべきか？ とっくに消えるはずだったが……彼女が私を生かした。私まで消えれば、話し相手がいなくなるからだ。
+凯尔德拉丝: 君は無邪気すぎた。あの古い石の神殿に何が潜むか知りもしなかった。だが君でなくとも、いずれ誰かが同じことをしたろう。
+凯尔德拉丝: しっ……耳を澄ませて。聞こえるか？ 彼女はぐっすり眠っている。届くことのない海面から、何千マイルも下のどこかで。
+凯尔德拉丝: ああ……大丈夫だ。時が来れば君と私の立場は入れ替わって、ようやく私はこの檻を出られる。
+凯尔德拉丝: [question=91]何をそんなに困惑している？ 違うのなら、どうしてここに？ 君は天使が遣わしたんだ。私を、私たち皆を救うために。そうだろう？
+[choice]引き受ける。[newtalk start=squid_yes_begin break=squid_yes_end]
+[choice]断る。[newtalk start=squid_no_begin break=squid_no_end]
+[title=squid_0_end]
+[title=squid_yes_begin]
+凯尔德拉丝: 君は聖人だ。みんなが覚えておくべき犠牲者だ。次の洪水のとき、私の罪は洗い流される。[event=0]
+[title=squid_yes_end]
+[title=squid_no_begin]
+凯尔德拉丝: いや……そんなはずはない。あの声は予言していた。ずっと聞いてきた声が私に嘘をつくわけがない。どうか……[event=1]
+[title=squid_no_end]
+[title=squid_1_begin]
+凯尔德拉丝: [question=89]巨獣の腹に長くいると、体より先に頭がおかしくなる。私に用か？
+[choice]何でもない。[newtalk start=squid_yes1_begin break=squid_yes1_end]
+[choice]そろそろ行くよ。[newtalk start=squid_no1_begin break=squid_no1_end]
+[title=squid_1_end]
+[title=squid_yes1_begin]
+凯尔德拉丝: そうか……それならいい。よく聞け。巨獣の低く長いうなりが聞こえたら、すぐ隠れろ。洪水は目の前だ。
+[title=squid_yes1_end]
+[title=squid_no1_begin]
+凯尔德拉丝: よく分かったよ……お前もあいつらと変わらない。道理で当時ひとり残らず飲まれたわけだ。
+凯尔德拉丝: 大きな魚は小さな魚を食う。私たちの世界も食われた。今はあの大きな魚<i>そのものが</i>私たちの世界だ。
+凯尔德拉丝: ふん。失せろ。自分の夢に帰れ。私のことを思い出すたび、嫉妬だけ残ればいい。
+[title=squid_no1_end]
+[title=pillar_0_begin]
+巨大な石柱がぐらぐら揺れている。不安定で、少し押せば倒れそうだ。
+[question=88]石柱を押し倒してみる？
+[choice]押す……[newtalk start=pillar_yes_begin break=pillar_yes_end]
+[choice]押さない……[newtalk start=pillar_no_begin break=pillar_no_end]
+[title=pillar_0_end]
+[title=pillar_yes_begin]
+石柱を力いっぱい押した。[event=2]
+[title=pillar_yes_end]
+[title=pillar_no_begin]
+石柱には触れなかった。
+[title=pillar_no_end]
+[title=squid_crazy_begin]
+凯尔德拉丝: やめろ！ お前の愚かな行いで、予定より早く目を覚ましてしまう！ 洪水で二人ともおしまいだ！
+[title=squid_crazy_end]
+[title=squid_crazy1_begin]
+凯尔德拉丝: 黙って……行かないで……何もかも消えた……あの声が……声が……止めてくれ……
+[title=squid_crazy1_end]

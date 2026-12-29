@@ -1,0 +1,160 @@
+7_Dream_Mall_Dialogue
+メモ：
+- ゴギが物まねをするくだりを残すか未定。エレベーターの扉が開いた途端に逃げ出すのはどうだろう？
+ゴギ登場
+[title=Gogi_0_begin]
+"高吉": へへっ。
+[title=Gogi_0_end]
+エレベーター
+[title=elevator_0_begin]
+操作盤に矢印型のボタンがある。
+[question=0]ボタンを押す？
+[choice]押す。[newtalk start=answer_elevator_yes_begin break=answer_elevator_yes_end]
+[choice]押さない。[newtalk start=answer_elevator_no_begin break=answer_elevator_no_end]
+[title=elevator_0_end]
+エレベーター：押さない
+[title=answer_elevator_no_begin]
+ボタンは押さないことにした。永遠がここで待っている。
+[title=answer_elevator_no_end]
+エレベーター：押す
+[title=answer_elevator_yes_begin]
+見えるボタンを押した。エレベーターが動き出す。[event=0]
+[title=answer_elevator_yes_end]
+館内アナウンス
+[title=directory_begin]
+「HEAVEN'S PLAZAショッピングセンターへようこそ。」
+「間もなく閉店のお時間です。お買い物をお済ませのうえ、お早めにご退店ください。」
+「本日はご来店いただき、ありがとうございました。」
+[title=directory_end]
+食品店：閉店
+[title=food_locked_begin]
+閉まったシャッターの向こうに<color=#e0d33f><b>焼きたてのプレッツェル</b></color>が置いてある。
+残念ながら手が届かない。すごくおいしそうだ。
+[title=food_locked_end]
+おもちゃ屋：閉店
+[title=toy_locked_begin]
+閉まったシャッター越しに、カウンターの上に何か<color=#e0d33f><b>おもちゃ</b></color>が見える。
+ここからじゃとても取れそうにない。諦めよう。
+[title=toy_locked_end]
+鍵屋：閉店
+[title=key_locked_begin]
+店のカウンターに何か<color=#e0d33f><b>光るもの</b></color>が置いてある。
+中に入って取れればいいのだけれど……
+[title=key_locked_end]
+施錠された入口
+[title=gate_main_locked_begin]
+シャッターが下り、この区画への道をふさいでいる。持ち上げることはできない。
+下のほうに小さな鍵穴がある。鍵はきっと近くのどこかだ。
+[title=gate_main_locked_end]
+鍵の部屋
+[title=key_begin]
+カウンターに<color=#e0d33f><b>小さな鍵</b></color>がある。札には「デパート入口」。鍵をしまった。
+[title=key_end]
+入口を解錠
+[title=gate_main_unlocked_begin]
+錆びついた鍵を使い、重い金属シャッターを持ち上げた。
+[title=gate_main_unlocked_end]
+奥の迷子
+[title=door_0_begin]
+試着室から子どもの泣き声がする。
+[question=2]ノックする？
+[choice]ノックする。[newtalk start=door_yes_begin break=door_yes_end]
+[choice]やめておく。[newtalk start=door_no_begin break=door_no_end]
+[title=door_0_end]
+ノックしない
+[title=door_no_begin]
+試着室の前から離れた。
+[title=door_no_end]
+ノックする
+[title=door_yes_begin]
+試着室の扉をノックした。[event=1]
+孩子: こ、こんにちは？ 外にいるのは誰？ ママ？
+孩子: [question=3]あ、あっちいって！
+[choice]どうしたの？[newtalk start=kid_0_begin break=kid_0_end]
+[choice]分かった。[newtalk start=kid_no_begin break=kid_no_end]
+[title=door_yes_end]
+子どもとの会話：終了
+[title=kid_no_begin]
+孩子: ほっといて！[event=2]
+[title=kid_no_end]
+子どもとの会話：選択肢1
+[title=kid_0_begin]
+孩子: 分かんない……。ママと新しい服を着に来たのに、みんないなくなっちゃった。
+孩子: [question=4]外には誰もいないし、出るのが怖くて、ここに鍵をかけたの。おうちに帰りたい！
+[choice]何かできることはある？[newtalk start=kid_1_begin break=kid_1_end]
+[choice]元気でね。[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_0_end]
+子どもとの会話：選択肢1-1
+[title=kid_1_begin]
+孩子: あ、あのね……さっきおもちゃ屋さんですっごくかわいい<color=#e0d33f><b>テディベア</b></color>を買ったんだけど、置いてきちゃった。
+孩子: [question=5]あの子が一緒なら、ちょっとは怖くないと思う。探してきてくれない？
+[choice]もちろん。[newtalk start=kid_1_okay_begin break=kid_1_okay_end]
+[choice]時間がないんだ。[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_1_end]
+子どもとの会話：1-1を承諾
+[title=kid_1_okay_begin]
+孩子: 早くしてね。怖いよ……[event=3]
+[title=kid_1_okay_end]
+テディベア
+[title=bear_begin]
+<color=#e0d33f><b>クマのぬいぐるみ</b></color>がある。何も見ていないような、ぼうっとした顔だ。
+ぬいぐるみをしまった。
+[title=bear_end]
+子どもにクマを渡す
+[title=kid_bear_begin]
+孩子: なくしたクマさん、見つけたの？ ありがとう……そこに置いといて。[event=9][newtalk start=kid_pretzel_begin break=kid_pretzel_end]
+[title=kid_bear_end]
+[title=kid_pretzel_begin]
+孩子: まだ怖いよ……それに、おなかもすいてきちゃった。
+孩子: ママが大好きなお店で<color=#e0d33f><b>プレッツェル</b></color>を買ってくれたんだけど、置いてきちゃったの。
+孩子: [question=6]取ってきてくれる？
+[choice]うん。[newtalk start=kid_bear_okay_begin break=kid_bear_okay_end]
+[choice]もう行かなくちゃ。[newtalk start=kid_no1_begin break=kid_no1_end]
+[title=kid_pretzel_end]
+[title=kid_no1_begin]
+孩子: ほっといて！[event=6]
+[title=kid_no1_end]
+子どものプレッツェル：承諾
+[title=kid_bear_okay_begin]
+孩子: あ、ありがとう……おなかすいた。[event=4]
+[title=kid_bear_okay_end]
+食品店：プレッツェル
+[title=food_begin]
+<color=#e0d33f><b>焼きたてのプレッツェル</b></color>だ。温かく、おいしそうに見える。
+プレッツェルをしまった。
+[title=food_end]
+子どもに食べ物を渡す
+[title=kid_food_begin]
+孩子: <color=#e0d33f><b>プレッツェル</b></color>を持ってきてくれたんだ！ ここまでいい匂いがする……おなかすいた。[event=10]
+孩子: いろいろしてくれたおかげで、ずっと楽になった。ありがとう。もう大丈夫だと思う。
+孩子: もう、ここから出られるよ。
+孩子: [speed=10]あなたもね。[/speed][event=5]
+[title=kid_food_end]
+隠しエリア
+[title=switch_art_begin]
+[question=7]あれ。変わったスイッチがある。引く？
+[choice]引く。[newtalk start=switch_art_yes_begin break=switch_art_yes_end]
+[choice]やめておく。[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_art_end]
+[title=switch_art_yes_begin]
+ためらいながら、スイッチを引いた。[event=7]
+遠くでシャッターの上がる音がした……
+[title=switch_art_yes_end]
+[title=switch_no_begin]
+スイッチから離れた。
+[title=switch_no_end]
+[title=switch_game_begin]
+[question=7]あれ。変わったスイッチがある。引く？
+[choice]引く。[newtalk start=switch_game_yes_begin break=switch_game_yes_end]
+[choice]やめておく。[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_game_end]
+[title=switch_game_yes_begin]
+ためらいながら、スイッチを引いた。[event=8]
+遠くでシャッターの上がる音がした……
+[title=switch_game_yes_end]
+[title=pizza_begin]
+なんとも変わったトッピングだ……
+[title=pizza_end]
+[title=arcade_list_begin]
+ゲーム制作：<color=#0aff70><b>@sodaraptor_dev</b></color>\n\n2021年10月 - <b>Hypnagogia: Boundless Dreams</b>\n2021年10月 - <b>WOLFGUN</b>\n2021年2月 - <b>Pathogen-X Demo</b>\n2020年11月 - <b>Hypnagogia</b>\n2020年10月 - <b>Descension</b>\n2020年4月 - <b>MechEvolve VR</b>\n2019年11月 - <b>Infectoid</b>\n2019年8月 - <b>Artifact 51 VR</b>\n2018年12月 - <b>D.M.C.P.</b>\n\n大学での制作:\n\n2014年6月 - <b>Castle Panic</b>\n2013年7月 - <b>Hypervirus</b>
+[title=arcade_list_end]

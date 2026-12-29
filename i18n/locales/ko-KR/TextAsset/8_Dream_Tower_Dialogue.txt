@@ -1,0 +1,206 @@
+8 천국 꿈의 탑
+메모
+- 여기서 고기를 흉내 내는 게 맞을지 모르겠다. 플레이어가 다가오면 허둥지둥 달아나게 할까?
+- 큰 틀은 거대한(?) 탑들 꼭대기로 올라가는 것
+- 탑 아래에 두건 쓴 악마 같은 생물. 대화는 우울하고 가라앉은 느낌.
+- 일정 높이까지 올라가면 문지기 같은 생물. 대화는 긍정적이고 힘을 북돋는 쪽.
+- 배경의 바다에는 지난 꿈의 조각들이 떠다닌다.
+- 마지막 탑 위에 날개 달린 거대한 문지기가 서 있다. 그 앞에 마지막 꿈의 수정 조각.
+- 정해진 높이에서 분위기, 음악, 환경음이 바뀐다.
+- 높이 올라갈수록 리스폰 지점도 옮겨 간다.
+- 너무 설교하는 것 같나??
+악마 고블린
+고블린 1
+[title=reject_1_begin]
+弃民: 우린 버려졌다. <color=#8a2727><b>버림받은 이들</b></color>이지. 네 앞에 있는 우리는 하나같이 언제든 버려질 운명을 타고났어.
+弃民: 너도 이 쓰레기 더미에 던져졌나 보군.
+弃民: 여기 있는 건 낡은 기억뿐이야. 진작 잊힌 꿈의 조각뿐이지. [event=4]
+弃民: 저 멀리서 누군가가 널 기다린다. 지금 가. 아니면 우리 중 하나가 될 테니.
+[title=reject_1_end]
+고블린 2
+[title=reject_2_begin]
+弃民: 눈앞에 끝없이 펼쳐져 뭐든 가능한 것 같은데, 전부 텅 비고 황량하고 아무도 찾질 않아.
+弃民: 우린 더 큰 것을 바랐지. 하지만 이 풍경처럼, 어쩌면 우리 꿈에도 그늘이 너무 짙었던 걸 거야.
+弃民: [question=00]꼭 이래야 했던 건 아니지. 하지만 바꿔 보려 한 자는 한 명도 없었어. 넌 어떻게 생각해?
+[choice]아무 의미 없어.[newtalk start=answer_reject_2_no_begin break=answer_reject_2_no_end]
+[choice]아직 희망이 있어.[newtalk start=answer_reject_2_yes_begin break=answer_reject_2_yes_end]
+[title=reject_2_end]
+고블린 2 · 선택지 1
+[title=answer_reject_2_no_begin]
+弃民: 그래, 차갑고 새까만 공허의 바다일 뿐이야. 우리가 가라앉아 가는 데는 아무 관심도 없지.
+弃民: 원래 이렇게 될 일이었나 봐. 정해진 일이었겠지. 우주는 늘 제멋대로 굴잖아. 이 가엾은 작은 세상에 사는 데서 건진 거라곤 그거 하나야.
+[title=answer_reject_2_no_end]
+고블린 2 · 선택지 2
+[title=answer_reject_2_yes_begin]
+弃民: 이런 곳에서도 그만큼 큰 기대를 품다니. 언젠가 네 말로 힘을 얻는 이가 있을지도 모르지.
+弃民: 아니면 네가 그냥 바보일 수도 있고. 낙관, 열정, 행복… 그런 것들은 이미 오래전에 다 사라졌어.
+[title=answer_reject_2_yes_end]
+고블린 3-1
+[title=reject_3-1_begin]
+弃民: 얼마나 시간이 흘렀는지도 오래전에 잊었어. 그래도 가끔 흐릿한 인영이 곁을 지나가는 게 보여.
+弃民: 여기 앉아 있자면 늘 생각하지. 내가 어쩌다 이 꼴이 됐지? 무슨 선택을 했기에 한 걸음씩 여기까지 온 걸까?
+弃民: 옳다고 믿은 것을 고르고 남은 삶을 계획해 왔지만 헛일이었어. 내 미래가 밝을 가능성은 가여울 정도로 희박하다는 걸 아는데도.
+弃民: 언젠가는 알게 되겠지. 아마 모르겠지만. 누가 알아.
+[title=reject_3-1_end]
+고블린 3
+[title=reject_3_begin]
+弃民: 먹을 것… 조금만 줘… 뭐라도… 아무거나…
+弃民: 쌓이고 쌓인 쓰레기… 덩어리진 오물… 쓸모없는 고물…
+[title=reject_3_end]
+고블린 4
+[title=reject_4_begin]
+弃民: 밤낮으로 이곳에 누워 있어. 눈을 감았다 다시 뜨면 다른 곳에 있기를 바라면서.
+弃民: 땅은 차갑고 딱딱해. 그래도 쉬지 않고 타는 잔해가 등을 데워 주는 건 다행이지.
+[title=reject_4_end]
+고블린 5
+[title=reject_5_begin]
+弃民: 한 번은 세상 모든 것이 다시 놓이는 꿈을 꿨어. 눈에 띄지 않게 자리가 조금씩 달라지더라.
+弃民: 몇 인치, 길어 봤자 몇 피트였을 텐데 다들 더 행복해졌어.
+弃民: 그 꿈이 이루어질 수 있었던 모든 가능성이 끝내 여기로 흘러왔나 봐.
+弃民: 남은 기나긴 삶을 바쳐 다시 그것들을 찾겠어. 너도 그러겠지.
+[title=reject_5_end]
+고블린 6
+[title=reject_6_begin]
+弃民: 얼마나 오래 있었는지도 모르는데 두 번째 탑에는 한 번도 안 가 봤어.
+弃民: 떠나려면 언제든 떠날 수 있어, 누구나. 그런데 한 발씩 뗄 때마다 몸이 더 무겁고 굼떠져.
+弃民: [question=01]가장 가까운 곳도 며칠은 걸려. 그냥 여기서 마저 쉬어야겠어.
+[choice]그게 맞아.[newtalk start=answer_reject_6_no_begin break=answer_reject_6_no_end]
+[choice]한 번 더 해 봐.[newtalk start=answer_reject_6_yes_begin break=answer_reject_6_yes_end]
+[title=reject_6_end]
+고블린 6 · 선택지 1
+[title=answer_reject_6_no_begin]
+弃民: 그래… 쉬면 좋지. 그냥… 앉아서… 여기 그대로. 편하네… 느긋하고.
+[title=answer_reject_6_no_end]
+고블린 6 · 선택지 2
+[title=answer_reject_6_yes_begin]
+弃民: 아니… 잘 모르겠어… 아는 사람들은 다 남고 싶어 하니까 나도 그래야 하나 봐. 좀 더 생각해 볼게.
+[title=answer_reject_6_yes_end]
+고블린 7
+[title=reject_7_begin]
+弃民: 이 세계에 강제로 끌려오기 전에, 눈앞의 모든 것에 눈 감고 살던 날들은 얼마나 행복했는지.
+弃民: 공허에서 영혼 하나를 뽑아 이 살덩이에 욱여넣고 생명을 고기 분쇄기에 던져 넣다니. 얼마나 오만해야 그런 짓을 할 수 있을까.
+弃民: 생각은 멎어 있고 아는 것은 언제나 모자라. 돌아가고 싶어.
+[title=reject_7_end]
+고블린 8
+[title=reject_8_begin]
+弃民: 정말 앞에는 아무것도 없나? 같은 것만 끊임없이 되풀이될 뿐이라고. 말도 안 돼… 안 믿어.
+弃民: 밖에는 더 찾아볼 만한 게 분명 많아야 해. 이게 전부일 수는 없어. 더는 못 견디겠어. 너무 괴로워.
+弃民: [question=02]내가 대체 뭘 잘못했어?
+[choice]전부 잘못했어.[newtalk start=answer_reject_8_no_begin break=answer_reject_8_no_end]
+[choice]계속 버텨 봐.[newtalk start=answer_reject_8_yes_begin break=answer_reject_8_yes_end]
+[title=reject_8_end]
+고블린 8 · 선택지 1
+[title=answer_reject_8_no_begin]
+弃民: 그럴 리가… 난 배운 대로, 겪은 대로 했을 뿐이야…
+弃民: 전부 틀렸다면 나는… 이제 뭘 더 해야 할지 모르겠어. 생각을 좀 해야겠어.
+[title=answer_reject_8_no_end]
+고블린 8 · 선택지 2
+[title=answer_reject_8_yes_begin]
+弃民: 너… 정말 그렇게 생각해? 할 수 있… 그래, 해 볼게. 몇 달, 몇 년, 몇십 년이 걸려도 가고 싶은 곳에 갈 거야.
+弃民: 고… 고마워, 그렇게 말해 줘서.
+[title=answer_reject_8_yes_end]
+큐브 천사
+아래층 문지기
+[title=Gatekeeper_0_begin]
+守门者: 예외가 찾아왔구나. 나는 중개자. 여기까지 오는 그대의 모든 발걸음을 보았다.
+守门者: 아직 그대의 여정은 끝나지 않았다. 앞에는 <color=#e0d33f><b>그대가 스스로 세운 기둥 세 개</b></color>가 솟아 있다.
+守门者: 이 꿈 어딘가에는 오직 그대만을 위한 출구가 있다. 그대를 부르고 있지.
+守门者: [question=0]남겠느냐, 계속 가겠느냐? 선택은 그대에게 달렸다.
+[choice]계속 간다.[newtalk start=answer_cube0_yes_begin break=answer_cube0_yes_end]
+[choice]남는다.[newtalk start=answer_cube0_no_begin break=answer_cube0_no_end]
+[title=Gatekeeper_0_end]
+[title=answer_cube0_yes_begin]
+守门者: 이제 출발해 그대 앞의 <color=#e0d33f><b>세 기둥</b></color>에 오르거라.[event=0]
+[title=answer_cube0_yes_end]
+[title=answer_cube0_no_begin]
+守门者: 그대는 우리와 함께 고난을 견디게 되리라.
+[title=answer_cube0_no_end]
+중간층 문지기
+[title=Gatekeeper_1_begin]
+守门者: 우리도 모두 꿈 여행자였지. 가족의 기억, 물질에 대한 집착, 그리고 하늘 위의 왕국.
+守门者: 그렇게 악몽이 내려왔고 멈추지 않았다. 이제 우리는 지나간 조각을 기워 맞춘 혼돈 속에서 산다.
+守门者: 그대까지 이 곤경에 빠지다니 안타깝구나. 그대가 머물 곳은 여기가 아니다.
+守门者: [question=1]남겠느냐, 계속 가겠느냐? 선택은 그대에게 달렸다.
+[choice]계속 간다.[newtalk start=answer_cube1_yes_begin break=answer_cube1_yes_end]
+[choice]남는다.[newtalk start=answer_cube1_no_begin break=answer_cube1_no_end]
+[title=Gatekeeper_1_end]
+[title=answer_cube1_yes_begin]
+守门者: 우리 중 수많은 이들이 간절히 원해도 얻지 못한 선택이다. 이제 가거라.[event=1]
+[title=answer_cube1_yes_end]
+[title=answer_cube1_no_begin]
+守门者: 그대는 우리와 함께 고난을 견디게 되리라.
+[title=answer_cube1_no_end]
+위층 문지기
+[title=Gatekeeper_2_begin]
+守门者: 큐브를… 밀어라…
+守门者: 마지막을… 맞을 준비를… 하라…
+[title=Gatekeeper_2_end]
+[title=Gatekeeper_3_begin]
+守门者: [question=2]남겠느냐… 아니면 떠나겠느냐…?
+[choice]떠난다.[newtalk start=answer_cube2_yes_begin break=answer_cube2_yes_end]
+[choice]남는다.[newtalk start=answer_cube2_no_begin break=answer_cube2_no_end]
+[title=Gatekeeper_3_end]
+[title=answer_cube2_yes_begin]
+守门者: 그대는… 가거라…
+守门者: 잘… 가라.[event=5]
+[title=answer_cube2_yes_end]
+[title=answer_cube2_no_begin]
+守门者: 고난을… 견뎌라…
+[title=answer_cube2_no_end]
+꼭대기 큐브
+[title=Cube_0_begin]
+[question=3]큐브를 작동시킬까?
+[choice]작동시킨다.[newtalk start=answer_cube3_yes_begin break=answer_cube3_yes_end]
+[choice]그대로 둔다.[newtalk start=answer_cube3_no_begin break=answer_cube3_no_end]
+[title=Cube_0_end]
+[title=answer_cube3_yes_begin]
+큐브를 작동시켰다. 이제 계속 나아갈 수 있다. [event=2]
+[title=answer_cube3_yes_end]
+[title=answer_cube3_no_begin]
+큐브는 작동하지 않는 상태로 남았다.
+[title=answer_cube3_no_end]
+거대한 천사왕
+[title=angel_big_0_begin]
+???: 두려워할 필요는 없다. 꿈 여행자여, 줄곧 너를 기다려 왔노라. 이 꿈속 모든 생명과 지난 세계의 생명들도 너를 기다렸다.
+???: 먼 곳에서 여러 장애를 넘어서 왔음을 안다. 하찮은 것도, 길고 지루한 일도, 더러는 소름 끼치는 일도 겪었겠지. 모두 지나와야 할 길이었다.
+???: 네가 찾던 마지막 것이 이곳에 있다. 시간이 태어날 때부터 여기 있었으니, 네 손에 닿으면 여정은 완성된다.
+???: [question=4]대답을 원한다면 궁금한 것은 무엇이든 풀어 주마.
+[choice]당신은 무엇이죠?[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]저는 무엇을 찾고 있죠?[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]고기는 어디 있어요?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=angel_big_0_end]
+천사 · 선택지 1
+[title=answer_angel_1_begin]
+???: 나는 여러 이름을 지녔다. 관찰자. 조율자. 수호자. 세상을 빚은 예언자.
+???: 오늘까지 일어난 모든 일은 오직 내 뜻에 따라 먼저 정해 둔 과정이었다.
+???: [question=5]너의 행동, 너의 선택, 네 손길이 닿은 생명들이 너를 여기로 이끌었다. 좋든 나쁘든, 모두 운명이었지.
+[choice]저는 무엇을 찾고 있죠?[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]고기는 어디 있어요?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_1_end]
+천사 · 선택지 2
+[title=answer_angel_2_begin]
+???: 너는 공허의 꿈의 수정을 온전한 모습으로 만들고자 한다. 상상할 수도 없이 오랜 시간 그리해 왔다. 수정을 다시 모으는 것이 무엇이든 풀 열쇠다.
+???: [question=6]마지막 조각은 온전하다. 이곳에 온 뒤 한 번도 손대지 않았지. 하지만 찾는 이가 너 하나는 아니다.
+[choice]당신은 무엇이죠?[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]고기는 어디 있어요?[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_2_end]
+천사 · 선택지 3
+[title=answer_angel_3_begin]
+???: 꿈의 수호자는 살아 있다. 그 육신이 깊은 잠에 빠진 지는 오래되었다. 무엇으로도 이 잠에서 깨울 수 없다.
+???: 그리하여 악몽을 막는 그의 힘이 크게 쇠했다. 이 세계가 무너져 어둠에 빠지기 전에 그를 구해야 한다.
+???: [question=7]남은 시간이 적다, 꿈 여행자여. 수정이 하나로 합쳐지지 못한 채 시간이 흐를수록 악몽은 끔찍해지리라.
+[choice]당신은 무엇이죠?[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]저는 무엇을 찾고 있죠?[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_3_end]
+천사 · 선택지 4
+[title=answer_angel_4_begin]
+???: 잘 듣거라, 꿈 여행자여. 마지막 여정을 떠날 때, 오면서 네가 기울인 모든 노력을 기억하거라.
+???: 너 없이는 이 세계들이 뒤틀리고 무너져 되돌릴 수 없는 끔찍한 환상이 될 것이다. 너는 자물쇠, 조각은 열쇠다.
+???: 나는 이제 가야 한다. 마지막 퍼즐 조각이 너를 기다린다. 빛이 가는 길을 비춰 줄 것이다.
+???: 이것이 네게 남기는 마지막 말이다. 다른 삶, 다른 꿈에서 다시 만나자.
+???: 안녕히.
+[title=answer_angel_4_end]

@@ -1,0 +1,176 @@
+Main Hub Dialogue
+MAIN HUB 00
+HYPNO INTRO
+[title=hypno_0_intro_begin]
+???: Хм… Вот это сон тебе попался. Занятно. Какая… неожиданная встреча.[event=1]
+???: Добро пожаловать на Перекрёсток снов. Здесь сходится всё, что тебе знакомо. Хотя… знакомого тебе пока маловато.
+???: У нас тут небольшая неурядица. Разберёшься, что к чему, и, глядишь, сможешь помочь.
+Hypno: Ах, я же не представилась. Меня зовут <color=#b642f5><b>Гипно</b></color>, я здешняя <i>хранительница</i>.
+Hypno: [question=0]Спрашивай, если есть вопросы. Если нет, продолжим.
+[choice]Где я?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]Что случилось?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]Вопросов больше нет.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_0_intro_end]
+HYPNO CHOICE 1 WHERE
+[title=hypno_choice_1_begin]
+Hypno: На <color=#fffc36><b>Перекрёстке снов</b></color>, разумеется. Как он появился, тебя пока не касается. Зато бывать здесь будешь часто.
+Hypno: [question=1]Представь, что из каждого мира тянется туннель, а все они сходятся у тебя под ногами. Чтобы попасть в другой мир, надо пройти через Перекрёсток.
+[choice]Что случилось?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]Вопросов больше нет.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_1_end]
+[title=hypno_choice_2_begin]
+Hypno: [question=2]С драгоценным <color=#42f5e6><b>кристаллом снов</b></color> вышла неприятность… Он раскололся. Осколки разлетелись по закоулкам сознания. Без него здесь всё пошло наперекосяк.
+[choice]Кристалл… снов?[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]Где я?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]Вопросов больше нет.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_end]
+HYPNO CHOICE 2-1 CRYSTAL
+[title=hypno_choice_2_1_begin]
+Hypno: Гляди, он висит прямо над нами. <color=#42f5e6><b>Кристалл снов</b></color> бьётся, как сердце. В нём всё, что ты когда-либо воображал, и даже то, чего пока не успел.
+Hypno: [question=3]Пока он цел, он удерживает в порядке и сознание, и подсознание. Расколется, и всё разрастается само по себе, без удержу.
+[choice]А осколки?[newtalk start=hypno_choice_2_2_begin break=hypno_choice_2_2_end]
+[choice]Где я?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]Вопросов больше нет.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_1_end]
+HYPNO CHOICE 2-2 REMNANTS
+[title=hypno_choice_2_2_begin]
+Hypno: Именно… С твоей помощью мы вернём осколки <color=#42f5e6><b>кристалла снов</b></color> на Перекрёсток и восстановим <i>равновесие</i>.
+Hypno: [question=4]Пройди через порталы и отыщи осколки в разных снах. Это я тебе и поручаю.
+[choice]Можешь повторить?[newtalk start=hypno_choice_2_3_begin break=hypno_choice_2_3_end]
+[choice]Где я?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]Вот теперь можно идти.[newtalk start=hypno_choice_33_begin break=hypno_choice_33_end]
+[title=hypno_choice_2_2_end]
+HYPNO CHOICE 2-3 REPEAT
+[title=hypno_choice_2_3_begin]
+Hypno: А? Задумался? Повторить-то можно, только это место долго не протянет. Слушай…
+Hypno: [question=5]С драгоценным <color=#42f5e6><b>кристаллом снов</b></color> вышла неприятность… Он раскололся. Осколки разлетелись по закоулкам сознания. Без него здесь всё пошло наперекосяк.
+[choice]Кристалл… снов?[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]Где я?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]Вопросов больше нет.[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_3_end]
+HYPNO CHOICE 3 PASS
+[title=hypno_choice_3_begin]
+Hypno: Хорошо, хорошо. Никому не охота тут задерживаться. Столько мест впереди, столько встреч. И кое-что… нужно принести мне.
+Hypno: Ещё кое-что. Хватит тех снов, на которые я укажу. Но в углах, куда не достаёт свет… <color=#fffc36><b>прячутся</b></color> и другие.
+Hypno: Так что не теряй любопытство <i>раньше времени</i>. Ступай. Мы смотрим…[event=0]
+[title=hypno_choice_3_end]
+[title=hypno_choice_33_begin]
+Hypno: Ни минуты зря? Отлично. Быстро учишься. Надеюсь, в дороге этот пыл не угаснет…[event=2]
+Hypno: Ещё кое-что. Хватит тех снов, на которые я укажу. Но в углах, куда не достаёт свет… <color=#fffc36><b>прячутся</b></color> и другие.
+Hypno: Так что не теряй любопытство <i>раньше времени</i>. Ступай. Мы смотрим…[event=0]
+[title=hypno_choice_33_end]
+HYPNO CHOICE 3 PASS AGAIN
+[title=hypno_choice_3_1_begin]
+Hypno: Прекрасно. Найдёшь осколок, сразу возвращайся. Каждую секунду мир слабеет.
+[title=hypno_choice_3_1_end]
+HYPNO TALK AGAIN
+[title=hypno_0_repeat_begin]
+Hypno: [question=6]Хм? Остались вопросы? Мне уже не терпится отправить тебя в путь.
+[choice]Где я?[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]Что случилось?[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]Нет, всё.[newtalk start=hypno_choice_3_1_begin break=hypno_choice_3_1_end]
+[title=hypno_0_repeat_end]
+----------------
+[title=hypno_choice_no_begin]
+Hypno: Ай, память моя. С возрастом запамятовала, что твоё время здесь ограничено. Осторожнее в пути…
+[title=hypno_choice_no_end]
+MAIN HUB 02
+[title=hypno_mist_begin]
+Hypno: Первый осколок у тебя? Неплохо… Прекрасно. Я не ошиблась в тебе.
+Hypno: А ведь ты, наверное, и не успел задуматься, куда угодил. Как и вся здешняя братия: приходят и остаются.
+Hypno: [question=7]Кстати, как тебе те, кого ты повстречал?
+[choice]Довольно дружелюбные.[newtalk start=hypno_mist_choice0_begin break=hypno_mist_choice0_end]
+[choice]Действуют на нервы.[newtalk start=hypno_mist_choice1_begin break=hypno_mist_choice1_end]
+[choice]Лезут не в своё дело.[newtalk start=hypno_mist_choice2_begin break=hypno_mist_choice2_end]
+[choice]Мне пора.[newtalk start=hypno_choice_no_begin break=hypno_choice_no_end]
+[title=hypno_mist_end]
+[title=hypno_mist_choice0_begin]
+Hypno: Хм, <b>дружелюбные</b>? Существа простые, и слово к ним ты подобрал простое. А вот точное ли…
+Hypno: Кое-кто посмеялся бы над твоей наивностью. На пакости они куда проворнее, чем на добрые дела.
+Hypno: Ты вот помогаешь мне собрать осколки. Это по-доброму. Или… я тоже поспешила с выводами?
+Hypno: Ладно, в дороге держи ухо востро. Я присмотрю за тобой.
+[title=hypno_mist_choice0_end]
+[title=hypno_mist_choice1_begin]
+Hypno: <b>Действуют на нервы?</b> Ха, в смелости тебе не откажешь. Ну, им и правда нет дела до того, что вокруг, да и обходительностью не блещут. Заслужили.
+Hypno: Прости, я отвлеклась. Полагаю, у тебя на этот счёт давно есть своё мнение.
+Hypno: Долго ломать над этим голову ни к чему… Впрочем, так мне сказали другие.
+Hypno: Ладно, в дороге держи ухо востро. Я присмотрю за тобой.
+[title=hypno_mist_choice1_end]
+[title=hypno_mist_choice2_begin]
+Hypno: По-твоему, <b>лезут не в своё дело</b>? Любопытно. А мне кажется, каждый из них рад, когда его оставляют в покое.
+Hypno: А стоит отвернуться, и уже сами поучают соседей. Каждый лезет к каждому, покоя нет никому. Глупость какая.
+Hypno: Хочешь поступить умно, не давай чужим разговорам решать за тебя. Впрочем, это тоже чужой совет.
+Hypno: Ладно, в дороге держи ухо востро. Я присмотрю за тобой.
+[title=hypno_mist_choice2_end]
+MAIN HUB 03
+[title=hypno_bamboo_begin]
+Hypno: Второй уже здесь? Шустро. А вытерпеть всё, что было в том сне, куда труднее.
+Hypno: Если бы я не застряла на этом так называемом Перекрёстке снов, тоже могла бы помочь. Смотри, от него осталась пустая скорлупа, тронь и рассыплется…
+Hypno: Перекрёсток слабеет. И я вместе с ним. Замешкаешься, останется одна пустота. Даже сниться будет нечему. Поторопись.
+Hypno: Ладно, в дороге держи ухо востро. Я присмотрю за тобой.
+[title=hypno_bamboo_end]
+MAIN HUB 05
+[title=hypno_space_begin]
+Hypno: Уже вернулся? Я всё время наблюдала. Половина пути позади, прекрасно.
+Hypno: Сон исчезает в мгновение ока. Но всякий раз, когда ты покидаешь один сон ради другого, частица тебя там остаётся. И ещё, будь начеку…
+Hypno: [question=8]У многих припасено второе лицо. Доверию везде знают цену. Кому веришь ты?
+[choice]Тебе.[newtalk start=hypno_space_choice0_begin break=hypno_space_choice0_end]
+[choice]Гоги.[newtalk start=hypno_space_choice1_begin break=hypno_space_choice1_end]
+[choice]Себе.[newtalk start=hypno_space_choice2_begin break=hypno_space_choice2_end]
+[choice]Никому.[newtalk start=hypno_space_choice3_begin break=hypno_space_choice3_end]
+[title=hypno_space_end]
+[title=hypno_space_choice0_begin]
+Hypno: <b>Мне?</b> Польщена. Но давно ли мы знакомы, чтобы ты доверил мне свою жизнь?
+Hypno: Впрочем, неудивительно. Я где ни появлюсь, всюду нравлюсь. Кто же не захочет подружиться с той, с кем опаснее всего ссориться?
+Hypno: На сегодня хватит. Будь начеку, а я присмотрю за тобой.
+[title=hypno_space_choice0_end]
+[title=hypno_space_choice1_begin]
+Hypno: <b>Гоги?</b> Когда был нужнее всего, он взял и исчез. Ты всё ещё веришь такому хранителю?
+Hypno: Он небрежен и от ответственности увиливает. Не принимай его слов за чистую монету. Хотя… тебе решать, кому верить.
+Hypno: На сегодня хватит. Будь начеку, а я присмотрю за тобой.
+[title=hypno_space_choice1_end]
+[title=hypno_space_choice2_begin]
+Hypno: Только <b>себе</b>? Так можно далеко зайти. Только на некоторых тропах поздно жалеть, как только на них ступишь.
+Hypno: Запомни: загонишь себя в тупик, и выбираться тоже придётся самому.
+Hypno: На сегодня хватит. Будь начеку, а я присмотрю за тобой.
+[title=hypno_space_choice2_end]
+[title=hypno_space_choice3_begin]
+Hypno: Смотришь в корень. А так ли умно никому не верить? Да, никто тебя не разочарует. Но если оставить всех за дверью…
+Hypno: …рано или поздно попадёшь в беду, с которой одному не справиться. Тогда смотри, кому доверяешь прикрыть спину.
+Hypno: На сегодня хватит. Будь начеку, а я присмотрю за тобой.
+[title=hypno_space_choice3_end]
+MAIN HUB 06
+[title=hypno_mansion_begin]
+Hypno: Чувствуешь? Какая сильная дрожь… <color=#42f5e6><b>Осколки</b></color> постепенно возвращают кристаллу силу.
+Hypno: [question=9]Пока кристалл не собран, сны всё зыбче. То, что ты увидишь дальше, наверняка будет страшнее.
+[choice]Мне немного страшно.[newtalk start=hypno_mansion_afraid_begin break=hypno_mansion_afraid_end]
+[choice]Справлюсь.[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[choice]Славная шляпа.[newtalk start=hypno_mansion_hat_begin break=hypno_mansion_hat_end]
+[title=hypno_mansion_end]
+[title=hypno_mansion_afraid_begin]
+Hypno: Бояться естественно. Чем глубже во сны, тем страшнее. Дойдёшь ли до конца, зависит от того, хватит ли духу идти дальше…[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[title=hypno_mansion_afraid_end]
+[title=hypno_mansion_hat_begin]
+Hypno: Спасибо. Сейчас-то ещё шляпы разглядывать?… Вот как раз кстати: не отвлекайся.[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[title=hypno_mansion_hat_end]
+[title=hypno_mansion0_begin]
+Hypno: Дальше одной храбрости мало. Скоро узнаем, надолго ли тебя хватит и сможешь ли ты, стиснув зубы, пройти до конца.
+Hypno: Хотя среди снов ещё <color=#fffc36><b>прячутся</b></color> несколько мест, где не всё вышло из-под контроля.
+Hypno: Удачи…
+[title=hypno_mansion0_end]
+MAIN HUB 08
+[title=hypno_tower_begin]
+Hypno: Час близится. <color=#42f5e6><b>Кристалл</b></color> вот-вот станет целым, и это видение перед сном кончится. Сила вернётся… благодаря тебе.
+Hypno: Не ожидала, что ты продержишься так долго. Молодец. Остался последний отрезок. Помни…
+Hypno: Эти ничтожества хотят прибрать сны к рукам. Чего только они не выдумают, чтобы тебя обмануть. Не вздумай им поверить.
+Hypno: Когда придёт час, взгляни на себя без прикрас. Одолей слабость, прими искупление и встреть конец.
+[title=hypno_tower_end]
+[title=guide_0_begin]
+???: Ого, ты прошёл <b>всю игру</b>? Ну, хотя бы основные уровни. В любом случае добро пожаловать в <i>зал выбора снов!</i>
+???: Тут можно не только вернуться в любой основной мир, но и узнать, как его делали!
+???: Если по пути пропустишь <color=#fffc36><b>тайные уровни</b></color> и другие интересности, сейчас самое время наверстать. Круто, да?
+???: Ах, чуть не забыл! Босс шепнул мне по секрету, что тут зарыта ещё одна <b>тайна</b>…
+???: <i>(Это не я тебе сказал, ясно?)</i>
+
+Приятной игры!
+[title=guide_0_end]

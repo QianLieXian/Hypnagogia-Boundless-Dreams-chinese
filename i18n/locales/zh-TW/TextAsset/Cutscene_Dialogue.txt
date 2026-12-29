@@ -1,0 +1,115 @@
+CUTSCENE DIALOGUE HYPNAGOGIA 2
+Angel intro
+[title=angel_0_begin]
+你終於來了。
+[title=angel_0_end]
+[title=angel_1_begin]
+我們等了好久。
+[title=angel_1_end]
+[title=angel_2_begin]
+還得請你再等一下。
+[title=angel_2_end]
+[title=angel_3_begin]
+我們比你想像中更需要你。
+[title=angel_3_end]
+[title=angel_4_begin]
+你只要做一件事——
+[title=angel_4_end]
+[title=angel_5_begin]
+<b>入夢。</b>
+[title=angel_5_end]
+Cutscene hub intro
+[title=avatar_0_begin]
+喔？有客人來了……
+[title=avatar_0_end]
+Cutscene Gogi Outro
+[title=demon_0_begin]
+[jitter=5 angle=0]你還真成了我的眼中釘。[/jitter]
+[title=demon_0_end]
+[title=demon_1_begin]
+[jitter=5 angle=0]你永遠別想再踏進夢境之地。[/jitter]
+[title=demon_1_end]
+Cutscene Final part 0
+[title=hypno_00_begin]
+沒你的戲了。滾開。
+[title=hypno_00_end]
+[title=hypno_0_begin]
+夢境之地的力量……終於歸我了。
+[title=hypno_0_end]
+[title=hypno_1_begin]
+什麼？！這是什麼？！
+[title=hypno_1_end]
+[title=hypno_2_begin]
+這……不可能！你明明被封印了！
+[title=hypno_2_end]
+[title=gogi_0_begin]
+你的腐化之力永遠碰不了夢境水晶。
+[title=gogi_0_end]
+[title=hypno_3_begin]
+哈哈哈……蠢貨。拖得再久，也改變不了結局。
+[title=hypno_3_end]
+[title=hypno_33_begin]
+現在……你們都得[jitter=4 angle=0]死。[/jitter]
+[title=hypno_33_end]
+Cutscene Final part 1
+[title=hypno_4_begin]
+我早該把你徹底碾碎。
+[title=hypno_4_end]
+[title=hypno_5_begin]
+等收拾了你，我就讓夢魘吞掉整片夢境之地。
+[title=hypno_5_end]
+[title=mimic_0_begin]
+嘻嘻！把你們困在這裡簡單得很！這下你們兩個都得——
+[title=mimic_0_end]
+[title=hypno_6_begin]
+<b>你……！</b>
+[title=hypno_6_end]
+[title=hypno_7_begin]
+沒用的廢物！我叫你把碎片帶來給我！
+[title=hypno_7_end]
+[title=mimic_1_begin]
+可、可是……我以為您說，只要——
+[title=mimic_1_end]
+[title=hypno_77_begin]
+<b>蠢貨。</b>
+[title=hypno_77_end]
+[title=hypno_8_begin]
+你真讓我失望，一無是處的模仿者！
+[title=hypno_8_end]
+[title=mimic_2_begin]
+等、等等——不！
+[title=mimic_2_end]
+[title=gogi_1_begin]
+你把這叫作天堂？！
+[title=gogi_1_end]
+[title=gogi_11_begin]
+夢境是神聖的，你根本不配存在於此——
+[title=gogi_11_end]
+[title=hypno_9_begin]
+<i>你說什麼？</i>我不配存在？ \n你根本不懂什麼叫存在。
+[title=hypno_9_end]
+[title=hypno_98_begin]
+難道不是<i>我</i>讓逐夢者找到意義？ \n一個<i>目標</i>？一條通往終點的路？
+[title=hypno_98_end]
+[title=hypno_99_begin]
+我就是這個可悲世界迫切需要的平衡……
+[title=hypno_99_end]
+[title=hypno_10_begin]
+……現在，我就讓你們看看，我有多配<i>存在於此</i>。
+[title=hypno_10_end]
+Cutscene Final part 2
+[title=hypno_11_begin]
+可悲的蠢貨。到死都還這個德性。 \n拼了命護著你們這群生物稱為<i>夢</i>的可悲玩意。
+[title=hypno_11_end]
+[title=hypno_12_begin]
+現在……你的靈魂要永遠困在我的世界裡了。
+[title=hypno_12_end]
+[title=hypno_13_begin]
+不……我永遠不會被消滅。 \n你們永遠也毀不了夢魘。
+[title=hypno_13_end]
+[title=gogi_2_begin]
+別難過，沉眠者。
+[title=gogi_2_end]
+[title=gogi_3_begin]
+我會……永遠守著你……
+[title=gogi_3_end]

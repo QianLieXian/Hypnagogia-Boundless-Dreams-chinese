@@ -1,0 +1,160 @@
+7_Dream_Mall_Dialogue
+Примечания:
+- Не уверен, сохранять ли сцену с двойником Гоги. Может, сделать так, что он в страхе убежит, едва откроется лифт?
+Появление Гоги
+[title=Gogi_0_begin]
+"高吉": Хе-хе.
+[title=Gogi_0_end]
+Лифт
+[title=elevator_0_begin]
+На панели кнопка в форме стрелки.
+[question=0]Нажать кнопку?
+[choice]Да.[newtalk start=answer_elevator_yes_begin break=answer_elevator_yes_end]
+[choice]Нет.[newtalk start=answer_elevator_no_begin break=answer_elevator_no_end]
+[title=elevator_0_end]
+Лифт, ответ «нет»
+[title=answer_elevator_no_begin]
+Ты не нажимаешь кнопку. Здесь ждёт вечность.
+[title=answer_elevator_no_end]
+Лифт, ответ «да»
+[title=answer_elevator_yes_begin]
+Ты нажимаешь единственную видимую кнопку. Лифт приходит в движение.[event=0]
+[title=answer_elevator_yes_end]
+Объявление
+[title=directory_begin]
+«Добро пожаловать в торговый центр HEAVEN'S PLAZA».
+«Торговый центр скоро закрывается. Пожалуйста, завершайте покупки и направляйтесь к выходу».
+«Спасибо, что посетили нас сегодня».
+[title=directory_end]
+Продуктовый магазин, закрыто
+[title=food_locked_begin]
+За опущенной решёткой лежит <color=#e0d33f><b>свежий крендель</b></color>.
+Жаль, не дотянуться. На вид очень вкусный.
+[title=food_locked_end]
+Магазин игрушек, закрыто
+[title=toy_locked_begin]
+Сквозь решётку видно, что на прилавке какая-то <color=#e0d33f><b>игрушка</b></color>.
+Отсюда её никак не взять. Оставим.
+[title=toy_locked_end]
+Мастерская ключей, закрыто
+[title=key_locked_begin]
+На прилавке <color=#e0d33f><b>что-то блестит</b></color>.
+Вот бы зайти и взять…
+[title=key_locked_end]
+Запертые ворота
+[title=gate_main_locked_begin]
+Опущенная решётка преграждает путь в эту часть комплекса. Поднять её не получается.
+Внизу крошечная скважина. Ключ должен быть где-то рядом.
+[title=gate_main_locked_end]
+Комната с ключом
+[title=key_begin]
+На прилавке лежит <color=#e0d33f><b>маленький ключ</b></color>. На бирке написано «Ворота универмага». Ты забираешь его.
+[title=key_end]
+Ворота отперты
+[title=gate_main_unlocked_begin]
+Ржавым ключом ты отпираешь и поднимаешь тяжёлую металлическую решётку.
+[title=gate_main_unlocked_end]
+Потерявшийся ребёнок в подсобке
+[title=door_0_begin]
+Из примерочной доносится детский плач.
+[question=2]Постучать?
+[choice]Да.[newtalk start=door_yes_begin break=door_yes_end]
+[choice]Нет.[newtalk start=door_no_begin break=door_no_end]
+[title=door_0_end]
+Стук в дверь, ответ «нет»
+[title=door_no_begin]
+Ты отходишь от двери примерочной.
+[title=door_no_end]
+Стук в дверь, ответ «да»
+[title=door_yes_begin]
+Ты стучишь в дверцу кабинки.[event=1]
+孩子: П-привет? Кто там? Мама?
+孩子: [question=3]У-уходи!
+[choice]Что случилось?[newtalk start=kid_0_begin break=kid_0_end]
+[choice]Ладно.[newtalk start=kid_no_begin break=kid_no_end]
+[title=door_yes_end]
+Разговор с ребёнком, конец ветки
+[title=kid_no_begin]
+孩子: Оставь меня![event=2]
+[title=kid_no_end]
+Разговор с ребёнком, вариант 1
+[title=kid_0_begin]
+孩子: Не знаю… Мы с мамой примеряли новые вещи, а потом все пропали.
+孩子: [question=4]Вокруг никого, выйти было страшно, и я тут заперся. Хочу домой!
+[choice]Чем я могу помочь?[newtalk start=kid_1_begin break=kid_1_end]
+[choice]Удачи.[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_0_end]
+Разговор с ребёнком, вариант 1-1
+[title=kid_1_begin]
+孩子: Ну… Там в магазине игрушек остался очень милый <color=#e0d33f><b>плюшевый мишка</b></color>, которого мы только что купили.
+孩子: [question=5]С ним не так страшно. Можешь принести его?
+[choice]Без проблем.[newtalk start=kid_1_okay_begin break=kid_1_okay_end]
+[choice]У меня нет времени.[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_1_end]
+Разговор с ребёнком, вариант 1-1, согласие
+[title=kid_1_okay_begin]
+孩子: Пожалуйста, быстрее. Мне страшно…[event=3]
+[title=kid_1_okay_end]
+Плюшевый мишка
+[title=bear_begin]
+Здесь сидит <color=#e0d33f><b>плюшевый медведь</b></color>. На морде пустое, застывшее выражение.
+Ты забираешь медведя.
+[title=bear_end]
+Отдать ребёнку мишку
+[title=kid_bear_begin]
+孩子: Ты нашёл моего мишку? Спасибо… Положи его там.[event=9][newtalk start=kid_pretzel_begin break=kid_pretzel_end]
+[title=kid_bear_end]
+[title=kid_pretzel_begin]
+孩子: Мне всё равно страшно… И ещё хуже стало, есть хочется.
+孩子: Мама купила мне <color=#e0d33f><b>крендель</b></color> в моём любимом магазине, только я забыл его там.
+孩子: [question=6]Можно и его принести?
+[choice]Хорошо.[newtalk start=kid_bear_okay_begin break=kid_bear_okay_end]
+[choice]Мне пора.[newtalk start=kid_no1_begin break=kid_no1_end]
+[title=kid_pretzel_end]
+[title=kid_no1_begin]
+孩子: Оставь меня![event=6]
+[title=kid_no1_end]
+Принести крендель, согласие
+[title=kid_bear_okay_begin]
+孩子: С-спасибо тебе… Я так хочу есть.[event=4]
+[title=kid_bear_okay_end]
+Продуктовый магазин, крендель
+[title=food_begin]
+<color=#e0d33f><b>Крендель прямо из печи</b></color>. Тёплый, с виду очень вкусный.
+Ты забираешь его.
+[title=food_end]
+Отдать ребёнку еду
+[title=kid_food_begin]
+孩子: Ты принёс мой <color=#e0d33f><b>крендель</b></color>! Даже здесь пахнет… Как же хочется есть.[event=10]
+孩子: Ты так мне помог. Мне гораздо лучше. Спасибо. Думаю, теперь всё хорошо.
+孩子: Я уже могу выйти.
+孩子: [speed=10]И ты тоже.[/speed][event=5]
+[title=kid_food_end]
+Секретная зона
+[title=switch_art_begin]
+[question=7]Хм. Странный рычаг. Потянуть?
+[choice]Да.[newtalk start=switch_art_yes_begin break=switch_art_yes_end]
+[choice]Нет.[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_art_end]
+[title=switch_art_yes_begin]
+Ты с сомнением тянешь рычаг.[event=7]
+Вдалеке слышно, как поднимается решётка…
+[title=switch_art_yes_end]
+[title=switch_no_begin]
+Ты отходишь от рычага.
+[title=switch_no_end]
+[title=switch_game_begin]
+[question=7]Хм. Странный рычаг. Потянуть?
+[choice]Да.[newtalk start=switch_game_yes_begin break=switch_game_yes_end]
+[choice]Нет.[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_game_end]
+[title=switch_game_yes_begin]
+Ты с сомнением тянешь рычаг.[event=8]
+Вдалеке слышно, как поднимается решётка…
+[title=switch_game_yes_end]
+[title=pizza_begin]
+Занятная начинка…
+[title=pizza_end]
+[title=arcade_list_begin]
+Разработка игр: <color=#0aff70><b>@sodaraptor_dev</b></color>\n\nОктябрь 2021: <b>Hypnagogia: Boundless Dreams</b>\nОктябрь 2021: <b>WOLFGUN</b>\nФевраль 2021: <b>Pathogen-X Demo</b>\nНоябрь 2020: <b>Hypnagogia</b>\nОктябрь 2020: <b>Descension</b>\nАпрель 2020: <b>MechEvolve VR</b>\nНоябрь 2019: <b>Infectoid</b>\nАвгуст 2019: <b>Artifact 51 VR</b>\nДекабрь 2018: <b>D.M.C.P.</b>\n\nУниверситетские проекты:\n\nИюнь 2014: <b>Castle Panic</b>\nИюль 2013: <b>Hypervirus</b>
+[title=arcade_list_end]

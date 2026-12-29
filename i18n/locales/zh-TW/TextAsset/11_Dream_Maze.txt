@@ -1,0 +1,111 @@
+迷宮對話
+[title=flashlightdoor_locked_begin]
+門鎖得死死的。把手上方貼了張小標籤，上面寫著「雜物間」。
+[title=flashlightdoor_locked_end]
+[title=flashlightdoor_unlocked_begin]
+你用<b>雜物間鑰匙</b>打開了門，隨手扔掉了這把用過的鑰匙。
+[title=flashlightdoor_unlocked_end]
+[title=flashlightdoor_key_begin]
+[question=00]桌上有把小鑰匙，標籤上寫著「<b>雜物間</b>」。要拿走嗎？
+[choice]拿走。[newtalk start=key_yes_begin break=key_yes_end]
+[choice]留在桌上。[newtalk start=key_no_begin break=key_no_end]
+[title=flashlightdoor_key_end]
+[title=key_yes_begin]
+你拿走了<b>雜物間鑰匙</b>。[event=2]
+[title=key_yes_end]
+[title=key_no_begin]
+你把鑰匙留在了桌上。
+[title=key_no_end]
+[title=drink_begin]
+你按了按按鈕，沒反應。這臺飲料機好像早就停用了。
+[title=drink_end]
+[title=drink_secret0_begin]
+你又按了按，還是沒反應。不過裡面咔嗒響了一聲。說不定……
+[title=drink_secret0_end]
+[title=drink_secret1_begin]
+等等……聽聲音，好像有什麼東西松動了。[newtalk start=drink_secret1_repeat_begin break=drink_secret1_repeat_end]
+[title=drink_secret1_end]
+[title=drink_secret1_repeat_begin]
+[question=0000]一把鑰匙從飲料機裡掉了出來。要撿起來嗎？
+[choice]撿起來。[newtalk start=key_secret_yes_begin break=key_secret_yes_end]
+[choice]不碰它。[newtalk start=key_secret_no_begin break=key_secret_no_end]
+[title=drink_secret1_repeat_end]
+[title=key_secret_yes_begin]
+你撿起鑰匙。上面的小標籤寫著「校長辦公室」。[event=3]
+[title=key_secret_yes_end]
+[title=key_secret_no_begin]
+你把鑰匙留在了取貨口。[event=4]
+[title=key_secret_no_end]
+[title=bulletin_0_begin]
+公告欄上的告示大都褪了色，字跡已經看不清了。
+[title=bulletin_0_end]
+[title=bulletin_00_begin]
+公告欄從牆上掉了下來。你在其中一張紙條上辨出了幾行字。
+「你把它們吵醒了。這裡早就不是你的夢了。你不該來這裡。」
+後面的字潦草得看不清。
+[title=bulletin_00_end]
+[title=bulletin_1_begin]
+公告欄上貼著幾張尋人啟事。照片已經褪色，認不出上面的人了。
+[title=bulletin_1_end]
+[title=door_outside_begin]
+外面太冷，現在還不能出去。
+[title=door_outside_end]
+[title=door_locked_0_begin]
+門打不開。
+[title=door_locked_0_end]
+[title=door_locked_1_begin]
+門沒上鎖，卻像是卡住了。你使出渾身的勁也推不開。
+[title=door_locked_1_end]
+[title=door_open_begin]
+這扇門似乎能打開。
+[title=door_open_end]
+[title=door_deadend_begin]
+門鎖著。標籤上寫著「校長辦公室」。
+[title=door_deadend_end]
+[title=door_secret_unlocked_begin]
+你用鑰匙打開了<b>校長辦公室</b>的門。
+[title=door_secret_unlocked_end]
+[title=door_deadend2_begin]
+門紋絲不動，像是有什麼東西從裡面抵住了。標籤上寫著「靜室」。
+[title=door_deadend2_end]
+[title=door_deadend3_begin]
+這門只能開到這麼大了。
+[title=door_deadend3_end]
+[title=flashlight_begin]
+[question=0]地上有把<b>手電筒</b>，還剩一點電。要帶上嗎？
+[choice]帶上。[newtalk start=flashlight_yes_begin break=flashlight_yes_end]
+[choice]留在原地。[newtalk start=flashlight_no_begin break=flashlight_no_end]
+[title=flashlight_end]
+[title=flashlight_yes_begin]
+你撿起手電筒，收了起來。[event=0]
+[title=flashlight_yes_end]
+[title=flashlight_no_begin]
+你把手電筒留在了地上。
+[title=flashlight_no_end]
+[title=darkness_begin]
+前面漆黑一片，沒辦法再往前走了。
+[title=darkness_end]
+[title=wires_0_begin]
+鐵絲網攔住了去路。鐵絲鋒利得像刀片，徒手可弄不開。
+[title=wires_0_end]
+[title=wires_1_begin]
+你用<b>鋼絲鉗</b>剪出一條路。估摸著用不上了，就隨手扔掉了鉗子。
+[title=wires_1_end]
+[title=cutters_0_begin]
+一個人影立在那裡，一動不動。看著有些眼熟。它手裡好像攥著什麼。
+[question=1]要湊近看看嗎？
+[choice]靠近看看。[newtalk start=cutters_yes_begin break=cutters_yes_end]
+[choice]退後。[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_0_end]
+[title=cutters_no_begin]
+你往後退了幾步。
+[title=cutters_no_end]
+[title=cutters_yes_begin]
+你試探著伸出手，去夠它攥著的東西。
+[question=2]是把<b>鋼絲鉗</b>。要拿走嗎？
+[choice]用力抽出來。[newtalk start=cutters_yes_1_begin break=cutters_yes_1_end]
+[choice]還是算了。[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_yes_end]
+[title=cutters_yes_1_begin]
+你一使勁，從它手裡抽出了<b>鋼絲鉗</b>。[event=1]
+[title=cutters_yes_1_end]

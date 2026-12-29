@@ -1,0 +1,488 @@
+Diálogos del sueño del Templo del Agua
+<color=#fcbe2b><b>Del capataz Fran</b></color>
+<color=#03cffc><b>Más llamativo</b></color>
+Notas
+- Sobre todo, parlamentos enigmáticos de las estatuas de los puzles.
+- Hay que recoger muchos objetos y ponerlos en manos de las estatuas.
+- Los buceadores están en una expedición y sienten curiosidad por todo.
+- La anguila gigante es anciana y afable. Guarda un tesoro que entrega a quien supera su prueba.
+- El tiburón ángel gigante parece inocente y necesitado. Lo que tiene es un hambre atroz (se comerá a la anguila).
+No osamos pronunciar su nombre.
+No osamos oír su voz.
+No osamos contemplar su forma.
+Ronda 0
+Estatuas de la entrada: exterior
+[title=hologram_0_begin]
+???: Otra piedra que cae del mundo de arriba y alza ondas cuyo alcance aún ignoramos. Tu curiosidad te ha llevado por mal camino hasta aquí.
+???: No cometas el mismo error que los que te precedieron. Si pones un pie aquí, llevarás a tu mundo un terror sin fin.
+???: Si insistes en compartir nuestra suerte, tuyo será el deber de recomponer las formas extraviadas. Márchate ahora. No volveremos a advertírtelo...
+[title=hologram_0_end]
+[title=cube_yes_red_begin]
+Sacas el <color=#f54242><b>cubo rojo</b></color> de las manos de la estatua y te lo guardas.[event=0]
+[title=cube_yes_red_end]
+[title=cube_yes_yellow_begin]
+Sacas el <color=#f5e042><b>cubo amarillo</b></color> de las manos de la estatua y te lo guardas.[event=1]
+[title=cube_yes_yellow_end]
+[title=cube_no_0_begin]
+No tocas el cubo.
+[title=cube_no_0_end]
+[title=cube_yellow_0_begin]
+Ante ti se alza una estatua de forma extraña. Aprieta entre las manos un reluciente <color=#f5e042><b>cubo amarillo</b></color>.
+[question=0]¿Quieres coger el cubo?
+[choice]Sí.[newtalk start=cube_yes_yellow_begin break=cube_yes_yellow_end]
+[choice]No.[newtalk start=cube_no_0_begin break=cube_no_0_end]
+[title=cube_yellow_0_end]
+[title=cube_red_0_begin]
+Ante ti se alza una estatua de forma extraña. Aprieta entre las manos un reluciente <color=#f54242><b>cubo rojo</b></color>.
+[question=1]¿Quieres coger el cubo?
+[choice]Sí.[newtalk start=cube_yes_red_begin break=cube_yes_red_end]
+[choice]No.[newtalk start=cube_no_0_begin break=cube_no_0_end]
+[title=cube_red_0_end]
+Estatuas de la entrada: interior
+[title=cube_mid_no_0_begin]
+No tocas la estatua.
+[title=cube_mid_no_0_end]
+[title=cube_statue_yellow_begin]
+Otra estatua inquietante se yergue ante ti con las manos vacías, tendidas hacia delante.
+[question=2]¿Quieres probar a colocar el <color=#f5e042><b>cubo amarillo</b></color> que has encontrado?
+[choice]Sí.[newtalk start=cube_yellow_1_begin break=cube_yellow_1_end]
+[choice]No.[newtalk start=cube_mid_no_0_begin break=cube_mid_no_0_end]
+[title=cube_statue_yellow_end]
+[title=cube_yellow_1_begin]
+Pones el <color=#f5e042><b>cubo amarillo</b></color> en manos de la estatua.[event=3]
+Encaja a la perfección, sin dejar hueco. Oyes un leve burbujeo.
+[title=cube_yellow_1_end]
+[title=cube_statue_red_begin]
+Otra estatua inquietante se yergue ante ti con las manos vacías, tendidas hacia delante.
+[question=3]¿Quieres probar a colocar el <color=#f54242><b>cubo rojo</b></color> que has encontrado?
+[choice]Sí.[newtalk start=cube_red_1_begin break=cube_red_1_end]
+[choice]No.[newtalk start=cube_mid_no_0_begin break=cube_mid_no_0_end]
+[title=cube_statue_red_end]
+[title=cube_red_1_begin]
+Pones el <color=#f54242><b>cubo rojo</b></color> en manos de la estatua.[event=4]
+Encaja a la perfección, sin dejar hueco. Oyes un leve burbujeo.
+[title=cube_red_1_end]
+Equipo de buceo
+[title=gear_0_begin]
+Hay un <color=#fcbe2b><b>equipo de buceo alienígena</b></color>. Pesa lo suyo, pero con él podrás moverte bajo el agua.
+[question=4]¿Quieres ponerte el traje de buceo?
+[choice]¡Al agua![newtalk start=gear_yes_begin break=gear_yes_end]
+[choice]No me da confianza.[newtalk start=gear_no_begin break=gear_no_end]
+[title=gear_0_end]
+[title=gear_yes_begin]
+Coges el equipo. Oyes abrirse una compuerta a tu espalda.[event=2]
+[title=gear_yes_end]
+[title=gear_no_begin]
+No tienes claro que sea buena idea usar el <color=#fcbe2b><b>equipo de buceo alienígena</b></color>, así que no lo tocas.
+[title=gear_no_end]
+Ronda 1
+Estatuas de la puerta del tiburón: exterior
+[title=shark_statue_middle0_begin]
+La estatua tiene una expresión de pavor, como si algo inefable la hubiera paralizado. \nLa inscripción reza:
+«Vivirá más que todas las especies, superará en tamaño a toda morada y devorará a todos sus enemigos. Que jamás se pronuncie su verdadero nombre».
+[title=shark_statue_middle0_end]
+[title=shark_button_no_begin]
+No tocas la placa.
+[title=shark_button_no_end]
+[title=shark_statue_red0_begin]
+Aquí hay una hilera de figuras de formas distintas. Esta estatua tiende las manos vacías, como suplicando algo. \nLa inscripción reza:
+«Ofrenda el don de la serpiente del valle y se abrirá otro tramo del camino de la diosa».
+[question=99]Hay una <color=#f54242><b>placa roja</b></color> en el suelo. ¿Quieres pulsarla?
+[choice]Sí.[newtalk start=shark_button_yes_red_begin break=shark_button_yes_red_end]
+[choice]No.[newtalk start=shark_button_no_begin break=shark_button_no_end]
+[title=shark_statue_red0_end]
+[title=shark_button_yes_red_begin]
+Pulsas la placa. Oyes el estruendo de una puerta de piedra que se cierra despacio. Quizá debas darte prisa...[event=5]
+[title=shark_button_yes_red_end]
+[title=shark_statue_yellow0_begin]
+Aquí hay una hilera de figuras de formas distintas. Esta estatua tiende las manos vacías, como suplicando algo. \nLa inscripción reza:
+«Devuelve al agua el tesoro del monolito y se abrirá otro tramo del camino de la diosa».
+[question=98]Hay una <color=#f5e042><b>placa amarilla</b></color> en el suelo. ¿Quieres pulsarla?
+[choice]Sí.[newtalk start=shark_button_yes_yellow_begin break=shark_button_yes_yellow_end]
+[choice]No.[newtalk start=shark_button_no_begin break=shark_button_no_end]
+[title=shark_statue_yellow0_end]
+[title=shark_button_yes_yellow_begin]
+Pulsas la placa. Oyes el estruendo de una puerta de piedra que se cierra despacio. Quizá debas darte prisa...[event=6]
+[title=shark_button_yes_yellow_end]	
+Cámara de la anguila
+Cofre cerrado
+[title=chest_locked_begin]
+Hay un cofre de un azul brillante. Para tu sorpresa no tiene ni una mota de cieno. La tapa está bien cerrada.
+[title=chest_locked_end]
+[title=eel_0_begin]
+???: ¿Quién anda nadando fuera de mi casa? Ah, hola. ¿En qué puedo ayudarte...?
+???: Ay, qué bien. Una visita para esta vieja. Espero no haberte asustado, cielo.
+???: Tienes pinta de ser una persona curiosa. A mí también me pica la curiosidad. ¿Qué te trae tan abajo?
+伊登: [question=5]Ay, perdona. Me llamo <color=#eda540><b>Eden</b></color>. Bueno, ¿qué puedo hacer por ti?
+[choice]¿Y ese cofre?[newtalk start=eel_treasure0_begin break=eel_treasure0_end]
+[choice]Tengo que irme.[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_0_end]
+[title=eel_leave0_begin]
+伊登: Ah, de acuerdo, cielo. Si vuelves a pasar, aquí estaré, en mi rincón. Cuídate.[event=7]
+[title=eel_leave0_end]
+[title=eel_0_repeat_begin]
+伊登: [question=6]Ah, otra vez tú, criatura. ¿Qué puedo hacer por ti?
+[choice]¿Y ese cofre?[newtalk start=eel_treasure0_begin break=eel_treasure0_end]
+[choice]Tengo que irme.[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_0_repeat_end]
+[title=eel_treasure0_begin]
+伊登: ¿Te refieres a la caja de encima de ese pilar lleno de musgo? Ya estaba aquí cuando llegué. Igual es más vieja que yo.
+伊登: No hace falta que digas nada. Quieres ver qué tiene dentro, ¿verdad? Ay, no pasa nada, cielo.
+伊登: [question=7]Apenas nos conocemos, y yo quisiera saber un poco más de ti. ¿Me harías compañía un ratito a esta vieja?
+[choice]Claro que sí.[newtalk start=eel_quiz_yes_begin break=eel_quiz_yes_end]
+[choice]Mejor no.[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_treasure0_end]
+[title=eel_quiz_yes_begin]
+伊登: Ay, qué alegría. Hacía mucho que nadie de paso tenía paciencia para charlar conmigo. No te preocupes, no hay respuestas correctas ni incorrectas.[newtalk start=eel_quiz0_begin break=eel_quiz0_end]
+[title=eel_quiz_yes_end]
+Preguntas de la anguila
+[title=eel_quiz0_begin]
+伊登: [question=8]Cuéntame cómo son las cosas por donde vives. ¿Qué es lo que más <i>deseas</i> de la vida?
+[choice]Vivir en paz con lo que tengo.[newtalk start=eden_content_begin break=eden_content_end]
+[choice]Que alguien me quiera de verdad.[newtalk start=eden_loved_begin break=eden_loved_end]
+[choice]Que los demás reconozcan mi esfuerzo.[newtalk start=eden_praised_begin break=eden_praised_end]
+[choice]Tengo que irme.[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_quiz0_end]
+[title=eden_content_begin]
+伊登: <b>Vivir en paz</b> con lo que tienes. Qué fácil sería si una vida así se pudiera pescar con la mano.
+伊登: La dicha de estar en paz entre remolinos y corrientes es un privilegio. Aunque, si me preguntas a mí, sin esos vaivenes la vida tendría menos gracia.[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_content_end]
+[title=eden_loved_begin]
+伊登: <b>Que alguien te quiera</b>. Tienes un corazón tierno, criatura. Que las ganas de que alguien te cuide no hagan que te olvides de cuidarte tú.
+伊登: A todos nos quiere alguien, y a ti más aún. Pero tú, ¿te tienes cariño? Eso solo puedes decírmelo tú.[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_loved_end]
+[title=eden_praised_begin]
+伊登: <b>Que reconozcan tu esfuerzo</b>. Ay, cuánta gente se desvive hoy en día solo para oír «lo has hecho muy bien».
+伊登: En vez de vivir pendiente del elogio, pon tu empeño en hacer algo que lo merezca. Cuando lo consigas, se te hinchará el pecho de orgullo.[newtalk start=eel_right0_begin break=eel_right0_end]
+[title=eden_praised_end]
+[title=eel_right0_begin]
+伊登: [question=9]Otra pregunta, criatura. ¿Qué te ha traído hasta donde estás hoy y merece que lo <i>aprecies</i>?
+[choice]Mis sueños.[newtalk start=eden_faith_begin break=eden_faith_end]
+[choice]Mis amigos.[newtalk start=eden_friends_begin break=eden_friends_end]
+[choice]Mis aficiones.[newtalk start=eden_hobbies_begin break=eden_hobbies_end]
+[choice]Tengo que irme.[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_right0_end]
+[title=eden_faith_begin]
+伊登: ¿Tus <b>sueños</b>? Aquí, en el reino de los sueños, contemplamos un río de vida que nunca deja de fluir. De él brotan hasta las ideas más inimaginables.
+伊登: Cuida de tus sueños. Nunca te fallarán ni dejarán de inspirarte.[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_faith_end]
+[title=eden_friends_begin]
+伊登: ¿Tus <b>amigos</b>? Criatura, es de admirar la confianza que pones en otros.
+伊登: Si les tiendes la mano de corazón, ellos harán lo mismo por ti. En los malos momentos tendréis en quién apoyaros.[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_friends_end]
+[title=eden_hobbies_begin]
+伊登: Tus <b>aficiones</b>. No todo el mundo se acuerda de lo que le gusta hacer cuando la vida se le llena de cosas.
+伊登: Hasta en las aguas más oscuras, un pequeño pasatiempo puede sosegar la mente y devolverte la concentración.[newtalk start=eel_right1_begin break=eel_right1_end]
+[title=eden_hobbies_end]
+[title=eel_right1_begin]
+伊登: [question=10]La última. Perdona que me entrometa: ¿qué te da más <i>miedo</i>?
+[choice]No saber qué me espera.[newtalk start=eden_unknown_begin break=eden_unknown_end]
+[choice]Que el mundo cambie de golpe.[newtalk start=eden_world_begin break=eden_world_end]
+[choice]Descubrir la verdad.[newtalk start=eden_truth_begin break=eden_truth_end]
+[choice]Tengo que irme.[newtalk start=eel_leave0_begin break=eel_leave0_end]
+[title=eel_right1_end]
+[title=eden_unknown_begin]
+伊登: La inmensidad de <b>lo desconocido</b>. Ningún ser vivo podría negar que ese miedo es real.
+伊登: Muéstrale respeto a lo que aún no conoces y dejará de espantarte. Entra con la cabeza alta, sin titubear, y te devolverá el mismo respeto.[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_unknown_end]
+[title=eden_world_begin]
+伊登: Un <b>mundo</b> que cambia sin avisar. Hay mucho que temer en él, pero el propio mundo multiplica esos temores y nos los devuelve como un eco.
+伊登: Justo cuando crees entender sus reglas, cambia de cara. Para vencer el miedo, acuérdate de quién eres. El mundo no aprenderá de ti. ¿Por qué no aprendes tú de él?[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_world_end]
+[title=eden_truth_begin]
+伊登: La indecible <b>verdad</b>. Es una balanza hecha de palabras: en un platillo se sientan el amor y la esperanza; en el otro se amontonan el dolor y el tormento.
+伊登: A diferencia del tiempo, es una esfera caótica que cambia a cada instante. Se encoge cuando afrontamos lo que sabemos en el fondo y crece cuando nos lo callamos.[newtalk start=eel_win_begin break=eel_win_end]
+[title=eden_truth_end]
+[title=eel_win_begin]
+伊登: Ay, qué rato tan agradable. Eres de lo más interesante. Gracias por charlar con esta vieja del mar. Aquí abajo no es fácil encontrar a nadie con quien hablar.
+伊登: Mi <color=#fcbe2b><b>tesoro</b></color> es tuyo. Siempre me gustó más el cofre que la baratija de dentro, así que no te dé apuro.
+伊登: Escúchame, viajero. Este templo no es un lugar tranquilo. En el fondo duerme algo maligno, sellado para siempre.
+伊登: Lo sensato es quedarse en el bajío, donde no hay peligro. Hasta otra. Cuídate.[event=8]
+[title=eel_win_end]
+Cofre abierto
+[title=chest_open_begin]
+El cofre, antes bien cerrado, está abierto. Dentro hay un <color=#f54242><b>cubo rojo</b></color> extraño que, sin embargo, te resulta familiar. \nTe lo guardas.
+[title=chest_open_end]
+Cámara del monolito: antes de la zona del tiburón
+[title=wark_0_begin]
+沃克研究员: Hace poco nos mandaron de la central a estas aguas remotas para investigar la desaparición de otro equipo.
+沃克研究员: Por desgracia, no hay rastro de ellos. Se rumorea que se los llevó un calamar gigante o algo así. Quién sabe.
+沃克研究员: Supongo que trabajar en <i>investigación marina</i> tiene sus riesgos.
+[title=wark_0_end]
+[title=briles_0_begin]
+布莱尔斯研究员: Eh, no pareces del equipo de refuerzo de la central. ¿Estás de paso, de expedición por tu cuenta?
+布莱尔斯研究员: Un montón de las otras salas se han cerrado y no sabemos por qué. Si no sabes por dónde tirar, habla con Rourke.
+[title=briles_0_end]
+[title=scotch_0_begin]
+斯科奇研究员: El monolito que hemos desenterrado es una maravilla. Calculamos que podría datar de la <b>prehistoria remota</b>.
+斯科奇研究员: Te imaginas... Una civilización sepultada bajo miles de millas de un océano desconocido, que tarda decenas de miles de años en salir a la luz.
+[title=scotch_0_end]
+[title=meg_0_begin]
+梅格研究员: He conseguido descifrar unas pocas runas. Cuentan cosas de lo más inquietantes.
+梅格研究员: «<b>Edax</b>» aparece una y otra vez, siempre asociado a una catástrofe.
+梅格研究员: Es fascinante.
+[title=meg_0_end]
+[title=rolk_0_begin]
+罗尔克队长: ¿Eh? ¿Eres un sustituto? No... Pero por el equipo que llevas debo suponer que te manda la central para ayudarnos.
+罗尔克队长: Te lo diré sin rodeos, novato. Hace poco desenterramos este monolito y seguimos sin saber para qué servía.
+罗尔克队长: Me da muy mala espina... Algo se nos escapa. Por desgracia, no nos sobran manos.
+罗尔克队长: Si tienes un momento, échales un vistazo. Una mirada nueva siempre puede descubrir algo. Y si encuentras una pista, me encargaré de que la central se entere de que has sido tú.
+[title=rolk_0_end]
+Tras hablar con Rourke (¿se activa al salir de la sala?)
+[title=rolk_1_begin]
+罗尔克队长: ¡Eh, cuidado! ¡Se ha venido abajo el andamio! ¡Poned el escáner a salvo!
+[title=rolk_1_end]
+[title=rolk_2_begin]
+罗尔克队长: Uf, por poco. ¡Casi nos cargamos el monolito! Tiene que quedar intacto. No podemos bajar la guardia ni un segundo.
+罗尔克队长: En fin, parece que no ha pasado nada. Aún no sabemos nada nuevo del monolito. Sigue buscando.
+[title=rolk_2_end]
+[title=scotch_1_begin]
+斯科奇研究员: ¿Te lo puedes creer? Han puesto millones para proteger ruinas antiguas y van y racanean en el andamio.
+[title=scotch_1_end]
+[title=briles_1_begin]
+布莱尔斯研究员: El típico recorte de empresa. Ni siquiera tenemos equipo para interpretar estos datos. ¿A qué narices hemos venido?
+[title=briles_1_end]
+[title=meg_1_begin]
+梅格研究员: He descifrado más runas con el escáner. La verdad, cuanto más leo, peor pinta tiene esto.
+梅格研究员: Esa «<b>Edax</b>» parece una especie de deidad, o una semidiosa... No sé decir si es maligna...
+梅格研究员: Voy a seguir indagando, a ver qué más encuentro.
+[title=meg_1_end]
+[title=neolith_0_begin]
+En lo alto del monolito encuentras un <color=#f5e042><b>cubo amarillo</b></color> extraño que, sin embargo, te resulta familiar. Te lo guardas.
+[title=neolith_0_end]
+Después de coger el cubo del monolito
+[title=scotch_11_begin]
+斯科奇研究员: Hay algo que no cuadra en esa maldita columna. El ruido que hace... Se me pone la carne de gallina.
+斯科奇研究员: ¿No lo oyes? Suena como una baliza que le manda una señal a algo que acecha en las <i>profundidades</i>...
+[title=scotch_11_end]
+[title=briles_11_begin]
+布莱尔斯研究员: ¿Por qué solo encontramos antigüedades que dan mal rollo? Te digo una cosa: este curro es un asco.
+布莱尔斯研究员: Si no es una estela gigante, es un monstruo. ¡Con lo que me gustaría encontrar una anguila maja, por una vez! ¡Me vale cualquier cosa!
+[title=briles_11_end]
+[title=meg_11_begin]
+梅格研究员: Vale, ya lo tengo casi todo descifrado... Según las runas, esa «<b>Edax</b>» es una criatura maligna que devora cuanto hay en el océano.
+梅格研究员: También dicen que está encerrada en una cárcel de soledad eterna para impedir que escape al mundo.
+梅格研究员: Menos mal. Qué cosa tan increíble.
+[title=meg_11_end]
+[title=rolk_3_begin]
+罗尔克队长: Te he visto saltar por el andamio roto. ¡Eso va contra todas las normas de seguridad, novato! Pero ya que has llegado así a la cima del monolito, por esta vez lo dejaré pasar.
+罗尔克队长: [question=11]Entonces, ¿has encontrado algo ahí arriba o llevamos todo este tiempo perdiéndolo?
+[choice]Había algo.[newtalk start=rolk_yes_begin break=rolk_yes_end]
+[choice]Nada.[newtalk start=rolk_no_begin break=rolk_no_end]
+[title=rolk_3_end]
+[title=rolk_no_begin]
+罗尔克队长: ¿Nada de nada? ¡Mierda! Llevamos meses revolviendo este pedrusco y no hemos sacado ni una pista en condiciones.
+罗尔克队长: Bueno, gracias de todos modos. Si vas a seguir husmeando por esta mole, cuéntame lo que encuentres.
+[title=rolk_no_end]
+[title=rolk_yes_begin]
+罗尔克队长: ¿¡En serio!? ¿¡El qué!? Venga, enséñamelo...
+(Rourke mira la <color=#f5e042><b>reliquia</b></color> que has recogido y la examina a fondo con el escáner).
+罗尔克队长: Mmm. La primera lectura no da nada. Qué raro... En fin, se lo contaré al resto. Tú guarda la reliquia.
+罗尔克队长: A partir de ahora, si ves alguna otra cosa rara, dímelo a mí directamente.
+[title=rolk_yes_end]
+Estatuas exteriores del tiburón: tras el puzle
+[title=shark_statue_red11_begin]
+Otra estatua inquietante se yergue ante ti con las manos vacías, tendidas hacia delante.
+[question=33]¿Quieres probar a colocar el <color=#f54242><b>cubo rojo</b></color> que has recogido?
+[choice]Sí.[newtalk start=cube_red_11_begin break=cube_red_11_end]
+[choice]No.[newtalk start=cube_no_1_begin break=cube_no_1_end]
+[title=shark_statue_red11_end]
+[title=shark_statue_yellow11_begin]
+Otra estatua inquietante se yergue ante ti con las manos vacías, tendidas hacia delante.
+[question=33]¿Quieres probar a colocar el <color=#f5e042><b>cubo amarillo</b></color> que has recogido?
+[choice]Sí.[newtalk start=cube_yellow_11_begin break=cube_yellow_11_end]
+[choice]No.[newtalk start=cube_no_1_begin break=cube_no_1_end]
+[title=shark_statue_yellow11_end]
+[title=cube_no_1_begin]
+Te apartas de la estatua.
+[title=cube_no_1_end]
+[title=cube_red_11_begin]
+Pones el <color=#f54242><b>cubo rojo</b></color> en manos de la estatua.[event=10]
+Encaja a la perfección, sin dejar un hueco. Oyes el roce leve de la piedra.
+[title=cube_red_11_end]
+[title=cube_yellow_11_begin]
+Pones el <color=#f5e042><b>cubo amarillo</b></color> en manos de la estatua.[event=9]
+Encaja a la perfección, sin dejar un hueco. Oyes el roce leve de la piedra.
+[title=cube_yellow_11_end]
+Estatuas interiores del tiburón
+[title=shark_statue_middle1_begin]
+La estatua tiene la mirada perdida, como si un sonido ensordecedor la hubiera llevado al borde de la locura. Debajo hay una breve inscripción:
+«No oímos sus palabras, pues nunca habla. Su llamada mortal seduce a los espíritus frágiles; por eso no osamos escucharla».
+[question=90]La inscripción prosigue con una pregunta: «¿Tienes miedo?».
+[choice]No.[newtalk start=shark_middle1_no_begin break=shark_middle1_no_end]
+[choice]Sí.[newtalk start=shark_middle1_yes_begin break=shark_middle1_yes_end]
+[title=shark_statue_middle1_end]
+[title=shark_middle1_yes_begin]
+Da media vuelta ahora o caerás para siempre en el abismo de los ecos.
+[title=shark_middle1_yes_end]
+[title=shark_middle1_no_begin]
+Sigue adelante. Cuando sepas que el miedo no lo gobierna todo, encontrarás tu fuerza.[event=19]
+[title=shark_middle1_no_end]
+[title=shark_statue_side0_begin]
+«<color=#89c45e><b>Kel’dras</b></color> // Se perdió en el tiempo y su destino se ignora. Es uno con el mar».
+[title=shark_statue_side0_end]
+[title=shark_statue_side1_begin]
+«Ziodes // Se rindió ante ella por la promesa de la verdad. Es uno con ella».
+[title=shark_statue_side1_end]
+[title=shark_statue_side2_begin]
+«Shaokzhu // Se rindió ante ella por miedo. Es uno con ella».
+[title=shark_statue_side2_end]
+[title=shark_statue_side3_begin]
+«Viserli // Se rindió ante ella por obediencia. Es uno con ella».
+[title=shark_statue_side3_end]
+Cámara del tiburón: antes del encargo
+[title=shark_statue_middle2_begin]
+La estatua parece sufrir. Diríase que perdió la vista al contemplar un horror insoportable. Debajo hay una breve inscripción:
+«Sus ojos son más negros que el vacío más hondo y atraviesan hasta las almas más firmes. Los dignos no se valen de sus ojos, sino de su <b>percepción</b>».
+[title=shark_statue_middle2_end]
+Entrada a la cámara del tiburón gigante
+[title=shark_0_begin]
+¿Quién osa entrar en este santuario...? \nTengo hambre... tanta hambre...
+[title=shark_0_end]
+[title=shark_1_begin]
+???: Un alma errante... Ha acabado en mi encrucijada... ¿Vienes como ofrenda? ¿O a liberarme?
+???: ¿O te has perdido? ¿Estás asustado? No... Por primera vez en mil años noto algo fresco... distinto.
+???: He pasado eras en soledad, muriéndome de hambre dentro de este cascarón de piedra podrido del que no puedo salir.
+???: Un pueblo antiguo me condenó a prisión eterna... La pena no termina nunca. Jamás volveré a ver la luz del día.
+???: Estoy tan débil, tan hambrienta... Solo quiero volver al fondo del océano y comer hasta saciarme.
+???: [question=97]Te lo pregunto... ¿Me darás la fuerza para romper mis ataduras? ¿O harás la vista gorda ante mi desgracia...?
+[choice]No...[newtalk start=shark_no0_begin break=shark_no0_end]
+[choice]Te ayudaré.[newtalk start=shark_yes0_begin break=shark_yes0_end]
+[choice]Explícate.[newtalk start=shark_exp0_begin break=shark_exp0_end]
+[title=shark_1_end]
+[title=shark_no0_begin]
+???: Seguiré aguantando este hambre y este vacío en soledad... Lárgate...[event=13]
+[title=shark_no0_end]
+[title=shark_repeat0_begin]
+???: [question=97]Te lo pregunto... ¿Me darás la fuerza para romper mis ataduras? ¿O harás la vista gorda ante mi desgracia...?
+[choice]No...[newtalk start=shark_no0_begin break=shark_no0_end]
+[choice]Te ayudaré.[newtalk start=shark_yes0_begin break=shark_yes0_end]
+[choice]Explícate.[newtalk start=shark_exp0_begin break=shark_exp0_end]
+[title=shark_repeat0_end]
+[title=shark_yes0_begin]
+???: Por fin, un alma bondadosa dispuesta a corregir los errores del pasado...
+???: El hambre me desgarra un poco más cada día. Si me ayudas a saciarla, tendré fuerzas para salir.
+???: Tráeme algo decente de <color=#fcbe2b><b>comer</b></color>, algo con más carne que tú. Entonces hablaremos...[event=14]
+[title=shark_yes0_end]
+[title=shark_exp0_begin]
+???: En el tiempo que llevo presa en el abismo he luchado contra mi instinto, pero sigo creciendo y mi apetito no conoce límites.
+???: Devoré y devoré hasta que no quedó nada... Los severos cefalópodos me encerraron en esta prisión del fondo marino.
+???: Pero también me los comí a ellos. Muchos quedaron sepultados aquí, durmiendo para siempre, presos igual que yo. Supongo que no puedo echarles toda la culpa.
+???: Desde entonces, ningún ser vivo se había atrevido a poner un pie aquí. Hasta que has aparecido tú. Con eso te basta...[newtalk start=shark_repeat0_begin break=shark_repeat0_end]
+[title=shark_exp0_end]
+Ronda 3
+Cámara de la anguila
+[title=eden_final0_begin]
+伊登: Mmm... Ay, otra vez tú, cielo. Solo estaba echando una cabezadita, no te preocupes.
+伊登: [question=95]¿Has podido saciar un poco más esa curiosidad tuya?
+[choice]Sigo explorando.[newtalk start=eden_final_no_begin break=eden_final_no_end]
+[choice]¿Una criatura extraña?[newtalk start=eden_final_yes_begin break=eden_final_yes_end]
+[title=eden_final0_end]
+[title=eden_final_no_begin]
+伊登: De acuerdo, criatura. Ven a verme si te apetece charlar.
+[title=eden_final_no_end]
+[title=eden_final_yes_begin]
+伊登: Dios mío, criatura... ¡No me digas que te has metido en la guarida de esa cosa, en lo más hondo del templo!
+伊登: Si sellaron a esa bestia aterradora, fue por un motivo, y es espantoso. ¡Como salga de ahí, estamos perdidos!
+伊登: Te lo suplico, criatura. ¡Vete y no vuelvas nunca![event=12]
+[title=eden_final_yes_end]
+Sala de los buceadores
+[title=rolk_4_begin]
+罗尔克队长: Eh, ¿dónde te habías metido? Después de que salieras de la sala creímos que no volveríamos a verte.
+罗尔克队长: Nos avisan desde la central de que tenemos que volver. Han recortado a lo grande el presupuesto de la expedición.
+罗尔克队长: A mí me da igual. En un día me jubilo oficialmente.
+罗尔克队长: [question=96]Por cierto, antes de que nos vayamos, ¿necesitas algo más?
+[choice]He encontrado algo.[newtalk start=rolk_yes1_begin break=rolk_yes1_end]
+[choice]Se me ha olvidado.[newtalk start=rolk_no1_begin break=rolk_no1_end]
+[title=rolk_4_end]
+[title=rolk_no1_begin]
+罗尔克队长: Hum. Bueno, aún tardaremos un rato en hacer inventario. Si te acuerdas, ven a verme.
+[title=rolk_no1_end]
+[title=rolk_yes1_begin]
+罗尔克队长: ¿¡Que has encontrado algo!? Por lo que dices, parece que vale la pena ir a verlo.
+罗尔克队长: Blairs, recoge el equipo que queda. Voy a investigar el hallazgo. Enseguida vuelvo.[event=11]
+布莱尔斯研究员: A la orden, capitán. Mejor que se dé prisa: el submarino está a punto de salir.
+[title=rolk_yes1_end]
+Encuentro final en la cámara del tiburón
+[title=shark_final_0_begin]
+???: Qué... deliciosa... oleada de energía... Exquisita... Esta sangre roja y espesa me devuelve la vida después de tantos años...
+???: Ahora... Los restos de la ofrenda deben fundirse con el templo. El pedestal... Pulsa el pedestal.
+???: En cuanto lo hagas, la puerta por la que escaparé estará abierta de par en par. Es lo último que te pido.
+[title=shark_final_0_end]
+[title=button_0_begin]
+[question=95]El pedestal ritual tiene una gran placa circular incrustada. ¿Quieres pulsarla?
+[choice]Pulsarla.[newtalk start=button_0_yes_begin break=button_0_yes_end]
+[choice]No pulsarla.[newtalk start=button_0_no_begin break=button_0_no_end]
+[title=button_0_end]
+[title=button_0_yes_begin]
+Pulsas la placa.[event=16][newtalk start=shark_final_1_begin break=shark_final_1_end]
+[title=button_0_yes_end]
+[title=button_0_no_begin]
+Te apartas de la placa.
+[title=button_0_no_end]
+[title=shark_final_1_begin]
+???: Ah... Cuánto te debo. Has demostrado ser un digno fiel...
+???: Has activado todos los artefactos del templo. Me has traído una ofrenda deliciosa. Y ahora por fin me concedes lo que tanto he soñado... La libertad.
+???: ...Ahora voy a...[event=17]
+伊登: ¡Basta! \n¡Pon fin ya a esta farsa infantil!
+???: Ah... <color=#eda540><b>Eden</b></color>... Qué alegría que hayas venido a presenciar los últimos instantes de mi injusto encierro.
+伊登: ¿<b>Injusto</b>? Cómo te atreves. Infinidad de criaturas vieron con sus propios ojos la desgracia que trajiste a este mundo. ¡Es aquí donde debes estar!
+???: Me hieren tus palabras, vieja amiga... Cuando perdí el control del hambre, di a quienes se oponían a mí una oportunidad justa de huir.
+???: Pero todos duermen aquí para siempre. Pronto te tocará a ti... Cuando vuelva a la llanura abisal, seguiré creciendo.
+伊登: ¡No pienso dejar que te salgas con la tuya! Esta criatura no sabía en qué se metía. Déjala al margen. ¡Para tocarla tendrás que pasar por encima de <b>mí</b>![event=15]
+???: Será un placer, querida <color=#eda540><b>Eden</b></color>...[event=18]
+[title=shark_final_1_end]
+[title=shark_eat_begin]
+Pobre anguila necia... Creía que podía protegerte...
+...Por fin... Vuelvo a saborear el mar abierto...
+Un último bocado y se acaba este banquete de tres platos...
+Lo siento, criatura...
+...pero he de saciar mi hambre.
+[title=shark_eat_end]
+[title=squid_0_begin]
+???: Somos los últimos supervivientes. De los incontables seres que devoró, solo hemos quedado nosotros. El mundo que conocías ya no existe. Se lo ha tragado entero.
+???: Soy <color=#89c45e><b>Kel’dras</b></color>. O... ¿lo era? Debería haber desaparecido hace mucho... Pero me deja vivir. Sabe que sin mí no tendría a nadie a su lado.
+凯尔德拉丝: Has sido muy ingenuo. No tenías ni idea de lo que escondía aquel templo de piedra. Si no hubieras sido tú, otra persona habría hecho lo mismo.
+凯尔德拉丝: Chis... Escucha. ¿Lo oyes? Duerme plácidamente, miles de millas bajo una superficie que jamás podremos alcanzar.
+凯尔德拉丝: Sí... No pasa nada. Cuando llegue el momento, tú y yo nos cambiaremos de sitio y por fin podré salir de esta cárcel.
+凯尔德拉丝: [question=91]Pareces desconcertado. Si no, ¿por qué ibas a estar aquí? Los ángeles te mandan para salvarme. Para salvarnos a todos. ¿No?
+[choice]Acepto.[newtalk start=squid_yes_begin break=squid_yes_end]
+[choice]Me niego.[newtalk start=squid_no_begin break=squid_no_end]
+[title=squid_0_end]
+[title=squid_yes_begin]
+凯尔德拉丝: Eres un santo. Tu sacrificio será recordado. Cuando vuelva el diluvio, mis pecados se lavarán.[event=0]
+[title=squid_yes_end]
+[title=squid_no_begin]
+凯尔德拉丝: No... No puede ser. Las voces lo predijeron. Las llevo oyendo tanto tiempo... No me mentirían. Por favor...[event=1]
+[title=squid_no_end]
+[title=squid_1_begin]
+凯尔德拉丝: [question=89]Si te quedas mucho en las tripas de esta bestia, se te va la cabeza antes de que el cuerpo diga basta. ¿Querías algo?
+[choice]Nada.[newtalk start=squid_yes1_begin break=squid_yes1_end]
+[choice]Me voy.[newtalk start=squid_no1_begin break=squid_no1_end]
+[title=squid_1_end]
+[title=squid_yes1_begin]
+凯尔德拉丝: Bien... Mejor así. Escucha bien: cuando la bestia lance un bramido grave y largo, corre a buscar refugio. El agua no tardará en subir.
+[title=squid_yes1_end]
+[title=squid_no1_begin]
+凯尔德拉丝: Ya lo entiendo... Eres igual que ellos. No me extraña que se los tragara a todos, sin dejar a uno solo.
+凯尔德拉丝: El pez grande se come al chico. Nuestro mundo tampoco se libró. Ahora el pez grande <i>es</i> todo nuestro mundo.
+凯尔德拉丝: Hum. Lárgate. Vuelve a tu sueño y ojalá, cuando te acuerdes de mí, no te quede más que envidia.
+[title=squid_no1_end]
+[title=pillar_0_begin]
+Hay una enorme columna de piedra que se tambalea. Se ve inestable. Quizá baste con un empujón para derribarla.
+[question=88]¿Quieres intentar tumbar la columna?
+[choice]Empujar...[newtalk start=pillar_yes_begin break=pillar_yes_end]
+[choice]No empujar...[newtalk start=pillar_no_begin break=pillar_no_end]
+[title=pillar_0_end]
+[title=pillar_yes_begin]
+Le das un buen empujón a la columna.[event=2]
+[title=pillar_yes_end]
+[title=pillar_no_begin]
+No tocas la columna.
+[title=pillar_no_end]
+[title=squid_crazy_begin]
+凯尔德拉丝: ¡No! ¡Para! ¡Como sigas haciendo el idiota, vas a despertarla antes de tiempo! ¡El diluvio acabará con los dos!
+[title=squid_crazy_end]
+[title=squid_crazy1_begin]
+凯尔德拉丝: No hagas ruido... No te vayas... Ya no están... Las voces... Las voces... Que se callen...
+[title=squid_crazy1_end]

@@ -1,0 +1,639 @@
+4_Dream_Ice 對話
+
+NOTES:
+- 悲傷/憂鬱的世界類型關卡(主要是對話，並沒有真正的平台跳躍)
+- 應該在山洞附近增加多山/懸崖區域以提供平台跳躍挑戰
+- 許多悲傷的無家可歸的NPC發表他們的看法，人們不斷談論最後一棟建築裡沒有人居住(暗示有鬼魂)
+- 整體概念是你遇到一個看起來像鬼魂的傢伙躲在建築物裡，他說想讓你幫他找到走失的狗
+- 在此之前你無法前進，因為有柵欄擋住了路(在倒塌的廣告牌附近)
+- 與鬼魂傢伙交談後柵欄消失
+- 必須爬山去 
+找到山頂他狗住的洞穴
+- 除非你有零食給它，否則狗不會聽你的(他會提前告訴你)(你必須在接到狗的任務後從另一個NPC那裡獲得零食)
+- 給零食的NPC是塔下的釣魚人
+- 一旦你讓狗回去，你再次與鬼魂NPC交談，他在向你道謝後消失。
+夢境碎片在他最後待的地方
+
+GOGI 介紹
+[title=Gogi_0_begin]
+"Gogi": [jitter=5 angle=0]冷、冷死了[/jitter]……這地方一定沒以前熱鬧了！
+我絕對不想住在這裡！
+"Gogi": 有件事我敢肯定：這裡冷死了！你最好有帶件厚外套！
+好想喝一大杯熱呼呼的巧克力啊！那是我的最愛！
+"Gogi": 好啦，你還要去拿那塊珍貴的碎片，可別凍死在路上了！
+"Gogi": 呵呵，玩得[jitter=5 angle=0]開開心心！[/jitter]
+[title=Gogi_0_end]
+
+第一輪
+
+行走的人
+[title=walking_0_begin]
+流浪者 Reece: *咳咳* 嗯？ 有人想和我說話嗎？
+沒時間說話。
+流浪者 Reece: 走路能讓我腦袋不閒著。只管往前走。這也是種運動。
+流浪者 Reece: 抱歉…… 我得走了…… *咳咳* [title=walking_0_end]
+
+狗玩具
+[title=toy_0_begin]
+雪裡半埋著一顆會叫的<color=#fc0328><b>紅球</b></color>。
+也許是小朋友的玩具？
+你沒理由動它，就讓它留在原地。
+[title=toy_0_end]
+
+初始的人
+[title=guy_start_0_begin]
+无家可归的 Phil: 很久以前，有一天忽然飄起雪。雪花亮晶晶的，好看得不得了。
+我們都看得屏住了呼吸。
+无家可归的 Phil: 這裡原本又熱又濕。沒人料到會下雪，大家還挺高興的。
+天啊，當時我們真的盼天氣變一變……
+无家可归的 Phil: 後來……雪越下越大，一場接一場，怎樣都不停。
+下了好幾年。你看，現在還在下。
+无家可归的 Phil: 我們只能學著在這種天氣裡活下去。
+原來不知道從前的日子有多好，直到那些日子再也回不來了。
+[title=guy_start_0_end]
+
+人 0
+[title=guy_0_0_begin]
+无家可归的 Frankie: 我記得以前每天騎車去上班，跟其他人一樣。
+日子一天一天過，沒什麼特別的。
+无家可归的 Frankie: 現在啊，就靠著有一天能再看到太陽的念頭撐下去。
+无家可归的 Frankie: 手邊還有點柴，不知道夠不夠撐到那一天。
+无家可归的 Frankie: 不只我想取暖。你要是冷，隨時可以過來烤火。
+[title=guy_0_0_end]
+
+釣魚的人
+[title=guy_fish_0_begin]
+渔夫 Joe: 嘿，流浪者。 別管我。 我只是在釣魚。
+渔夫 Joe: [question=0]這種天氣你還穿得這麼薄。想什麼呢？
+[choice]釣魚？[newtalk start=answer_fish_0_begin break=answer_fish_0_end]
+[choice]我很冷。[newtalk start=answer_fish_1_begin break=answer_fish_1_end]
+[choice]沒什麼。[newtalk start=answer_fish_2_begin break=answer_fish_2_end]
+[title=guy_fish_0_end]
+
+[title=guy_fish_0_repeat_begin]
+渔夫 Joe: [question=1]還有別的事嗎？
+[choice]釣魚？[newtalk start=answer_fish_0_begin break=answer_fish_0_end]
+[choice]我很冷。[newtalk start=answer_fish_1_begin break=answer_fish_1_end]
+[choice]沒什麼。[newtalk start=answer_fish_2_begin break=answer_fish_2_end]
+[title=guy_fish_0_repeat_end]
+
+釣魚的人選項 1
+[title=answer_fish_0_begin]
+渔夫 Joe: 沒錯！ 現在我知道你在想什麼了。
+「底下的魚現在一定都凍成冰塊了吧。」
+渔夫 Joe: 嗯，還真沒人知道。這座池塘早在好多年前就結冰了。
+我們腳下大概有一英里厚的冰。
+渔夫 Joe: 我倒相信底下還有魚。
+我只需要耐心。非常、非常多的耐心。我不會被嚴寒打敗。[newtalk start=guy_fish_0_repeat_begin break=guy_fish_0_repeat_end]
+[title=answer_fish_0_end]
+
+釣魚的人選項 2
+[title=answer_fish_1_begin]
+渔夫 Joe: 啊，你會習慣的。
+我們這一族適應力很強，你肯定也差不到哪裡去。別想太多。
+渔夫 Joe: 偷偷跟你說，我不討厭這種天氣。說不定還有點喜歡。
+你想嘛，冷就多穿一件，熱就脫一件。
+渔夫 Joe: 可要是一開始就熱得受不了，那也沒得再脫了，對不對？
+凡事都往好處想嘛。[newtalk start=guy_fish_0_repeat_begin break=guy_fish_0_repeat_end]
+[title=answer_fish_1_end]
+
+釣魚的人選項 3
+[title=answer_fish_2_begin]
+渔夫 Joe: 好吧。記得穿暖一點，知道嗎？
+如果你想聊天，我會在這附近晃來晃去。
+[title=answer_fish_2_end]
+
+柵欄處的人
+[title=guy_fence_0_begin]
+小 Ollie: [question=08]哇，你只穿這樣？不冷喔？
+你有看到嗎？外面可是暴風雪耶。
+[choice]怎麼了？[newtalk start=guy_fence_01_begin break=guy_fence_01_end]
+[choice]我沒事。[newtalk start=guy_fence_bye_begin break=guy_fence_bye_end]
+[title=guy_fence_0_end]
+
+[title=guy_fence_bye_begin]
+小 Ollie: 呵。
+好啦，我信你就是。聊得挺開心的，下次見。
+[title=guy_fence_bye_end]
+
+[title=guy_fence_01_begin]
+小 Ollie: 這廣告牌早就倒啦。你瞧，鏽鐵皮全擰成一團了，把路堵得死死的。
+小 Ollie: 爸媽說離這裡遠點。嘿，他們越這麼說，後頭就越有好玩的！
+小 Ollie: 我還就不信了，今天非鑽過去不可！[event=8]
+[title=guy_fence_01_end]
+
+人 2
+[title=guy_2_0_begin]
+无家可归的 Moe: 嘿，怎麼了？
+我躲進來以後，這裡暖和一點了。
+无家可归的 Moe: 那邊那個人待得比我久，居然還沒習慣這種冷！
+无家可归的 Moe: 真是怪了。也許有些人就是怎麼都習慣不了吧。
+[title=guy_2_0_end]
+
+人 3
+[title=guy_3_0_begin]
+无家可归的 Bailey: 嘿，這可真新鮮。
+居然有人來找我！平常大家經過這一帶都會繞道。
+无家可归的 Bailey: 好幾個月都只有我一個人！最近樓上有了新鄰居，可在那之前……這整棟房子都是空的。
+无家可归的 Bailey: 很久以前好像還有人住在這裡，但我不知道對方後來怎麼了。
+无家可归的 Bailey: 總之，你想待多久都行。有人陪，這裡也暖和一些。
+[title=guy_3_0_end]
+
+鬼魂人
+[title=guy_ghost_0_begin]
+???: 不好意思……可以問一下，你有見過我的<color=#fcbe2b><b>狗</b></color>嗎？
+牠走丟好久了，我甚至想不起牠長什麼樣子。
+???: 我都不記得上次睡覺是什麼時候了。牠一定很冷。
+只要牠能回來，要我做什麼都行。
+???: 我也想自己去找牠，可有個東西……把我困在這裡。
+如果你找到牠，可以想辦法讓牠回來嗎？
+???: 不過，你得帶上牠最愛的那顆亮晶晶的<color=#fc0328><b>紅球</b></color>，牠才可能跟你走。
+球被我弄丟了，不知道掉在雪地哪裡。
+???: [question=00]你能幫我嗎？
+[choice]當然。[newtalk start=answer_ghost_0_begin break=answer_ghost_0_end]
+[choice]我很忙。[newtalk start=answer_ghost_1_begin break=answer_ghost_1_end]
+[title=guy_ghost_0_end]
+
+[title=answer_ghost_0_begin]
+???: 謝謝，真的太謝謝你了。
+如果找到線索，就回來這裡找我。[event=5]
+[title=answer_ghost_0_end]
+
+[title=answer_ghost_1_begin]
+???: 那我就繼續等，等能幫我的人。
+我希望你能重新考慮。
+[title=answer_ghost_1_end]
+
+第二輪
+
+鬼魂人
+[title=guy_ghost_1_begin]
+???: 有什麼消息嗎？
+一定要先找牠最愛的<color=#fc0328><b>紅球</b></color>，牠才可能跟你走。
+???: 希望你找得到牠。牠老愛往那些爬上去就下不來的地方跑。
+[title=guy_ghost_1_end]
+
+人 3
+[title=guy_3_1_begin]
+无家可归的 Bailey: 希望我沒讓你覺得不自在。我只是從來沒有交過朋友。
+无家可归的 Bailey: 你想走隨時都可以，我不會生氣……（好吧，可能會一點點。）
+[title=guy_3_1_end]
+
+人 2
+[title=guy_2_1_begin]
+无家可归的 Moe: 嘿，嘿，小心點！
+呼，這裡開始有點擠了。三個人真的太擠了，你懂吧？
+无家可归的 Moe: 要不要去街尾那棟房子避避風？那邊應該寬敞一點。
+[title=guy_2_1_end]
+
+湖邊小孩 1
+[title=guy_fence_11_begin]
+小 Ollie: 我正撬這幾塊板子呢。
+它們鏽得很厲害所以應該不會花太長時間。
+小 Ollie: 等一下再來嘛，說不定到時候我就拆開了。
+[title=guy_fence_11_end]
+
+湖邊小孩 2
+[title=guy_fence_1_begin]
+小 Ollie: 我剛從廣告牌底下拆掉了一截柵欄。
+小 Ollie: 我從小就聽大人說，有支探險隊從這裡經過。
+小 Ollie: 不過那是很久以前的事，我還沒出生呢。
+聽說他們最後也沒找到走丟的那個人。
+小 Ollie: 無論如何，小心點。
+那地方的積雪根本沒人踩過，誰知道踩下去撐不撐得住。
+[title=guy_fence_1_end]
+
+湖邊小孩 3
+[title=guy_fence_12_begin]
+小 Ollie: 我的天哪。
+我就知道那個東西總有一天會垮！還好你沒被雪埋起來……
+小 Ollie: 我完全沒想到冰底下那幾根舊管子還在抽水。
+搞什麼……
+小 Ollie: 唉，算了。祝你爬上峽谷時好運。
+我、呃，我就待在這裡。
+[title=guy_fence_12_end]
+
+釣魚的人
+[title=guy_fish_1_begin]
+渔夫 Joe: 嘿，又見面了。還跟我們一樣，漫無目的地到處逛嗎？
+渔夫 Joe: [question=2]你現在在想什麼？
+[choice]還在釣魚？[newtalk start=answer_fish_3_begin break=answer_fish_3_end]
+[choice]看到過狗嗎？[newtalk start=answer_fish_4_begin break=answer_fish_4_end]
+[choice]沒什麼。[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=guy_fish_1_end]
+
+釣魚的人選項 1
+[title=answer_fish_3_begin]
+渔夫 Joe: 哈哈，對啊，還在釣。
+總比發呆好。保證馬上就有魚上鉤，你等著看。
+渔夫 Joe: [question=2_2]畢竟，為什麼不呢？
+反正現在也沒什麼更好的打發時間的方法。
+[choice]看到過狗嗎？[newtalk start=answer_fish_4_begin break=answer_fish_4_end]
+[choice]那待會見。[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=answer_fish_3_end]
+
+釣魚的人選項 2
+[title=answer_fish_4_begin]
+渔夫 Joe: 一隻<color=#fcbe2b><b>狗</b></color>?
+沒見過。多久沒見啦……？好幾年了吧。
+以前這裡暖一點，或許還能看到幾隻……現在沒有了。
+渔夫 Joe: 呵，可能都跑到南方過冬了吧！呃，抱歉啊，朋友，我真的不曉得。
+渔夫 Joe: [question=3]話說回來，你怎麼會想找狗？我看只是白忙一場。
+[choice]在幫別人。[newtalk start=answer_fish_5_begin break=answer_fish_5_end]
+[choice]沒理由。[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=answer_fish_4_end]
+
+釣魚的人選項 3
+[title=answer_fish_2_0_begin]
+渔夫 Joe: 好吧。記得穿暖一點，知道嗎？
+如果你想聊天，我會在這附近晃來晃去。
+[title=answer_fish_2_0_end]
+
+釣魚的人選項 1
+[title=answer_fish_5_begin]
+渔夫 Joe: 還真不知道會是誰的狗。
+這個結冰的小鎮沒人養狗。至少我認識的沒有人養。
+渔夫 Joe: 你要是真想找，去北邊那座舊池塘附近看看吧。
+渔夫 Joe: 當心點，那條小路早就沒人走了，腳下可能不太穩。祝你好運。
+[title=answer_fish_5_end]
+
+人 0
+[title=guy_0_1_begin]
+无家可归的 Frankie: 好餓…… 我應該去問問那個漁夫他認為什麼時候才能釣到魚。
+[title=guy_0_1_end]
+
+睡覺的人
+[title=guy_sleeping_1_begin]
+這裡只有一堆雪。
+[title=guy_sleeping_1_end]
+
+狗玩具
+[title=toy_1_begin]
+雪裡半埋著一個會發聲的<color=#fc0328><b>紅球</b></color>.
+這看起來像是狗會喜歡的東西。 你拂去積雪並把它帶在身上。
+[title=toy_1_end]
+
+初始的人
+[title=guy_start_1_begin]
+无家可归的 Phil: 嗯？你居然還在這個冷得要命的地方四處跑。真有精神。
+无家可归的 Phil: 不過，誰都有走累的時候。很正常，不用不好意思。
+无家可归的 Phil: 想躲躲這鬼天氣，隨時可以在這裡歇一歇。
+[title=guy_start_1_end]
+
+第三輪
+
+流浪狗
+[title=dog_0_begin]
+狗: 汪！ 汪！
+這裡有隻流浪狗。牠不知道怎麼跑上來的，看樣子是下不去了。
+牠怯生生地看著你。你們都沒料到會遇見彼此。
+[question=4]你應該怎麼做？
+[choice]摸摸狗。[newtalk start=answer_dog_0_begin break=answer_dog_0_end]
+[choice]別管它。[newtalk start=answer_dog_1_begin break=answer_dog_1_end]
+[choice]找找吊牌。[newtalk start=answer_dog_2_begin break=answer_dog_2_end]
+[title=dog_0_end]
+
+[title=dog_0_repeat_begin]
+[question=4]狗耐心地坐著。
+你應該怎麼做？
+[choice]摸摸狗。[newtalk start=answer_dog_0_begin break=answer_dog_0_end]
+[choice]別管它。[newtalk start=answer_dog_1_begin break=answer_dog_1_end]
+[choice]找找吊牌。[newtalk start=answer_dog_2_begin break=answer_dog_2_end]
+[title=dog_0_repeat_end]
+
+狗選項 1
+[title=answer_dog_0_begin]
+你摸了摸狗。
+牠意外地親人，尾巴搖個不停。[event=4]
+狗: 汪！[newtalk start=dog_0_repeat_begin break=dog_0_repeat_end]
+[title=answer_dog_0_end]
+
+狗選項 2
+[title=answer_dog_1_begin]
+你決定不理這隻狗。
+它看起來很失望。[event=0]
+[title=answer_dog_1_end]
+
+狗選項 3
+[title=answer_dog_2_begin]
+你靠近看了看項圈。吊牌上寫著<color=#fcbe2b><b>餅乾</b></color>。
+真可愛的名字。
+[question=5]你要怎麼做？
+[choice]摸摸餅乾。[newtalk start=answer_dog_3_begin break=answer_dog_3_end]
+[choice]帶餅乾回家。[newtalk start=answer_dog_4_begin break=answer_dog_4_end]
+[title=answer_dog_2_end]
+
+[title=answer_dog_2_repeat_begin]
+[question=5_0]你要怎麼做？
+[choice]再摸摸餅乾。[newtalk start=answer_dog_3_begin break=answer_dog_3_end]
+[choice]帶餅乾回家。[newtalk start=answer_dog_4_begin break=answer_dog_4_end]
+[title=answer_dog_2_repeat_end]
+
+狗選項 4
+[title=answer_dog_3_begin]
+你摸了摸餅乾。
+看得出來，牠很喜歡有你陪著。[event=4]
+饼干: 汪！ 汪！[newtalk start=answer_dog_2_repeat_begin break=answer_dog_2_repeat_end]
+[title=answer_dog_3_end]
+
+[title=answer_dog_33_begin]
+你摸了摸餅乾。牠很高興有你作伴。
+[event=4]
+饼干: 汪！ 汪！[newtalk start=dog_00_repeat_begin break=dog_00_repeat_end]
+[title=answer_dog_33_end]
+
+狗選項 5
+[title=answer_dog_4_begin]
+你想把餅乾送回主人身邊。
+[question=6]餅乾看見你手上拿著牠最喜歡的紅球，尾巴立刻搖了起來。
+[choice]把球給她。[newtalk start=answer_dog_5_begin break=answer_dog_5_end]
+[choice]留著球。[newtalk start=answer_dog_55_begin break=answer_dog_55_end]
+[title=answer_dog_4_end]
+
+[title=answer_dog_55_begin]
+也不知道為什麼，你決定把餅乾最愛的球留下來。[event=6]
+她看起來很失望。
+你怎麼能這樣？
+[title=answer_dog_55_end]
+
+[title=dog_00_repeat_begin]
+[question=44]餅乾乖乖坐著，眼睛盯著你手裡的球。你要怎麼做？
+[choice]摸摸餅乾！[newtalk start=answer_dog_33_begin break=answer_dog_33_end]
+[choice]把球給她。[newtalk start=answer_dog_5_begin break=answer_dog_5_end]
+[choice]留著球。[newtalk start=answer_dog_55_begin break=answer_dog_55_end]
+[title=dog_00_repeat_end]
+
+狗選項 6
+[title=answer_dog_5_begin]
+你把球給了餅乾。
+她從你手裡搶過球，突然衝出了洞穴。[event=1]
+她會去哪裡呢？
+[title=answer_dog_5_end]
+
+第四輪
+
+湖邊小孩
+[title=guy_fence_2_begin]
+小 Ollie: 嘿！剛剛你下來之前，我覺得有一陣風，還是什麼東西，咻地一下過去了！
+小 Ollie: 有個東西從我旁邊飛過去。也可能是我沒看清楚。
+[title=guy_fence_2_end]
+
+人群
+[title=crowd_0_begin]
+(飢餓的人群都興奮地聚集在一起.)
+[title=crowd_0_end]
+
+釣魚的人
+[title=guy_fish_final_begin]
+渔夫 Joe: 我告訴過你我會釣到東西的！
+耐心等，好事總會上門。
+渔夫 Joe: 想吃就自己拿，魚多的是。
+[title=guy_fish_final_end]
+
+鬼魂人
+[title=guy_ghost_final_begin]
+???: 喔，餅乾！我好想你！你能回來，真的太好了。
+???: 我一個人在這裡待了這麼久，連個說話的人都沒有。
+你回來了，我心裡缺的那一塊也回來了。
+???: 謝謝你出手相助，旅人。
+現在我們終於可以離開這個地方了。
+???: 我們永遠不會忘記這一切。 保重。
+[title=guy_ghost_final_end]
+
+祕密觸發器
+
+[title=secret_0_begin]
+眼前有一塊小小的黑曜石碑。它異樣空洞的模樣，讓你心裡也跟著空了一塊。
+[question=99]你要繼續凝視這塊石碑嗎？
+[choice]移開視線。[newtalk start=answer_secret_0_begin break=answer_secret_0_end]
+[choice]再往深處看。[newtalk start=answer_secret_1_begin break=answer_secret_1_end]
+[title=secret_0_end]
+
+[title=answer_secret_0_begin]
+你把視線從這塊怪石碑上移開了。[event=3]
+[title=answer_secret_0_end]
+
+[title=answer_secret_1_begin]
+你凝視石碑深處，五感逐漸麻木，眼睛不由自主往上一翻。[event=2]
+[title=answer_secret_1_end]
+
+觸發祕密後的鬼魂人
+
+[title=guy_ghost_final1_begin]
+沾满灰尘的灵魂: 我們等了你這麼久，等你回來。
+好久、好久。最後，我們用一個世界換來另一個世界。
+沾满灰尘的灵魂: 真希望我當初別那麼大意，別一心只想追求更好的東西。
+也許事情就會不一樣了。
+沾满灰尘的灵魂: 可我只能那麼做。我非得逃離這一切不可。
+我顧不得代價。我們不該只能過這種日子。
+沾满灰尘的灵魂: 我知道，你也在找比現在更好的地方。
+能再次相聚，都要謝謝你。希望有一天還能再見面。
+沾满灰尘的灵魂: 再見。
+[title=guy_ghost_final1_end]
+
+[title=guy0_snowball0_begin]
+小 Tilly: 你們看這裡，八成覺得除了冰還是冰。我們可有一整座遊樂場呢！
+小 Tilly: 大人們走到哪裡都在唉聲嘆氣。我們得多找點樂子，把那些嘆氣聲蓋過去！
+小 Tilly: 唉唷！盧卡斯，你耍賴！
+[title=guy0_snowball0_end]
+
+[title=guy0_snowball1_begin]
+小 Tilly: 也不知道奧利把舊廣告牌旁邊那截柵欄拆下來沒有。
+小 Tilly: 這麼熱鬧的雪仗他都趕不上。唉，隨他吧。
+[title=guy0_snowball1_end]
+
+[title=guy0_snowball2_begin]
+小 Tilly: 啊？我本來也想沿著奧利找到的小路爬上去，瞧瞧上面有什麼。
+小 Tilly: 等等！雪崩那麼大，你還真的爬上去了？！
+你比我們三個加起來還要勇敢！
+[title=guy0_snowball2_end]
+
+[title=guy1_snowball0_begin]
+小 Lucas: 哈哈！ 嘿，小心點！
+這一仗可重要了！我一定得保住雪球冠軍！
+小 Lucas: 謝啦，我不用支援。再說，這堡壘塞不下兩個人，快走開啦！
+小 Lucas: 要不去舊廣告牌那裡找奧利玩？他又一個人躲那裡去了。
+[title=guy1_snowball0_end]
+
+[title=guy1_snowball1_begin]
+小 Lucas: 奧利整天唸叨那道破柵欄，說後頭準藏著什麼好東西。
+小 Lucas: 弄得我自己都有點好奇了…… 我可能會去看看。
+不過我敢打賭，不管是什麼，肯定超無聊。
+[title=guy1_snowball1_end]
+
+[title=guy1_snowball2_begin]
+小 Lucas: 我就知道那條舊路不行了！
+不過我得說那場雪崩真是太棒了。
+小 Lucas: 奧利一直嚷嚷，說有東西從他身邊嗖地過去了。一下說是個影子，一下又說是陣風。誰知道呢。
+我可是什麼都沒看到……
+[title=guy1_snowball2_end]
+
+可擁抱的人
+
+[title=answer_hug_no_begin]
+你沒管這個小不點。
+[title=answer_hug_no_end]
+
+睡覺的人
+[title=guy_hugged_0_begin]
+颤抖的 Danny: 嗯…… 嘶…… 嗯……
+（穿了好幾層，還是抖個不停。）
+颤抖的 Danny: [question=008]嗯…… 呃……
+[choice]給個擁抱。[newtalk start=answer_hug_0_yes_begin break=answer_hug_0_yes_end]
+[choice]離開。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_0_end]
+
+[title=answer_hug_0_yes_begin]
+你給了這個快凍僵的人一個溫暖的擁抱。[event=9]
+颤抖的 Danny: 嗯？
+喔、喔，你、你真好……我好多了。謝謝你，陌生人。
+颤抖的 Danny: 我想我還是在這裡多休息一下。 希望今天風雪能小一點。
+颤抖的 Danny: 外面可能還有更多像我們一樣的<color=#14d8ff><b>快凍僵的人</b></color>需要幫助……
+[title=answer_hug_0_yes_end]
+
+人 1
+[title=guy_hugged_1_begin]
+颤抖的 Eli: 嘶-嘶-嘶…… 嘶…… 哈……
+（冷得幾乎說不出話了，真可憐。）
+颤抖的 Eli: [question=06]嗯…… 呃-嗯……
+[choice]給個擁抱。[newtalk start=answer_hug_1_yes_begin break=answer_hug_1_yes_end]
+[choice]離開。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_1_end]
+
+[title=answer_hug_1_yes_begin]
+你給了這個快凍僵的傢伙一個溫暖的擁抱。[event=10]
+颤抖的 Eli: 哦-哦，你-你真是太好了。
+我一下子就暖多了。謝謝你，陌生人。
+颤抖的 Eli: 我以為躲到這小角落就能避風，看來沒有用。
+老天就是不肯放過我們，對不對？
+颤抖的 Eli: 外面可能還有更多像我們一樣的<color=#14d8ff><b>快凍僵的人</b></color>需要幫助……
+[title=answer_hug_1_yes_end]
+
+人 2
+[title=guy_hugged_2_begin]
+颤抖的 Brynn: 要……打起精神……不能凍僵……
+（身體止不住地發抖。）
+颤抖的 Brynn: [question=077]這種……溫度……一鬆懈……就完了……
+[choice]給個擁抱。[newtalk start=answer_hug_2_yes_begin break=answer_hug_2_yes_end]
+[choice]離開。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_2_end]
+
+[title=answer_hug_2_yes_begin]
+你給了這個快凍僵的傢伙一個溫暖的擁抱。[event=11]
+颤抖的 Brynn: 哦-哦，你-你真是太好了。
+我感覺到溫暖又回到了我身上。 謝謝你，陌生人。
+颤抖的 Brynn: 大崩塌前，我家人就住在我們腳底下這棟房子裡。
+它直到今天還在下沉。
+颤抖的 Brynn: 外面可能還有更多像我們一樣的<color=#14d8ff><b>快凍僵的人</b></color>需要幫助……
+[title=answer_hug_2_yes_end]
+
+人 3
+[title=guy_hugged_3_begin]
+颤抖的 Gale: 上、上頭的風、風怎麼大成這、這樣？！
+（風這麼大，難怪凍成這樣。）
+颤抖的 Gale: [question=088]你、你怎麼一、一點都不冷？！
+[choice]給個擁抱。[newtalk start=answer_hug_3_yes_begin break=answer_hug_3_yes_end]
+[choice]離開。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_3_end]
+
+[title=answer_hug_3_yes_begin]
+你給了這個快凍僵的傢伙一個溫暖的擁抱。[event=12]
+颤抖的 Gale: 哦-哦，你-你真是太好了。
+我現在感覺暖和多了。 謝謝你，陌生人。
+颤抖的 Gale: 這種天氣，你該弄件厚一點的外套。
+我們都得自己做，不過你肯定有辦法。
+颤抖的 Gale: 外面可能還有更多像我們一樣的<color=#14d8ff><b>快凍僵的人</b></color>需要幫助……
+[title=answer_hug_3_yes_end]
+
+人 4
+[title=guy_hugged_4_begin]
+颤抖的 Alex: 我-我太-太冷-冷了。
+沒-沒火-火……
+（看起來快失溫了。）
+颤抖的 Alex: [question=099]呃嗯嗯……
+[choice]給個擁抱。[newtalk start=answer_hug_4_yes_begin break=answer_hug_4_yes_end]
+[choice]離開。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_4_end]
+
+[title=answer_hug_4_yes_begin]
+你給了這個快凍僵的傢伙一個溫暖的擁抱。[event=7]
+颤抖的 Alex: 哦-哦，你-你真是太好了。
+有人關心的感覺真好。謝謝你，陌生人。
+颤抖的 Alex: 那邊的莫最近一直念我，說我早該習慣這麼冷的天氣了。
+跟你說，哪有說得那麼容易。
+颤抖的 Alex: 外面可能還有更多像我們一樣的<color=#14d8ff><b>快凍僵的人</b></color>需要幫助……
+[title=answer_hug_4_yes_end]
+
+人 5
+[title=guy_hugged_5_begin]
+颤抖的 Shane: 我本-本以為待在裡-裡面會-會更-更暖和……
+(你能看到無情的寒冷正在慢慢吞噬他們的身體.)
+颤抖的 Shane: [question=109]還-還有沒-沒有剩-剩下的溫-溫暖……?
+[choice]給個擁抱。[newtalk start=answer_hug_5_yes_begin break=answer_hug_5_yes_end]
+[choice]離開。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_5_end]
+
+[title=answer_hug_5_yes_begin]
+你給了這個快凍僵的傢伙一個溫暖的擁抱。[event=13]
+颤抖的 Shane: 哦-哦，你-你真是太好了。
+我感到一種溫暖正在迴歸。 謝謝你，陌生人。
+颤抖的 Shane: 我早該知道待在室內並不能幫我逃避那些瘋狂的陣風。
+感覺簡直就像一千把剃刀以五馬赫的速度打在我的臉上。
+颤抖的 Shane: 外面可能還有更多像我們一樣的<color=#14d8ff><b>快凍僵的人</b></color>需要幫助……
+[title=answer_hug_5_yes_end]
+
+冰雪女孩祕密洞穴
+
+[title=icegirl_0_begin]
+雪地孩子: 哦！
+你嚇我一跳！你看起來有點眼熟。你怎麼跑到這麼高的地方來呀？
+雪地孩子: 哈哈，沒事啦。你問我在做什麼？你看不出來嗎？
+我在堆雪人啊！
+雪地孩子: 嘿，要不要跟我一起玩？
+可以幫我把雪人先生堆完喔！
+[question=55]休息一下，幫孩子把雪人堆好嗎？
+[choice]好啊。[newtalk start=icegirl_yes_begin break=icegirl_yes_end]
+[choice]我沒空！[newtalk start=icegirl_no_begin break=icegirl_no_end]
+[title=icegirl_0_end]
+
+[title=icegirl_repeat0_begin]
+雪地孩子: 嘿，你回來啦……！
+雪地孩子: 現在有空陪我玩了嗎？
+[question=54]休息一下，幫孩子把雪人堆好嗎？
+[choice]好啊。[newtalk start=icegirl_yes_begin break=icegirl_yes_end]
+[choice]我沒空！[newtalk start=icegirl_no_begin break=icegirl_no_end]
+[title=icegirl_repeat0_end]
+
+[title=icegirl_yes_begin]
+雪地孩子: 喔，耶！你最好了！
+好久沒人陪我玩了。
+雪地孩子: 我需要一團夠黏的雪做頭，還要一根紅蘿蔔當鼻子。
+雪地孩子: 我好像在附近看過……你去找的時候，我繼續堆雪人的身體！[event=0]
+[title=icegirl_yes_end]
+
+[title=icegirl_no_begin]
+雪地孩子: 喔……好吧，也對。那我自己堆啦。你這個臭脾氣！
+[title=icegirl_no_end]
+
+[title=icegirl_repeat1_begin]
+雪地孩子: 都找到了嗎？要一團夠黏的雪，還有紅蘿蔔鼻子！
+[title=icegirl_repeat1_end]
+
+[title=icegirl_done_begin]
+雪地孩子: ……好啦！完成了。擺在一起還挺好看的，你說對不對？
+雪地孩子: 嗯，謝謝你幫忙。我還想跟你多玩一會呢！
+不過，我好像聽到媽媽在叫我了。
+雪地孩子: 我生病還跑出來玩，她可能會生氣……不公平！
+雪地孩子: 我好久沒見到朋友了……不過，我想我剛交到一個新朋友。
+謝謝你。[event=1]
+雪地孩子: ……哈、啾！我馬上來，媽媽！
+[title=icegirl_done_end]
+
+[title=snowball_begin]
+地上有顆<color=#e0d33f><b>滾好的雪球</b></color>。
+壓得挺結實，正好拿來當雪人的頭。 \n你把它帶上了。
+[title=snowball_end]
+
+[title=carrot_begin]
+地上有一小根……<color=#e0d33f><b>紅蘿蔔</b></color>？不知怎麼會在這裡，不過正好用得上。 \n你把它帶上了。
+[title=carrot_end]

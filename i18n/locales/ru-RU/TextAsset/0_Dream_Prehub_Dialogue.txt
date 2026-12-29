@@ -1,0 +1,47 @@
+DreamPreHub Dialogue
+
+[title=Gogi_0_begin]
+???: Здравствуй, спящий. Не бойся.
+???: [question=1]Ты заблудился или шёл сюда нарочно?
+[choice]Кто ты?[newtalk start=answer3_begin break=answer3_end]
+[choice]Где я?[newtalk start=answer4_begin break=answer4_end]
+[choice]Как я сюда попал?[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[title=Gogi_0_end]
+
+[title=answer3_begin]
+???: Я осколок твоей <color=#a141f0><b>памяти</b></color>. Тень, что всплыла из глубин твоего сознания.
+???: [question=4]Но какой памяти? О том, что ты хочешь забыть, или о том, что стараешься вспомнить?
+[choice]Продолжай.[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]Кто ты?[newtalk start=answer3_begin break=answer3_end]
+[choice]Где я?[newtalk start=answer4_begin break=answer4_end]
+[title=answer3_end]
+
+[title=answer4_begin]
+???: Это <color=#a141f0><b>Пустота</b></color>. Ни края, ни звука.
+???: [question=3]Твой путь ещё не начался. Лишь когда сделаешь первый шаг, тишина отзовётся.
+[choice]Продолжай.[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]Кто ты?[newtalk start=answer3_begin break=answer3_end]
+[choice]Где я?[newtalk start=answer4_begin break=answer4_end]
+[title=answer4_end]
+
+[title=Gogi_1_begin]
+???: Не спеши, спящий. Впереди долгий путь. Кое-что лучше увидеть своими глазами.
+???: [question=0]Хочешь, покажу управление?
+[choice]Не надо.[newtalk start=answer2_begin break=answer2_end]
+[choice]Давай.[newtalk start=answer1_begin break=answer1_end]
+[title=Gogi_1_end]
+
+[title=answer1_begin]
+???: Похоже, ты здесь впервые? Тогда объясню.[event=0]
+???: Сперва взгляни на <b>управление</b>. Поле зрения и другие настройки в любой момент доступны в меню паузы.[event=2]
+???: И ещё. Игра <color=#49FF1C><b>сохраняется автоматически</b></color>. Перед выходом поглядывай на значок в левом нижнем углу.[event=1]
+???: Заблудишься, иди на <b>свет</b>. Увидишь его и поймёшь.
+???: Спящий, <b>запомни</b>: на пути будут самые разные люди. Если с тобой заговорят, выслушай до конца.
+???: За мостом впереди увидишь дверь, открытую для тебя. Всем нам любопытно, какой путь ты выберешь.
+[title=answer1_end]
+
+[title=answer2_begin]
+???: Так торопишься? Как знаешь. А всё же <b>сны</b> стоят того, чтобы в них задержаться.
+???: Спящий, если кто-то окликнет тебя по дороге, остановись и послушай. <b>Не забудь.</b>
+???: За мостом впереди увидишь дверь, открытую для тебя. Всем нам любопытно, какой путь ты выберешь.
+[title=answer2_end]

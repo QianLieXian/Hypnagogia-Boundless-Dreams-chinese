@@ -1,0 +1,335 @@
+6_夢魘幽魂 室內對話
+[title=door_front_begin]
+這是一面實心牆。
+[title=door_front_end]
+---------------
+第1輪
+---------------
+主廳
+[title=door_dining_begin]
+這扇門被一股無形的靈體力量鎖住了。
+[title=door_dining_end]
+[title=door_cellar_begin]
+當你靠近這扇門時，後頸的汗毛根根倒豎，手臂上佈滿了雞皮疙瘩。
+好在這扇門剛好是鎖著的。
+[title=door_cellar_end]
+幽靈國王
+[title=ghost_king_0_begin]
+幽灵国王：哦……有訪客。你和我相似，卻又不同。並非血肉之軀，卻懷著某種執念。
+幽灵国王：又或許，你和我一樣漫無目的。你看，很久很久以前，我失去了我的<color=#db3630><b>心臟</b></color>.如今那裡只剩一個空洞。
+幽灵国王：一同失去的，還有我尋找它的意志。但你……看來你很擅長幫助他人。
+幽灵国王：[question=00]你覺得呢……陌生的闖入之魂——你願意幫我找回它嗎？
+[choice]願意。[newtalk start=king_yes_begin break=king_yes_end]
+[choice]不必了。[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_0_end]
+[title=king_yes_begin]
+幽灵国王：乘電梯下到地窖去吧，我最後一眼看到那顆失落的<color=#db3630><b>心臟</b></color>就是在那裡。我那<i>地下室之下的地下室</i>.我再也不敢踏足那裡了。
+幽灵国王：唉，那扇門的鑰匙也不知遺失在了何處……真是悲劇。你得先找到它。去吧。[event=7]
+[title=king_yes_end]
+[title=king_no_begin]
+幽灵国王：我將繼續為那些早已被遺忘的罪孽，承受永恆的刑罰。願你還會回來。[event=8]
+[title=king_no_end]
+[title=ghost_king_00_begin]
+幽灵国王：冷漠的闖入者回來了……這棟宅子還沒吞噬你嗎？時間越來越近了……
+幽灵国王：[question=00]你願意幫一位滿懷悔恨的國王，找回他失落已久的<color=#db3630><b>心臟</b></color>嗎？
+[choice]願意。[newtalk start=king_yes_begin break=king_yes_end]
+[choice]不必了。[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_00_end]
+幽靈國王（重複對話）
+[title=ghost_king_0_repeat_begin]
+幽灵国王：你空手而歸了。我會繼續等待，等我失落的<color=#db3630><b>心臟</b></color>回來。
+[title=ghost_king_0_repeat_end]
+座鐘
+[title=clock_0_begin]
+落滿灰塵的座鐘還在滴答作響，可指針和鐘擺都紋絲不動。
+[title=clock_0_end]
+普通書架
+[title=bookshelf_0_begin]
+這只是個普通的書架。沒什麼特別的地方。
+[title=bookshelf_0_end]
+左側臥室
+[title=ghost_0_begin]
+幽灵：我……我現在沒辦法和你說話。我得……集中精神。腦子亂成一團。
+幽灵：我……我已經拖延太久了。好幾年了……？還是更久？
+幽灵：只要……我只要集中精神就好。頭疼個不停。像要炸開一樣。
+看樣子它正想寫完一本<color=#e0d33f><b>書</b></color>之類的東西。
+[title=ghost_0_end]
+[title=ghost_0_repeat_begin]
+幽靈的頭一下下機械地撞在桌面上。完全沒有注意到你。
+桌上攤開著一本<color=#e0d33f><b>書</b></color>，能看到其中的段落。
+《格里姆索恩的狂喜》 \n第一章 - 第2頁
+"'孤身一人你孱弱不堪，成群結隊你依舊不堪一擊。而我即是你們的全部。我的意志堅不可摧，我要融入所有無辜者的夢境.'"
+"下方那渺小的生物目睹著眼前鋪天蓋地、猙獰可怖的黑暗漩渦，露出了可悲的神情."
+"它開口道：'你腐化的意志令我俯首稱臣，但我絕不會為你妄圖摧毀的一切屈膝——'"
+剩下的書頁都不見了。
+[title=ghost_0_repeat_end]
+右側臥室
+[title=lockeddoor_0_begin]
+"冷酷無情的赫爾姆斯菲爾德女公爵"
+"願她的靈魂永眠 \n於赫爾姆斯菲爾德莊園之下"
+[title=lockeddoor_0_end]
+[title=ghost_1_begin]
+沉睡的幽灵：呼……嚕……他們永遠也……找不到的……嘿嘿……
+沉睡的幽灵：呼……嚕……<color=#e0d33f><b>密道……</b></color>
+[title=ghost_1_end]
+[title=ghost_1_repeat1_begin]
+沉睡的幽灵：呼……嚕……藏好了……天衣無縫……呼……
+沉睡的幽灵：呼……書……架……
+沉睡的幽灵：呼……嚕……嚕……
+[title=ghost_1_repeat1_end]
+[title=ghost_sleeping_begin]
+不安的幽灵：呼……嚕……出不去……
+(這隻幽靈在睡夢中輾轉反側.)
+不安的幽灵：呼……嚕……嚕……就在這.....
+不安的幽灵：呼……嚕……<color=#e0d33f><b>另一個房間……</b></color>
+[title=ghost_sleeping_end]
+機關書架
+[title=bookshelf_1_begin]
+湊近細看，你能感覺到書架後方透出一絲涼風。
+有一本書的書脊微微凸了出來。之前它就在那裡嗎？
+[question=0]你要把這本書按進去嗎？
+[choice]要。[newtalk start=answer_book_yes_begin break=answer_book_yes_end]
+[choice]不要。[newtalk start=answer_book_no_begin break=answer_book_no_end]
+[title=bookshelf_1_end]
+書架（不按）
+[title=answer_book_no_begin]
+你沒有去碰書架。
+[title=answer_book_no_end]
+書架（按下）
+[title=answer_book_yes_begin]
+你把凸出來的書按了進去。傳來一聲機關卡合的輕響。[event=0]
+[title=answer_book_yes_end]
+圖書室
+[title=ghost_maid_0_begin]
+幽灵：哦，你好呀，小不點。你可嚇了我一跳。沒想到這麼晚了還有人會到這裡來。
+幽灵：哎呀，真是不好意思。圖書室最近有點失修。你看，亂得一塌糊塗。
+幽灵：到處都丟著些零碎東西。你要是在找什麼，說不定就在這裡。
+幽灵：失陪了，我得收拾這堆可愛的雜物。小心那些倒下來的書架，好嗎？
+[title=ghost_maid_0_end]
+[title=note_begin]
+桌上放著一張皺巴巴的紙，寫的是一篇日記。
+<i>六月一日\n這會是我卸任前的最後一篇日記。思緒紛亂。</i>
+<i>女公爵今天准許我出門了。還是得戴著項圈，但天氣還不錯。</i>
+<i>自從她和國王不再說話之後，她就把自己關在了地下室裡。</i>
+<i>她一直讓園丁把屍體從地窖門運進去。我不知道是為什麼。</i>
+<i>我想那塊碎片也影響到她了。只是遲早的事，在那之前——</i>
+沒有更多內容了。
+[title=note_end]
+鑰匙
+[title=key_0_begin]
+一把老舊的黃銅鑰匙。天知道這東西怎麼會出現在這種地方。
+[question=001]鑰匙上掛著個小牌，寫著"地窖門 - 請勿遺失".\n要撿起來嗎？
+[choice]要。[newtalk start=answer_key0_yes_begin break=answer_key0_yes_end]
+[choice]不要。[newtalk start=answer_key0_no_begin break=answer_key0_no_end]
+[title=key_0_end]
+[title=answer_key0_yes_begin]
+你收下了這把鑰匙。[event=11]
+[title=answer_key0_yes_end]
+[title=answer_key0_no_begin]
+你沒有拿鑰匙。
+[title=answer_key0_no_end]
+------
+第2輪
+------
+冰箱 1
+[title=fridge_0_begin]
+這裡放著一臺散發著腐臭的冰箱。門扣上掛著一把掛鎖。
+再看你撿到的那把黃銅鑰匙，上面的小牌現在只寫著"冰箱"兩個字。
+[question=1]你要試試用這把鑰匙打開嗎？
+[choice]要。[newtalk start=answer_fridge_yes_begin break=answer_fridge_yes_end]
+[choice]不要。[newtalk start=answer_fridge_no_begin break=answer_fridge_no_end]
+[title=fridge_0_end]
+冰箱（打開）
+[title=answer_fridge_yes_begin]
+你把黃銅鑰匙插進冰箱的掛鎖裡。你向後退了一步，一股令人作嘔的氣味從裡面飄了出來。[event=1]
+[title=answer_fridge_yes_end]
+冰箱（不打開）
+[title=answer_fridge_no_begin]
+你沒去碰冰箱。不過，你遲早會忍不住想打開看看。
+[title=answer_fridge_no_end]
+心臟 1
+[title=heart_0_begin]
+一顆鮮活跳動的<color=#db3630><b>心臟</b></color>，差不多有籃球那麼大。它扭來扭去，彷彿有自己的意識。
+你撿起心臟，帶在了身上。
+[title=heart_0_end]
+心臟怪物 1
+[title=monster_0_begin]
+[jitter=5 angle=0]快跑。[/jitter]
+[title=monster_0_end]
+幽靈國王
+[title=ghost_king_1_begin]
+幽灵国王：啊，你終於回來了。而且我看到，你帶回了那顆曾經失落的<color=#db3630><b>心臟</b></color>.
+幽灵国王：多虧了你，我終於能重新變得完整。希望你找它的時候沒受太多苦頭。
+幽灵国王：作為最誠摯的謝意，我想把這件傳家寶送給你。它的詛咒對我已經不起作用了。
+幽灵国王：它曾被深埋在一片早已被遺忘的土地下，在我家族中傳承了許多代。
+幽灵国王：你一定會用得上它的。我不敢說它的詛咒是否還在。再次感謝你……我的家門永遠為你敞開。
+[title=ghost_king_1_end]
+[title=ghost_king_11_begin]
+幽灵国王：冷漠的旅人仍在這棟令人作嘔的宅子裡徘徊，不知是為了什麼。
+幽灵国王：我永遠感激你，也歡迎你留在這棟受詛咒的房子裡，儘管它能給你的慰藉少得可憐。
+幽灵国王：只要待得夠久，大廳裡的幽魂都會和迷途之人成為朋友……
+[title=ghost_king_11_end]
+糖果關後的幽靈國王
+[title=ghost_king_2_begin]
+幽灵国王：嗯？你看起來像是見了鬼一樣。希望這棟曾經輝煌如今只剩空殼的宅子沒給你添太多麻煩。
+幽灵国王：以前也有人來過，最後都待得太舒服不肯走了……陰鬱的氛圍總會影響一些人。
+幽灵国王：唉，扯遠了。我的心臟重新燃起了生機，我必須再次感謝你找回了它。
+幽灵国王：後會有期……旅人。
+[title=ghost_king_2_end]
+美術館緊鎖的門
+[title=secret_door0_begin]
+這裡有一扇鎖著的門。看起來和其他的門不太一樣……
+沒有<color=#e0d33f><b>鑰匙</b></color>的話打不開。
+[title=secret_door0_end]
+[title=secret_key_begin]
+圖書室的幽靈掉了一把<color=#e0d33f><b>看不出用途的鑰匙</b></color>.
+標籤上一片空白，說不定能開什麼東西……你決定把它帶上。
+[title=secret_key_end]
+[title=secret_door1_begin]
+你用幽靈掉的那把<color=#e0d33f><b>鑰匙</b></color>打開了門。
+[title=secret_door1_end]
+鋼琴謎題
+[title=piano_0_begin]
+樂譜已經褪色得看不清了。角落潦草地寫著一行字。
+"找出<color=#e0d33f><b>亡者議會</b></color>的正確順序，前路自會為你敞開."
+[question=2]你要試著按下琴鍵嗎？
+[choice]要。[newtalk start=answer_piano_yes_begin break=answer_piano_yes_end]
+[choice]不要。[newtalk start=answer_piano_no_begin break=answer_piano_no_end]
+[title=piano_0_end]
+[title=answer_piano_yes_begin]
+[question=3]你要按下哪個琴鍵？
+[choice]F鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A鍵。[newtalk start=piano_key_correct0_begin break=piano_key_correct0_end]
+[choice]B鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=answer_piano_yes_end]
+[title=answer_piano_no_begin]
+你決定不去碰這架鋼琴。誰知道裡面棲著什麼靈體。
+[title=answer_piano_no_end]
+[title=piano_key_wrong_begin]
+你按下了琴鍵。[event=6]
+好像不對……
+[title=piano_key_wrong_end]
+[title=piano_key_correct0_begin]
+你按下了琴鍵。[event=10]
+[question=4]再按一個？
+[choice]F鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G鍵。[newtalk start=piano_key_correct1_begin break=piano_key_correct1_end]
+[choice]A鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct0_end]
+[title=piano_key_correct1_begin]
+你按下了琴鍵。[event=9]
+[question=5]再按一個？
+[choice]F鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B鍵。[newtalk start=piano_key_correct2_begin break=piano_key_correct2_end]
+[choice]C鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct1_end]
+[title=piano_key_correct2_begin]
+你按下了琴鍵。[event=5]
+[question=55]再按一個？
+[choice]F鍵。[newtalk start=piano_key_correct22_begin break=piano_key_correct22_end]
+[choice]G鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct2_end]
+[title=piano_key_correct22_begin]
+你按下了琴鍵。[event=4]
+[question=55]再按一個？
+[choice]F鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B鍵。[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C鍵。[newtalk start=piano_key_correct3_begin break=piano_key_correct3_end]
+[title=piano_key_correct22_end]
+[title=piano_key_correct3_begin]
+你按下了琴鍵。[event=3]
+房間裡傳來一聲細微的金屬咔嗒聲……[event=2]
+[title=piano_key_correct3_end]
+[title=piano_done_begin]
+再碰琴鍵已經按不下去了。
+[title=piano_done_end]
+書籍
+[title=book_0_begin]
+桌上攤開著一本<color=#e0d33f><b>書</b></color>，能看到其中的段落。
+《格里姆索恩的狂喜》 \n第一章 - 第1頁
+"那渺小的生物妄圖推翻偉大的暗影，最終淪為了警示他人的下場。失敗如影隨形."
+"偉大的暗影帶著無上的威嚴回應道：'你我本就不屬於同一個世界。這份存在，只能有一個主人.'"
+"漆黑的身影張開四張突出的頜骨，繼續用一種粗糲刺耳的<b>倒序</b>語言說著什麼."
+剩下的書頁都不見了。
+[title=book_0_end]
+[title=book_2_begin]
+桌上攤開著一本<color=#e0d33f><b>書</b></color>，能看到其中的段落。
+《格里姆索恩的狂喜》 \n第一章 - 第3頁
+"——儘管眼前的世界不堪一擊，但我的意志你永遠無法撼動。我會把你送回你那可悲的誕生之地，那汙穢的深淵."
+"暗影痛苦地扭動著身軀，一團由腐肉、膿瘡和種種不可名狀之物組成的肉塊不斷起伏。它俯身逼近渺小的對手."
+"一陣迴響傳來，從中誕生出一聲鋪天蓋地、無窮無盡的嘶吼。暗影此刻化作了一副無法用言語形容的、駭人至極的模樣."
+剩下的書頁都不見了。
+[title=book_2_end]
+[title=book_3_begin]
+桌上攤開著一本<color=#e0d33f><b>書</b></color>，能看到其中的段落。
+《格里姆索恩的狂喜》 \n第一章 - 第4頁
+"磨牙霍霍，利爪森森。純粹的怒火凝成實體。黑暗與夢魘的汪洋化身，籠罩在渺小的生物面前."
+"一隻佈滿尖刺的巨手從虛空中探出，指尖混亂而詭異地螺旋展開，籠罩了大地僅剩的一切."
+"黑暗中傳來一聲微弱的鈴響，輕得幾乎聽不見。鈴鐺掛在生物的頸間，裡面盛著宇宙間所有的生命."
+剩下的書頁都不見了。
+[title=book_3_end]
+[title=book_4_begin]
+桌上攤開著一本<color=#e0d33f><b>書</b></color>，能看到其中的段落。
+《格里姆索恩的狂喜》 \n第一章 - 第5頁
+"一道宇宙級的光輝能量迸發開來，發出一聲莊嚴的長嘯，吞噬了步步緊逼的黑暗，將天空映得一片通明."
+"暗影的血肉被熾烈的光芒灼傷，發出撕心裂肺的痛嚎。這由無數魔物聚成的存在，用它眾多的眼睛目睹了這絕美的景象."
+"它帶著焦黑的身軀倒在生物面前，宿命已定。沐浴在耀眼聖光中的生物開口道：'我將消逝於死亡，但我會永遠活在你的夢境之中.'"
+沒有更多內容了。
+[title=book_4_end]
+畫作
+[title=painting_0_begin]
+《野心兄弟》
+[title=painting_0_end]
+[title=painting_1_begin]
+《集會之夜》
+[title=painting_1_end]
+[title=painting_2_begin]
+"布蘭伯特的<color=#ebe72a><b>A</b></color>lexander Marple"
+[title=painting_2_end]
+[title=painting_3_begin]
+"戈德里奇的Lucille Lockwood"
+[title=painting_3_end]
+[title=painting_33_begin]
+《澄澈之態》
+[title=painting_33_end]
+[title=painting_4_begin]
+"格林厄姆的<color=#ebe72a><b>G</b></color>orgio Bryton"
+[title=painting_4_end]
+[title=painting_5_begin]
+《棄絕之慾》
+[title=painting_5_end]
+[title=painting_6_begin]
+"費爾堡的Lorcan Anworth"
+[title=painting_6_end]
+[title=painting_7_begin]
+"韋斯霍爾的Spencer Allencourt"
+[title=painting_7_end]
+[title=painting_8_begin]
+"安伯福德的Clarice Barnes"
+[title=painting_8_end]
+[title=painting_9_begin]
+"羅斯文的Oscar Brimsey"
+[title=painting_9_end]
+[title=painting_10_begin]
+"帕爾基特的<color=#ebe72a><b>F</b></color>rancis Remington"
+[title=painting_10_end]
+[title=painting_11_begin]
+"..."
+[title=painting_11_end]
+[title=painting_12_begin]
+"布萊頓的<color=#ebe72a><b>C</b></color>hristopher Rennoch"
+[title=painting_12_end]
+[title=painting_13_begin]
+"安道爾的<color=#ebe72a><b>B</b></color>ranlen Wilford"
+[title=painting_13_end]

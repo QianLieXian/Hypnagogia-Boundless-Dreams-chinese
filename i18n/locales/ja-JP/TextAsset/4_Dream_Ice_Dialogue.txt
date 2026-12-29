@@ -1,0 +1,639 @@
+4：雪の世界・会話
+
+NOTES:
+・悲しさ、憂鬱さを感じさせるステージ（ほぼ会話のみで、本格的な足場はなし）。
+・洞窟の近くに山や崖を作り、足場を渡る場面を入れる。
+・住む場所を失った人々が思いを語る。最後の建物には誰も住んでいない、という話を繰り返す（幽霊の示唆）。
+・建物に隠れている幽霊らしき人物に出会い、行方不明の飼い犬を捜すよう頼まれる。
+・それまでは進めない。倒れた看板のそばに柵がある。
+・幽霊らしき人物と話すと柵が消える。
+・山を登る。 
+山頂で犬のいる洞窟を見つける。
+・おやつなしでは犬はこちらの言うことを聞かない（先に教えてもらう）。依頼を受けてから別の登場人物におやつをもらう。
+・おやつをくれるのは塔の下にいる釣り人。
+・犬を帰らせ、幽霊とまた話すと、礼を言って消える。
+夢のかけらは、幽霊が最後にいた場所にある。
+
+ゴギ登場
+[title=Gogi_0_begin]
+"Gogi": [jitter=5 angle=0]さささ、寒っ[/jitter]……すっかり人けがなくなった場所みたいだね！
+ぼくはこんなところ、絶対に住みたくないな！
+"Gogi": ひとつだけ確かなのは、ここ、ものすごく寒いってこと！ 厚手の上着を持ってきてるといいけど！
+大好きな熱々のホットチョコレート、たっぷり飲みたいなあ！
+"Gogi": さてと、大事なかけらを手に入れなきゃね。くれぐれも凍え死ぬんじゃないよ！
+"Gogi": へへっ、楽[jitter=5 angle=0]しんできてね！[/jitter]
+[title=Gogi_0_end]
+
+第1段階
+
+歩き続ける人
+[title=walking_0_begin]
+流浪者 Reece: ごほっ、ごほっ。ん？ おれに何か用か？
+話している時間はない。
+流浪者 Reece: 歩いてると頭が空っぽにならない。歩くことだけ考えろ。いい運動だ。
+流浪者 Reece: 悪いな……行かなきゃ……ごほっ、ごほっ。 [title=walking_0_end]
+
+犬のおもちゃ
+[title=toy_0_begin]
+音の鳴る<color=#fc0328><b>赤いボール</b></color>が、雪に半分埋まっている。
+子どものおもちゃだろうか？
+触る理由はない。そのままにしておいた。
+[title=toy_0_end]
+
+最初の人物
+[title=guy_start_0_begin]
+无家可归的 Phil: ずっと昔のある日、雪が降り始めた。きらきらした雪のかけらに、みんな見とれたよ。
+息をするのも忘れたくらいだ。
+无家可归的 Phil: もとは蒸し暑い土地でね。驚いたけれど、変化は歓迎された。
+みんな、本当に変化を待ってたんだ……
+无家可归的 Phil: ところが……雪はどんどん激しくなって、いつまでたっても止まない。
+何年も経って、まだ降り続いてる。
+无家可归的 Phil: 今じゃ、この環境に適応するしかない。
+失って初めて、前の暮らしがどんなに恵まれていたか気づいたんだ。
+[title=guy_start_0_end]
+
+人物0
+[title=guy_0_0_begin]
+无家可归的 Frankie: 前は毎朝、自転車で仕事に行ったものさ。みんなと同じようにね。
+いつもどおりのことを、繰り返すだけだった。
+无家可归的 Frankie: 今はただ、いつかまた太陽が見られると思って、なんとか踏ん張ってる。
+无家可归的 Frankie: その日まで火を絶やさずにいたいけど、これで持つか分からないな。
+无家可归的 Frankie: 暖が必要な人の気持ちはよく分かる。よかったらいつでも、ここで温まっていってくれ。
+[title=guy_0_0_end]
+
+釣り人
+[title=guy_fish_0_begin]
+渔夫 Joe: やあ、放浪者さん。お構いなく。釣りをしてるだけだから。
+渔夫 Joe: [question=0]この天気でずいぶん薄着だね。どうしたんだい？
+[choice]釣りをしてるの？[newtalk start=answer_fish_0_begin break=answer_fish_0_end]
+[choice]寒いね。[newtalk start=answer_fish_1_begin break=answer_fish_1_end]
+[choice]何でもない。[newtalk start=answer_fish_2_begin break=answer_fish_2_end]
+[title=guy_fish_0_end]
+
+[title=guy_fish_0_repeat_begin]
+渔夫 Joe: [question=1]ほかに気になることでも？
+[choice]釣りをしてるの？[newtalk start=answer_fish_0_begin break=answer_fish_0_end]
+[choice]寒いね。[newtalk start=answer_fish_1_begin break=answer_fish_1_end]
+[choice]何でもない。[newtalk start=answer_fish_2_begin break=answer_fish_2_end]
+[title=guy_fish_0_repeat_end]
+
+釣り人：選択肢1
+[title=answer_fish_0_begin]
+渔夫 Joe: ああ！ 何を考えているか分かったぞ。
+「下にいる魚は今ごろ氷になってるんじゃないか」だろ？
+渔夫 Joe: うん、実際のところは分からないね。ここの池はずっと前に凍ったから。
+足元の氷は、おそらく1マイルはある。
+渔夫 Joe: でも、ぼくは魚がいると思ってる。
+必要なのは辛抱。とんでもなく長い辛抱だ。この寒さには負けないよ。[newtalk start=guy_fish_0_repeat_begin break=guy_fish_0_repeat_end]
+[title=answer_fish_0_end]
+
+釣り人：選択肢2
+[title=answer_fish_1_begin]
+渔夫 Joe: ああ、そのうち慣れるさ。
+ぼくらの種族は案外しぶといんだ。君だってそうだよ。あまり考えすぎないことだね。
+渔夫 Joe: ここだけの話、ぼくは気にしてない。それどころか、ちょっと好きかも。
+というのも、寒ければ一枚着ればいいし、暑ければ一枚脱げばいいだろ。
+渔夫 Joe: 最初から暑くてたまらない土地じゃ、そうはいかない。分かるかい？
+何でもいいほうに考えるってことさ。[newtalk start=guy_fish_0_repeat_begin break=guy_fish_0_repeat_end]
+[title=answer_fish_1_end]
+
+釣り人：選択肢3
+[title=answer_fish_2_begin]
+渔夫 Joe: そうか。ちゃんと暖かくしておくんだよ。いいね？
+話したくなったら、このあたりをぶらぶらしてるから。
+[title=answer_fish_2_end]
+
+柵のそばの人物
+[title=guy_fence_0_begin]
+小 Ollie: [question=08]うわ、それしか着てないの？ 寒くない？
+気づいてないかもしれないけど、吹雪の真っただ中なんだよ。
+[choice]どうしたの？[newtalk start=guy_fence_01_begin break=guy_fence_01_end]
+[choice]平気だよ。[newtalk start=guy_fence_bye_begin break=guy_fence_bye_end]
+[title=guy_fence_0_end]
+
+[title=guy_fence_bye_begin]
+小 Ollie: へえ。
+だまされたってことにしとくよ。ま、話せてよかった。またね。
+[title=guy_fence_bye_end]
+
+[title=guy_fence_01_begin]
+小 Ollie: この看板、昔から倒れたままなんだ。ほら、錆びた板がひしゃげて、道をふさいでる。
+小 Ollie: 父さんも母さんも近寄るなって。へへ、そんなこと言われたら、向こうに面白いものがあるってことだよね！
+小 Ollie: 絶対何かあるもん。今日こそ通ってみせるぞ！[event=8]
+[title=guy_fence_01_end]
+
+人物2
+[title=guy_2_0_begin]
+无家可归的 Moe: おう、どうした？
+ここにもぐりこんでから、少し暖かくなったよ。
+无家可归的 Moe: あそこのやつはおれより長くいるのに、まだこの寒さに慣れないんだってさ。
+无家可归的 Moe: どうかしてる。いつまでたっても慣れないやつもいるんだな。
+[title=guy_2_0_end]
+
+人物3
+[title=guy_3_0_begin]
+无家可归的 Bailey: やあ、珍しいな。
+誰かが会いに来てくれた！ この一角は、普通ならみんな避けていくのに。
+无家可归的 Bailey: 何か月もひとりだったんだ！ 最近、上の階に誰かが来たけど、それまでは建物ごと打ち捨てられてた。
+无家可归的 Bailey: ずっと前には住んでる人がいた気がするけど、どうなったかは分からない。
+无家可归的 Bailey: まあ、好きなだけ居てくれよ。誰かがいてくれると、少し暖かい気がするからね。
+[title=guy_3_0_end]
+
+幽霊らしき人物
+[title=guy_ghost_0_begin]
+???: ちょっといいですか……すみません、私の<color=#fcbe2b><b>犬</b></color>を見かけませんでしたか？
+いなくなってずいぶん経って、顔も思い出せないんです。
+???: どれだけ寝ていないのか、自分でも分からない。あの子はきっと寒がってる。
+帰ってきてくれるなら、何でもします。
+???: 探しに行けるものなら行きたい。でも、何かが……私をここから出してくれないんです。
+もし見つけたら、ここまで連れてきてもらえませんか？
+???: ただ、あの子がついてくるには、大好きな光る<color=#fc0328><b>赤いボール</b></color>が必要です。
+たしか、雪の中のどこかでなくしてしまって。
+???: [question=00]手を貸してもらえますか？
+[choice]もちろん。[newtalk start=answer_ghost_0_begin break=answer_ghost_0_end]
+[choice]忙しいんだ。[newtalk start=answer_ghost_1_begin break=answer_ghost_1_end]
+[title=guy_ghost_0_end]
+
+[title=answer_ghost_0_begin]
+???: ありがとう。本当にありがとうございます。
+何か手がかりがあったら、私はここにいます。[event=5]
+[title=answer_ghost_0_end]
+
+[title=answer_ghost_1_begin]
+???: では、ほかに手を貸してくれる人を待ちます。
+考え直していただけるといいのですが。
+[title=answer_ghost_1_end]
+
+第2段階
+
+幽霊らしき人物
+[title=guy_ghost_1_begin]
+???: 何か分かりましたか？
+あの子はお気に入りの<color=#fc0328><b>赤いボール</b></color>がないとついてきません。必ず持っていってください。
+???: 見つかるといいな。いつも変なところに登って、下りられなくなる子なんです。
+[title=guy_ghost_1_end]
+
+人物3
+[title=guy_3_1_begin]
+无家可归的 Bailey: 居心地の悪い思いをさせてたらごめんね。友達がいたことがないだけなんだ。
+无家可归的 Bailey: いつでも帰っていいよ。怒らないから……（いや、少し怒るかも。）
+[title=guy_3_1_end]
+
+人物2
+[title=guy_2_1_begin]
+无家可归的 Moe: おいおい、気をつけろ！
+ふう、窮屈になってきたな。三人はさすがに狭いだろ？
+无家可归的 Moe: 通りの向こうの建物で風をしのいだらどうだ？ あっちならここより広いだろ。
+[title=guy_2_1_end]
+
+湖畔の子ども1
+[title=guy_fence_11_begin]
+小 Ollie: 今、この板をこじ開けてるとこだよ。
+ひどく錆びてるから、そんなに時間はかからないはず。
+小 Ollie: あとで来なよ。そのころには開いてるかも！
+[title=guy_fence_11_end]
+
+湖畔の子ども2
+[title=guy_fence_1_begin]
+小 Ollie: 看板の下の柵を、ひとつ外したとこだよ。
+小 Ollie: 小さい頃から聞いてるんだ。昔、探検隊がここを通ったって。
+小 Ollie: でも、ぼくが生まれるずっと前の話。
+行方不明の人は、結局見つからなかったみたい。
+小 Ollie: とにかく、気をつけてね。
+誰も踏んでない雪だから、足元がどれだけ持つか分からないもん。
+[title=guy_fence_1_end]
+
+湖畔の子ども3
+[title=guy_fence_12_begin]
+小 Ollie: うわあ……
+ほら、いつか崩れると思ってたんだ。巻き込まれなくてよかったね……
+小 Ollie: 氷の下に埋まった古い水道管がまだ動いてたなんて知らなかった。
+なんだよ、もう……
+小 Ollie: まあ、いいや。峡谷の上まで気をつけて。
+ぼくは、えっと……ここにいる。
+[title=guy_fence_12_end]
+
+釣り人
+[title=guy_fish_1_begin]
+渔夫 Joe: おや、また会ったね。みんなみたいに、あてもなく歩き回ってるのかい？
+渔夫 Joe: [question=2]今度はどうしたの？
+[choice]まだ釣ってるの？[newtalk start=answer_fish_3_begin break=answer_fish_3_end]
+[choice]犬を見なかった？[newtalk start=answer_fish_4_begin break=answer_fish_4_end]
+[choice]何でもない。[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=guy_fish_1_end]
+
+釣り人：選択肢1
+[title=answer_fish_3_begin]
+渔夫 Joe: あはは、うん。まだ釣ってる。
+何もしないよりましさ。そのうち必ず食いつくよ。
+渔夫 Joe: [question=2_2]続けたっていいだろ？
+今はほかに、これといった暇つぶしもないし。
+[choice]犬を見なかった？[newtalk start=answer_fish_4_begin break=answer_fish_4_end]
+[choice]じゃあ、また。[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=answer_fish_3_end]
+
+釣り人：選択肢2
+[title=answer_fish_4_begin]
+渔夫 Joe: えっ、<color=#fcbe2b><b>犬</b></color>だって？
+見かけなくなって、どれくらいだろう……何年か経つかな。
+もう少し暖かかった頃なら、その辺にいたかもしれないけど……今はいないよ。
+渔夫 Joe: はは、南へ冬を越しに行ったのかも！ あっ、ごめん。手がかりはないな、悪いけど。
+渔夫 Joe: [question=3]ところで、なぜ犬を捜してるの？ 徒労に終わりそうだけど。
+[choice]人助けで。[newtalk start=answer_fish_5_begin break=answer_fish_5_end]
+[choice]理由はない。[newtalk start=answer_fish_2_0_begin break=answer_fish_2_0_end]
+[title=answer_fish_4_end]
+
+釣り人：選択肢3
+[title=answer_fish_2_0_begin]
+渔夫 Joe: そうか。ちゃんと暖かくしておくんだよ。いいね？
+話したくなったら、このあたりをぶらぶらしてるから。
+[title=answer_fish_2_0_end]
+
+釣り人：選択肢1
+[title=answer_fish_5_begin]
+渔夫 Joe: 誰の犬だか見当もつかない。
+この凍りついた村で犬を飼ってる人なんていないよ。知ってるかぎりはね。
+渔夫 Joe: それでも落とし物探しを続けるなら、北の古い池の近くを見てきたらどう？
+渔夫 Joe: ただ、気をつけて。あの道はずっと使われてない。足元が危ないかもよ。無事でね。
+[title=answer_fish_5_end]
+
+人物0
+[title=guy_0_1_begin]
+无家可归的 Frankie: 腹が減ったな……釣り人に、いつ魚が釣れるか聞きに行こうかな。
+[title=guy_0_1_end]
+
+眠っている人
+[title=guy_sleeping_1_begin]
+ただの雪山だ。
+[title=guy_sleeping_1_end]
+
+犬のおもちゃ
+[title=toy_1_begin]
+音の鳴る<color=#fc0328><b>赤いボール</b></color>が、雪に半分埋まっている。
+犬が好みそうなおもちゃだ。雪を払って持っていくことにした。
+[title=toy_1_end]
+
+最初の人物
+[title=guy_start_1_begin]
+无家可归的 Phil: ん？ まだこんな寒い地獄を歩き回ってたのか。ずいぶん気力があるな。
+无家可归的 Phil: でも、誰だってそのうち疲れるんだ。それが普通で、恥ずかしいことじゃない。
+无家可归的 Phil: この容赦ない天気から逃れたくなったら、いつでもここで休んでいいからな。
+[title=guy_start_1_end]
+
+第3段階
+
+迷い犬
+[title=dog_0_begin]
+狗: ワン、ワン！
+迷い犬がいる。どうやら、ここまで来て下へ戻れなくなったらしい。
+おびえた様子で、こちらと同じくらい、この出会いに驚いている。
+[question=4]どうする？
+[choice]犬をなでる。[newtalk start=answer_dog_0_begin break=answer_dog_0_end]
+[choice]そっとしておく。[newtalk start=answer_dog_1_begin break=answer_dog_1_end]
+[choice]名札を探す。[newtalk start=answer_dog_2_begin break=answer_dog_2_end]
+[title=dog_0_end]
+
+[title=dog_0_repeat_begin]
+[question=4]犬はじっと座っている。
+どうする？
+[choice]犬をなでる。[newtalk start=answer_dog_0_begin break=answer_dog_0_end]
+[choice]そっとしておく。[newtalk start=answer_dog_1_begin break=answer_dog_1_end]
+[choice]名札を探す。[newtalk start=answer_dog_2_begin break=answer_dog_2_end]
+[title=dog_0_repeat_end]
+
+犬：選択肢1
+[title=answer_dog_0_begin]
+犬をなでた。
+意外に人なつっこい。うれしそうに尻尾を振っている。[event=4]
+狗: ワン！[newtalk start=dog_0_repeat_begin break=dog_0_repeat_end]
+[title=answer_dog_0_end]
+
+犬：選択肢2
+[title=answer_dog_1_begin]
+犬にはかまわないことにした。
+残念そうにしている。[event=0]
+[title=answer_dog_1_end]
+
+犬：選択肢3
+[title=answer_dog_2_begin]
+近づいて首輪を見る。名札には<color=#fcbe2b><b>ビスケット</b></color>と書いてある。
+かわいい名前だ。
+[question=5]ビスケットをどうする？
+[choice]ビスケットをなでる。[newtalk start=answer_dog_3_begin break=answer_dog_3_end]
+[choice]ビスケットを家へ送る。[newtalk start=answer_dog_4_begin break=answer_dog_4_end]
+[title=answer_dog_2_end]
+
+[title=answer_dog_2_repeat_begin]
+[question=5_0]ビスケットをどうする？
+[choice]もう一度なでる。[newtalk start=answer_dog_3_begin break=answer_dog_3_end]
+[choice]ビスケットを家へ送る。[newtalk start=answer_dog_4_begin break=answer_dog_4_end]
+[title=answer_dog_2_repeat_end]
+
+犬：選択肢4
+[title=answer_dog_3_begin]
+ビスケットをなでた。
+そばにいられてうれしそうだ。[event=4]
+饼干: ワン、ワン！[newtalk start=answer_dog_2_repeat_begin break=answer_dog_2_repeat_end]
+[title=answer_dog_3_end]
+
+[title=answer_dog_33_begin]
+ビスケットをなでた！ そばにいられてうれしそうだ。
+[event=4]
+饼干: ワン、ワン！[newtalk start=dog_00_repeat_begin break=dog_00_repeat_end]
+[title=answer_dog_33_end]
+
+犬：選択肢5
+[title=answer_dog_4_begin]
+ビスケットを飼い主のもとへ帰そうとした。
+[question=6]大好きな赤いボールに気づいて、ビスケットはうれしそうに尻尾を振る。
+[choice]ボールを渡す。[newtalk start=answer_dog_5_begin break=answer_dog_5_end]
+[choice]ボールは渡さない。[newtalk start=answer_dog_55_begin break=answer_dog_55_end]
+[title=answer_dog_4_end]
+
+[title=answer_dog_55_begin]
+なぜか君は、ビスケットのお気に入りを返さないことにした。[event=6]
+がっかりしているようだ。
+どうしてそんなことするの？
+[title=answer_dog_55_end]
+
+[title=dog_00_repeat_begin]
+[question=44]ビスケットがじっと座っている。手に持っているボールが欲しそうだ。どうする？
+[choice]ビスケットをなでる。[newtalk start=answer_dog_33_begin break=answer_dog_33_end]
+[choice]ボールを渡す。[newtalk start=answer_dog_5_begin break=answer_dog_5_end]
+[choice]ボールは渡さない。[newtalk start=answer_dog_55_begin break=answer_dog_55_end]
+[title=dog_00_repeat_end]
+
+犬：選択肢6
+[title=answer_dog_5_begin]
+ビスケットにボールを渡した。
+手からボールを奪うと、ビスケットは急に洞窟から飛び出した。[event=1]
+どこへ行くのだろう？
+[title=answer_dog_5_end]
+
+第4段階
+
+湖畔の子ども
+[title=guy_fence_2_begin]
+小 Ollie: ねえ！ 君が下りてくる直前に、風みたいな何かが吹き抜けたんだ！
+小 Ollie: 何かがぼくの横を飛んでいった気がする。でも、よく見えなかっただけかな。
+[title=guy_fence_2_end]
+
+人だかり
+[title=crowd_0_begin]
+（おなかをすかせた人たちが、わっと集まってきた。）
+[title=crowd_0_end]
+
+釣り人
+[title=guy_fish_final_begin]
+渔夫 Joe: 釣れるって言っただろう！
+待っていれば、いいことが起こるんだ。
+渔夫 Joe: よかったら取っていきな。みんなに分けても十分あるから。
+[title=guy_fish_final_end]
+
+幽霊らしき人物
+[title=guy_ghost_final_begin]
+???: ああ、ビスケット！ ずっと会いたかった。帰ってくれて本当によかった。
+???: ここで長いことひとりだったんだ。話せる相手もいなくてね。
+お前が帰ってきて、ようやく心が満たされた気がする。
+???: ありがとう、放浪者さん。君の親切には感謝してもしきれない。
+これでようやく、私たちはここを去れます。
+???: 決して忘れません。どうかお元気で。
+[title=guy_ghost_final_end]
+
+隠し要素の起点
+
+[title=secret_0_begin]
+黒曜石の小さな碑がある。その異様に空虚な姿を見ていると、心に穴があいたような気分になる。
+[question=99]このまま石碑を見つめる？
+[choice]目をそらす。[newtalk start=answer_secret_0_begin break=answer_secret_0_end]
+[choice]もっと深くのぞき込む。[newtalk start=answer_secret_1_begin break=answer_secret_1_end]
+[title=secret_0_end]
+
+[title=answer_secret_0_begin]
+奇妙な石碑から目をそらした。[event=3]
+[title=answer_secret_0_end]
+
+[title=answer_secret_1_begin]
+石碑を深くのぞき込むと感覚がしびれ始め、目が勝手に裏返っていく。[event=2]
+[title=answer_secret_1_end]
+
+隠し要素の発動後：幽霊らしき人物
+
+[title=guy_ghost_final1_begin]
+沾满灰尘的灵魂: あなたが戻るのを、ずっと待っていました。
+ずっと、ずっと。結局、ひとつの世界を手放して、別の世界を得たのです。
+沾满灰尘的灵魂: あれほど軽率に、もっといいものを追い求めさえしなければ……
+違う結果になっていたかもしれません。
+沾满灰尘的灵魂: でも、こうするしかなかった。何もかもから逃れたかったのです。
+代償なんて気にしなかった。私たちはもっと報われるべきでした。
+沾满灰尘的灵魂: あなたも、もっといい場所を探しているのでしょう。
+また会えたのは、あなたのおかげです。いずれどこかで、またお会いできるといいですね。
+沾满灰尘的灵魂: さようなら。
+[title=guy_ghost_final1_end]
+
+[title=guy0_snowball0_begin]
+小 Tilly: ここって、どこも氷ばっかりに見えるでしょ？ でも、あたしたちには遊び場が丸ごとあるの！
+小 Tilly: 大人はどこでもため息ばかり。こっちはもっと遊んで、ため息が聞こえなくなるくらい騒いじゃおう！
+小 Tilly: あっ、ルーカス、ずるい！
+[title=guy0_snowball0_end]
+
+[title=guy0_snowball1_begin]
+小 Tilly: オリー、古い看板のところの柵、外せたかな。
+小 Tilly: こんなに面白い雪合戦なのに間に合わないなんて。まあ、いいか。
+[title=guy0_snowball1_end]
+
+[title=guy0_snowball2_begin]
+小 Tilly: えっ？ オリーの見つけた小道を登って、上に何があるか見たかったんだけど。
+小 Tilly: 待って！ あんな大きな雪崩があったのに、上まで登ったの？！
+あたしたち三人を合わせるより勇敢だよ！
+[title=guy0_snowball2_end]
+
+[title=guy1_snowball0_begin]
+小 Lucas: あははっ！ おっと、気をつけて！
+大事な戦いなんだ。雪玉チャンピオンの座を守らないと！
+小 Lucas: 手伝いはいらないけど、ありがとな。それに砦に二人も隠れられないから、よそに行って！
+小 Lucas: 古い看板のところでオリーと遊んでくれば？ またひとりで隠れてるよ。
+[title=guy1_snowball0_end]
+
+[title=guy1_snowball1_begin]
+小 Lucas: オリー、あのぼろい柵のことばっかり言うんだ。向こうに何かいいものがあるって。
+小 Lucas: ぼくもちょっと気になるんだよね……見に行くかも。
+まあ、何があったって、どうせ大したもんじゃないよ。
+[title=guy1_snowball1_end]
+
+[title=guy1_snowball2_begin]
+小 Lucas: ほらね、あの古い小道なんて通れないと思った！
+でも、雪崩はすごかったな。
+小 Lucas: オリーのやつ、何かが横をシュッと通ったって大騒ぎでさ。影だとか風だとか。何だったのかね。
+ぼくは何も見なかったけど……
+[title=guy1_snowball2_end]
+
+抱きしめられる人物
+
+[title=answer_hug_no_begin]
+その子には構わなかった。
+[title=answer_hug_no_end]
+
+眠っている人
+[title=guy_hugged_0_begin]
+颤抖的 Danny: うぅ……すう……うぅ……
+（何枚も着込んでいるのに、まだ震えている。）
+颤抖的 Danny: [question=008]うう……あ……。
+[choice]抱きしめる。[newtalk start=answer_hug_0_yes_begin break=answer_hug_0_yes_end]
+[choice]立ち去る。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_0_end]
+
+[title=answer_hug_0_yes_begin]
+凍えそうなその人を、そっと抱きしめた。[event=9]
+颤抖的 Danny: ん？
+あ、ああ、し、親切に……だいぶ楽になったよ。ありがとう、見知らぬ人。
+颤抖的 Danny: もう少しここで休ませてもらうよ。今日は風と雪がやわらぐといいんだけど。
+颤抖的 Danny: 外にはまだ、ぼくらみたいに<color=#14d8ff><b>凍えそうな人</b></color>が助けを必要としてるかも……
+[title=answer_hug_0_yes_end]
+
+人物1
+[title=guy_hugged_1_begin]
+颤抖的 Eli: す、す、すう……すう……はあ……
+（寒さでほとんどしゃべれない。気の毒に。）
+颤抖的 Eli: [question=06]うう……う、うう……
+[choice]抱きしめる。[newtalk start=answer_hug_1_yes_begin break=answer_hug_1_yes_end]
+[choice]立ち去る。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_1_end]
+
+[title=answer_hug_1_yes_begin]
+凍えそうなその人を、そっと抱きしめた。[event=10]
+颤抖的 Eli: あ、ああ。し、親切に。
+急に寒さが引いてきたよ。ありがとう、見知らぬ人。
+颤抖的 Eli: この隅なら風をしのげると思ったんだが、そうでもなかったみたいだ。
+母なる自然は容赦してくれないな。
+颤抖的 Eli: 外にはまだ、ぼくらみたいに<color=#14d8ff><b>凍えそうな人</b></color>が助けを必要としてるかも……
+[title=answer_hug_1_yes_end]
+
+人物2
+[title=guy_hugged_2_begin]
+颤抖的 Brynn: 集中……しなきゃ……凍えないように……
+（震えが止まらない。）
+颤抖的 Brynn: [question=077]こんな……寒さじゃ……気を抜いたら……終わりだ……
+[choice]抱きしめる。[newtalk start=answer_hug_2_yes_begin break=answer_hug_2_yes_end]
+[choice]立ち去る。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_2_end]
+
+[title=answer_hug_2_yes_begin]
+凍えそうなその人を、そっと抱きしめた。[event=11]
+颤抖的 Brynn: あ、ああ。し、親切に。
+温もりが戻ってきたみたいだ。ありがとう、見知らぬ人。
+颤抖的 Brynn: 大崩壊の前は、この足元にある建物に家族が住んでいたんだ。
+今もまだ沈んでいる。
+颤抖的 Brynn: 外にはまだ、ぼくらみたいに<color=#14d8ff><b>凍えそうな人</b></color>が助けを必要としてるかも……
+[title=answer_hug_2_yes_end]
+
+人物3
+[title=guy_hugged_3_begin]
+颤抖的 Gale: こ、この上の、か、風はど、どうなってるんだ？！
+（この強風で、ますます寒くなったに違いない。）
+颤抖的 Gale: [question=088]き、君はど、どうしてさ、寒くないんだ？！
+[choice]抱きしめる。[newtalk start=answer_hug_3_yes_begin break=answer_hug_3_yes_end]
+[choice]立ち去る。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_3_end]
+
+[title=answer_hug_3_yes_begin]
+凍えそうなその人を、そっと抱きしめた。[event=12]
+颤抖的 Gale: あ、ああ。し、親切に。
+ずいぶん暖かくなった。ありがとう、見知らぬ人。
+颤抖的 Gale: こんな天気じゃ、君も厚手の上着を着たほうがいい。
+ぼくらは自分で作るしかないけど、君なら何とかできるだろう。
+颤抖的 Gale: 外にはまだ、ぼくらみたいに<color=#14d8ff><b>凍えそうな人</b></color>が助けを必要としてるかも……
+[title=answer_hug_3_yes_end]
+
+人物4
+[title=guy_hugged_4_begin]
+颤抖的 Alex: さ、さむくて、た、たまらない。
+ひ、火が、な、ない……
+（このままだと低体温になりそうだ。）
+颤抖的 Alex: [question=099]ううぅ……
+[choice]抱きしめる。[newtalk start=answer_hug_4_yes_begin break=answer_hug_4_yes_end]
+[choice]立ち去る。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_4_end]
+
+[title=answer_hug_4_yes_begin]
+凍えそうなその人を、そっと抱きしめた。[event=7]
+颤抖的 Alex: あ、ああ。し、親切に。
+気にかけてもらえるのって、いいもんだな。ありがとう、見知らぬ人。
+颤抖的 Alex: あっちのモーがさ、「もう寒さには慣れただろ」って、しつこく言ってくるんだ。
+なあ、見た目よりずっと大変なことなんだよ。
+颤抖的 Alex: 外にはまだ、ぼくらみたいに<color=#14d8ff><b>凍えそうな人</b></color>が助けを必要としてるかも……
+[title=answer_hug_4_yes_end]
+
+人物5
+[title=guy_hugged_5_begin]
+颤抖的 Shane: な、中にいれば、も、もう少し、あ、暖かいと……
+（容赦のない寒さが、ゆっくりと体をむしばんでいる。）
+颤抖的 Shane: [question=109]あ、暖かさは、ま、まだ、残って……？
+[choice]抱きしめる。[newtalk start=answer_hug_5_yes_begin break=answer_hug_5_yes_end]
+[choice]立ち去る。[newtalk start=answer_hug_no_begin break=answer_hug_no_end]
+[title=guy_hugged_5_end]
+
+[title=answer_hug_5_yes_begin]
+凍えそうなその人を、そっと抱きしめた。[event=13]
+颤抖的 Shane: あ、ああ。し、親切に。
+体に温かさが戻ってきた。ありがとう、見知らぬ人。
+颤抖的 Shane: 屋内に入ったくらいで、あのとんでもない突風から逃れられるはずないよな。
+千本のカミソリがマッハ5で顔に飛んでくるみたいなんだ。
+颤抖的 Shane: 外にはまだ、ぼくらみたいに<color=#14d8ff><b>凍えそうな人</b></color>が助けを必要としてるかも……
+[title=answer_hug_5_yes_end]
+
+雪の子ども：隠し洞窟
+
+[title=icegirl_0_begin]
+雪地孩子: わっ！
+びっくりした！ どこかで会った気がするな。こんな高いところまで何しに来たの？
+雪地孩子: あはは、まあいいか。何してるかって？ 何に見える？
+雪だるまを作ってるの！
+雪地孩子: ねえ、一緒に遊ばない？
+雪だるまさんを作るの、手伝っていいよ！
+[question=55]少し休んで、雪だるま作りを手伝う？
+[choice]いいよ。[newtalk start=icegirl_yes_begin break=icegirl_yes_end]
+[choice]忙しいから無理！[newtalk start=icegirl_no_begin break=icegirl_no_end]
+[title=icegirl_0_end]
+
+[title=icegirl_repeat0_begin]
+雪地孩子: あっ、戻ってきたんだ……！
+雪地孩子: 今なら遊ぶ時間ある？
+[question=54]少し休んで、雪だるま作りを手伝う？
+[choice]いいよ。[newtalk start=icegirl_yes_begin break=icegirl_yes_end]
+[choice]忙しいから無理！[newtalk start=icegirl_no_begin break=icegirl_no_end]
+[title=icegirl_repeat0_end]
+
+[title=icegirl_yes_begin]
+雪地孩子: えっ、やったー！ 君って最高！
+誰かと遊ぶの、久しぶりなの。
+雪地孩子: それでね、頭にする固まりやすい雪と、鼻にするニンジンがいるの。
+雪地孩子: この辺のどこかで見かけたと思う……探してくれてる間に、あたしは体を作っておくね！[event=0]
+[title=icegirl_yes_end]
+
+[title=icegirl_no_begin]
+雪地孩子: あっそ……うん、そうだね……じゃあ一人で仕上げるよ。むっつりさん！
+[title=icegirl_no_end]
+
+[title=icegirl_repeat1_begin]
+雪地孩子: 全部見つかった？ 固めやすい雪と、鼻にするニンジンがほしいよ！
+[title=icegirl_repeat1_end]
+
+[title=icegirl_done_begin]
+雪地孩子: ……よし！ できたよ。全部くっつけると、けっこういい感じでしょ？
+雪地孩子: うん、手伝ってくれてありがとう。もっと一緒に遊びたかったな。
+でも、お母さんが呼んでる気がする。
+雪地孩子: 風邪ひいてるのに外で遊んでたら、怒られるかも……ずるいよ！
+雪地孩子: お友達にはずっと会えてないけど……今、新しい友達ができた気がする。
+ありがとう。[event=1]
+雪地孩子: ……は、はっくしょん！ 今行くよ、お母さん！
+[title=icegirl_done_end]
+
+[title=snowball_begin]
+ここに<color=#e0d33f><b>丸めた雪玉</b></color>がある。
+しっかり固まっていて、雪だるまの頭にちょうどいい。 \n持っていくことにした。
+[title=snowball_end]
+
+[title=carrot_begin]
+地面にちっちゃな…… <color=#e0d33f><b>ニンジン</b></color>？ こんなところにあるのは妙だけど、ちょうど使えそうだ。 \n持っていくことにした。
+[title=carrot_end]

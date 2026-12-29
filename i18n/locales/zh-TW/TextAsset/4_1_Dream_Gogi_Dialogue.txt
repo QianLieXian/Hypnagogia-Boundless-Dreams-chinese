@@ -1,0 +1,67 @@
+戈吉試煉 對話文本
+夢境水晶 前置任務引言
+[title=gem_int0_begin]
+一枚失落已久的<color=#03cffc><b>夢境水晶</b></color>……它陷入沉寂，失去了力量。
+來自異處，異時…… 另一位造夢者。 重拾夢境的自由，藏於兩條純淨之途之間。
+[title=gem_int0_end]
+右側夢境水晶
+[title=gem_right0_begin]
+一枚被滔天夢魘幻象侵蝕的<color=#03cffc><b>夢境水晶</b></color>.
+它是無數不眠夜的根源，將夢境揉進現實，將現實融於夢境。
+它的求生意志早已消磨殆盡。 但它仍可重歸純淨。
+[question=0]要淨化這枚水晶嗎？
+[choice]是。[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]否。[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_end]
+右側夢境水晶 選擇是
+[title=gem_right0_yes_begin]
+你傾盡力量淨化了水晶。 它需要時間來恢復。[event=0]
+[title=gem_right0_yes_end]
+右側夢境水晶 選擇否
+[title=gem_right0_no_begin]
+你從這枚遭到侵蝕的水晶旁跳開了。[event=2]
+[title=gem_right0_no_end]
+右側夢境水晶 重複對話
+[title=gem_right0_repeat_begin]
+[question=0]要淨化這枚水晶嗎？
+[choice]是。[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]否。[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_repeat_end]
+左側夢境水晶
+[title=gem_left0_begin]
+一枚開裂被棄的<color=#03cffc><b>夢境水晶</b></color>, 孑然一身，了無生機。
+它曾帶給人們無盡的愛與歡樂，如今只剩悲傷。
+空洞的外殼深處，仍藏著一絲希望的火種。 它的靈光可以重歸完整。
+[question=0]要淨化這枚水晶嗎？
+[choice]是。[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]否。[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_end]
+左側夢境水晶 選擇是
+[title=gem_left0_yes_begin]
+你傾盡力量淨化了水晶。 它需要時間來恢復。[event=1]
+[title=gem_left0_yes_end]
+左側夢境水晶 選擇否
+[title=gem_left0_no_begin]
+你從這枚遭到侵蝕的水晶旁跳開了。[event=3]
+[title=gem_left0_no_end]
+左側夢境水晶 重複對話
+[title=gem_left0_repeat_begin]
+[question=0]要淨化這枚水晶嗎？
+[choice]是。[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]否。[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_repeat_end]
+夢境水晶 任務後引言
+[title=gem_int1_begin]
+<color=#03cffc><b>夢境水晶</b></color>重新有了微弱的脈動。它還需要很長時間，才能完全恢復。
+隨著生機復甦，它離開這片險地，踏上歸途。 你要走的，大概也是這樣的路。
+[title=gem_int1_end]
+惡魔雕像
+[title=statue_begin]
+一座紀念碑，銘刻著所有你不願再入夢的事物。 那些會化作夢魘的存在。
+它想要奪走你的野心，幻想與靈感…… 這份慾望永遠不會滿足。
+[title=statue_end]
+鏡子
+[title=mirror_begin]
+你所認定的自我的倒影。 但那真的是你嗎？ 鏡面的另一端藏著什麼？
+平行時間線裡的平行世界。 一端是現實，另一端是夢魘。 \n直面真實的自己。
+[title=mirror_end]

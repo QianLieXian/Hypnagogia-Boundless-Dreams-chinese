@@ -1,0 +1,82 @@
+選關對話
+[title=npc_0_begin]
+你好啊，陌生人。歡迎來到夢境選關大廳。
+你可以隨時回到已經去過的主線夢境。
+還沒去過的地方、還沒發現的祕密，都可以去找找看。
+想離開時，從暫停選單退出就好。
+[title=npc_0_end]
+[title=cave_begin]
+這道傳送門通往洞穴世界。
+[question=0]進入洞穴世界？
+[choice]進去。[newtalk start=cave_yes_begin break=cave_yes_end]
+[choice]先不進去。[newtalk start=no_begin break=no_end]
+[title=cave_end]
+[title=mist_begin]
+這道傳送門通往迷霧世界。
+[question=1]進入迷霧世界？
+[choice]進去。[newtalk start=mist_yes_begin break=mist_yes_end]
+[choice]先不進去。[newtalk start=no_begin break=no_end]
+[title=mist_end]
+[title=bamboo_begin]
+這道傳送門通往竹林世界。
+[question=2]進入竹林世界？
+[choice]進去。[newtalk start=bamboo_yes_begin break=bamboo_yes_end]
+[choice]先不進去。[newtalk start=no_begin break=no_end]
+[title=bamboo_end]
+[title=ice_begin]
+這道傳送門通往冰雪世界。
+[question=3]進入冰雪世界？
+[choice]進去。[newtalk start=ice_yes_begin break=ice_yes_end]
+[choice]先不進去。[newtalk start=no_begin break=no_end]
+[title=ice_end]
+[title=space_begin]
+這道傳送門通往太空世界。
+[question=4]進入太空世界？
+[choice]進去。[newtalk start=space_yes_begin break=space_yes_end]
+[choice]先不進去。[newtalk start=no_begin break=no_end]
+[title=space_end]
+[title=haunted_begin]
+這道傳送門通往幽宅世界。
+[question=5]進入幽宅世界？
+[choice]進去。[newtalk start=haunted_yes_begin break=haunted_yes_end]
+[choice]先不進去。[newtalk start=no_begin break=no_end]
+[title=haunted_end]
+[title=mall_begin]
+這道傳送門通往商場世界。
+[question=6]進入商場世界？
+[choice]進去。[newtalk start=mall_yes_begin break=mall_yes_end]
+[choice]先不進去。[newtalk start=no_begin break=no_end]
+[title=mall_end]
+[title=tower_begin]
+這道傳送門通往高塔世界。
+[question=6]進入高塔世界？
+[choice]進去。[newtalk start=tower_yes_begin break=tower_yes_end]
+[choice]先不進去。[newtalk start=no_begin break=no_end]
+[title=tower_end]
+[title=no_begin]
+你從傳送門前退開了。[event=0]
+[title=no_end]
+[title=cave_yes_begin]
+正在進入洞穴世界。[event=1]
+[title=cave_yes_end]
+[title=mist_yes_begin]
+正在進入迷霧世界。[event=2]
+[title=mist_yes_end]
+[title=bamboo_yes_begin]
+正在進入竹林世界。[event=3]
+[title=bamboo_yes_end]
+[title=ice_yes_begin]
+正在進入冰雪世界。[event=4]
+[title=ice_yes_end]
+[title=space_yes_begin]
+正在進入太空世界。[event=5]
+[title=space_yes_end]
+[title=haunted_yes_begin]
+正在進入幽宅世界。[event=6]
+[title=haunted_yes_end]
+[title=mall_yes_begin]
+正在進入商場世界。[event=7]
+[title=mall_yes_end]
+[title=tower_yes_begin]
+正在進入高塔世界。[event=8]
+[title=tower_yes_end]

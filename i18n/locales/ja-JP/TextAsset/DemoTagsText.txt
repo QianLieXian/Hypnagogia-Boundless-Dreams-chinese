@@ -1,0 +1,37 @@
+[title=cutscene1-begin] 
+FunnyGuy: [dub=0]ふんふふーん……ふんふふーん…… \n ふふんふふふーん……
+*PlayerName*: [dub=1]こほん、こほん
+FunnyGuy: あ、ごめん。そこにいるのに気づかなかった。何か用かな？
+*PlayerName*: RPGTalkのタグの使い方を教えてもらいに来ました！
+FunnyGuy: もう一つ使ったじゃないか！ <b>dub</b>タグで効果音を再生できるんだ。[sprite=0] RPGTalkDubSoundsコンポーネントのおかげだよ。
+*PlayerName*: [dub=1]こほん、こほん…… \n わっ、本当だ！ 今度は改行もできた！
+FunnyGuy: それと、リッチテキストにも完全に対応したよ。<b>太字</b>や<i>斜体</i>にしたり、<size=30>サイズ</size>はもちろん、<color=red>色</color>だって変えられる。
+*PlayerName*: <b><i><color=blue>すごい</color></i></b>
+FunnyGuy: 会話の途中で文字の速度も変えられるから、[speed=5]大事なこと[/speed]を強調できる。いかにも重要そうだろ？
+*PlayerName*: うん！ [sprite=1] RPGTalkってすごい！ 待って……今、文章に[speed=5]スプライト[/speed]を入れた？
+FunnyGuy: もちろん！ <b>sprite</b>タグなら文字の間に画像を入れられるよ。いいだろ。
+FunnyGuy: チュートリアルの「[sprite=2] を押す」とか「[sprite=3] を取って先へ進む」にぴったりだ。
+*PlayerName*: いいね！ じゃあ、この頭の上の吹き出しは……スクリプトで交代させてるの？
+FunnyGuy: 違うよ！ RPGTalkは僕らの名前を見て、キャンバスが誰についていくかを決めるんだ！
+*PlayerName*: すごい！ 選択肢や言語の切り替えもあれば完璧なんだけど……
+FunnyGuy: それなら……隣の部屋の女の子に聞いてみたら？
+*PlayerName*: ほんとに！？
+FunnyGuy: [dub=0]ふんふふーん……ふんふふーん……ふふんふふふーん……
+[title=cutscene1-end]
+[title=cutscene2-begin]
+*PlayerName*: あの……選択肢と多言語対応について教えてもらえるって聞いたんですけど？
+Girl: もちろん！ [sprite=0] RPGTalkLocalizationで簡単に言語を切り替えられるよ。
+Girl: RPGTalkの中だけじゃないよ！ [sprite=1] RPGTalkLocalizationStringを使えば、好きなUIのテキストを変えられるの。
+*PlayerName*: [expression=surprised] すごそう！ どうやって試すの？ あれ、表情に合わせて立ち絵も変わる？
+Girl: [question=0]選択肢を見てみたい？ じゃあ使いたい言語を選んで：
+[choice]アメリカ英語 [newtalk start=choseEnglish_begin break=choseEnglish_end]
+[choice]ブラジルポルトガル語 [newtalk start=chosePortuguese_begin break=chosePortuguese_end]
+[title=cutscene2-end]
+[title=languageUI]
+現在の言語：アメリカ英語
+[title=chosePortuguese_begin]
+Girl: ポルトガル語ね？ いいよ！ ちちんぷいぷい、この会話が終わったら全部その言語に変わるよ！
+[title=chosePortuguese_end]
+[title=choseEnglish_begin]
+Girl: 英語？ 今も英語で話してるよ！
+[title=choseEnglish_end]

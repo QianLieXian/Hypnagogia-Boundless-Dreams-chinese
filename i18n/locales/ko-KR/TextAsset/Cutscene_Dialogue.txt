@@ -1,0 +1,115 @@
+CUTSCENE DIALOGUE HYPNAGOGIA 2
+Angel intro
+[title=angel_0_begin]
+드디어 왔구나.
+[title=angel_0_end]
+[title=angel_1_begin]
+오래 기다렸단다.
+[title=angel_1_end]
+[title=angel_2_begin]
+잠시만 더 기다려 주렴.
+[title=angel_2_end]
+[title=angel_3_begin]
+네가 생각하는 것보다 네가 더 필요하단다.
+[title=angel_3_end]
+[title=angel_4_begin]
+네가 할 일은 단 하나…
+[title=angel_4_end]
+[title=angel_5_begin]
+<b>잠들어라.</b>
+[title=angel_5_end]
+Cutscene hub intro
+[title=avatar_0_begin]
+오? 손님이 왔군…
+[title=avatar_0_end]
+Cutscene Gogi Outro
+[title=demon_0_begin]
+[jitter=5 angle=0]넌 참 눈엣가시였어.[/jitter]
+[title=demon_0_end]
+[title=demon_1_begin]
+[jitter=5 angle=0]꿈의 땅에는 두 번 다시 못 돌아올 줄 알아.[/jitter]
+[title=demon_1_end]
+Cutscene Final part 0
+[title=hypno_00_begin]
+네 역할은 끝났어. 꺼져.
+[title=hypno_00_end]
+[title=hypno_0_begin]
+꿈의 땅의 힘이… 마침내 내 것이구나.
+[title=hypno_0_end]
+[title=hypno_1_begin]
+뭐?! 이게 뭐야?!
+[title=hypno_1_end]
+[title=hypno_2_begin]
+이건… 말도 안 돼! 분명 봉인했는데!
+[title=hypno_2_end]
+[title=gogi_0_begin]
+네 타락의 힘은 꿈의 수정을 결코 해치지 못해.
+[title=gogi_0_end]
+[title=hypno_3_begin]
+하하하… 멍청한 것들. 아무리 시간을 끌어도 결말은 못 바꿔.
+[title=hypno_3_end]
+[title=hypno_33_begin]
+이제… 너희는 전부 [jitter=4 angle=0]죽는 거야.[/jitter]
+[title=hypno_33_end]
+Cutscene Final part 1
+[title=hypno_4_begin]
+그때 산산조각을 냈어야 하는 건데.
+[title=hypno_4_end]
+[title=hypno_5_begin]
+널 치우고 나면 꿈의 땅 전부를 악몽으로 덮어 주지.
+[title=hypno_5_end]
+[title=mimic_0_begin]
+히히! 여기 둘을 가두는 건 식은 죽 먹기였어! 이제 너희 둘 다—
+[title=mimic_0_end]
+[title=hypno_6_begin]
+<b>네놈…!</b>
+[title=hypno_6_end]
+[title=hypno_7_begin]
+쓸모없는 놈! 내게 조각을 가져오라고 했잖아!
+[title=hypno_7_end]
+[title=mimic_1_begin]
+하, 하지만… 그저 이렇게만 하면 된다고 하신 줄—
+[title=mimic_1_end]
+[title=hypno_77_begin]
+<b>멍청이.</b>
+[title=hypno_77_end]
+[title=hypno_8_begin]
+정말 실망이야. 아무 짝에도 못 쓸 흉내쟁이 같으니!
+[title=hypno_8_end]
+[title=mimic_2_begin]
+자, 잠깐만— 안 돼!
+[title=mimic_2_end]
+[title=gogi_1_begin]
+이걸 천국이라고 부르는 거야?!
+[title=gogi_1_end]
+[title=gogi_11_begin]
+꿈은 신성해. 네가 여기 존재할 자격 따윈—
+[title=gogi_11_end]
+[title=hypno_9_begin]
+<i>뭐라고?</i> 내가 자격이 없다고? \n넌 그 말이 무슨 뜻인지조차 몰라.
+[title=hypno_9_end]
+[title=hypno_98_begin]
+꿈 여행자에게 의미를 준 건 <i>나</i> 아니었나? \n<i>목표</i>를 주고, 끝까지 갈 길을 내 준 건?
+[title=hypno_98_end]
+[title=hypno_99_begin]
+이 한심한 세계에 그토록 필요한 균형추가 바로 나야…
+[title=hypno_99_end]
+[title=hypno_10_begin]
+…이제 보여 주지. 내가 얼마나 <i>이곳에 어울리는지</i>.
+[title=hypno_10_end]
+Cutscene Final part 2
+[title=hypno_11_begin]
+한심한 멍청이. 죽을 때까지 저 모양이었지. \n너희 같은 생물들이 <i>꿈</i>이라 부르는 그 한심한 걸 지키겠다고 기를 쓰다니.
+[title=hypno_11_end]
+[title=hypno_12_begin]
+이제… 네 영혼은 영원히 내 세계에 갇힐 거야.
+[title=hypno_12_end]
+[title=hypno_13_begin]
+아니… 나는 절대 사라지지 않아. \n너희는 악몽을 없앨 수 없어.
+[title=hypno_13_end]
+[title=gogi_2_begin]
+슬퍼하지 마, 잠든 이여.
+[title=gogi_2_end]
+[title=gogi_3_begin]
+내가… 영원히 널 지킬 테니…
+[title=gogi_3_end]

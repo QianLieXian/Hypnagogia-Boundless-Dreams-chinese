@@ -1,0 +1,137 @@
+6_Dream_Haunted Dialogue EXTERIOR
+GOGI INTRO
+[title=Gogi_0_begin]
+"戈吉": 哇，瞧瞧這地方死氣沉沉的樣子！ 要我說，也太壓抑了吧！
+"戈吉": 我看到前面有好多嚇人的東西，看得我毛骨悚然……! 太詭異了！
+"戈吉": 一想到死亡那冰冷無情的擁抱，我就忍不住懷疑人生！\n我實在想不通！
+"戈吉": 算了吧，哈哈哈。 反正這一切都只是場夢。 對，就是場夢！ 好好[jitter=5 angle=0]玩吧！[/jitter]
+[title=Gogi_0_end]
+HEADSTONES
+[title=grave0_begin]
+R. C. \n1990 - 2021 \n死於睡眠不足。
+[title=grave0_end]
+[title=grave1_begin]
+E. Frost \n1950 - 2020
+[title=grave1_end]
+[title=grave2_begin]
+G. Jackson \n1941 - 1999
+[title=grave2_end]
+[title=grave3_begin]
+E. Carney \n1850 - 1878
+[title=grave3_end]
+[title=grave4_begin]
+A. Matthews \n1898 - 1978
+[title=grave4_end]
+[title=grave5_begin]
+L. Walls \n1921 - 1931
+[title=grave5_end]
+[title=grave6_begin]
+P. Bruce \n2000 - 2009
+[title=grave6_end]
+[title=grave7_begin]
+T. Buckner \n1888 - 1932
+[title=grave7_end]
+[title=grave8_begin]
+I. Livingston \n1801 - 1880
+[title=grave8_end]
+[title=grave9_begin]
+C. Flynn \n1944 - 1978
+[title=grave9_end]
+[title=grave10_begin]
+S. Bryan \n1909 - 1950
+[title=grave10_end]
+[title=grave_blank_begin]
+這裡有一塊墓碑。 上面的字跡已經模糊不清，無法辨認。
+[title=grave_blank_end]
+ROUND 1
+GRAVEDIGGER
+[title=digger_0_begin]
+守墓人格雷迪: 又一個夜晚，相伴的只有厚重濃得化不開的霧。
+守墓人格雷迪: 我每次都把坑挖得一樣深，但不知怎的，第二天它們總會變得更深。
+守墓人格雷迪: 離那棟<color=#fcbe2b><b>房子</b></color>遠點，小子。 除非你想讓什麼東西跟著你從裡面出來。
+[title=digger_0_end]
+[title=digger_repeat_begin]
+守墓人格雷迪: 怎麼了，小子？ 沒看見我在這裡忙著嗎？ 這挖墳的工作一輩子都幹不完。
+[title=digger_repeat_end]
+[title=digger_repeat1_begin]
+守墓人格雷迪: ...
+(他不理你，繼續挖著土.)
+[title=digger_repeat1_end]
+[title=gate_0_begin]
+庭院的大門被一把生鏽的舊掛鎖鎖著。 肯定有能打開它的鑰匙。
+[title=gate_0_end]
+[title=cellar_0_begin]
+這看起來像是通往房子地窖的入口？ 門紋絲不動。
+或許這樣最好。
+[title=cellar_0_end]
+ROUND 2
+[title=digger_1_begin]
+守墓人格雷迪: 啊，你試過開門了，是嗎？ 你以為就這麼大搖大擺地闖進這地方就行？
+守墓人格雷迪: 我還以為你能聰明點，不會在這陰沉的夜晚擅自闖進來。 不過你非要犯這個傻，我也懶得攔你。
+守墓人格雷迪: 我把庭院的鑰匙借給你。 希望裡面的東西值得你承受即將到來的一切，小子。
+守墓人格雷迪: 不用還鑰匙了。 你活不到能還鑰匙的時候。 祝你今晚愉快。
+[title=digger_1_end]
+[title=gate_1_begin]
+你用守墓人的鑰匙打開了吱呀作響的門閂。
+[title=gate_1_end]
+[title=well_0_begin]
+這口許願池裡一枚硬幣都沒有……
+[title=well_0_end]
+[title=well_1_begin]
+噴泉已經完全乾涸了。 它早就不能用了。
+[title=well_1_end]
+[title=mansion_0_leave_begin]
+[question=0]要進宅子嗎？你隱約覺得，一旦跨過這道門，就回不了頭了。
+[choice]推門進去。[newtalk start=answer_mansion_0_yes_begin break=answer_mansion_0_yes_end]
+[choice]先不進去了。[newtalk start=answer_mansion_0_no_begin break=answer_mansion_0_no_end]
+[title=mansion_0_leave_end]
+[title=answer_mansion_0_yes_begin]
+你強忍著恐懼推開宅邸的大門。裡面有什麼可怕的東西在等你？[event=0]
+[title=answer_mansion_0_yes_end]
+[title=answer_mansion_0_no_begin]
+你從陰森的入口前退開了，儘管它彷彿還在召喚你。[event=1]
+[title=answer_mansion_0_no_end]
+[title=well_begin]
+井裡飄著一張奇怪的紙。
+盯著它看時，你感覺好像有什麼東西正在你的腦子裡摸索。
+[title=well_end]
+[title=well_norm_begin]
+這裡有一口井。 沒什麼特別的。
+[title=well_norm_end]
+[title=grave_secret_begin]
+這裡還有一個敞開的、沒挖完的墓穴。 但這個看起來有些不一樣……
+湊近一看，一股濃烈的腐臭立刻從坑裡撲面而來。
+你不禁好奇，這洞到底有多深？
+[title=grave_secret_end]
+[title=gate_shadow_begin]
+...
+那個影子……
+[title=gate_shadow_end]
+[title=mansion_1_leave_begin]
+正門現在已經解鎖了。
+[question=0]要進宅子嗎？你隱約覺得，一旦跨過這道門，就回不了頭了。
+[choice]推門進去。[newtalk start=answer_mansion_1_yes_begin break=answer_mansion_1_yes_end]
+[choice]先不進去了。[newtalk start=answer_mansion_1_no_begin break=answer_mansion_1_no_end]
+[title=mansion_1_leave_end]
+[title=answer_mansion_1_yes_begin]
+你強忍著恐懼推開宅邸的大門。裡面有什麼可怕的東西在等你？[event=0]
+[title=answer_mansion_1_yes_end]
+[title=answer_mansion_1_no_begin]
+你從陰森的入口前退開了，儘管它彷彿還在召喚你。[event=1]
+[title=answer_mansion_1_no_end]
+[title=mansion_locked_begin]
+你試圖推開宅邸的正門，但門被鎖得死死的。
+把手下方有一個小小的<color=#fcbe2b><b>鍍金鑰匙孔</b></color>.
+[title=mansion_locked_end]
+[title=key1_begin]
+倒塌的路燈柱上掛著一把小小的<color=#fcbe2b><b>鍍金鑰匙</b></color>.
+[question=000]你要拿走鑰匙嗎？
+[choice]拿走。[newtalk start=answer_key_yes_begin break=answer_key_yes_end]
+[choice]算了。[newtalk start=answer_key_no_begin break=answer_key_no_end]
+[title=key1_end]
+[title=answer_key_yes_begin]
+你成功從燈柱上勾下了鑰匙，收了起來。[event=2]
+[title=answer_key_yes_end]
+[title=answer_key_no_begin]
+你任由鑰匙掛在原處……
+[title=answer_key_no_end]

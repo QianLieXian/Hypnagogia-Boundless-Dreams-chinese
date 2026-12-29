@@ -1,0 +1,365 @@
+3_Dream_Bamboo Dialogue
+NOTES:
+- В заброшенной пирамиде появляется артефакт (пустой осколок снов без силы).
+- Старейшина поручает найти осколок и наполнить его магией.
+- Старейшина говорит о пропавшем исследователе. В пирамиде с ним можно поговорить (в конце он погибает), затем рассказать старейшине. Это дополнительная ветка.
+- Получив задание про пирамиду, нужно взять у садовника Веснушки у домика мачете для бамбука.
+- В пирамиду пускают за правильный ответ на загадку. Узнать ответ можно у советника, после получения задания.
+- Вернуться к старейшине с пустым осколком. Он придаст ему силу, задание завершится.
+GOGI INTRO
+[title=Gogi_0_begin]
+"戈吉": Ого! Какой густой бамбук! Другого края поляны не видно!
+"戈吉": Вот бы мне большие ножницы. Всё бы разом срезал и никаких хлопот!
+"戈吉": Хм… В этой пёстрой чаще может прятаться <color=#03cffc><b>что-нибудь классное</b></color>! Принеси мне сувенир!
+"戈吉": Ладно! Не плутай в кустах, хорошенько [jitter=5 angle=0]повеселись![/jitter]
+[title=Gogi_0_end]
+ROUND 1 PREQUEST
+MUSHROOM Gardener Freckle
+[title=gardener_0_begin]
+园丁雀斑: [jitter=5 angle=0]А-а-а!..[/jitter] Батюшки-грибочки!
+园丁雀斑: Не подкрадывайся так, ради всего святого! Цветы напугаешь, я только что их посадил!
+园丁雀斑: Стараюсь весь день проводить с ними. За этими малышами нужен глаз да глаз!
+园丁雀斑: День чудесный. Самое время убрать <color=#fcf403><b>тяжёлые инструменты</b></color> и заняться садом.
+[title=gardener_0_end]
+MUSHROOM GUY
+[title=villager_0_begin]
+村民加布: В такую погоду я люблю часами смотреть в окно и греться на солнышке. Уже клонит в сон…
+村民加布: Эй, вечно ты куда-то мчишься. Может, отдохнёшь?
+[title=villager_0_end]
+MUSHROOM WIFE
+[title=wife_0_begin]
+多蒂: Ты не видел моего мужа <color=#fcf403><b>Найлса</b></color>? С утра ушёл «на разведку», даже не сказал куда.
+多蒂: Эх… Ушёл несколько часов назад. Хоть бы всё было в порядке. Одной весь день так одиноко.
+多蒂: Если тебе как раз туда… приведи его домой, пожалуйста.
+[title=wife_0_end]
+Toadstool Tommy
+[title=kid_0_begin]
+毒伞汤米: Эй, приятель! Поиграешь со мной? Смотри, какая погода!
+[title=kid_0_end]
+MUSHROOM ADVISOR
+[title=advisor_0_begin]
+顾问芒格: Ах, кто к нам пожаловал! Прелестный незнакомец, я Мангер, помощник, счетовод и советник <color=#5efc03><b>мэра</b></color>, к вашим услугам.
+顾问芒格: Это дом мэра, друг. Его сейчас нет, и не знаю, куда делся… Вечно сбегает бездельничать.
+顾问芒格: Если нужен, поищи в деревне. А я тут разберу его книги.
+[title=advisor_0_end]
+ROUND 2
+Toadstool Tommy
+[title=kid_1_begin]
+毒伞汤米: Сюда! Сюда! За домом! Пойдём на разведку!
+[title=kid_1_end]
+[title=kid_2_begin]
+毒伞汤米: Ого! Тайный источник! С виду так и веет прохладой.
+[title=kid_2_end]
+MUSHROOM MAYOR
+[title=mayor_0_begin]
+???: Наконец-то кто-то нашёл моё любимое укрытие. Не дадут старику отдохнуть!
+莫雷尔镇长: [question=0]Эх, ничего навеки не спрячешь. Я тут мэр, как ты, наверное, понял. <color=#5efc03><b>Мэр Морель</b></color>. За каким делом ко мне?
+[choice]Осколок снов?[newtalk start=answer_mayor_0_begin break=answer_mayor_0_end]
+[choice]Хорошие тут грибы.[newtalk start=answer_mayor_mushroom_begin break=answer_mayor_mushroom_end]
+[title=mayor_0_end]
+[title=answer_mayor_mushroom_begin]
+莫雷尔镇长: Грибы? А ты чудной. Без обид. Просто к слову не пришлось…
+莫雷尔镇长: Но и правда, грибы удались. Что ни день, то выше. На них уже удобно сидеть как на подушках!
+莫雷尔镇长: [question=01]Что-нибудь ещё, молодой человек? Не хочу показаться грубым, но ты слегка мешаешь мне бездельничать.
+[choice]Осколок снов?[newtalk start=answer_mayor_0_begin break=answer_mayor_0_end]
+[choice]Хорошие тут грибы.[newtalk start=answer_mayor_mushroom_begin break=answer_mayor_mushroom_end]
+[title=answer_mayor_mushroom_end]
+[title=answer_mayor_0_begin]
+莫雷尔镇长: <color=#03cffc><b>Осколок снов</b></color>? Хм… не слыхал. Хотя вот что…
+莫雷尔镇长: Говорят, в чаще недавно появилось <color=#fcba03><b>древнее заброшенное сооружение</b></color>. Вдруг внутри сокровище?
+莫雷尔镇长: Один из наших жителей ушёл проверить и не вернулся. Чащу толком не исследовали. Боюсь, случилась беда.
+莫雷尔镇长: На вид ты храбрый, как раз можешь помочь. Найди в чаще это сооружение и постарайся вернуть пропавшего исследователя.
+莫雷尔镇长: А заодно, глядишь, и предполагаемое сокровище раздобудешь! Ну, в путь, парень. Я буду ждать здесь.
+[title=answer_mayor_0_end]
+ROUND 3 - MID QUEST
+MUSHROOM MAYOR
+[title=mayor_1_begin]
+莫雷尔镇长: Всё бегаешь туда-сюда? Поговори с деревенскими. Они наверняка больше моего знают.
+[title=mayor_1_end]
+Toadstool Tommy
+[title=kid_3_begin]
+毒伞汤米: Идёшь на разведку? Я тоже хочу!
+[title=kid_3_end]
+MUSHROOM GUY
+[title=villager_1_begin]
+村民加布: Хр-р… хр-р… хр-р…
+(Уснул? Лучше не тревожить.)
+[title=villager_1_end]
+[title=villager_01_begin]
+园丁雀斑: Ох, уморился! Целый день своими руками оживлял этот пейзаж. Устал, но оно того стоило.
+园丁雀斑: О мачете не переживай. Оно и так дышало на ладан. Я и сам собирался позднее вырубить заросли бамбука!
+园丁雀斑: Ну, удачи тебе. Может, когда-нибудь догонишь меня в садоводстве. До встречи.
+[title=villager_01_end]
+MUSHROOM WIFE
+[title=wife_1_begin]
+多蒂: Очень за мужа тревожусь. Хоть бы поскорее вернулся из чащи.
+[title=wife_1_end]
+MUSHROOM ADVISOR
+[title=advisor_1_begin]
+顾问芒格: Снова привет, друг! Книги, которые собрал мэр, надо сказать, невероятно интересны.
+顾问芒格: И даже несколько сборников <i>классических загадок</i> и шуток! Не думал, что в нём столько <b>грибного юмора!</b>
+顾问芒格: …Кхм… Извини. Хе-хе.
+顾问芒格: Так вот, слышал, ты собрался в чащу. Мы её понемногу обследуем, рисуем карту, но это всё ещё загадочное место.
+顾问芒格: Если выкрою время, тоже, пожалуй, схожу. Вдруг там пересечёмся. Удачи!
+[title=advisor_1_end]
+BAMBOO WALL WITH NO MACHETE
+[title=bamboo_00_begin]
+Ещё целая стена бамбука. Стебли стиснуты вплотную.
+[title=bamboo_00_end]
+[title=bamboo_0_begin]
+Вблизи кажется, что этот бамбук не такой, как остальные заросли. Из щелей тянет лёгким ветерком.
+Но стебли так густо растут, что их не раздвинуть. Вот бы найти <color=#fcf403><b>что-нибудь острое</b></color>…
+[title=bamboo_0_end]
+MUSHROOM Gardener Freckle
+[title=gardener_question_1_begin]
+园丁雀斑: [jitter=5 angle=0]А-а-а!..[/jitter]
+园丁雀斑: О боже! Ты всегда подкрадываешься к людям? Ну и дела!
+园丁雀斑: [question=1]Ладно, мне пора сложить инструменты и закончить на сегодня. Тебе что-то нужно?
+[choice]В другой раз?[newtalk start=answer_gardener_no_0_begin break=answer_gardener_no_0_end]
+[choice]Какой ухоженный сад.[newtalk start=answer_gardener_garden_begin break=answer_gardener_garden_end]
+[title=gardener_question_1_end]
+MUSHROOM Gardener Freckle NO
+[title=answer_gardener_no_0_begin]
+园丁雀斑: Хорошо! Пойду в домик вздремну. Если передумаешь, говори, пока не уснул.
+[title=answer_gardener_no_0_end]
+[title=answer_gardener_garden_begin]
+园丁雀斑: Эй, спасибо, друг. Умеешь сказать приятное! Хотелось хоть чем-то разбавить этот вечный бамбук.
+[title=answer_gardener_garden_end]
+[title=gardener_question_1_repeat_begin]
+园丁雀斑: [jitter=5 angle=0]А-а-а!..[/jitter]
+园丁雀斑: О боже! Ты всегда подкрадываешься к людям?
+园丁雀斑: [question=2]Тебе всё-таки что-то нужно или просто слоняешься?
+[choice]Пока ничего.[newtalk start=answer_gardener_no_0_begin break=answer_gardener_no_0_end]
+[choice]Есть чем резать?[newtalk start=answer_gardener_yes_0_begin break=answer_gardener_yes_0_end]
+[title=gardener_question_1_repeat_end]
+MUSHROOM Gardener Freckle YES
+[title=answer_gardener_yes_0_begin]
+园丁雀斑: Чем резать? Есть старое <color=#fcba03><b>мачете</b></color>, больше ничего. Оно вот-вот развалится. Забирай.[event=0]
+[title=answer_gardener_yes_0_end]
+BAMBOO WALL WITH MACHETE
+[title=bamboo_1_begin]
+Ты достаёшь <color=#fcba03><b>мачете</b></color> садовника Веснушки. Один взмах…[event=3]
+Вся бамбуковая стена разлетается в щепки! Мачете тоже не выдерживает. Спасибо тебе, старый друг.
+[title=bamboo_1_end]
+PYRAMID EYE
+[title=pyramid_0_begin]
+怪门: Уа-а… М? О, гость. Ну и чего тебе? Я спала!
+怪门: Дай угадаю… Хочешь как ни в чём не бывало войти в мой храм и всё там обчистить.
+怪门: Хм, я кого попало не впускаю. Особенно после того, как вломился последний. У дверей тоже есть чувства, знаешь ли.[event=4]
+怪门: Впрочем… ты довольно милый. Могу сделать исключение… если разгадаешь загадку!
+怪门: Да, я таинственная древняя плита с разумом и глазами. Разве у такой не должно быть загадок?[event=5][newtalk start=answer_pyramid_question_0_begin break=answer_pyramid_question_0_end]
+[title=pyramid_0_end]
+[title=answer_pyramid_question_0_begin]
+怪门: Кхм… Ну что, готов как следует подумать? Тогда слушай.
+怪门: [question=3]Есть города без домов, горы без деревьев, реки без рыб. <b>Что я такое?</b>
+[choice]Сад?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]Человек?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]Сон?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]Не знаю.[newtalk start=answer_pyramid_leave_0_begin break=answer_pyramid_leave_0_end]
+[choice]А ты милая.[newtalk start=answer_pyramid_leave_00_begin break=answer_pyramid_leave_00_end]
+[title=answer_pyramid_question_0_end]
+[title=answer_pyramid_leave_0_begin]
+怪门: Так и знала. Спроси у кого-нибудь, кто лучше разбирается в загадках…
+怪门: До встречи, чудик![event=8]
+[title=answer_pyramid_leave_0_end]
+[title=answer_pyramid_leave_flirt_begin]
+怪门: Так и знала. Спроси у кого-нибудь, кто лучше разбирается в загадках…
+怪门: До встречи, чудик![event=9]
+[title=answer_pyramid_leave_flirt_end]
+PYRAMID FLIRT OPTIONS
+[title=answer_pyramid_leave_00_begin]
+怪门: Э-э… А? Чего?![event=4]
+怪门: Н-нет! Мне пора![event=6]
+[title=answer_pyramid_leave_00_end]
+[title=answer_pyramid_leave_01_begin]
+怪门: Вот именно! Ну же, уходи, чудик.
+[title=answer_pyramid_leave_01_end]
+[title=answer_pyramid_leave_02_begin]
+怪门: Я… я не справляюсь. У нас всё слишком быстро, аж в глазах рябит![event=11]
+怪门: Честно… дело не в тебе, а во мне. Нам нужно побыть порознь и остыть.[event=7]
+[title=answer_pyramid_leave_02_end]
+[title=answer_pyramid_flirt_0_begin]
+怪门: Опять ты… Ещё раз попробуешь разгадать загадку или будешь флиртовать?
+怪门: Кхм… Ладно. Повторяю загадку, слушай.
+怪门: [question=03]Есть города без домов, горы без деревьев, реки без рыб. <b>Что я такое?</b>
+[choice]Ты… милая?[newtalk start=answer_flirt_00_begin break=answer_flirt_00_end]
+[choice](Продолжать флиртовать.)[newtalk start=answer_flirt_01_begin break=answer_flirt_01_end]
+[choice]Я не знаю.[newtalk start=answer_pyramid_leave_flirt_begin break=answer_pyramid_leave_flirt_end]
+[title=answer_pyramid_flirt_0_end]
+[title=answer_flirt_00_begin]
+怪门: Ты серьёзно? Ко мне подкатывает гном, обсыпанный блёстками.
+怪门: Я не собиралась в такое играть… Ну ладно, подыграю.[event=4]
+怪门: [question=06]Что именно во мне «милое»? Вот уж придумал.
+[choice]Твои глаза.[newtalk start=answer_flirt_02_begin break=answer_flirt_02_end]
+[choice]Твоя фактура.[newtalk start=answer_flirt_03_begin break=answer_flirt_03_end]
+[choice]Твоя фигура.[newtalk start=answer_flirt_04_begin break=answer_flirt_04_end]
+[choice]Твой характер.[newtalk start=flirt_win_begin break=flirt_win_end]
+[title=answer_flirt_00_end]
+[title=answer_flirt_02_begin]
+怪门: Мои <b>глаза</b>? Хм. Глаза у меня и правда красивые. Это целых 30% меня.[event=5]
+怪门: Неоригинальный комплимент. Уже даже скучно. Извини, ты не в моём вкусе.
+[title=answer_flirt_02_end]
+[title=answer_flirt_03_begin]
+怪门: Моя <b>фактура</b>? Эй, не трогай! Перед искателями приключений я должна выглядеть опрятно, отойди![event=5]
+怪门: Тебя не учили не лапать грязными руками стены и двери с узорами? Уходи.
+[title=answer_flirt_03_end]
+[title=answer_flirt_04_begin]
+怪门: Моя <b>фигура</b>? Ясно. Ты из тех, кто видит только <i>внешность</i>. Как поверхностно, дружок.[event=5]
+怪门: Я не только красивый фасад и ладный прямоугольник! Но с твоим вкусом этого не заметить, правда? Уходи!
+[title=answer_flirt_04_end]
+[title=flirt_win_begin]
+怪门: Мой <b>характер</b>? Как неожиданно… Мало кому по душе моя загадочная дверная натура.[event=5]
+怪门: Но… приятно слышать. Хотя мы только познакомились. Погоди, что я несу! Нельзя попадаться на твои заигрывания![event=4]
+怪门: Мы что, в дешёвом симуляторе свиданий? Ты самый странный, нелепый и… милый гном из всех, кого я встречала!
+怪门: Ой… Ты меня в краску вогнал! Мне… мне надо выйти проветриться! Пока![event=10]
+[title=flirt_win_end]
+[title=answer_flirt_01_begin]
+怪门: Н-не дури! Не надо… так неловко. Я даже уйти не могу, застряла в этой вычурной плите.
+怪门: [question=04]Зачем ты так? Не можешь разгадать загадку, как все нормальные искатели приключений?!
+[choice](Продолжать флиртовать.)[newtalk start=answer_pyramid_leave_02_begin break=answer_pyramid_leave_02_end]
+[choice]Загадку?[newtalk start=answer_pyramid_question_0_begin break=answer_pyramid_question_0_end]
+[choice]До встречи.[newtalk start=answer_pyramid_leave_01_begin break=answer_pyramid_leave_01_end]
+[title=answer_flirt_01_end]
+---
+PYRAMID EYE ANSWER WRONG
+[title=answer_pyramid_wrong_0_begin]
+怪门: Угадал! Пф… шучу. Прости, не удержалась. Неверно, дружок!
+怪门: Потренируйся на других загадках или спроси у знатока![event=8]
+[title=answer_pyramid_wrong_0_end]
+MUSHROOM ADVISOR
+[title=advisor_2_begin]
+顾问芒格: Ах, я знал, что мы тут встретимся, дружище! Дорога длинная. Остановился отдохнуть, немного почитать.
+顾问芒格: Я сейчас подсел на мэров <i>сборник загадок</i>. Оторваться не могу. Очень занятно.
+顾问芒格: Вот, послушай одну…
+顾问芒格: «Есть города без домов, горы без деревьев, реки без рыб.\nЧто я такое?»
+顾问芒格: Ну как? <b>Карта!</b> Развернёшь, и на ней и горы, и реки, и города. Захочешь ещё загадок, приходи!
+[title=advisor_2_end]
+[title=advisor_22_begin]
+顾问芒格: Ах, снова ты, дружище. Как разведка? Видел что-нибудь чудное?
+顾问芒格: Я уже запыхался. Дочитаю эти странички и обратно в деревню.
+顾问芒格: Вот ещё одна, тебе понравится…
+顾问芒格: Загадаю английское слово. Начинается на T, кончается на T и внутри полно T. Что это?
+顾问芒格: <b>Чайник</b>, teapot! В нём чай, tea, а звучит как буква T. Ах, уже пить захотелось.
+[title=advisor_22_end]
+[title=advisor_23_begin]
+顾问芒格: Ещё загадку? Слушай, друг, не удержишься от смеха…
+顾问芒格: Что путешествует по свету, ни разу не покинув свой угол?
+顾问芒格: <b>Почтовая марка</b>! Вот это шутка, а ведь не поспоришь!
+[title=advisor_23_end]
+[title=advisor_24_begin]
+顾问芒格: Ещё? Послушай эту, тебе будет интересно…
+顾问芒格: В каком английском слове есть room, «комната», а ни окон, ни дверей?
+顾问芒格: В <b>грибе</b>, mushroom! Точь-в-точь наши грибные домики, без дверей и окон.
+[title=advisor_24_end]
+[title=advisor_25_begin]
+顾问芒格: Ещё одну загадку? Слушай, друг, эта тебе точно по душе…
+顾问芒格: Двое составляют пару, трое толпу, а четыре плюс пять?
+顾问芒格: Конечно, <b>девять</b>! Арифметика с бородатой шуткой, красота.
+顾问芒格: Обожаю смотреть, как люди реагируют. Кто смеётся, кто закатывает глаза!
+[title=advisor_25_end]
+[title=advisor_26_begin]
+顾问芒格: Хочешь ещё? Тебе, похоже, нравится не меньше, чем мне. Ну, последняя.
+顾问芒格: Когда дверь, a door, становится банкой, a jar? Подумай хорошенько!
+顾问芒格: Когда она <b>приоткрыта</b>! По-английски приоткрытая дверь, ajar, звучит как a jar, «банка». Лица твоего не вижу, но наверняка еле сдерживаешь смех!
+顾问芒格: Я ещё недолго тут побуду. Захочешь поболтать, заходи. До встречи!
+[title=advisor_26_end]
+PYRAMID EYE (question after knowledge)
+[title=answer_pyramid_question_1_begin]
+怪门: Тьфу, опять ты? Как скоро. Ну и приставучий. Хочешь войти, правила те же, сперва ответь на загадку.
+怪门: [question=4]Ладно, слушай. Есть города без домов, горы без деревьев, реки без рыб. Что я такое?
+[choice]Сад?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]Человек?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]Сон?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]Карта![newtalk start=answer_pyramid_correct_0_begin break=answer_pyramid_correct_0_end]
+[title=answer_pyramid_question_1_end]
+PYRAMID EYE ANSWER RIGHT
+[title=answer_pyramid_correct_0_begin]
+怪门: Ч-что? У-угадал? Откуда ты знал? Подсмотрел ответ, не иначе!
+怪门: Проклятье… Одна из моих самых трудных загадок. Следующему задам посложнее.
+怪门: Ладно, входи. Но запомни: я за тобой наблюдаю.[event=1]
+[title=answer_pyramid_correct_0_end]
+MUSHROOM EXPLORER
+[title=explorer_0_begin]
+???: Э-э… Эй, поможешь? Утром спустился сюда и, сам не знаю как, оказался взаперти.
+探险家奈尔斯: Я <color=#fcf403><b>Найлс</b></color>, местный искатель приключений. Зря я так в своих силах не сомневался.
+探险家奈尔斯: Входная дверь была заперта. Я её отжал, вошёл, и она за мной хлоп!
+探险家奈尔斯: [question=5]Что-нибудь слышно снаружи? Я очень хочу вернуться к жене!
+[choice]Дверь открыта![newtalk start=answer_explorer_0_begin break=answer_explorer_0_end]
+[choice]Ничего. Удачи![newtalk start=answer_explorer_1_begin break=answer_explorer_1_end]
+[title=explorer_0_end]
+[title=answer_explorer_0_begin]
+探险家奈尔斯: О, правда?! Спасибо огромное! Я тогда домой. Удачи тебе! На те площадки у меня сил уже не хватит!
+[title=answer_explorer_0_end]
+[title=answer_explorer_1_begin]
+探险家奈尔斯: Да ну?! Ты-то тогда как спустился, вредина? Я не сдамся!
+探险家奈尔斯: Придумаю, как вернуться в деревню. Спасибо, что ничем не помог, гад…
+[title=answer_explorer_1_end]
+DREAM SHARD
+[title=shard_0_begin]
+Тут лежит осколок <color=#03cffc><b>необычного кристалла</b></color>. Похож на часть чего-то большего.
+Магии вроде нет, но… на приличное сокровище тянет. Ты забираешь его.
+[title=shard_0_end]
+POST QUEST
+MUSHROOM ADVISOR
+[title=advisor_3_begin]
+顾问芒格: Гляди-ка, вернулся из чащи цел и невредим! Молодец, дружище-исследователь!
+顾问芒格: И потерянное сокровище нашёл, и пропавшего жителя вернул. Отличная работа!
+顾问芒格: Мэр наверняка захочет всё услышать. Ищи на обычном месте.
+[title=advisor_3_end]
+MUSHROOM FAMILY (WIFE AND EXPLORER)
+[title=family_0_begin]
+多蒂: Слава богу, вернулся! Я с ума сходила от тревоги. Всё думала, что с тобой беда.
+探险家奈尔斯: Да, выбраться живым, это здорово. Чуть не остался в этих руинах навсегда!
+[title=family_0_end]
+MUSHROOM GUY
+[title=villager_2_begin]
+村民加布: Хр-р… хр-р… М?! А… что… хр-р…
+(Он всё ещё дремлет. Лучше не тревожить.)
+[title=villager_2_end]
+Toadstool Tommy
+[title=kid_4_begin]
+毒伞汤米: Ты лучший искатель приключений! Самый лучший в мире! Вырасту и буду как ты!
+[title=kid_4_end]
+MUSHROOM MAYOR
+[title=mayor_2_begin]
+莫雷尔镇长: Ого, вернулся живым! Здорово, парень. Я в тебе не сомневался. Рассказывай, как сходил.
+莫雷尔镇长: Ты устал, не буду долго задерживать! Скажи, нашёл, что искал?
+莫雷尔镇长: [question=6]Ага, так и знал, что принесёшь что-то интересное. В пирамиде и правда оказалось сокровище!
+[choice]Его можно восстановить?[newtalk start=answer_mayor_1_begin break=answer_mayor_1_end]
+[choice]Что это?[newtalk start=answer_mayor_11_begin break=answer_mayor_11_end]
+[title=mayor_2_end]
+[title=answer_mayor_11_begin]
+莫雷尔镇长: Похоже, это часть какой-то вещи. Большой и, наверное, очень важной!
+莫雷尔镇长: Держу пари, это часть того самого <color=#03cffc><b>осколка снов</b></color>, о котором ты говорил.
+莫雷尔镇长: Как бы там ни было, если постараюсь, может, он снова засияет.[newtalk start=mayor_22_begin break=mayor_22_end]
+[title=answer_mayor_11_end]
+[title=mayor_22_begin]
+莫雷尔镇长: [question=7]Что бы это ни было, нутром чую: оно не здешнее. Ему надо идти с тобой.
+[choice]Его можно восстановить?[newtalk start=answer_mayor_1_begin break=answer_mayor_1_end]
+[choice]Что это?[newtalk start=answer_mayor_11_begin break=answer_mayor_11_end]
+[title=mayor_22_end]
+[title=answer_mayor_1_begin]
+莫雷尔镇长: Точно не скажу. Потрепало его знатно. Древний артефакт, может, старше самого времени.[event=2]
+莫雷尔镇长: Но попробую! Боже, подумать только, он лежал прямо за нашей деревней, кто знает сколько.
+莫雷尔镇长: Дай минутку… Магию восстановления я давно не практиковал. Надеюсь, верну ему хоть немного жизни.
+莫雷尔镇长: Вот и всё, как новенький. Видишь? Даже самая разбитая и забытая вещица оживает, если позаботиться о ней. Храни его бережно.
+莫雷尔镇长: Не потеряй осколок в пути. Но главное, береги себя.
+莫雷尔镇长: До встречи, молодой человек!
+[title=answer_mayor_1_end]
+[title=kidrun_0_begin]
+毒伞汤米: Сюда! Сюда! За домом! Пойдём на разведку!
+[title=kidrun_0_end]
+[title=mountain_begin]
+Ты стоишь на краю обрыва, глубоко вдыхаешь и смотришь на золотой горизонт.
+Свежий, прохладный горный воздух медленно наполняет грудь. Тебе тихо. Спокойно. Легко.
+Кажется, можно остаться здесь навсегда. Но ты вспоминаешь о своём деле, и пора идти.
+[title=mountain_end]
+[title=door_close_begin]
+怪门: Хе-хе-хе… Больше не возвращайся!..\n<i>(Ох, в жизни больше не откроюсь этим чудакам…)</i>
+[title=door_close_end]
+[title=secret_0_begin]
+(Он раскачивается в такт музыке и тебя не замечает.)
+[title=secret_0_end]
+[title=gardener_scared_begin]
+园丁雀斑: [jitter=5 angle=0]А-а-а!..[/jitter] Батюшки-грибочки! Не пугай! Знаешь же, какой я трус. Тебе больше делать нечего?
+[title=gardener_scared_end]

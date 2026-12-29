@@ -1,0 +1,160 @@
+7_Dream_Mall_Dialogue
+備註:
+- 不確定要不要保留戈吉的模仿橋段。 要不改成電梯門一開他就慌忙跑掉？
+戈吉登場
+[title=Gogi_0_begin]
+"高吉": 嘿嘿。
+[title=Gogi_0_end]
+電梯
+[title=elevator_0_begin]
+控制面板上有一個箭頭形狀的按鈕。
+[question=0]你要按下按鈕嗎？
+[choice]是。[newtalk start=answer_elevator_yes_begin break=answer_elevator_yes_end]
+[choice]不。[newtalk start=answer_elevator_no_begin break=answer_elevator_no_end]
+[title=elevator_0_end]
+電梯 選否
+[title=answer_elevator_no_begin]
+你決定不按按鈕。 永恆在此等候。
+[title=answer_elevator_no_end]
+電梯 選是
+[title=answer_elevator_yes_begin]
+你按下了唯一可見的按鈕。 電梯開始運行。 [event=0]
+[title=answer_elevator_yes_end]
+導覽播報
+[title=directory_begin]
+"歡迎來到 HEAVEN'S PLAZA 購物中心。"
+"本店即將打烊。 請選購好商品後儘快離開."
+"感謝您今日光臨購物."
+[title=directory_end]
+食品店 上鎖
+[title=food_locked_begin]
+緊閉的捲簾門另一側放著一個<color=#e0d33f><b>剛出爐的椒鹽蝴蝶餅</b></color>.
+真可惜你夠不著。 看起來相當美味。
+[title=food_locked_end]
+玩具店 上鎖
+[title=toy_locked_begin]
+你透過緊閉的捲簾門，看到店裡的櫃檯上擺著某種<color=#e0d33f><b>玩具</b></color>.
+你根本沒辦法從這裡拿到它。 算了吧。
+[title=toy_locked_end]
+鑰匙店 上鎖
+[title=key_locked_begin]
+店內的櫃檯上放著某件<color=#e0d33f><b>閃閃發亮的東西</b></color>.
+要是能進去拿就好了……
+[title=key_locked_end]
+上鎖的大門
+[title=gate_main_locked_begin]
+捲簾門落下，擋住了進入這片區域的路。 你沒辦法把它抬起來。
+門的底部有一個小小的鎖孔。 鑰匙肯定就在附近的什麼地方。
+[title=gate_main_locked_end]
+鑰匙房間
+[title=key_begin]
+櫃檯上有一把<color=#e0d33f><b>小鑰匙</b></color>. 上面的標籤寫著"百貨商店大門". 你把它收了起來。
+[title=key_end]
+大門已解鎖
+[title=gate_main_unlocked_begin]
+你用這把鏽跡斑斑的鑰匙，抬起了沉重的金屬捲簾門。
+[title=gate_main_unlocked_end]
+後室裡的迷路小孩
+[title=door_0_begin]
+這間試衣間裡傳來了小孩的哭聲。
+[question=2]你要敲門嗎？
+[choice]要。[newtalk start=door_yes_begin break=door_yes_end]
+[choice]不要。[newtalk start=door_no_begin break=door_no_end]
+[title=door_0_end]
+敲門 選否
+[title=door_no_begin]
+你轉身離開了試衣間門口。
+[title=door_no_end]
+敲門 選是
+[title=door_yes_begin]
+你敲了敲隔間的門。[event=1]
+孩子: 你-你好？ 誰在外面？ 是媽媽嗎？
+孩子: [question=3]快-快走開！
+[choice]怎麼了？[newtalk start=kid_0_begin break=kid_0_end]
+[choice]好吧。[newtalk start=kid_no_begin break=kid_no_end]
+[title=door_yes_end]
+小孩對話 選項結束
+[title=kid_no_begin]
+孩子: 別管我！[event=2]
+[title=kid_no_end]
+小孩對話 選項1
+[title=kid_0_begin]
+孩子: 我不知道…… 我和媽媽進來試新衣服，可是大家都不見了。
+孩子: [question=4]周圍一個人都沒有，我不敢出去，就把自己鎖在這裡了。 我想回家！
+[choice]我能幫你做什麼？[newtalk start=kid_1_begin break=kid_1_end]
+[choice]祝你好運。[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_0_end]
+小孩對話 選項1-1
+[title=kid_1_begin]
+孩子: 呃-那個…… 我剛才在玩具店買了一隻超可愛的<color=#e0d33f><b>泰迪熊</b></color>，但是落在那裡了。
+孩子: [question=5]要是有它陪著我，我就沒那麼怕了。 你能幫我去找回來嗎？
+[choice]沒問題。[newtalk start=kid_1_okay_begin break=kid_1_okay_end]
+[choice]沒時間了。[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_1_end]
+小孩對話 1-1 同意
+[title=kid_1_okay_begin]
+孩子: 請快點。 我好害怕……[event=3]
+[title=kid_1_okay_end]
+泰迪熊
+[title=bear_begin]
+這裡有一隻<color=#e0d33f><b>絨毛熊</b></color>. 它臉上的表情空洞又呆滯。
+你把熊收了起來。
+[title=bear_end]
+給小孩熊
+[title=kid_bear_begin]
+孩子: 你找到我丟的小熊了？ 謝謝你…… 你放在那裡就行。[event=9][newtalk start=kid_pretzel_begin break=kid_pretzel_end]
+[title=kid_bear_end]
+[title=kid_pretzel_begin]
+孩子: 我還是好害怕…… 而且現在更糟了，我肚子餓了。
+孩子: 媽媽在我最喜歡的食品店給我買了一個<color=#e0d33f><b>椒鹽蝴蝶餅</b></color>，但是我忘在那裡了。
+孩子: [question=6]你能幫我去拿來嗎？
+[choice]好的。[newtalk start=kid_bear_okay_begin break=kid_bear_okay_end]
+[choice]我得走了。[newtalk start=kid_no1_begin break=kid_no1_end]
+[title=kid_pretzel_end]
+[title=kid_no1_begin]
+孩子: 別管我！[event=6]
+[title=kid_no1_end]
+給小孩捲餅 同意
+[title=kid_bear_okay_begin]
+孩子: 謝-謝謝你…… 我好餓。[event=4]
+[title=kid_bear_okay_end]
+食品店 椒鹽蝴蝶餅
+[title=food_begin]
+一個<color=#e0d33f><b>剛出爐的椒鹽蝴蝶餅</b></color>. 熱呼呼的，看起來很美味。
+你把它收了起來。
+[title=food_end]
+給小孩食物
+[title=kid_food_begin]
+孩子: 你把我的<color=#e0d33f><b>椒鹽蝴蝶餅</b></color>拿回來了！ 我在這裡都聞到香味了…… 我好餓。 [event=10]
+孩子: 你幫了我這麼多，讓我好受多了。 謝謝你。 我覺得我現在沒事了。
+孩子: 我準備好出去了。
+孩子: [speed=10]你也一樣。[/speed][event=5]
+[title=kid_food_end]
+祕密區域
+[title=switch_art_begin]
+[question=7]咦。 這裡有個奇怪的開關。 你要拉下去嗎？
+[choice]要。[newtalk start=switch_art_yes_begin break=switch_art_yes_end]
+[choice]不要。[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_art_end]
+[title=switch_art_yes_begin]
+你猶豫著拉下了開關。[event=7]
+遠處傳來了捲簾門升起的聲音……
+[title=switch_art_yes_end]
+[title=switch_no_begin]
+你從開關旁退開了。
+[title=switch_no_end]
+[title=switch_game_begin]
+[question=7]咦。 這裡有個奇怪的開關。 你要拉下去嗎？
+[choice]要。[newtalk start=switch_game_yes_begin break=switch_game_yes_end]
+[choice]不要。[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_game_end]
+[title=switch_game_yes_begin]
+你猶豫著拉下了開關。[event=8]
+遠處傳來了捲簾門升起的聲音……
+[title=switch_game_yes_end]
+[title=pizza_begin]
+這配料可真有意思……
+[title=pizza_end]
+[title=arcade_list_begin]
+游戏开发: <color=#0aff70><b>@sodaraptor_dev</b></color>\n\n2021年10月 - <b>Hypnagogia: Boundless Dreams</b>\n2021年10月 - <b>WOLFGUN</b>\n2021年2月 - <b>Pathogen-X Demo</b>\n2020年11月 - <b>Hypnagogia</b>\n2020年10月 - <b>Descension</b>\n2020年4月 - <b>MechEvolve VR</b>\n2019年11月 - <b>Infectoid</b>\n2019年8月 - <b>Artifact 51 VR</b>\n2018年12月 - <b>D.M.C.P.</b>\n\n大學作品:\n\n2014年6月 - <b>Castle Panic</b>\n2013年7月 - <b>Hypervirus</b>
+[title=arcade_list_end]

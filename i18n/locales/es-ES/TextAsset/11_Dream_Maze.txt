@@ -1,0 +1,111 @@
+Diálogos del laberinto
+[title=flashlightdoor_locked_begin]
+La puerta está bien cerrada. Sobre el picaporte hay una etiqueta: «Cuarto de trastos».
+[title=flashlightdoor_locked_end]
+[title=flashlightdoor_unlocked_begin]
+Abres la puerta con la <b>llave del cuarto de trastos</b> y la tiras.
+[title=flashlightdoor_unlocked_end]
+[title=flashlightdoor_key_begin]
+[question=00]En la mesa hay una llavecita con una etiqueta que dice «<b>Cuarto de trastos</b>». ¿Te la llevas?
+[choice]Cogerla.[newtalk start=key_yes_begin break=key_yes_end]
+[choice]Dejarla en la mesa.[newtalk start=key_no_begin break=key_no_end]
+[title=flashlightdoor_key_end]
+[title=key_yes_begin]
+Te llevas la <b>llave del cuarto de trastos</b>.[event=2]
+[title=key_yes_end]
+[title=key_no_begin]
+Dejas la llave en la mesa.
+[title=key_no_end]
+[title=drink_begin]
+Pulsas el botón. Nada. Esta máquina de bebidas debe llevar mucho tiempo estropeada.
+[title=drink_end]
+[title=drink_secret0_begin]
+Vuelves a pulsarlo. Nada otra vez, pero dentro suena un clic. Quizá…
+[title=drink_secret0_end]
+[title=drink_secret1_begin]
+Un momento… Parece que se ha soltado algo.[newtalk start=drink_secret1_repeat_begin break=drink_secret1_repeat_end]
+[title=drink_secret1_end]
+[title=drink_secret1_repeat_begin]
+[question=0000]De la máquina ha caído una llave. ¿La recoges?
+[choice]Recogerla.[newtalk start=key_secret_yes_begin break=key_secret_yes_end]
+[choice]No tocarla.[newtalk start=key_secret_no_begin break=key_secret_no_end]
+[title=drink_secret1_repeat_end]
+[title=key_secret_yes_begin]
+Recoges la llave. La etiqueta dice «Dirección».[event=3]
+[title=key_secret_yes_end]
+[title=key_secret_no_begin]
+Dejas la llave en el cajetín de la máquina.[event=4]
+[title=key_secret_no_end]
+[title=bulletin_0_begin]
+Los anuncios del tablón se han desteñido. Casi no se lee nada.
+[title=bulletin_0_end]
+[title=bulletin_00_begin]
+El tablón se ha caído de la pared. Distingues unas líneas en uno de los papeles.
+«Los has despertado. Este dejó de ser tu sueño hace mucho. No tendrías que haber venido».
+El resto está garabateado y no se puede leer.
+[title=bulletin_00_end]
+[title=bulletin_1_begin]
+Hay varios carteles de personas desaparecidas. Las fotos están tan descoloridas que no se reconoce a nadie.
+[title=bulletin_1_end]
+[title=door_outside_begin]
+Hace demasiado frío fuera. De momento no puedes salir.
+[title=door_outside_end]
+[title=door_locked_0_begin]
+La puerta no se abre.
+[title=door_locked_0_end]
+[title=door_locked_1_begin]
+No está cerrada con llave, pero parece atascada. Empujas con todas tus fuerzas. No se mueve.
+[title=door_locked_1_end]
+[title=door_open_begin]
+Parece que esta puerta sí se puede abrir.
+[title=door_open_end]
+[title=door_deadend_begin]
+La puerta está cerrada con llave. La etiqueta dice «Dirección».
+[title=door_deadend_end]
+[title=door_secret_unlocked_begin]
+Abres el <b>despacho de dirección</b> con la llave.
+[title=door_secret_unlocked_end]
+[title=door_deadend2_begin]
+No cede. Es como si algo la bloqueara desde dentro. La etiqueta dice «Sala de silencio».
+[title=door_deadend2_end]
+[title=door_deadend3_begin]
+Ya no se abre más.
+[title=door_deadend3_end]
+[title=flashlight_begin]
+[question=0]Hay una <b>linterna</b> en el suelo. Le queda algo de pila. ¿Te la llevas?
+[choice]Llevármela.[newtalk start=flashlight_yes_begin break=flashlight_yes_end]
+[choice]Dejarla donde está.[newtalk start=flashlight_no_begin break=flashlight_no_end]
+[title=flashlight_end]
+[title=flashlight_yes_begin]
+Recoges la linterna y te la guardas.[event=0]
+[title=flashlight_yes_end]
+[title=flashlight_no_begin]
+Dejas la linterna en el suelo.
+[title=flashlight_no_end]
+[title=darkness_begin]
+Más adelante está todo a oscuras. Así no puedes seguir.
+[title=darkness_end]
+[title=wires_0_begin]
+Una valla de alambre te corta el paso. Los filos cortan como cuchillas; no llegarás lejos con las manos desnudas.
+[title=wires_0_end]
+[title=wires_1_begin]
+Abres paso con los <b>alicates</b>. Al ver que ya no te harán falta, los tiras.
+[title=wires_1_end]
+[title=cutters_0_begin]
+Una silueta se queda allí, inmóvil. Te resulta familiar. Parece agarrar algo con la mano.
+[question=1]¿Te acercas para verlo mejor?
+[choice]Acercarme.[newtalk start=cutters_yes_begin break=cutters_yes_end]
+[choice]Retroceder.[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_0_end]
+[title=cutters_no_begin]
+Das unos pasos atrás.
+[title=cutters_no_end]
+[title=cutters_yes_begin]
+Estiras la mano con cautela hasta lo que tiene agarrado.
+[question=2]Son unos <b>alicates</b>. ¿Te los llevas?
+[choice]Tirar con fuerza.[newtalk start=cutters_yes_1_begin break=cutters_yes_1_end]
+[choice]Mejor no.[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_yes_end]
+[title=cutters_yes_1_begin]
+Tiras con fuerza y le arrebatas los <b>alicates</b>.[event=1]
+[title=cutters_yes_1_end]

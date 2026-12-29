@@ -1,0 +1,273 @@
+溶岩の隠し夢：NPC会話
+第1段階
+冒頭
+[title=devil_0_begin]
+细雨: こんにちは？ もしもし！？ くそ、下の電波はいつだってめちゃくちゃだ。
+细雨: えっと、何の用だい？ 今落ちてきたのか？ 面接だろ？
+细雨: もうすぐ大事なオンライン会議だから、電波を拾おうとこっそり抜けてきたんだ。
+细雨: 上司の<b>チェット</b>に一日中せっつかれてる。新しいメディア株の値動きを細かくまとめろって。
+细雨: あいつに用なら上のオフィスで、頭がおかしくなったみたいに歩き回ってるよ。ほら、どいてくれない？
+[title=devil_0_end]
+[title=devil_0_repeat_begin]
+细雨: NFTだのブロックチェーンだのの株価に殺されそうだ。何とかしないと、面倒なチェットにまた売り込み電話をかけさせられる……
+[title=devil_0_repeat_end]
+悪魔チェット
+[title=chet_0_begin]
+股东切特: はいはい、今度は何だ？ どうして電話に出ない！？ 業績も金も減っていく。たまったもんじゃない。
+股东切特: ん、待て。社長が言ってた新人だろ。面接に二分遅刻。いつものことだ。
+股东切特: タイスター社の電話営業主任インターン、重要なポストだぞ。私の時間を無駄にするな！
+股东切特: 本気でこの仕事が欲しければ、山頂の<b>社長</b>に話を通せ。ただし、その前に通行許可を取ること。
+股东切特: 警備主任の<b>ヘクラー</b>に会え。西の詰め所でさぼってるはずだ。あいつは機嫌が悪いぞ。頑張れよ、新入り。
+[title=chet_0_end]
+[title=chet_0_repeat_begin]
+股东切特: 何だと！？ <b>社長</b>からまだ面接の許可が来てない。私の時間を無駄にするな、役立たず。
+[title=chet_0_repeat_end]
+ヘクラー
+[title=heckler_0_begin]
+赫克勒: ぐう……ぐう……ぐう……
+你: （あいつ……寝ているのか？）
+你: [question=0]待っている暇はない。どうする？
+[choice]大声で呼ぶ。[newtalk start=heckler_answer1_begin break=heckler_answer1_end]
+[choice]つついてみる。[newtalk start=heckler_answer2_begin break=heckler_answer2_end]
+[choice]立ち去る。[newtalk start=heckler_answer3_begin break=heckler_answer3_end]
+[title=heckler_0_end]
+[title=heckler_answer1_begin]
+你: ヘクラーへ大声をかけてみた。起きなかったようだ。
+赫克勒: ぐう……
+[title=heckler_answer1_end]
+[title=heckler_answer2_begin]
+你: ヘクラーを軽くたたいて起こそうとした。効き目はなさそうだ。
+赫克勒: [question=1]んん……ぐう……ぐう……
+[choice]押してみる[newtalk start=heckler_answer4_begin break=heckler_answer4_end]
+[choice]立ち去る。[newtalk start=heckler_answer3_begin break=heckler_answer3_end]
+[title=heckler_answer2_end]
+[title=heckler_answer3_begin]
+你: 寝ている大男を起こすのはやめておいた。
+[title=heckler_answer3_end]
+[title=heckler_answer4_begin]
+你: ヘクラーを思いきり押した。[event=2]
+赫克勒: んん……<i>はあ！？</i> 何だ！？ いい度胸だな！ なめてんのか！ 何の用だ、このクソチビ！？
+赫克勒: よくも起こしたな。今すぐぺしゃんこにしてやろうか！ そうでなきゃ、この目のレーザーで吹っ飛ばすぞ！
+赫克勒: 待てよ、上の<b>社長</b>に会いたいだと？ うるさいハエみたいな奴に面会を許すと思うか！？
+赫克勒: うう……ついてるな。むかつく新人をひねり潰しすぎて、もう三度も警告されてるんだ。上に行きやがれ。橋が出る。
+赫克勒: 気が変わる前に詰め所から消えろ。次に邪魔したら、すぐに目のレーザーで狙い撃ちだぞ……[event=1]
+[title=heckler_answer4_end]
+[title=heckler_0_repeat_begin]
+赫克勒: ぐう……ぐう……ぐう……
+你: （寝ている……これ以上起こさず、<b>社長</b>のところへ向かおう。）
+[title=heckler_0_repeat_end]
+山道
+[title=devil_1_begin]
+细雨: また会ったね……仕事をさぼって、頭がおかしくなったみたいに走り回ってるのかい？ 上のお偉いさんはこっちの一挙一動を見てるぞ、新入り。
+细雨: 私は言われたことをこなす働き者なんでね。君が何をしても関係ない。ここでは長続きしないだろうが。ふふ。
+细雨: ん、取引しようか。早く上に行きたいんだろ。手を貸すよ。この先はずいぶん遠回りだ。
+细雨: その気なら、一瞬で山頂まで送ってやる。条件はなし。まあ、魂をほんのちょっともらう以外にはね。
+细雨: [question=2]どうだい？ 魂ひとかけらで一番上までひとっ飛び。<b>チャンスは一度きりだよ。ふふ。</b>
+[choice]もちろん乗る。[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]絶対に嫌だ。[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_1_end]
+[title=devil_1_repeat_begin]
+细雨: [question=3]魂ひとかけらで山頂までひとっ飛びする？
+[choice]もちろん乗る。[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]絶対に嫌だ。[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_1_repeat_end]
+[title=devil_1_answer_no_begin]
+细雨: はいはい、好きにしな、ちび助。山道の景色も悪くない。あの熱いのに落ちないようにな。ふふ。
+[title=devil_1_answer_no_end]
+[title=devil_1_answer_yes_begin]
+细雨: いい判断だ。ああ……そうそう。新鮮な魂だ。待ってな、この怠け者を今すぐ上に送ってやるから。[event=0]
+[title=devil_1_answer_yes_end]
+[title=satan_0_begin]
+???: 誰だ、いい気分でつかってた溶岩風呂を邪魔するのは……
+总裁斯坦: お、よう！ 元気か？ 下から来た新人のひよっこだな。汗だくじゃないか、タオルでも取ってやろうか？
+总裁斯坦: ようこそ。見えるものは全部俺のもの。下で泣きべそをかいて仕事を欲しがる連中もだ。親から譲り受けた……こほん、俺が努力して勝ち取ったんだ。
+总裁斯坦: タイスターの新しいインターンを募集してると部下から聞いた。君に務まると思うか？ この役にはかなり期待しているんだ。
+总裁斯坦: 投資する値打ちがあるか見せてもらおう。小さな仕事だ。今の社員がみんな最近ちょっと……さぼりがちでね。
+总裁斯坦: <b>株主のチェット</b>は、何でも自分の範囲だと思っている。最近、あいつにはいつも腹が立つ。見過ごせないね。
+总裁斯坦: 警備主任の<b>ヘクラー</b>は、隙あらば仕事中に眠る。なんて役立たずの資源の無駄だ。
+总裁斯坦: 二人とも追い出す。終わりだ。消えてもらう。<color=#f52a2a>クビ</color>だ。今からお前に一時的な解雇権をやる。下に行ってあの馬鹿どもを片づけてこい。
+总裁斯坦: 仕事が済んだら戻れ。分かったか？
+[title=satan_0_end]
+第2段階
+[title=satan_0_repeat_begin]
+总裁斯坦: おい……突っ立ってるだけで、空気が凍りつくぞ。いい意味じゃないからな？
+总裁斯坦: 役立たずの従業員はまだ元気にうろうろして、俺の最高の地獄で貴重な場所を取ってるようだ。
+总裁斯坦: できないなら、できる奴を探してくる。今すぐ下に行って自分の値打ちを証明しろ。分かったか？
+[title=satan_0_repeat_end]
+[title=heckler_00_begin]
+赫克勒: ぐう……ぐう……ぐう……
+你: （ぐっすり眠っていて、どうやっても起きない。あとで出直そう……）
+[title=heckler_00_end]
+チェットのテスト
+[title=chet_1_begin]
+股东切特: やっと来たな。前に話したあと、株価がさらに0.001％下がった。よし、社長から連絡が来た。次に進もう。
+股东切特: だが……さっきのあいつ、妙だった。「泳げるといいな」だと。何のことだ。あの馬鹿はいつだって自分が何してるか分かってない。間抜けどもが。揃いも揃って！
+股东切特: [question=4]ふん、こほん……よし、この馬鹿げた入社テストを始める準備はできたか？
+[choice]できた。[newtalk start=chet_1_answer1_begin break=chet_1_answer1_end]
+[choice]まだ。[newtalk start=chet_1_answer2_begin break=chet_1_answer2_end]
+[title=chet_1_end]
+[title=chet_1_answer1_begin]
+股东切特: よし、かけ直す電話がこれ以上たまらないうちに始めるぞ……[newtalk start=chet_quiz_0_begin break=chet_quiz_0_end]
+[title=chet_1_answer1_end]
+[title=chet_quiz_0_begin]
+股东切特: [question=5]志望動機は何だ？
+[choice]仕事が好きだから。[newtalk start=chet_love_begin break=chet_love_end]
+[choice]腹いせ。[newtalk start=chet_spite_begin break=chet_spite_end]
+[choice]金のため。[newtalk start=chet_money_begin break=chet_money_end]
+[title=chet_quiz_0_end]
+[title=chet_wrong_begin]
+股东切特: 案の定、不合格だ。まだこの職が欲しいか？ 次はもう少し頭を使えば、運が向くかもな。消えろ。[event=6]
+[title=chet_wrong_end]
+[title=chet_win_begin]
+股东切特: どんなまぐれか分からんが、合格だ。おめでとう、これで正式にタイスターの電話営業インターンになったぞ！[newtalk start=chet_final_begin break=chet_final_end]
+[title=chet_win_end]
+[title=chet_final_begin]
+老板切特: [question=8]ん？ 空いたデスクで仕事を始めろ！ それからコーヒーを持ってこい。砂糖多めだ。急げ。
+[choice]た、ただいま、主任！[newtalk start=chet_work_begin break=chet_work_end]
+[choice]あなたは<color=#f52a2a>クビ</color>です。[newtalk start=chet_1_answer3_begin break=chet_1_answer3_end]
+[title=chet_final_end]
+[title=chet_work_begin]
+老板切特: どうしてまだ働いてないんだ？ 私のコーヒーはどこだ！？[event=7]
+[title=chet_work_end]
+[title=chet_love_begin]
+股东切特: <b>仕事が好き？</b> そんな気持ちは置いてこい、みすぼらしい田舎者。やらなきゃならんから働くんだ。好きだからじゃない。どこまで役立たずなんだ？[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_love_end]
+[title=chet_spite_begin]
+股东切特: <b>腹いせ！</b> そのとおり！ 腹を立てて仕事をすると、精力も効率も最高になる。むかつく同僚に張り合って、叩き潰してやれ！[event=4][newtalk start=chet_right0_begin break=chet_right0_end]
+[title=chet_spite_end]
+[title=chet_money_begin]
+股东切特: <b>金のため？</b> 無用な身外の物のために働くのは哀れな奴だけだ。うちは家族。仕事を成し遂げることが何よりの報酬だ。[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_money_end]
+[title=chet_right0_begin]
+股东切特: [question=6]理想の職場環境は？
+[choice]清潔。[newtalk start=chet_clean_begin break=chet_clean_end]
+[choice]くつろげる。[newtalk start=chet_relaxed_begin break=chet_relaxed_end]
+[choice]忙しい。[newtalk start=chet_hectic_begin break=chet_hectic_end]
+[title=chet_right0_end]
+[title=chet_clean_begin]
+股东切特: <b>清潔？</b> ここで働くなら、すすも灰も汚れにも慣れろ。ちっとも汚れずに、働いたと言えるか？[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_clean_end]
+[title=chet_relaxed_begin]
+股东切特: <b>くつろげる？</b> 日々神経を張りつめて、しっかり構えてるんだ。気を抜けば怠け者が調子に乗る。絶対にだめだ！[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_relaxed_end]
+[title=chet_hectic_begin]
+股东切特: <b>忙しい！</b> そのとおり！ 大混乱の中で仕事をいくつも同時にやってこそ、株主の目標をぜんぶこなせる。楽しめよ！[event=4][newtalk start=chet_right1_begin break=chet_right1_end]
+[title=chet_hectic_end]
+[title=chet_right1_begin]
+股东切特: [question=7]最後の質問だ。5年後、何をしていると思う？
+[choice]引退。[newtalk start=chet_retire_begin break=chet_retire_end]
+[choice]死んでいる。[newtalk start=chet_dead_begin break=chet_dead_end]
+[choice]あなたの席に座る。[newtalk start=chet_job_begin break=chet_job_end]
+[title=chet_right1_end]
+[title=chet_retire_begin]
+股东切特: <b>引退？</b> 何だそれは。働かず、残りの一生をただ過ごす？ 甘いぞ！ ありえん、愚か者。[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_retire_end]
+[title=chet_dead_begin]
+股东切特: <b>死んでいる？</b> はは、冗談はうまいな。幸いうちの福利厚生の一つが不死だ。永遠に仕事をしておべっかを使うんだけどな！[event=5][newtalk start=chet_wrong_begin break=chet_wrong_end]
+[title=chet_dead_end]
+[title=chet_job_begin]
+股东切特: <b>私の席だと！？</b> よくそんな口がきけたな。度胸は買う。私より上に行けると思うのは夢物語だが、その野心は気に入った！[event=4][newtalk start=chet_win_begin break=chet_win_end]
+[title=chet_job_end]
+[title=chet_1_answer2_begin]
+股东切特: まったく、しつこい目障りな奴だ。運がいいな、この仕事はろくに応募が来ない。準備ができたらまた来い。
+[title=chet_1_answer2_end]
+[title=chet_1_answer3_begin]
+老板切特: 待て、な、何だと？ 私がクビだと？ 笑わせるな！ 私をクビにはできん！ そんな権限があるか！ 何を根拠にそんなことを！？
+老板切特: 私はここで何百年も働いて、お前みたいな馬鹿や間抜けを数え切れないほど仕切ったんだぞ！ 頭空っぽの奴らを毎日見張りながらな！
+老板切特: 私がクビにふさわしいなら、絶望の溶岩の底よ、今すぐ呑み込んで、この忌々しい溶岩の湖に引きずり込んでみろ！
+老板切特: ほら見ろ！ お前の言うことなんて誰も聞かない、役立たずめ。私が社長の座を奪ったら、真っ先に毎日売り込み電話をさせて、永遠に書類を積ませてやる！ はははは！[event=3]
+[title=chet_1_answer3_end]
+[title=chet_final_2_begin]
+老板切特: はあ……？ ま、待て！ ありえない、どうして！？ こんな仕打ちは許さんぞ！ 私は会社の大黒柱だ！ あああああ……
+[title=chet_final_2_end]
+第2段階：ヘクラーと対峙
+[title=heckler_1_begin]
+赫克勒: おい、<i>お前！</i> この<i>くそチビ！</i> 昼寝から起きたらゴオッと音がして、振り向いたらうちのオフィスが一つ、溶岩に落ちてたぞ！
+赫克勒: 止めるつもりだったんだが……あー、分かるだろ、寝てたんだよ！ う、うん。お前が絡んでるのは分かってる！
+赫克勒: [question=000]タイスター社の勤勉な警備主任として、お前を拘束する！ 言いたいことはあるか！？
+[choice]ご、ごめんなさい。[newtalk start=heckler_sorry_begin break=heckler_sorry_end]
+[choice]あなたは<color=#f52a2a>クビ</color>です。[newtalk start=heckler_fired_begin break=heckler_fired_end]
+[title=heckler_1_end]
+[title=heckler_sorry_begin]
+赫克勒: おお、悪かったって？ よし、もういい。行っていいぞ、お友達！ ……なわけあるか。このとことん馬鹿め！
+赫克勒: ここは謝って悔い改めれば済む場所じゃない！ 礼儀ってもんをしっかり叩き込むぞ！
+赫克勒: うちの株主に勝手なことしていいと思ったか！？ 次は俺が相手だ！ この目で屈服するまでにらみつけてやる！
+[title=heckler_sorry_end]
+[title=heckler_fired_begin]
+赫克勒: <b>クビだと！？</b> この会社で史上最高、しかも唯一の警備主任をクビにはできん！ ふざけるのもいい加減にしろ、この馬鹿が！
+赫克勒: お前を片づけたら、社長はきっと俺を出世させる。昼寝を邪魔した罰だ！
+[title=heckler_fired_end]
+[title=heckler_2_begin]
+赫克勒: <i>うあああっ！</i> お前……お前……これで終わりじゃないぞ！ 見てるからな……
+[title=heckler_2_end]
+第3段階
+山道2
+[title=devil_01_begin]
+细雨: いやあ、ずいぶん縁があるねえ。最近、仕事が早いらしいじゃない。ふふ。
+细雨: 上のお偉いさんが話したいそうだ。何を考えてるか知らないが、君はおべっかがうまいから、きっと気に入られる。
+细雨: さて、急いでるなら、あるいは登るのが面倒なだけなら、もう一度送るよ。条件は前と同じ。
+细雨: [question=2]どうだい？ 魂ひとかけらで山頂までひとっ飛び。<b>これが最後のチャンスだよ。ふふ。</b>
+[choice]もちろん乗る。[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]絶対に嫌だ。[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_01_end]
+[title=devil_01_repeat_begin]
+细雨: [question=3]魂ひとかけらで山頂までひとっ飛びする？
+[choice]もちろん乗る。[newtalk start=devil_1_answer_yes_begin break=devil_1_answer_yes_end]
+[choice]絶対に嫌だ。[newtalk start=devil_1_answer_no_begin break=devil_1_answer_no_end]
+[title=devil_01_repeat_end]
+[title=devil_01_answer_no_begin]
+细雨: はいはい、好きにしな、ちび助。山道の景色も悪くない。あの熱いのに落ちないようにな。ふふ。
+[title=devil_01_answer_no_end]
+[title=devil_01_answer_yes_begin]
+细雨: いい判断だ。ああ……そうそう。新鮮な魂だ。待ってな、この怠け者を今すぐ上に送ってやるから。[event=0]
+[title=devil_01_answer_yes_end]
+サタンの結末
+[title=satan_1_begin]
+总裁斯坦: イェーイ、やっと戻ったな！
+总裁斯坦: おやおやおや……俺の一番優秀な新人くんじゃないか。ここのところずいぶん助けられたよ。
+总裁斯坦: いいか、チェットとヘクラーが君の半分でも役に立てば、溶岩で焼き上がることもなかったのにな。
+总裁斯坦: 君にはいろいろ計画を立ててやったぞ。未来は広い。俺の誇れる働き手になってくれ。
+总裁斯坦: 頑張って働いて、残業もして、集中し続ければ、いつか俺にもう一つ山を買える。そこで悠々と暮らすとするよ。[event=8]
+总裁斯坦: [question=9]そこで君には断れない話がある。どうだ？ 引き受けるか、それとも引き受けるか？
+[choice]断る。[newtalk start=satan_refuse_begin break=satan_refuse_end]
+[choice]あなたは<color=#f52a2a>クビ</color>です。[newtalk start=satan_fired_begin break=satan_fired_end]
+[title=satan_1_end]
+[title=satan_refuse_begin]
+总裁斯坦: 耳に灰が入ってよく聞こえなかったか。断れないと言っただろ。もう一回聞いてやる……
+总裁斯坦: [question=09]俺の傲慢で自己愛たっぷりの世界征服の旅、続きをともにする気はあるか？
+[choice]断る。[newtalk start=satan_refuse_begin break=satan_refuse_end]
+[choice]あなたは<color=#f52a2a>クビ</color>です。[newtalk start=satan_fired_begin break=satan_fired_end]
+[title=satan_refuse_end]
+[title=satan_fired_begin]
+总裁斯坦: <i>あ。</i> 見た目より賢いみたいだな。一時的な解雇権、取り上げていなかった……
+总裁斯坦: 蓄えた力が消えていくのを、もう感じる。下の奴らを踏み台にして登ってきた、俺の力のすべてだ。
+总裁斯坦: 千の世界と億もの人々を支配する力。そのすべては尽きぬ欲に凝り固まっていた。今や、何もかも雲の上から落ちていく。
+普通人斯坦: まあ、少なくとも栄えた時はあった。俺が奪ったものは全部、お前のものだ。案外、俺たちは似た者同士だったんだな？ ははは。
+普通人斯坦: 頑張れよ。お前は出世するぞ、若造……
+[title=satan_fired_end]
+[title=satan_dead_begin]
+普通人斯坦: うう……
+[title=satan_dead_end]
+ステージの終幕
+[title=drizzle_ending0_begin]
+主管细雨: ん、ははは。大したもんだ、よくやった。あいつも自分の支配が終わると、とうに分かってたんだろう。永遠の王なんていない。惜しいね。
+主管细雨: でも、君のおかげでここもようやく静かになりそうだ。いつもどおり見事だったよ。
+主管细雨: いつだって問題をきれいに片づける。腕がいいね。そう言われたことはある？ ふふ。
+主管细雨: もう時間は取らないよ。帰りの足が欲しいなら言って。
+[title=drizzle_ending0_end]
+[title=drizzle_ending1_begin]
+主管细雨: [question=10]<b>人間界</b>へ戻る？
+[choice]うん。[newtalk start=drizzle_ending_yes_begin break=drizzle_ending_yes_end]
+[choice]ちょっと待って……[newtalk start=drizzle_ending_no_begin break=drizzle_ending_no_end]
+[title=drizzle_ending1_end]
+[title=drizzle_ending_yes_begin]
+主管细雨: じゃあね……[event=9]
+[title=drizzle_ending_yes_end]
+[title=drizzle_ending_no_begin]
+主管细雨: ここで待ってるよ……
+[title=drizzle_ending_no_end]
+道標
+[title=signpost_begin]
+路标: 三本の矢印がついた道標が立っている。焦げた文字が何とか読み取れる。
+路标: 「<b>西の道</b>：警備主任ヘクラーの事務所」 \n「<b>北の道</b>：タイスターの社長の山頂オフィス」 \n「<b>東の道</b>：タイスターのコールセンター」
+[title=signpost_end]

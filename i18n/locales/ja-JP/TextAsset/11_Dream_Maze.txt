@@ -1,0 +1,111 @@
+迷路の会話
+[title=flashlightdoor_locked_begin]
+扉は固く閉まっている。取っ手の上の小さな札に「物置」と書いてある。
+[title=flashlightdoor_locked_end]
+[title=flashlightdoor_unlocked_begin]
+<b>物置の鍵</b>で扉を開けた。使い終えた鍵は捨てた。
+[title=flashlightdoor_unlocked_end]
+[title=flashlightdoor_key_begin]
+[question=00]テーブルに小さな鍵がある。札には「<b>物置</b>」。持っていく？
+[choice]持っていく。[newtalk start=key_yes_begin break=key_yes_end]
+[choice]テーブルに置いていく。[newtalk start=key_no_begin break=key_no_end]
+[title=flashlightdoor_key_end]
+[title=key_yes_begin]
+<b>物置の鍵</b>を手に入れた。[event=2]
+[title=key_yes_end]
+[title=key_no_begin]
+鍵をテーブルに置いていった。
+[title=key_no_end]
+[title=drink_begin]
+ボタンを押したが、反応がない。自販機は前から動いていないらしい。
+[title=drink_end]
+[title=drink_secret0_begin]
+もう一度押してみたが、やはり反応がない。中でカチッと音がした。ひょっとすると……
+[title=drink_secret0_end]
+[title=drink_secret1_begin]
+待てよ……何か外れかけたような音がした。[newtalk start=drink_secret1_repeat_begin break=drink_secret1_repeat_end]
+[title=drink_secret1_end]
+[title=drink_secret1_repeat_begin]
+[question=0000]自販機から鍵が落ちてきた。拾う？
+[choice]拾う。[newtalk start=key_secret_yes_begin break=key_secret_yes_end]
+[choice]触らない。[newtalk start=key_secret_no_begin break=key_secret_no_end]
+[title=drink_secret1_repeat_end]
+[title=key_secret_yes_begin]
+鍵を拾った。小さな札に「校長室」と書いてある。[event=3]
+[title=key_secret_yes_end]
+[title=key_secret_no_begin]
+鍵を取出口に残した。[event=4]
+[title=key_secret_no_end]
+[title=bulletin_0_begin]
+掲示板の紙はほとんど色あせ、文字が読めなくなっている。
+[title=bulletin_0_end]
+[title=bulletin_00_begin]
+掲示板が壁から落ちていた。一枚の紙から、数行だけ読めた。
+「お前があいつらを起こした。ここはもうお前の夢じゃない。来てはいけなかったんだ。」
+その先は字が乱れていて読めない。
+[title=bulletin_00_end]
+[title=bulletin_1_begin]
+掲示板に行方不明者の張り紙が何枚かある。写真は色あせ、誰が写っているのか分からない。
+[title=bulletin_1_end]
+[title=door_outside_begin]
+外は寒すぎて、まだ出られない。
+[title=door_outside_end]
+[title=door_locked_0_begin]
+扉が開かない。
+[title=door_locked_0_end]
+[title=door_locked_1_begin]
+鍵はかかっていないが、何かが引っかかっているようだ。力いっぱい押しても開かない。
+[title=door_locked_1_end]
+[title=door_open_begin]
+この扉なら開きそうだ。
+[title=door_open_end]
+[title=door_deadend_begin]
+鍵がかかっている。札には「校長室」とある。
+[title=door_deadend_end]
+[title=door_secret_unlocked_begin]
+鍵を使って<b>校長室</b>を開けた。
+[title=door_secret_unlocked_end]
+[title=door_deadend2_begin]
+扉はびくともしない。内側から何かで押さえているようだ。札には「静養室」とある。
+[title=door_deadend2_end]
+[title=door_deadend3_begin]
+この扉はこれ以上開かない。
+[title=door_deadend3_end]
+[title=flashlight_begin]
+[question=0]床に<b>懐中電灯</b>がある。まだ少し電池が残っている。持っていく？
+[choice]持っていく。[newtalk start=flashlight_yes_begin break=flashlight_yes_end]
+[choice]そのままにする。[newtalk start=flashlight_no_begin break=flashlight_no_end]
+[title=flashlight_end]
+[title=flashlight_yes_begin]
+懐中電灯を拾い、しまった。[event=0]
+[title=flashlight_yes_end]
+[title=flashlight_no_begin]
+懐中電灯を床に残した。
+[title=flashlight_no_end]
+[title=darkness_begin]
+先は真っ暗で、これ以上は進めない。
+[title=darkness_end]
+[title=wires_0_begin]
+金網に行く手をふさがれた。針金は刃物のように鋭く、素手ではどうにもならない。
+[title=wires_0_end]
+[title=wires_1_begin]
+<b>ワイヤーカッター</b>で道を開けた。もう使わないだろうと思い、捨てた。
+[title=wires_1_end]
+[title=cutters_0_begin]
+人影がそこに立っている。ぴくりとも動かない。どこか見覚えがある。手に何かを握っているようだ。
+[question=1]近寄って見る？
+[choice]近づいて見る。[newtalk start=cutters_yes_begin break=cutters_yes_end]
+[choice]下がる。[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_0_end]
+[title=cutters_no_begin]
+数歩後ずさりした。
+[title=cutters_no_end]
+[title=cutters_yes_begin]
+そっと手を伸ばし、握っているものに触れようとする。
+[question=2]<b>ワイヤーカッター</b>だ。持っていく？
+[choice]力を込めて引き抜く。[newtalk start=cutters_yes_1_begin break=cutters_yes_1_end]
+[choice]やっぱりやめる。[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_yes_end]
+[title=cutters_yes_1_begin]
+力を入れ、握られていた<b>ワイヤーカッター</b>を引き抜いた。[event=1]
+[title=cutters_yes_1_end]

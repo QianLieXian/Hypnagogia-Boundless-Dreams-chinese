@@ -1,0 +1,211 @@
+Dream_5_Space Dialogue
+NOTES:
+- whole concept involves exploring this derelict series of space tubes
+- there are weird looking space creatures called shapezoids that speak in gobbledy gook
+GOGI INTRO
+[title=Gogi_0_begin]
+"Gogi": [jitter=5 angle=0]うわーっ！[/jitter] どこのおバカが重力を弱めたの？ ぼく、浮いちゃってるよ！
+"Gogi": 君もふわふわできるかもよ！ ぼくより高く飛べるかも！
+"Gogi": それにしても、ここは何もかもわけが分かんないな。ぼくはちっとも好きじゃないぞ！
+"Gogi": まあいいや……変な宇宙の底に落っこちないようにね！ 下にかけらがあるなら別だけど！
+"Gogi": [jitter=5 angle=0]楽しーんでねー！[/jitter]
+[title=Gogi_0_end]
+Dream_5_Space Dialogue DEMO
+JETPACK
+[title=jetpack_0_begin]
+<color=#fcbe2b><b>ジェットパック</b></color>らしきものが置いてある。ぴかぴかだ。光るものには目がない。
+装備すれば、この辺りも楽に浮き回れる。
+[question=0]このジェットパックを持っていく？
+[choice]え？ 当たり前だろ！[newtalk start=jetpack_yes_begin break=jetpack_yes_end]
+[choice]とんでもない。[newtalk start=jetpack_no_begin break=jetpack_no_end]
+[title=jetpack_0_end]
+JETPACK CHOICE YES
+[title=jetpack_yes_begin]
+ジェットパックを拾って装備した。<b><color=#eded24>ジャンプボタン</color></b>を長押しすれば噴射で加速できる！ [event=0]
+[title=jetpack_yes_end]
+JETPACK CHOICE NO
+[title=jetpack_no_begin]
+なぜかジェットパックには触らなかった。こんなにかっこいいのに。
+[title=jetpack_no_end]
+LOCKED SPACE DOOR
+[title=lockeddoor_0_begin]
+厚ぼったい虹彩式の隔壁があるが、開かない。何かで固くロックされている。
+[title=lockeddoor_0_end]
+CODEX KEY
+[title=codex_0_begin]
+古びた書物には宇宙の秘密が記されている。きっと一生読めないような古代の文字だ。
+ためらいながら触れると、先へ進むための力の印を得た。
+[title=codex_0_end]
+SHAPEZOID 0
+[title=shape_0_begin]
+形族: うーん。<i>妙だな</i>。実に<i>興味深い</i>。いくつもの扉になぜか勝手に鍵がかかった。今までこんなことはなかったのに。
+形族: でも我々は自由に転移できるから、私はちっとも困らない。君のほうはというと……
+形族: 壁をすり抜けるのは難しいだろうね。まあ、うん。幸運を祈るよ。ゆっくり考えるといい。
+形族: <color=#ae52b3><b>すべてを見通す目</b></color>がお呼びだ。行かないと。達者でね、肉袋くん。
+[title=shape_0_end]
+SHAPEZOID 00
+[title=shape_00_begin]
+形族: こんなに味気ない、同じ調子の場所を一日中見るのは退屈だ。唯一の目が「くり抜いてくれ」とせがんでるよ。
+形族: 万物が動く仕組みをはっきり知り、未来まで正確に見通せるのに、何ひとつ口にできない。それが私の呪いだ。
+形族: そんな間抜け面はよしてくれ。冗談だよ。本当は何も知らない。心配ない、君と同じだ。
+形族: 君が何を考えてるか、私には想像するしかない。でも<color=#ae52b3><b>すべてを見通す目</b></color>は違う。我々が知るべきことは、みんな教えてくれる。
+[title=shape_00_end]
+SHAPEZOID 1
+[title=shape_1_begin]
+形族: <i>うう……ああ……んん</i>。え？ 何だ？ ああ。今日は調子がよくない。最近眠れてないせいかな。
+形族: びっしり並んだ同じ模様が、どこを見ても目に入る。おかしくなりそうだし、眠れもしない。君には見えないか？
+形族: それだけじゃない。止めるどころか、ゆるめる方法も分からない。この手のものをなだめるのは……難しいんだ。
+形族: 君は……ほかを当たってくれ。<color=#ae52b3><b>すべてを見通す目</b></color>が我々を見てる。怒り出す前に行くよ。
+[title=shape_1_end]
+SHAPEZOID 1.1
+[title=shape_11_begin]
+形族: 乱暴でやかましい破壊を、妙に面白がるやつが多い。驚いたよ。
+形族: 正直、たまには私もそんな気になる……何かを壊すと興奮するのは確かだ。
+形族: でもやりすぎれば、何もかも味気なくなる。そうなったときには、すべてが無意味だ。
+形族: 話しているうちにちょっとその気になったみたいだね。数分したら戻ってきな。君に<color=#fcbe2b><b>いいもの</b></color>を用意してるよ。
+[title=shape_11_end]
+[title=shape_12_begin]
+形族: 君だけのご褒美はまだ準備中だ。君のせっかちさなら、勝手に記録して、分類して、ファイルにしまっておいたけど。
+形族: 機関室の環状パイプとタービンが君を呼んでる。ひと回りしてから戻ってきたまえ。
+[title=shape_12_end]
+SHAPEZOID 2
+[title=shape_2_begin]
+形族: 何事にも限りがある。よい始まりには、いつか終わりが来るという。
+形族: だが肝心なのは始まりでも終わりでもなく、その間の道のりだと私は思う。一歩も、選択一つも、おろそかにはできない。
+形族: よかれあしかれ、いま君はその途中にいる。たった今。この瞬間に。
+形族: 我々はこの奇妙な虚空をすばやく漂い、同じ速さで姿を消せる。見ていたまえ。やってみせよう。
+[title=shape_2_end]
+SHAPEZOID 2.1
+[title=shape_21_begin]
+形族: もう、この場所は少し退屈かい？ それは残念。退屈なものなんて山ほどある。<b>人生</b>そのものが退屈だ。
+形族: 時の果てまで愚痴を言い続けても、その先へ進まなきゃならない。虚空に叫ぶがいい。聞いているふりぐらいはしてくれる。
+形族: そんなに「ご苦労」なら、やろうと思っていたものを渡すよ。これほど……気の短い人には、せいぜいこれぐらいだ。
+形族: 振り返って、あのボタンを押したまえ。<color=#ae52b3><b>すべてを見通す目</b></color>がお呼びだ。残念だが、ここから先は付き合えない。
+[title=shape_21_end]
+[title=button_begin]
+赤く光る大きなボタンがある。前に見た覚えがまるでない。何が動き出すのか、気になる。
+[question=06]大事そうなボタンだ。押したくて手がうずく。いや、押さないほうがいいのだろうか？
+[choice]押す。[newtalk start=button_yes_begin break=button_yes_end]
+[choice]触らない。[newtalk start=button_no_begin break=button_no_end]
+[title=button_end]
+[title=button_yes_begin]
+ボタンを押した……[event=1]
+[title=button_yes_end]
+[title=button_no_begin]
+手当たりしだいにボタンを押すような、つまらないことはしないと決めた。
+[title=button_no_end]
+SHAPEZOID 3
+[title=shape_3_begin]
+形族: <i>やあー</i>……ああ。ここでぼんやり浮いてる。たまにはこういうこともあるだろ。君はここにすっかり馴染んでるね。
+形族: 頼みがある。たとえば全部急に止まって、私が落っこちたら、受け止めてくれる？
+形族: 高いところが大の苦手なんだ。怖いものはほかにもたくさんあるけど、高いところだと一歩も動けない。
+形族: <color=#ae52b3><b>すべてを見通す目</b></color>は、我々が何を恐れるか、みんな知っている。二人とも呼ばれているよ。待たせるわけにはいかない。
+[title=shape_3_end]
+SHAPEZOID 4
+[title=shape_4_begin]
+形族: おい、ここは<i>私の</i>部屋だ。勝手に飛び込んできて、ことわりもなくあれこれ触るんじゃない。どうかしてるのか？
+形族: ちっ、もういい。それより面倒なことがある。ずっと面倒で、君には想像もつかないことがね。
+形族: いろんなものが変わり続けても、変わらないものもある。どうしたって振り切れないんだ。
+形族: <color=#4d30db><b>すべてを見通す目</b></color>……視界の端をうろついて、こっちの一挙一動を見張っている。信じるなよ。
+[title=shape_4_end]
+BIG EVIL EYE MONSTER
+[title=eye_00_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: よそ者、異端、<i>救い手</i>よ。ついに我らの前に現れたな。あえて知ろうとせぬのか、愚かにも先を急ぐのか。約束どおりここまで来たな。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 我らは時そのものより古い。あらゆる物質の姿を表す不変の符号だ。有形、無形を問わず。だがお前は違う……
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: お前が踏み出したのは、果てのない旅。一歩ごとに、何千もの夢見る者が忘れた夢を踏み越えてきた。それでもまだ進むのか。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=00]それほどまでに切に求めるものは、いったい何だ？
+[choice]知識。[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]夢のかけら。[newtalk start=eye_answer2_begin break=eye_answer2_end]
+[choice]勝利。[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[title=eye_00_end]
+[title=eye_answer1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: よかろう。[event=3]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 果てなき時空の目の奥を見つめよ。感覚の底、欲望の闇、最も恐ろしい悪夢を探るがいい。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=01]どんな幻を見たい？
+[choice]混沌の光景。[newtalk start=eye_1_begin break=eye_1_end]
+[choice]呪いの光景。[newtalk start=eye_2_begin break=eye_2_end]
+[choice]かわいらしい光景。[newtalk start=eye_3_begin break=eye_3_end]
+[choice]別のもの。[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_answer1_end]
+[title=eye_answer2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: <color=#03cffc><b>夢のかけら</b></color>……[event=4]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: かつて脈打ち、生きていた神器の断片。まどろみの世界の核。万物の大いなる営みの中では、言い表せぬほど小さい。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 我らは広がり続ける虚空を漂い、他者にとってかけがえのないものを拾う。それを、誰も抜け出せぬ宝物庫に収めるのだ。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: このかけらも、そのひとつ。気の遠くなる昔に失われ、虚空に捨てられた。取り戻すには、想像も及ばぬ暗闇へ踏み込まねばならない。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=02]恐れより欲する心が勝るなら、下の深淵へ飛び込むがいい。奥深く覗けば、向こうもお前を覗き返す。あるいは……ほかに求めるものがあるか。
+[choice]知識。[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]勝利。[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[choice]失礼する。[newtalk start=eye_finish_begin break=eye_finish_end]
+[title=eye_answer2_end]
+[title=eye_answer3_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 愚か者め、無意味な目標を追うか。偽りの成功を急いで身を滅ぼすがいい。深淵はお前を痕跡すら残さず呑み込むだろう……[event=2]
+[title=eye_answer3_end]
+[title=eye_finish_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: ならば下の深淵とひとつになるがいい。欲が怖れを上回るなら、求めるものがそこに見つかるだろう……[event=2]
+[title=eye_finish_end]
+[title=eye_repeat1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: よかろう。[event=5]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: お前がここにとどまり続けたせいで、宇宙の時間の秩序が乱れた。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=03]それほどまでに切に求めるものは、いったい何だ？
+[choice]知識。[newtalk start=eye_answer1_begin break=eye_answer1_end]
+[choice]夢のかけら。[newtalk start=eye_answer2_begin break=eye_answer2_end]
+[choice]勝利。[newtalk start=eye_answer3_begin break=eye_answer3_end]
+[title=eye_repeat1_end]
+[title=eye_1_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: よかろう。[event=6]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 奇妙な小世界を映す目を見つめよ。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 人口の過剰。消費主義の蔓延。デジタル情報の爆発。戦争。それらが夢の外の世界の礎だ。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 混沌は大小、強弱、さまざまな形で周りに満ちる。それが満ち足りることはない。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=04]あるいは、ほかに見たい幻があるのかもしれぬな……
+[choice]<b>呪い</b>の光景。[newtalk start=eye_2_begin break=eye_2_end]
+[choice]<b>かわいらしい</b>光景。[newtalk start=eye_3_begin break=eye_3_end]
+[choice]別のもの。[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_1_end]
+[title=eye_2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: よかろう。[event=7]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 眠れぬ無数の夢見る者の、悪夢を映す目を見つめよ。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 抽象の消滅。天を焦がす炎。潜む悪魔。百万の現実が入り交じって歪み、あとは過ぎ去ったものの残像だけが残る。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: お前の悪夢とは何でできており……何を意味するのか……真に知るのはお前だけ。空白はお前の想像が埋める。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=05]あるいは、ほかに見たい幻があるのかもしれぬな……
+[choice]<b>混沌</b>の光景。[newtalk start=eye_1_begin break=eye_1_end]
+[choice]<b>かわいらしい</b>光景。[newtalk start=eye_3_begin break=eye_3_end]	
+[choice]別のもの。[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_2_end]
+[title=eye_3_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: よかろう。[event=8]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 無垢が姿を取った、この目を見つめよ。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 彼らの世には堕落も、憎しみも、怒りも、物欲もない。混じりけなく生きている。では何を夢見る？ どんな悪夢を見る？
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 彼らがいなければ、虚空はさらに深かったかもしれぬ。彼らのいる宇宙は、少しよい場所に見える。穏やかで、優しい。
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: [question=05]あるいは、ほかに見たい幻があるのかもしれぬな……
+[choice]<b>混沌</b>の光景。[newtalk start=eye_1_begin break=eye_1_end]
+[choice]<b>呪い</b>の光景。[newtalk start=eye_2_begin break=eye_2_end]
+[choice]別のもの。[newtalk start=eye_repeat1_begin break=eye_repeat1_end]
+[title=eye_3_end]
+[title=eye_repeat2_begin]
+A̴i̸u̶k̵h̸i̶o̷p̸'̴r̸i̷h̷: 虚空の呼び声に抗うな。応えるまで、その声はいつまでもこだまする。
+[title=eye_repeat2_end]
+INSIDE THE BLACKHOLE
+[title=outro_0_begin]
+うわあ。まさか。本当にそんな無茶をしたの？
+[title=outro_0_end]
+[title=outro_1_begin]
+変な宇宙の神さまがブラックホールに飛び込めって言って、君……本当に飛んじゃったの？
+[title=outro_1_end]
+[title=outro_2_begin]
+気にしないで。誰にだって間違いはある。そういう経験が……自分をつくっていくんだ。
+[title=outro_2_end]
+[title=outro_3_begin]
+どれだけ深く落ちても、大丈夫。たとえブラックホールの底でも。その先には新しいものが待ってるよ。
+[title=outro_3_end]
+[title=outro_4_begin]
+ねえ……少し探したら、気が楽になりそうな<color=#03cffc><b>もの</b></color>を見つけたんだ。
+[title=outro_4_end]
+[title=outro_5_begin]
+すぐそばにある。大事に取っておいたんだ。帰るときに持っていって。
+[title=outro_5_end]
+[title=outro_6_begin]
+本当によくやったね。何もかも、よく頑張った。君が自分で思っているより、ずっとすごいことをしたんだよ。
+[title=outro_6_end]
+[title=outro_7_begin]
+これだけは忘れないで……君はひとりじゃない。ぼくたちがずっと一緒にいるよ。
+[title=outro_7_end]

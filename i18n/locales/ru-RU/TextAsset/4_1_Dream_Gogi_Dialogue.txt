@@ -1,0 +1,67 @@
+Испытание Гоги: диалоги
+Кристалл снов, начало задания
+[title=gem_int0_begin]
+Давно утерянный <color=#03cffc><b>кристалл снов</b></color>… Он затих и лишился силы.
+Из другого места и времени… Другой творец снов. Свобода вновь видеть сны таится между двумя путями к чистоте.
+[title=gem_int0_end]
+Кристалл снов справа
+[title=gem_right0_begin]
+<color=#03cffc><b>Кристалл снов</b></color>, изъеденный неотвязными видениями кошмара.
+Из-за него столько бессонных ночей, когда сон смешивается с явью, а явь растворяется во сне.
+Он давно утратил волю к жизни. Но чистоту ему ещё можно вернуть.
+[question=0]Очистить кристалл?
+[choice]Да.[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]Нет.[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_end]
+Кристалл справа, ответ «да»
+[title=gem_right0_yes_begin]
+Ты отдаёшь все силы, чтобы очистить кристалл. На восстановление ему нужно время.[event=0]
+[title=gem_right0_yes_end]
+Кристалл справа, ответ «нет»
+[title=gem_right0_no_begin]
+Ты отскакиваешь от осквернённого кристалла.[event=2]
+[title=gem_right0_no_end]
+Кристалл справа, повторный диалог
+[title=gem_right0_repeat_begin]
+[question=0]Очистить кристалл?
+[choice]Да.[newtalk start=gem_right0_yes_begin break=gem_right0_yes_end]
+[choice]Нет.[newtalk start=gem_right0_no_begin break=gem_right0_no_end]
+[title=gem_right0_repeat_end]
+Кристалл снов слева
+[title=gem_left0_begin]
+Треснувший, брошенный <color=#03cffc><b>кристалл снов</b></color>. Совсем один, без признаков жизни.
+Когда-то он дарил неиссякаемые любовь и радость. Сейчас осталась только печаль.
+Глубоко в опустевшей оболочке ещё тлеет искра надежды. Она может снова разгореться.
+[question=0]Очистить кристалл?
+[choice]Да.[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]Нет.[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_end]
+Кристалл слева, ответ «да»
+[title=gem_left0_yes_begin]
+Ты отдаёшь все силы, чтобы очистить кристалл. На восстановление ему нужно время.[event=1]
+[title=gem_left0_yes_end]
+Кристалл слева, ответ «нет»
+[title=gem_left0_no_begin]
+Ты отскакиваешь от осквернённого кристалла.[event=3]
+[title=gem_left0_no_end]
+Кристалл слева, повторный диалог
+[title=gem_left0_repeat_begin]
+[question=0]Очистить кристалл?
+[choice]Да.[newtalk start=gem_left0_yes_begin break=gem_left0_yes_end]
+[choice]Нет.[newtalk start=gem_left0_no_begin break=gem_left0_no_end]
+[title=gem_left0_repeat_end]
+Кристалл снов, завершение задания
+[title=gem_int1_begin]
+<color=#03cffc><b>Кристалл снов</b></color> снова слабо пульсирует. До полного восстановления ещё далеко.
+Жизнь возвращается к нему, и он покидает опасное место, чтобы найти дорогу домой. Тебе, наверное, предстоит такой же путь.
+[title=gem_int1_end]
+Статуя демона
+[title=statue_begin]
+Памятник всему, что ты больше не хочешь увидеть во сне. Всему тому, что становится кошмаром.
+Он хочет забрать у тебя мечты, воображение и вдохновение… И никогда не насытится.
+[title=statue_end]
+Зеркало
+[title=mirror_begin]
+Отражение того, кем ты себя считаешь. Но ты ли это на самом деле? Что скрывает другая сторона зеркала?
+Параллельный мир в параллельном времени. На одном конце явь, на другом кошмар.\nПосмотри в лицо себе.
+[title=mirror_end]

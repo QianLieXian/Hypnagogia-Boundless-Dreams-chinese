@@ -1,0 +1,111 @@
+미로 대화
+[title=flashlightdoor_locked_begin]
+문이 굳게 잠겨 있다. 손잡이 위 작은 이름표에 “창고”라고 적혀 있다.
+[title=flashlightdoor_locked_end]
+[title=flashlightdoor_unlocked_begin]
+<b>창고 열쇠</b>로 문을 열고, 다 쓴 열쇠를 내버렸다.
+[title=flashlightdoor_unlocked_end]
+[title=flashlightdoor_key_begin]
+[question=00]탁자에 작은 열쇠가 있다. 이름표에는 “<b>창고</b>”라고 적혀 있다. 가져갈까?
+[choice]가져간다.[newtalk start=key_yes_begin break=key_yes_end]
+[choice]탁자에 둔다.[newtalk start=key_no_begin break=key_no_end]
+[title=flashlightdoor_key_end]
+[title=key_yes_begin]
+<b>창고 열쇠</b>를 챙겼다.[event=2]
+[title=key_yes_end]
+[title=key_no_begin]
+열쇠를 탁자에 두었다.
+[title=key_no_end]
+[title=drink_begin]
+버튼을 눌러 봤지만 반응이 없다. 오래전에 작동을 멈춘 자판기 같다.
+[title=drink_end]
+[title=drink_secret0_begin]
+다시 눌러 봤지만 여전히 무반응이다. 다만 안에서 딸깍 소리가 났다. 혹시…
+[title=drink_secret0_end]
+[title=drink_secret1_begin]
+잠깐… 소리를 들어 보니 뭔가 헐거워진 모양이다.[newtalk start=drink_secret1_repeat_begin break=drink_secret1_repeat_end]
+[title=drink_secret1_end]
+[title=drink_secret1_repeat_begin]
+[question=0000]자판기에서 열쇠 하나가 떨어졌다. 주울까?
+[choice]줍는다.[newtalk start=key_secret_yes_begin break=key_secret_yes_end]
+[choice]손대지 않는다.[newtalk start=key_secret_no_begin break=key_secret_no_end]
+[title=drink_secret1_repeat_end]
+[title=key_secret_yes_begin]
+열쇠를 주웠다. 작은 이름표에는 “교장실”이라고 적혀 있다.[event=3]
+[title=key_secret_yes_end]
+[title=key_secret_no_begin]
+열쇠를 자판기 배출구에 두었다.[event=4]
+[title=key_secret_no_end]
+[title=bulletin_0_begin]
+게시판의 공고는 대부분 빛이 바래 글씨를 읽을 수 없다.
+[title=bulletin_0_end]
+[title=bulletin_00_begin]
+게시판이 벽에서 떨어졌다. 쪽지 한 장에서 몇 줄을 겨우 읽었다.
+“네가 그것들을 깨웠어. 이곳은 오래전부터 네 꿈이 아니었어. 오지 말았어야 했어.”
+그 뒤로는 휘갈겨 써서 읽을 수 없다.
+[title=bulletin_00_end]
+[title=bulletin_1_begin]
+게시판에 실종자 전단이 몇 장 붙어 있다. 사진이 바래서 누구인지 알아볼 수 없다.
+[title=bulletin_1_end]
+[title=door_outside_begin]
+밖은 너무 춥다. 지금은 나갈 수 없다.
+[title=door_outside_end]
+[title=door_locked_0_begin]
+문이 열리지 않는다.
+[title=door_locked_0_end]
+[title=door_locked_1_begin]
+잠기진 않았지만 뭔가 걸린 모양이다. 있는 힘껏 밀어도 열리지 않는다.
+[title=door_locked_1_end]
+[title=door_open_begin]
+이 문은 열 수 있을 것 같다.
+[title=door_open_end]
+[title=door_deadend_begin]
+문이 잠겨 있다. 이름표에는 “교장실”이라고 적혀 있다.
+[title=door_deadend_end]
+[title=door_secret_unlocked_begin]
+열쇠로 <b>교장실</b> 문을 열었다.
+[title=door_secret_unlocked_end]
+[title=door_deadend2_begin]
+안에서 뭔가 받치고 있는 듯 문이 꼼짝도 하지 않는다. 이름표에 “침묵실”이라고 적혀 있다.
+[title=door_deadend2_end]
+[title=door_deadend3_begin]
+이 문은 이 이상 열리지 않는다.
+[title=door_deadend3_end]
+[title=flashlight_begin]
+[question=0]바닥에 <b>손전등</b>이 있다. 전지가 조금 남았다. 가져갈까?
+[choice]가져간다.[newtalk start=flashlight_yes_begin break=flashlight_yes_end]
+[choice]그대로 둔다.[newtalk start=flashlight_no_begin break=flashlight_no_end]
+[title=flashlight_end]
+[title=flashlight_yes_begin]
+손전등을 주워 챙겼다.[event=0]
+[title=flashlight_yes_end]
+[title=flashlight_no_begin]
+손전등을 바닥에 두었다.
+[title=flashlight_no_end]
+[title=darkness_begin]
+앞이 새까매서 더 갈 수 없다.
+[title=darkness_end]
+[title=wires_0_begin]
+철망이 길을 가로막는다. 철사가 칼날처럼 날카로워 맨손으로는 치울 수 없다.
+[title=wires_0_end]
+[title=wires_1_begin]
+<b>철사 절단기</b>로 철망을 잘라 길을 냈다. 더 쓸 일이 없을 것 같아 버렸다.
+[title=wires_1_end]
+[title=cutters_0_begin]
+낯익은 인영이 움직이지 않고 서 있다. 손에 뭔가를 꽉 쥔 것 같다.
+[question=1]다가가서 살펴볼까?
+[choice]가까이서 본다.[newtalk start=cutters_yes_begin break=cutters_yes_end]
+[choice]물러난다.[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_0_end]
+[title=cutters_no_begin]
+몇 걸음 뒤로 물러났다.
+[title=cutters_no_end]
+[title=cutters_yes_begin]
+그것이 쥐고 있는 물건을 향해 조심스레 손을 뻗었다.
+[question=2]<b>철사 절단기</b>다. 가져갈까?
+[choice]있는 힘껏 빼앗는다.[newtalk start=cutters_yes_1_begin break=cutters_yes_1_end]
+[choice]그만둔다.[newtalk start=cutters_no_begin break=cutters_no_end]
+[title=cutters_yes_end]
+[title=cutters_yes_1_begin]
+손에 힘을 주어 <b>철사 절단기</b>를 빼앗았다.[event=1]
+[title=cutters_yes_1_end]

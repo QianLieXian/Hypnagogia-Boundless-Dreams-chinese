@@ -1,0 +1,115 @@
+CUTSCENE DIALOGUE HYPNAGOGIA 2
+Angel intro
+[title=angel_0_begin]
+ようやく来たのですね。
+[title=angel_0_end]
+[title=angel_1_begin]
+ずいぶんお待ちしていました。
+[title=angel_1_end]
+[title=angel_2_begin]
+もうしばらくだけ、お待ちください。
+[title=angel_2_end]
+[title=angel_3_begin]
+あなたが思う以上に、私たちにはあなたが必要なのです。
+[title=angel_3_end]
+[title=angel_4_begin]
+あなたにしていただくことは、ただひとつ――
+[title=angel_4_end]
+[title=angel_5_begin]
+<b>夢にお入りなさい。</b>
+[title=angel_5_end]
+Cutscene hub intro
+[title=avatar_0_begin]
+おや？ お客さんか……
+[title=avatar_0_end]
+Cutscene Gogi Outro
+[title=demon_0_begin]
+[jitter=5 angle=0]本当に目障りな奴だ。[/jitter]
+[title=demon_0_end]
+[title=demon_1_begin]
+[jitter=5 angle=0]二度と夢の世界には戻れないと思え。[/jitter]
+[title=demon_1_end]
+Cutscene Final part 0
+[title=hypno_00_begin]
+お前の出番は終わりだ。失せろ。
+[title=hypno_00_end]
+[title=hypno_0_begin]
+夢の世界の力……ついに私のものだ。
+[title=hypno_0_end]
+[title=hypno_1_begin]
+何だ！？ これは何だ！？
+[title=hypno_1_end]
+[title=hypno_2_begin]
+ば、馬鹿な！ 封印したはずだ！
+[title=hypno_2_end]
+[title=gogi_0_begin]
+お前の穢れた力では、夢の結晶を傷つけることはできない。
+[title=gogi_0_end]
+[title=hypno_3_begin]
+ははは……愚か者め。いくら時間を稼いだところで、結末は変わらない。
+[title=hypno_3_end]
+[title=hypno_33_begin]
+さあ……そろって [jitter=4 angle=0]死ぬがいい。[/jitter]
+[title=hypno_33_end]
+Cutscene Final part 1
+[title=hypno_4_begin]
+あのとき跡形もなく叩き潰しておくべきだったな。
+[title=hypno_4_end]
+[title=hypno_5_begin]
+お前を片づけたら、この夢の世界を隅々まで悪夢で覆ってやる。
+[title=hypno_5_end]
+[title=mimic_0_begin]
+ひひっ！ 閉じ込めるなんて楽勝だったよ！ さあ、ふたりとも――
+[title=mimic_0_end]
+[title=hypno_6_begin]
+<b>お前……！</b>
+[title=hypno_6_end]
+[title=hypno_7_begin]
+この役立たず！ かけらを持ってこいと言っただろう！
+[title=hypno_7_end]
+[title=mimic_1_begin]
+で、でも……こうすればいいっておっしゃったと――
+[title=mimic_1_end]
+[title=hypno_77_begin]
+<b>愚か者。</b>
+[title=hypno_77_end]
+[title=hypno_8_begin]
+とことん期待外れだな、この出来損ないの偽物め！
+[title=hypno_8_end]
+[title=mimic_2_begin]
+ま、待って――いやだ！
+[title=mimic_2_end]
+[title=gogi_1_begin]
+こんなものを天国と呼ぶのか！？
+[title=gogi_1_end]
+[title=gogi_11_begin]
+夢は神聖なものだ。お前にここにいる資格なんて――
+[title=gogi_11_end]
+[title=hypno_9_begin]
+<i>何だと？</i> 私に資格がない？ \nその言葉の意味すら分かっていないくせに。
+[title=hypno_9_end]
+[title=hypno_98_begin]
+夢見る者に意味を与えたのは <i>私</i> ではないか？ \n<i>目標</i> を、終わりへと至る道を。
+[title=hypno_98_end]
+[title=hypno_99_begin]
+こんな哀れな世界には、私という均衡が何より必要なのさ……
+[title=hypno_99_end]
+[title=hypno_10_begin]
+……私にどれほど <i>ここにいる資格</i> があるか、今に見せてやる。
+[title=hypno_10_end]
+Cutscene Final part 2
+[title=hypno_11_begin]
+哀れな馬鹿め。死ぬまであの調子だったな。 \nお前たちが <i>夢</i> と呼ぶくだらないものを、必死に守ろうとして。
+[title=hypno_11_end]
+[title=hypno_12_begin]
+さあ……お前の魂は、永遠に私の世界に囚われるのだ。
+[title=hypno_12_end]
+[title=hypno_13_begin]
+いや……私は消えはしない。 \nお前たちに悪夢を滅ぼすことはできない。
+[title=hypno_13_end]
+[title=gogi_2_begin]
+悲しまないで、眠れる者よ。
+[title=gogi_2_end]
+[title=gogi_3_begin]
+君のことは……いつまでも守っているよ……
+[title=gogi_3_end]

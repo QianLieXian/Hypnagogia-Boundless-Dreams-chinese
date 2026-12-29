@@ -1,0 +1,335 @@
+6_Sueño de la mansión: diálogos interiores
+[title=door_front_begin]
+Es una pared maciza.
+[title=door_front_end]
+---------------
+Primera ronda
+---------------
+Vestíbulo
+[title=door_dining_begin]
+Una fuerza espectral invisible mantiene cerrada esta puerta.
+[title=door_dining_end]
+[title=door_cellar_begin]
+Al acercarte, se te eriza el vello de la nuca y se te pone la piel de gallina en los brazos.
+Por suerte, la puerta está cerrada.
+[title=door_cellar_end]
+Rey Fantasma
+[title=ghost_king_0_begin]
+幽灵国王：Oh... Visita. Te pareces a mí y, sin embargo, eres distinto. No eres de carne y hueso, pero algo te ata a este lugar.
+幽灵国王：O quizá, como yo, vas sin rumbo. Verás, hace muchísimo tiempo perdí mi <color=#db3630><b>corazón</b></color>. Ahora solo queda un hueco.
+幽灵国王：También perdí las ganas de buscarlo. Pero tú... Parece que se te da bien ayudar a los demás.
+幽灵国王：[question=00]Dime... Espíritu que has entrado sin llamar, ¿querrás ayudarme a recuperarlo?
+[choice]Sí.[newtalk start=king_yes_begin break=king_yes_end]
+[choice]No, gracias.[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_0_end]
+[title=king_yes_begin]
+幽灵国王：Baja en el ascensor hasta la bodega. Fue allí donde vi por última vez mi <color=#db3630><b>corazón</b></color> perdido. Mi <i>sótano debajo del sótano</i>. No me atrevo a volver a pisarlo.
+幽灵国王：Ay, la llave de esa puerta también se ha perdido, quién sabe dónde... Qué desgracia. Tendrás que encontrarla primero. Ve.[event=7]
+[title=king_yes_end]
+[title=king_no_begin]
+幽灵国王：Seguiré cumpliendo mi pena eterna por pecados que ya nadie recuerda. Ojalá vuelvas.[event=8]
+[title=king_no_end]
+[title=ghost_king_00_begin]
+幽灵国王：Ha regresado el intruso indiferente... ¿Todavía no te ha engullido esta casa? Cada vez falta menos...
+幽灵国王：[question=00]¿Ayudarías a un rey arrepentido a recuperar su <color=#db3630><b>corazón</b></color>, perdido hace tanto tiempo?
+[choice]Sí.[newtalk start=king_yes_begin break=king_yes_end]
+[choice]No, gracias.[newtalk start=king_no_begin break=king_no_end]
+[title=ghost_king_00_end]
+Rey Fantasma (diálogo repetido)
+[title=ghost_king_0_repeat_begin]
+幽灵国王：Has vuelto con las manos vacías. Seguiré esperando a que regrese mi <color=#db3630><b>corazón</b></color> perdido.
+[title=ghost_king_0_repeat_end]
+Reloj de pie
+[title=clock_0_begin]
+El reloj de pie, cubierto de polvo, aún hace tictac, pero ni las agujas ni el péndulo se mueven.
+[title=clock_0_end]
+Estantería corriente
+[title=bookshelf_0_begin]
+Solo es una estantería. No tiene nada de especial.
+[title=bookshelf_0_end]
+Dormitorio izquierdo
+[title=ghost_0_begin]
+幽灵：Yo... Ahora no puedo hablar contigo. Tengo que... concentrarme. Tengo la cabeza hecha un lío.
+幽灵：Llevo... llevo demasiado tiempo dejándolo para otro día. ¿Años...? ¿O más?
+幽灵：Solo... Solo tengo que concentrarme. No me deja de doler la cabeza. Me va a estallar.
+Parece que intenta acabar de escribir un <color=#e0d33f><b>libro</b></color> o algo por el estilo.
+[title=ghost_0_end]
+[title=ghost_0_repeat_begin]
+El fantasma se da cabezazos contra la mesa, una y otra vez, mecánicamente. Ni se entera de que estás ahí.
+Hay un <color=#e0d33f><b>libro</b></color> abierto sobre la mesa. Puedes leer un fragmento.
+El éxtasis de Greythorn \nCapítulo 1, página 2
+«A solas sois débiles. En multitud no sois menos frágiles. Yo soy todo lo que sois vosotros. Mi voluntad es inquebrantable y me fundiré con los sueños de todos los inocentes».
+La diminuta criatura de abajo alzó la vista hacia el abominable remolino de tinieblas que cubría el cielo. Tenía un aspecto lastimoso.
+Y dijo: «Tu voluntad corrupta me obliga a bajar la cabeza, pero nunca doblaré la rodilla por aquello que pretendes destruir...».
+Faltan las demás páginas.
+[title=ghost_0_repeat_end]
+Dormitorio derecho
+[title=lockeddoor_0_begin]
+«La despiadada duquesa de Helmsfield»
+«Que su alma descanse para siempre \nbajo la finca de Helmsfield»
+[title=lockeddoor_0_end]
+[title=ghost_1_begin]
+沉睡的幽灵：Jrr... ronf... Jamás... lo encontrarán... Je, je...
+沉睡的幽灵：Jrr... ronf... <color=#e0d33f><b>Pasadizo secreto...</b></color>
+[title=ghost_1_end]
+[title=ghost_1_repeat1_begin]
+沉睡的幽灵：Jrr... ronf... Bien escondido... Nadie lo verá... Jrr...
+沉睡的幽灵：Jrr... Es-tan... tería...
+沉睡的幽灵：Jrr... ronf... ronf...
+[title=ghost_1_repeat1_end]
+[title=ghost_sleeping_begin]
+不安的幽灵：Jrr... ronf... No se puede salir...
+(El fantasma se agita en sueños).
+不安的幽灵：Jrr... ronf... ronf... Aquí mismo...
+不安的幽灵：Jrr... ronf... <color=#e0d33f><b>El otro cuarto...</b></color>
+[title=ghost_sleeping_end]
+Estantería con mecanismo
+[title=bookshelf_1_begin]
+Si te acercas, notas una leve corriente de aire frío detrás de la estantería.
+El lomo de un libro sobresale un poco. ¿Ya estaba así antes?
+[question=0]¿Quieres empujar el libro hacia dentro?
+[choice]Sí.[newtalk start=answer_book_yes_begin break=answer_book_yes_end]
+[choice]No.[newtalk start=answer_book_no_begin break=answer_book_no_end]
+[title=bookshelf_1_end]
+Estantería (no empujar)
+[title=answer_book_no_begin]
+No tocas la estantería.
+[title=answer_book_no_end]
+Estantería (empujar)
+[title=answer_book_yes_begin]
+Empujas el libro que sobresale. Oyes el clic leve de un mecanismo que encaja.[event=0]
+[title=answer_book_yes_end]
+Biblioteca
+[title=ghost_maid_0_begin]
+幽灵：Ay, hola, criatura. Menudo susto me has dado. No esperaba que viniera nadie tan tarde.
+幽灵：Ay, disculpa. Últimamente tengo la biblioteca un poco abandonada. Está hecha un desastre, como ves.
+幽灵：Hay trastos desperdigados por todas partes. Si buscas algo, a lo mejor anda por aquí.
+幽灵：Con tu permiso, tengo que poner orden en este entrañable desbarajuste. Cuidado con las estanterías caídas, ¿de acuerdo?
+[title=ghost_maid_0_end]
+[title=note_begin]
+Sobre la mesa hay una hoja arrugada. Es una página de diario.
+<i>1 de ju--nio\nEsta será mi última entrada antes de dejar mi puesto. No consigo ordenar mis pensamientos.</i>
+<i>Hoy la duquesa me ha permitido salir. Aún tengo que llevar el collar, pero hacía buen tiempo.</i>
+<i>Desde que dejó de hablarse con el rey, vive encerrada en el sótano.</i>
+<i>No deja de mandar al jardinero que meta cadáveres por la puerta de la bodega. No sé por qué.</i>
+<i>Creo que el fragmento también la ha afectado. Solo es cuestión de tiempo. Antes de eso...</i>
+No hay nada más.
+[title=note_end]
+Llave
+[title=key_0_begin]
+Una vieja llave de latón. Sabe Dios qué hace una cosa así aquí.
+[question=001]De la llave cuelga una etiqueta: «Puerta de la bodega. No perder». \n¿Quieres cogerla?
+[choice]Sí.[newtalk start=answer_key0_yes_begin break=answer_key0_yes_end]
+[choice]No.[newtalk start=answer_key0_no_begin break=answer_key0_no_end]
+[title=key_0_end]
+[title=answer_key0_yes_begin]
+Te guardas la llave.[event=11]
+[title=answer_key0_yes_end]
+[title=answer_key0_no_begin]
+No coges la llave.
+[title=answer_key0_no_end]
+------
+Segunda ronda
+------
+Frigorífico 1
+[title=fridge_0_begin]
+Hay un frigorífico que apesta a podredumbre. Del cierre cuelga un candado.
+Vuelves a mirar la llave de latón que has recogido. Ahora en la etiqueta solo pone «Frigorífico».
+[question=1]¿Quieres probar a abrirlo con la llave?
+[choice]Sí.[newtalk start=answer_fridge_yes_begin break=answer_fridge_yes_end]
+[choice]No.[newtalk start=answer_fridge_no_begin break=answer_fridge_no_end]
+[title=fridge_0_end]
+Frigorífico (abrir)
+[title=answer_fridge_yes_begin]
+Metes la llave de latón en el candado del frigorífico. Das un paso atrás al sentir una vaharada nauseabunda.[event=1]
+[title=answer_fridge_yes_end]
+Frigorífico (no abrir)
+[title=answer_fridge_no_begin]
+Dejas el frigorífico en paz. Aunque tarde o temprano te vencerá la curiosidad por ver qué hay dentro.
+[title=answer_fridge_no_end]
+Corazón 1
+[title=heart_0_begin]
+Un <color=#db3630><b>corazón</b></color> vivo, palpitante, del tamaño de una pelota de baloncesto. Se retuerce como si tuviera voluntad propia.
+Recoges el corazón y te lo llevas.
+[title=heart_0_end]
+Monstruo del corazón 1
+[title=monster_0_begin]
+[jitter=5 angle=0]Corre.[/jitter]
+[title=monster_0_end]
+Rey Fantasma
+[title=ghost_king_1_begin]
+幽灵国王：Ah, por fin has vuelto. Y veo que traes el <color=#db3630><b>corazón</b></color> que perdí.
+幽灵国王：Gracias a ti, por fin volveré a estar entero. Espero que no hayas sufrido demasiado al buscarlo.
+幽灵国王：Como muestra de mi más sincera gratitud, quiero darte esta reliquia familiar. Su maldición ya no tiene poder sobre mí.
+幽灵国王：Yació enterrada en una tierra que nadie recuerda y ha pasado de generación en generación en mi familia.
+幽灵国王：Seguro que te será útil. No sé si aún pesa sobre ella la maldición. Gracias de nuevo... Las puertas de mi casa siempre estarán abiertas para ti.
+[title=ghost_king_1_end]
+[title=ghost_king_11_begin]
+幽灵国王：El viajero indiferente sigue merodeando por esta asquerosa mansión. Quién sabe para qué.
+幽灵国王：Siempre te estaré agradecido. Si quieres quedarte en esta casa maldita, eres bienvenido, aunque poco consuelo pueda darte.
+幽灵国王：Si te quedas el tiempo suficiente, los espectros del vestíbulo acabarán haciéndose amigos de quien se pierda aquí...
+[title=ghost_king_11_end]
+Rey Fantasma tras el mundo de caramelo
+[title=ghost_king_2_begin]
+幽灵国王：¿Eh? Tienes cara de haber visto un fantasma. Espero que esta mansión, de la que solo queda el cascarón de su antiguo esplendor, no te haya dado mucha guerra.
+幽灵国王：Ya han venido otros. Al final estuvieron tan a gusto que no quisieron marcharse... A algunas personas la melancolía les hace ese efecto.
+幽灵国王：Ay, que me desvío. Mi corazón vuelve a latir con vida y debo darte las gracias, una vez más, por encontrarlo.
+幽灵国王：Hasta que volvamos a vernos... Viajero.
+[title=ghost_king_2_end]
+Puerta cerrada de la pinacoteca
+[title=secret_door0_begin]
+Esta puerta está cerrada. No se parece a las demás...
+No se abre sin una <color=#e0d33f><b>llave</b></color>.
+[title=secret_door0_end]
+[title=secret_key_begin]
+Al fantasma de la biblioteca se le ha caído una <color=#e0d33f><b>llave de uso desconocido</b></color>.
+La etiqueta está en blanco. Igual abre algo... Decides llevártela.
+[title=secret_key_end]
+[title=secret_door1_begin]
+Abres la puerta con la <color=#e0d33f><b>llave</b></color> que perdió el fantasma.
+[title=secret_door1_end]
+Puzle del piano
+[title=piano_0_begin]
+La partitura está tan descolorida que no se lee. En la esquina hay unas palabras garabateadas.
+«Halla el orden correcto del <color=#e0d33f><b>Consejo de los Muertos</b></color> y el camino se abrirá ante ti».
+[question=2]¿Quieres probar a tocar alguna tecla?
+[choice]Sí.[newtalk start=answer_piano_yes_begin break=answer_piano_yes_end]
+[choice]No.[newtalk start=answer_piano_no_begin break=answer_piano_no_end]
+[title=piano_0_end]
+[title=answer_piano_yes_begin]
+[question=3]¿Qué tecla quieres tocar?
+[choice]F (fa).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G (sol).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A (la).[newtalk start=piano_key_correct0_begin break=piano_key_correct0_end]
+[choice]B (si).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C (do).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=answer_piano_yes_end]
+[title=answer_piano_no_begin]
+Decides no tocar el piano. Quién sabe qué espíritu vive ahí dentro.
+[title=answer_piano_no_end]
+[title=piano_key_wrong_begin]
+Pulsas la tecla.[event=6]
+No parece la correcta...
+[title=piano_key_wrong_end]
+[title=piano_key_correct0_begin]
+Pulsas la tecla.[event=10]
+[question=4]¿Pulsas otra?
+[choice]F (fa).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G (sol).[newtalk start=piano_key_correct1_begin break=piano_key_correct1_end]
+[choice]A (la).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B (si).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C (do).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct0_end]
+[title=piano_key_correct1_begin]
+Pulsas la tecla.[event=9]
+[question=5]¿Pulsas otra?
+[choice]F (fa).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G (sol).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A (la).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B (si).[newtalk start=piano_key_correct2_begin break=piano_key_correct2_end]
+[choice]C (do).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct1_end]
+[title=piano_key_correct2_begin]
+Pulsas la tecla.[event=5]
+[question=55]¿Pulsas otra?
+[choice]F (fa).[newtalk start=piano_key_correct22_begin break=piano_key_correct22_end]
+[choice]G (sol).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A (la).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B (si).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C (do).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[title=piano_key_correct2_end]
+[title=piano_key_correct22_begin]
+Pulsas la tecla.[event=4]
+[question=55]¿Pulsas otra?
+[choice]F (fa).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]G (sol).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]A (la).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]B (si).[newtalk start=piano_key_wrong_begin break=piano_key_wrong_end]
+[choice]C (do).[newtalk start=piano_key_correct3_begin break=piano_key_correct3_end]
+[title=piano_key_correct22_end]
+[title=piano_key_correct3_begin]
+Pulsas la tecla.[event=3]
+En la habitación suena un leve clic metálico...[event=2]
+[title=piano_key_correct3_end]
+[title=piano_done_begin]
+Las teclas ya no se pueden pulsar.
+[title=piano_done_end]
+Libros
+[title=book_0_begin]
+Hay un <color=#e0d33f><b>libro</b></color> abierto sobre la mesa. Puedes leer un fragmento.
+El éxtasis de Greythorn \nCapítulo 1, página 1
+La diminuta criatura quiso derrocar a la Gran Sombra. Su destino sirvió de escarmiento. El fracaso la seguía a todas partes.
+La Gran Sombra replicó con autoridad suprema: «Tú y yo no pertenecemos al mismo mundo. Esta existencia solo puede tener un amo».
+La figura negra abrió sus cuatro mandíbulas prominentes y siguió hablando con una voz áspera y estridente, en una lengua que sonaba <b>al revés</b>.
+Faltan las demás páginas.
+[title=book_0_end]
+[title=book_2_begin]
+Hay un <color=#e0d33f><b>libro</b></color> abierto sobre la mesa. Puedes leer un fragmento.
+El éxtasis de Greythorn \nCapítulo 1, página 3
+«...Por frágil que sea el mundo que ves, nunca quebrantarás mi voluntad. Te devolveré al abismo inmundo que te vio nacer».
+La Sombra se retorció de dolor. Palpitaba un amasijo de carne podrida, llagas y otras cosas innombrables. Se inclinó sobre su diminuto adversario.
+Algo resonó y de su eco nació un alarido interminable que lo inundó todo. La forma que tomó entonces la Sombra era demasiado atroz para describirla.
+Faltan las demás páginas.
+[title=book_2_end]
+[title=book_3_begin]
+Hay un <color=#e0d33f><b>libro</b></color> abierto sobre la mesa. Puedes leer un fragmento.
+El éxtasis de Greythorn \nCapítulo 1, página 4
+Dientes que rechinan, garras afiladas. La ira pura hecha carne. Un océano de oscuridad y pesadillas tomó forma sobre la diminuta criatura.
+Del vacío emergió una mano gigantesca, cubierta de púas. Sus dedos se abrieron en una espiral caótica y cubrieron cuanto quedaba de la tierra.
+En la oscuridad sonó un cascabel, tan débil que apenas se oía. Colgaba del cuello de la criatura y llevaba dentro toda la vida del universo.
+Faltan las demás páginas.
+[title=book_3_end]
+[title=book_4_begin]
+Hay un <color=#e0d33f><b>libro</b></color> abierto sobre la mesa. Puedes leer un fragmento.
+El éxtasis de Greythorn \nCapítulo 1, página 5
+Estalló una energía de fulgor cósmico al son de un clamor solemne. Devoró la oscuridad que se acercaba e iluminó el cielo entero.
+El resplandor abrasó la carne de la Sombra, arrancándole un aullido desgarrador. Aquel ser hecho de innumerables demonios contempló la hermosura de la escena con todos sus ojos.
+Con el cuerpo calcinado, cayó ante la criatura. Su suerte estaba echada. Bañada en luz sagrada, la criatura dijo: «Me desvaneceré con la muerte, pero viviré para siempre en tus sueños».
+No hay nada más.
+[title=book_4_end]
+Cuadros
+[title=painting_0_begin]
+Los hermanos ambiciosos
+[title=painting_0_end]
+[title=painting_1_begin]
+La noche de la asamblea
+[title=painting_1_end]
+[title=painting_2_begin]
+«<color=#ebe72a><b>A</b></color>lexander Marple de Bramberth»
+[title=painting_2_end]
+[title=painting_3_begin]
+«Lucille Lockwood de Godrich»
+[title=painting_3_end]
+[title=painting_33_begin]
+Un estado de lucidez
+[title=painting_33_end]
+[title=painting_4_begin]
+«<color=#ebe72a><b>G</b></color>orgio Bryton de Graham»
+[title=painting_4_end]
+[title=painting_5_begin]
+El deseo de renunciar
+[title=painting_5_end]
+[title=painting_6_begin]
+«Lorcan Anworth de Fairborough»
+[title=painting_6_end]
+[title=painting_7_begin]
+«Spencer Allencourt de Westhall»
+[title=painting_7_end]
+[title=painting_8_begin]
+«Clarice Barnes de Amberford»
+[title=painting_8_end]
+[title=painting_9_begin]
+«Oscar Brimsey de Rothven»
+[title=painting_9_end]
+[title=painting_10_begin]
+«<color=#ebe72a><b>F</b></color>rancis Remington de Parkit»
+[title=painting_10_end]
+[title=painting_11_begin]
+"..."
+[title=painting_11_end]
+[title=painting_12_begin]
+«<color=#ebe72a><b>C</b></color>hristopher Rennoch de Brighton»
+[title=painting_12_end]
+[title=painting_13_begin]
+«<color=#ebe72a><b>B</b></color>ranlen Wilford de Andor»
+[title=painting_13_end]

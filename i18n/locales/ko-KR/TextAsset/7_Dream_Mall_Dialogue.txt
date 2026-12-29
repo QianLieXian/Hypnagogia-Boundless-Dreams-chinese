@@ -1,0 +1,160 @@
+7_Dream_Mall_Dialogue
+메모:
+- 고기의 흉내 장면을 남길지 미정. 아니면 엘리베이터 문이 열리자마자 허겁지겁 도망치게 할까?
+고기 등장
+[title=Gogi_0_begin]
+"高吉": 헤헤.
+[title=Gogi_0_end]
+엘리베이터
+[title=elevator_0_begin]
+조작판에 화살표 모양의 버튼이 있다.
+[question=0]버튼을 누를까?
+[choice]누른다.[newtalk start=answer_elevator_yes_begin break=answer_elevator_yes_end]
+[choice]누르지 않는다.[newtalk start=answer_elevator_no_begin break=answer_elevator_no_end]
+[title=elevator_0_end]
+엘리베이터 · 거절
+[title=answer_elevator_no_begin]
+버튼을 누르지 않기로 했다. 영원이 이곳에서 기다린다.
+[title=answer_elevator_no_end]
+엘리베이터 · 수락
+[title=answer_elevator_yes_begin]
+눈에 보이는 유일한 버튼을 눌렀다. 엘리베이터가 움직인다. [event=0]
+[title=answer_elevator_yes_end]
+안내 방송
+[title=directory_begin]
+"헤븐스 플라자 쇼핑센터에 오신 것을 환영합니다."
+"곧 영업을 종료합니다. 쇼핑을 마치신 뒤 서둘러 퇴장해 주시기 바랍니다."
+"오늘도 이용해 주셔서 감사합니다."
+[title=directory_end]
+식품점 · 잠김
+[title=food_locked_begin]
+닫힌 셔터 안쪽에 <color=#e0d33f><b>갓 구운 프레첼</b></color>이 놓여 있다.
+아쉽게도 손이 닿지 않는다. 아주 맛있어 보이는데.
+[title=food_locked_end]
+장난감 가게 · 잠김
+[title=toy_locked_begin]
+닫힌 셔터 너머 가게 진열대에 <color=#e0d33f><b>장난감</b></color> 같은 것이 보인다.
+여기서는 꺼낼 방법이 없다. 그만두자.
+[title=toy_locked_end]
+열쇠 가게 · 잠김
+[title=key_locked_begin]
+가게 진열대에 <color=#e0d33f><b>반짝이는 물건</b></color>이 놓여 있다.
+안에 들어가 가져올 수 있다면 좋을 텐데…
+[title=key_locked_end]
+잠긴 대문
+[title=gate_main_locked_begin]
+내려온 셔터가 이 구역으로 들어가는 길을 막고 있다. 들어 올릴 수 없다.
+문 아래에 작은 열쇠 구멍이 있다. 열쇠는 꼭 근처 어딘가에 있을 것이다.
+[title=gate_main_locked_end]
+열쇠가 있는 방
+[title=key_begin]
+진열대 위에 <color=#e0d33f><b>작은 열쇠</b></color>가 있다. ‘백화점 출입문’이라고 적힌 꼬리표를 확인하고 챙겼다.
+[title=key_end]
+대문 · 잠금 해제
+[title=gate_main_unlocked_begin]
+녹슨 열쇠를 써서 무거운 금속 셔터를 올렸다.
+[title=gate_main_unlocked_end]
+뒤편 방의 길 잃은 아이
+[title=door_0_begin]
+이 탈의실에서는 아이 우는 소리가 들린다.
+[question=2]문을 두드려 볼까?
+[choice]두드린다.[newtalk start=door_yes_begin break=door_yes_end]
+[choice]두드리지 않는다.[newtalk start=door_no_begin break=door_no_end]
+[title=door_0_end]
+문 두드리기 · 거절
+[title=door_no_begin]
+탈의실 문 앞에서 돌아섰다.
+[title=door_no_end]
+문 두드리기 · 수락
+[title=door_yes_begin]
+칸막이 문을 가볍게 두드렸다.[event=1]
+孩子: 저, 저기요? 밖에 누구예요? 엄마예요?
+孩子: [question=3]저, 저리 가요!
+[choice]무슨 일이야?[newtalk start=kid_0_begin break=kid_0_end]
+[choice]알았어.[newtalk start=kid_no_begin break=kid_no_end]
+[title=door_yes_end]
+아이 대화 · 종료
+[title=kid_no_begin]
+孩子: 내버려 둬요![event=2]
+[title=kid_no_end]
+아이 대화 · 선택지 1
+[title=kid_0_begin]
+孩子: 모르겠어요… 엄마랑 새 옷 입어 보러 들어왔는데 사람들이 다 사라졌어요.
+孩子: [question=4]주위에 아무도 없어서 무서워요. 밖으로 못 나가고 여기 문을 잠갔어요. 집에 가고 싶어요!
+[choice]뭘 도와줄까?[newtalk start=kid_1_begin break=kid_1_end]
+[choice]행운을 빌어.[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_0_end]
+아이 대화 · 선택지 1-1
+[title=kid_1_begin]
+孩子: 어, 그게… 아까 장난감 가게에서 엄청 귀여운 <color=#e0d33f><b>곰 인형</b></color>을 샀는데, 거기 두고 왔어요.
+孩子: [question=5]걔가 곁에 있으면 덜 무서울 텐데. 가서 찾아 주실래요?
+[choice]그럼.[newtalk start=kid_1_okay_begin break=kid_1_okay_end]
+[choice]시간이 없어.[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_1_end]
+아이 대화 1-1 · 수락
+[title=kid_1_okay_begin]
+孩子: 빨리 와 주세요. 너무 무서워요…[event=3]
+[title=kid_1_okay_end]
+곰 인형
+[title=bear_begin]
+<color=#e0d33f><b>봉제 곰 인형</b></color> 하나가 있다. 표정이 멍하고 텅 비어 있다.
+곰 인형을 챙겼다.
+[title=bear_end]
+아이에게 곰 인형 주기
+[title=kid_bear_begin]
+孩子: 잃어버린 곰돌이를 찾았어요? 고마워요… 거기 두면 돼요.[event=9][newtalk start=kid_pretzel_begin break=kid_pretzel_end]
+[title=kid_bear_end]
+[title=kid_pretzel_begin]
+孩子: 아직도 너무 무서워요… 이젠 더 나빠요. 배까지 고파요.
+孩子: 엄마가 제가 좋아하는 식품점에서 <color=#e0d33f><b>프레첼</b></color>을 사 줬는데, 두고 왔어요.
+孩子: [question=6]그것도 가져다주실래요?
+[choice]좋아.[newtalk start=kid_bear_okay_begin break=kid_bear_okay_end]
+[choice]이제 가야 해.[newtalk start=kid_no1_begin break=kid_no1_end]
+[title=kid_pretzel_end]
+[title=kid_no1_begin]
+孩子: 내버려 둬요![event=6]
+[title=kid_no1_end]
+아이에게 프레첼 주기 · 수락
+[title=kid_bear_okay_begin]
+孩子: 고, 고마워요… 너무 배고파요.[event=4]
+[title=kid_bear_okay_end]
+식품점 · 프레첼
+[title=food_begin]
+<color=#e0d33f><b>갓 구운 프레첼</b></color> 하나가 있다. 따뜻하고 맛있어 보인다.
+프레첼을 챙겼다.
+[title=food_end]
+아이에게 음식 주기
+[title=kid_food_begin]
+孩子: 제 <color=#e0d33f><b>프레첼</b></color>을 가져왔군요! 여기서도 맛있는 냄새가 나요… 너무 배고파. [event=10]
+孩子: 많이 도와주셔서 훨씬 나아졌어요. 고마워요. 이제 괜찮은 거 같아요.
+孩子: 이제 나갈 준비 됐어요.
+孩子: [speed=10]당신도요.[/speed][event=5]
+[title=kid_food_end]
+숨은 구역
+[title=switch_art_begin]
+[question=7]어라, 이상한 스위치가 있다. 아래로 당겨 볼까?
+[choice]당긴다.[newtalk start=switch_art_yes_begin break=switch_art_yes_end]
+[choice]당기지 않는다.[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_art_end]
+[title=switch_art_yes_begin]
+머뭇거리다 스위치를 내렸다.[event=7]
+멀리서 셔터가 올라가는 소리가 났다…
+[title=switch_art_yes_end]
+[title=switch_no_begin]
+스위치에서 물러났다.
+[title=switch_no_end]
+[title=switch_game_begin]
+[question=7]어라, 이상한 스위치가 있다. 아래로 당겨 볼까?
+[choice]당긴다.[newtalk start=switch_game_yes_begin break=switch_game_yes_end]
+[choice]당기지 않는다.[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_game_end]
+[title=switch_game_yes_begin]
+머뭇거리다 스위치를 내렸다.[event=8]
+멀리서 셔터가 올라가는 소리가 났다…
+[title=switch_game_yes_end]
+[title=pizza_begin]
+토핑이 참 독특하군…
+[title=pizza_end]
+[title=arcade_list_begin]
+게임 제작: <color=#0aff70><b>@sodaraptor_dev</b></color>\n\n2021년 10월 - <b>Hypnagogia: Boundless Dreams</b>\n2021년 10월 - <b>WOLFGUN</b>\n2021년 2월 - <b>Pathogen-X Demo</b>\n2020년 11월 - <b>Hypnagogia</b>\n2020년 10월 - <b>Descension</b>\n2020년 4월 - <b>MechEvolve VR</b>\n2019년 11월 - <b>Infectoid</b>\n2019년 8월 - <b>Artifact 51 VR</b>\n2018년 12월 - <b>D.M.C.P.</b>\n\n대학 프로젝트:\n\n2014년 6월 - <b>Castle Panic</b>\n2013년 7월 - <b>Hypervirus</b>
+[title=arcade_list_end]

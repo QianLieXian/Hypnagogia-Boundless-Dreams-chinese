@@ -1,0 +1,206 @@
+8 天国の夢・塔
+メモ
+- ここでゴギの真似をさせるか未定。プレイヤーが近づいたら慌てて逃げるようにしてもいい。
+- 大きな塔の群れ（？）のてっぺんを目指して登るコンセプト。
+- 塔の下の方にはフードをかぶった悪魔めいた生き物がいる。会話は暗く、気が沈む調子。
+- ある高さまで登ると、門番のような生き物と出会う。会話は明るく、励ますような調子。
+- 背景の海に、それまでの夢の断片が浮かんでいる。
+- 最後の塔の頂上には翼を持つ巨大な門番が立ち、その前に最後の夢の結晶のかけらがある。
+- 一定の高さに達したら、雰囲気／音楽／環境音が変わる。
+- 登った高さにあわせて、復帰地点を上へ移す。
+- 説教くさすぎるかも？？
+悪魔ゴブリン
+ゴブリン1
+[title=reject_1_begin]
+弃民: 私たちは捨てられた、<color=#8a2727><b>見放された者</b></color>だ。目の前にいる者は、誰もが初めから、いつでも捨てられる運命だった。
+弃民: お前もどうやら、このがらくたの山に放り込まれたようだな。
+弃民: ここにあるのは古びた記憶だけ。とうに忘れられた夢の断片だ。 [event=4]
+弃民: ずっと向こうでお前を待っている者がいる。今すぐ行け。さもないと、私たちと同じになる。
+[title=reject_1_end]
+ゴブリン2
+[title=reject_2_begin]
+弃民: 目の前は果てしなく広がり、いくらでも何かがありそうなのに、どこも空っぽで荒れ果て、訪れる者もいない。
+弃民: もっと大きなものを思い描いたこともある。だが、あの景色と同じに、私たちの夢にも影が落ちすぎたのかもしれない。
+弃民: [question=00]こうなる必要はなかった。だが誰も変えようとはしなかった。お前はどう思う？
+[choice]何の意味もない。[newtalk start=answer_reject_2_no_begin break=answer_reject_2_no_end]
+[choice]まだ望みはある。[newtalk start=answer_reject_2_yes_begin break=answer_reject_2_yes_end]
+[title=reject_2_end]
+ゴブリン2：選択肢1
+[title=answer_reject_2_no_begin]
+弃民: そのとおり。ここは冷たく真っ黒な、何もない海だ。私たちがゆっくり沈んでいくことなど、気にもしない。
+弃民: 全部、こうなると決まっていたのかもしれない。宇宙はいつだって気ままだ。こんな小さく惨めな世界にいる利点なんて、それくらいだ。
+[title=answer_reject_2_no_end]
+ゴブリン2：選択肢2
+[title=answer_reject_2_yes_begin]
+弃民: こんな場所でも、そこまで期待を持てるのか。いつか誰かが、お前の言葉に励まされるかもしれないな。
+弃民: それとも、ただの馬鹿なのか。楽観、熱意、幸福……そんなものはとうに死に絶えた。
+[title=answer_reject_2_yes_end]
+ゴブリン3-1
+[title=reject_3-1_begin]
+弃民: 時間なんてずいぶん前に分からなくなった。ときどき、ぼんやりした影がそばを通るのは見えるが。
+弃民: ここに座っていると考える。どうして、こんなところに来てしまったんだ？ どんな選択が、一歩ずつここまで運んだんだ？
+弃民: 正しいと思う方を選び、残りの一生を思い描いても、何年も何も変わらなかった。未来が明るい見込みなんて、笑えるほどわずかだと分かっている。
+弃民: いつか答えが出るかもしれない。たぶん出ないな。さあね。
+[title=reject_3-1_end]
+ゴブリン3
+[title=reject_3_begin]
+弃民: 食い物……何か食い物を……何でもいい……何でも……
+弃民: 山のようなごみ……汚物の塊……役に立たないがらくた……
+[title=reject_3_end]
+ゴブリン4
+[title=reject_4_begin]
+弃民: 毎晩毎日ここで横になってる。目を閉じてまた開けたら、違う場所にいるんじゃないかと思ってな。
+弃民: 冷たく硬い地面だが、いつまでも燃える瓦礫が背中を温めてくれる。
+[title=reject_4_end]
+ゴブリン5
+[title=reject_5_begin]
+弃民: ある夢を見た。世界の何もかもが並べ直され、そっと、少しだけ位置を変えていた。
+弃民: 数インチ、せいぜい数フィートだったかもしれない。それだけで、みんな前より幸せになった。
+弃民: あの夢が現実になりえた道はどれも、最後にはここに流れ着いたんだと思う。
+弃民: これから永遠に続く一生を使って、私はまたそれを探す。お前もだ。
+[title=reject_5_end]
+ゴブリン6
+[title=reject_6_begin]
+弃民: 覚えていられないほど長くここにいるが、二つ目の塔へは行ったことがない。
+弃民: いつでも行ける。誰だって行けるんだ。でも一歩進むたび、体が重く、鈍くなる。
+弃民: [question=01]すぐそこの場所に行くのにも何日もかかる。ここで休み続けるとしよう。
+[choice]そうだね。[newtalk start=answer_reject_6_no_begin break=answer_reject_6_no_end]
+[choice]もう一度試したら？[newtalk start=answer_reject_6_yes_begin break=answer_reject_6_yes_end]
+[title=reject_6_end]
+ゴブリン6：選択肢1
+[title=answer_reject_6_no_begin]
+弃民: そうだな……休めばいい。ただ……座って……ここにいる。楽だ……心地いい。
+[title=answer_reject_6_no_end]
+ゴブリン6：選択肢2
+[title=answer_reject_6_yes_begin]
+弃民: いや……分からない……知ってるやつはみんな、ここに残りたがる。私もそうすべきなのかも。もう少し考えるよ。
+[title=answer_reject_6_yes_end]
+ゴブリン7
+[title=reject_7_begin]
+弃民: この世界へ無理やり引きずり込まれる前の、周りの何にも気づかずにいられたころは、何と幸せだったことか。
+弃民: 虚無から魂を引きずり出し、この肉の器に詰め、その命を肉挽き機に放り込む。どれほど傲慢なら、そんなことができる。
+弃民: 思考は一歩も進まず、理解はいつまでも足りない。帰りたい。
+[title=reject_7_end]
+ゴブリン8
+[title=reject_8_begin]
+弃民: もう先には何もないのか？ 同じものが変わりもせず繰り返すだけ。そんな……信じないぞ。
+弃民: 外にはきっと、まだ探す価値のあるものがある。これだけのはずはない。もうもたない。あまりにつらい。
+弃民: [question=02]私は何を間違えたんだ？
+[choice]何もかも間違っていた。[newtalk start=answer_reject_8_no_begin break=answer_reject_8_no_end]
+[choice]諦めないで。[newtalk start=answer_reject_8_yes_begin break=answer_reject_8_yes_end]
+[title=reject_8_end]
+ゴブリン8：選択肢1
+[title=answer_reject_8_no_begin]
+弃民: そんな……習ったこと、経験してきたことのとおりにやっただけだ……
+弃民: もし全部が間違いなら、もう……どうすればいいか分からない。よく考えないと。
+[title=answer_reject_8_no_end]
+ゴブリン8：選択肢2
+[title=answer_reject_8_yes_begin]
+弃民: 本当に……そう思うのか？ できる……やってみる。何か月、何年、何十年かかっても、行きたいところにたどり着いてみせる。
+弃民: あ……ありがとう。そう言ってくれて。
+[title=answer_reject_8_yes_end]
+小さな立方体の天使
+下層の門番
+[title=Gatekeeper_0_begin]
+守门者: 異端の者が来た。私は仲立ちする者。我々は、あなたがここまで歩んだ道のすべてを見てきた。
+守门者: しかし、あなたの旅はまだ終わっていない。目の前に<color=#e0d33f><b>あなた自身が形づくった三本の柱</b></color>が立っている。
+守门者: この夢のどこかに、あなただけの出口がある。あなたを呼んでいる。
+守门者: [question=0]ここに残るか、先へ進むか。決めるのはあなた。
+[choice]先へ進む。[newtalk start=answer_cube0_yes_begin break=answer_cube0_yes_end]
+[choice]ここに残る。[newtalk start=answer_cube0_no_begin break=answer_cube0_no_end]
+[title=Gatekeeper_0_end]
+[title=answer_cube0_yes_begin]
+守门者: さあ、行きなさい。目の前の<color=#e0d33f><b>三本の柱</b></color>を登るのだ。[event=0]
+[title=answer_cube0_yes_end]
+[title=answer_cube0_no_begin]
+守门者: あなたは我々とともに苦しみを背負うのだ。
+[title=answer_cube0_no_end]
+中層の門番
+[title=Gatekeeper_1_begin]
+守门者: 我々はみな、かつて夢見る者だった。家族の思い出、物への執着、空に浮かぶ王国。
+守门者: やがて悪夢が来て、終わらなくなった。今の我々は、過去のかけらをつぎはぎした混沌の中にいる。
+守门者: 運悪く、あなたはこの苦境へ迷い込んだ。ここはあなたの居場所ではない。
+守门者: [question=1]ここに残るか、先へ進むか。決めるのはあなた。
+[choice]先へ進む。[newtalk start=answer_cube1_yes_begin break=answer_cube1_yes_end]
+[choice]ここに残る。[newtalk start=answer_cube1_no_begin break=answer_cube1_no_end]
+[title=Gatekeeper_1_end]
+[title=answer_cube1_yes_begin]
+守门者: 我々の仲間の多くが願い、かなわなかった選択だ。今すぐ行きなさい。[event=1]
+[title=answer_cube1_yes_end]
+[title=answer_cube1_no_begin]
+守门者: あなたは我々とともに苦しみを背負うのだ。
+[title=answer_cube1_no_end]
+上層の門番
+[title=Gatekeeper_2_begin]
+守门者: 押……せ……キューブを……
+守门者: 終わりに……備え……よ……
+[title=Gatekeeper_2_end]
+[title=Gatekeeper_3_begin]
+守门者: [question=2]残るか……立ち去るか……？
+[choice]立ち去る。[newtalk start=answer_cube2_yes_begin break=answer_cube2_yes_end]
+[choice]ここに残る。[newtalk start=answer_cube2_no_begin break=answer_cube2_no_end]
+[title=Gatekeeper_3_end]
+[title=answer_cube2_yes_begin]
+守门者: もう……行け……
+守门者: さら……ば。[event=5]
+[title=answer_cube2_yes_end]
+[title=answer_cube2_no_begin]
+守门者: 苦しみを……背負う……
+[title=answer_cube2_no_end]
+頂上のキューブ
+[title=Cube_0_begin]
+[question=3]キューブを起動する？
+[choice]はい。[newtalk start=answer_cube3_yes_begin break=answer_cube3_yes_end]
+[choice]いいえ。[newtalk start=answer_cube3_no_begin break=answer_cube3_no_end]
+[title=Cube_0_end]
+[title=answer_cube3_yes_begin]
+キューブが起動した。先へ進める。 [event=2]
+[title=answer_cube3_yes_end]
+[title=answer_cube3_no_begin]
+キューブを起動せずにおいた。
+[title=answer_cube3_no_end]
+巨大な天使の王
+[title=angel_big_0_begin]
+???: 怖がらなくていい。ずっと待っていたよ、夢見る者よ。この夢に生きる者たちも、過ぎた世界の者たちも、あなたを待っている。
+???: 遠くから数々の壁を乗り越えて来たのは知っている。取るに足らないもの、長く退屈なもの、そしてそれ以上に恐ろしいもの。だが、どれひとつとして避けて通れない道だった。
+???: 最後の探し物はここにある。時が生まれたときからここにあり、あなたの手に渡れば旅は成就する。
+???: [question=4]答えが欲しいなら、どんな疑問にも答えよう。
+[choice]あなたは何者？[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]何を探してるんだろう？[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]ゴギはどこ？[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=angel_big_0_end]
+天使：選択肢1
+[title=answer_angel_1_begin]
+???: 私は多くの顔を持つ。観察者。取りまとめる者。守護者。世界を築く預言者。
+???: 今日までのすべては、私の意志だけであらかじめ定められていた。
+???: [question=5]行動、選択、心を動かした命。それらがあなたをここへ運んだ。よいことも悪いことも、すべては定めだ。
+[choice]何を探してるんだろう？[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]ゴギはどこ？[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_1_end]
+天使：選択肢2
+[title=answer_angel_2_begin]
+???: あなたが求めるのは、虚空にある夢の結晶の完全な姿。想像よりはるかに長いあいだ探し続けてきた。結晶を組み直すことが、すべてを解く鍵だ。
+???: [question=6]最後のかけらは無傷だ。ここへ持ち込まれた日から、誰も触れていない。ただ、それを求める者はあなただけではない。
+[choice]あなたは何者？[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]ゴギはどこ？[newtalk start=answer_angel_3_begin break=answer_angel_3_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_2_end]
+天使：選択肢3
+[title=answer_angel_3_begin]
+???: 夢の守護者は生きている。その体は長く深い眠りにあり、何をしても目を覚まさない。
+???: ゆえに悪夢を退ける力が大きく衰えた。この世界が崩れ、闇に落ちきる前に、彼を救ってほしい。
+???: [question=7]時間は残り少ない、夢見る者よ。結晶の修復が長引くほど、悪夢は恐ろしいものになる。
+[choice]あなたは何者？[newtalk start=answer_angel_1_begin break=answer_angel_1_end]
+[choice]何を探してるんだろう？[newtalk start=answer_angel_2_begin break=answer_angel_2_end]
+[choice]……[newtalk start=answer_angel_4_begin break=answer_angel_4_end]
+[title=answer_angel_3_end]
+天使：選択肢4
+[title=answer_angel_4_begin]
+???: よく聞いてほしい、夢見る者よ。旅の最後に踏み出すとき、ここまでに費やした力を、どうか忘れないでほしい。
+???: あなたなしでは、これらの世界は歪んで崩れ続け、取り返しのつかない恐怖の幻に変わる。あなたは錠であり、かけらは鍵だ。
+???: 私はもう行かねばならない。謎を解く最後の一片があなたを待つ。光が道を示すだろう。
+???: これが、あなたに残す最後の言葉。別の人生、別の夢で、また会おう。
+???: さらば。
+[title=answer_angel_4_end]

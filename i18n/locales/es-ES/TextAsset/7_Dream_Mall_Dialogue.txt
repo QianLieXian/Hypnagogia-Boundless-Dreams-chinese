@@ -1,0 +1,160 @@
+7_Dream_Mall_Dialogue
+Notas:
+- No sé si conservar la escena de la imitación de Gogi. ¿Y si sale corriendo en cuanto se abran las puertas del ascensor?
+Entrada de Gogi
+[title=Gogi_0_begin]
+"高吉": Je, je.
+[title=Gogi_0_end]
+Ascensor
+[title=elevator_0_begin]
+En el panel hay un botón en forma de flecha.
+[question=0]¿Pulsas el botón?
+[choice]Sí.[newtalk start=answer_elevator_yes_begin break=answer_elevator_yes_end]
+[choice]No.[newtalk start=answer_elevator_no_begin break=answer_elevator_no_end]
+[title=elevator_0_end]
+Ascensor: no
+[title=answer_elevator_no_begin]
+Decides no pulsarlo. Aquí espera la eternidad.
+[title=answer_elevator_no_end]
+Ascensor: sí
+[title=answer_elevator_yes_begin]
+Pulsas el único botón que ves. El ascensor se pone en marcha. [event=0]
+[title=answer_elevator_yes_end]
+Megafonía
+[title=directory_begin]
+«Les damos la bienvenida al centro comercial HEAVEN'S PLAZA».
+«Cerraremos en breve. Rogamos que terminen sus compras y se dirijan a la salida».
+«Gracias por visitarnos».
+[title=directory_end]
+Tienda de comida cerrada
+[title=food_locked_begin]
+Tras la persiana metálica hay un <color=#e0d33f><b>pretzel recién hecho</b></color>.
+Lástima que no llegues. Tiene una pinta estupenda.
+[title=food_locked_end]
+Juguetería cerrada
+[title=toy_locked_begin]
+Tras la persiana de la tienda distingues <color=#e0d33f><b>un juguete</b></color> en el mostrador.
+Desde aquí es imposible cogerlo. Mejor dejarlo estar.
+[title=toy_locked_end]
+Cerrajería cerrada
+[title=key_locked_begin]
+En el mostrador de la tienda hay <color=#e0d33f><b>algo brillante</b></color>.
+Si pudieras entrar a por ello…
+[title=key_locked_end]
+Entrada cerrada
+[title=gate_main_locked_begin]
+La persiana metálica está bajada y bloquea el acceso. No puedes levantarla.
+Abajo tiene una cerradura pequeña. La llave tiene que estar cerca.
+[title=gate_main_locked_end]
+Cuarto de la llave
+[title=key_begin]
+Hay una <color=#e0d33f><b>llavecita</b></color> encima del mostrador. La etiqueta dice «Entrada de los grandes almacenes». Te la guardas.
+[title=key_end]
+Entrada abierta
+[title=gate_main_unlocked_begin]
+Con la llave oxidada consigues levantar la pesada persiana metálica.
+[title=gate_main_unlocked_end]
+Niño perdido en la trastienda
+[title=door_0_begin]
+Oyes llorar a un niño en este probador.
+[question=2]¿Llamas a la puerta?
+[choice]Sí.[newtalk start=door_yes_begin break=door_yes_end]
+[choice]No.[newtalk start=door_no_begin break=door_no_end]
+[title=door_0_end]
+Llamar: no
+[title=door_no_begin]
+Te das la vuelta y te alejas del probador.
+[title=door_no_end]
+Llamar: sí
+[title=door_yes_begin]
+Llamas a la puerta del probador.[event=1]
+孩子: ¿H-hola? ¿Quién hay ahí? ¿Mamá?
+孩子: [question=3]¡V-vete!
+[choice]¿Qué pasa?[newtalk start=kid_0_begin break=kid_0_end]
+[choice]Vale.[newtalk start=kid_no_begin break=kid_no_end]
+[title=door_yes_end]
+Fin de la conversación con el niño
+[title=kid_no_begin]
+孩子: ¡Déjame![event=2]
+[title=kid_no_end]
+Niño: opción 1
+[title=kid_0_begin]
+孩子: No sé… Mamá y yo entramos a probarnos ropa nueva, pero ya no hay nadie.
+孩子: [question=4]No veía a nadie y no me atrevía a salir. Me he encerrado aquí. ¡Quiero irme a casa!
+[choice]¿Puedo hacer algo por ti?[newtalk start=kid_1_begin break=kid_1_end]
+[choice]Buena suerte.[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_0_end]
+Niño: opción 1-1
+[title=kid_1_begin]
+孩子: E-esto… Compré un <color=#e0d33f><b>osito de peluche</b></color> muy bonito en la juguetería, pero me lo dejé allí.
+孩子: [question=5]Con él no tendría tanto miedo. ¿Puedes ir a buscarlo?
+[choice]Claro que sí.[newtalk start=kid_1_okay_begin break=kid_1_okay_end]
+[choice]No tengo tiempo.[newtalk start=kid_no_begin break=kid_no_end]
+[title=kid_1_end]
+Niño: aceptar 1-1
+[title=kid_1_okay_begin]
+孩子: Date prisa, por favor. Tengo mucho miedo…[event=3]
+[title=kid_1_okay_end]
+Osito de peluche
+[title=bear_begin]
+Hay un <color=#e0d33f><b>osito de peluche</b></color>. Tiene la mirada vacía y rígida.
+Te guardas el oso.
+[title=bear_end]
+Dar el oso al niño
+[title=kid_bear_begin]
+孩子: ¿Has encontrado mi osito? Gracias… Déjalo ahí.[event=9][newtalk start=kid_pretzel_begin break=kid_pretzel_end]
+[title=kid_bear_end]
+[title=kid_pretzel_begin]
+孩子: Todavía tengo miedo… Y ahora además tengo hambre.
+孩子: Mamá me compró un <color=#e0d33f><b>pretzel</b></color> en mi tienda favorita, pero me lo dejé allí.
+孩子: [question=6]¿Me lo puedes traer?
+[choice]Vale.[newtalk start=kid_bear_okay_begin break=kid_bear_okay_end]
+[choice]Tengo que irme.[newtalk start=kid_no1_begin break=kid_no1_end]
+[title=kid_pretzel_end]
+[title=kid_no1_begin]
+孩子: ¡Déjame![event=6]
+[title=kid_no1_end]
+Aceptar traer el pretzel
+[title=kid_bear_okay_begin]
+孩子: G-gracias… Tengo mucha hambre.[event=4]
+[title=kid_bear_okay_end]
+Tienda de comida: pretzel
+[title=food_begin]
+Un <color=#e0d33f><b>pretzel recién hecho</b></color>. Está calentito y tiene una pinta estupenda.
+Te lo guardas.
+[title=food_end]
+Dar comida al niño
+[title=kid_food_begin]
+孩子: ¡Me has traído mi <color=#e0d33f><b>pretzel</b></color>! Huele bien hasta aquí… Qué hambre tengo. [event=10]
+孩子: Me has ayudado mucho. Ahora me siento mejor. Gracias. Creo que ya estoy bien.
+孩子: Estoy listo para salir.
+孩子: [speed=10]Tú también.[/speed][event=5]
+[title=kid_food_end]
+Zona secreta
+[title=switch_art_begin]
+[question=7]Anda. Hay una palanca extraña. ¿Tiras de ella?
+[choice]Sí.[newtalk start=switch_art_yes_begin break=switch_art_yes_end]
+[choice]No.[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_art_end]
+[title=switch_art_yes_begin]
+Con algo de reparo, tiras de la palanca.[event=7]
+A lo lejos, se oye subir una persiana metálica…
+[title=switch_art_yes_end]
+[title=switch_no_begin]
+Te apartas de la palanca.
+[title=switch_no_end]
+[title=switch_game_begin]
+[question=7]Anda. Hay una palanca extraña. ¿Tiras de ella?
+[choice]Sí.[newtalk start=switch_game_yes_begin break=switch_game_yes_end]
+[choice]No.[newtalk start=switch_no_begin break=switch_no_end]
+[title=switch_game_end]
+[title=switch_game_yes_begin]
+Con algo de reparo, tiras de la palanca.[event=8]
+A lo lejos, se oye subir una persiana metálica…
+[title=switch_game_yes_end]
+[title=pizza_begin]
+Qué ingredientes más curiosos…
+[title=pizza_end]
+[title=arcade_list_begin]
+游戏开发: <color=#0aff70><b>@sodaraptor_dev</b></color>\n\nOctubre de 2021 - <b>Hypnagogia: Boundless Dreams</b>\nOctubre de 2021 - <b>WOLFGUN</b>\nFebrero de 2021 - <b>Pathogen-X Demo</b>\nNoviembre de 2020 - <b>Hypnagogia</b>\nOctubre de 2020 - <b>Descension</b>\nAbril de 2020 - <b>MechEvolve VR</b>\nNoviembre de 2019 - <b>Infectoid</b>\nAgosto de 2019 - <b>Artifact 51 VR</b>\nDiciembre de 2018 - <b>D.M.C.P.</b>\n\nProyectos universitarios:\n\nJunio de 2014 - <b>Castle Panic</b>\nJulio de 2013 - <b>Hypervirus</b>
+[title=arcade_list_end]

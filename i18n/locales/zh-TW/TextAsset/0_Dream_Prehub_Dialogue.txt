@@ -1,0 +1,47 @@
+DreamPreHub Dialogue
+
+[title=Gogi_0_begin]
+???: 你好啊，沉眠者。別怕。
+???: [question=1]你迷路了，還是特地來這裡的？
+[choice]你是誰？[newtalk start=answer3_begin break=answer3_end]
+[choice]這裡是哪裡？[newtalk start=answer4_begin break=answer4_end]
+[choice]我怎麼會在這裡？[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[title=Gogi_0_end]
+
+[title=answer3_begin]
+???: 我是你<color=#a141f0><b>記憶</b></color>裡的一塊碎片，從你意識深處浮上來的影子。
+???: [question=4]至於是哪段記憶……是你一心想忘掉的，還是拚命想記起來的呢？
+[choice]然後呢？[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]你是誰？[newtalk start=answer3_begin break=answer3_end]
+[choice]這裡是哪裡？[newtalk start=answer4_begin break=answer4_end]
+[title=answer3_end]
+
+[title=answer4_begin]
+???: 這裡是<color=#a141f0><b>虛無之境</b></color>。一眼望不到盡頭，也聽不見半點聲音。
+???: [question=3]你的旅程還沒開始。得等你自己踏出第一步，這裡才會有回音。
+[choice]然後呢？[newtalk start=Gogi_1_begin break=Gogi_1_end]
+[choice]你是誰？[newtalk start=answer3_begin break=answer3_end]
+[choice]這裡是哪裡？[newtalk start=answer4_begin break=answer4_end]
+[title=answer4_end]
+
+[title=Gogi_1_begin]
+???: 別急，沉眠者。前面的路還長，有些風景得親眼看才知道。
+???: [question=0]要我教你怎麼操作嗎？
+[choice]不用了。[newtalk start=answer2_begin break=answer2_end]
+[choice]好啊。[newtalk start=answer1_begin break=answer1_end]
+[title=Gogi_1_end]
+
+[title=answer1_begin]
+???: 你是第一次來吧？那我說明一下。[event=0]
+???: 先看看<b>操作方式</b>。也可以隨時在暫停選單調整視野和其他設定。[event=2]
+???: 對了，遊戲會<color=#49FF1C><b>自動存檔</b></color>。離開前記得留意左下角的存檔圖示。[event=1]
+???: 迷路就朝有<b>光</b>的地方走。等你看見它，自然就懂了。
+???: 沉眠者，<b>記住</b>，你一路上會遇到各種各樣的人。有人找你說話，耐心聽對方說完。
+???: 過了前面的橋，就會看見為你敞開的門。我們都想看看，你會走出怎樣的一條路。
+[title=answer1_end]
+
+[title=answer2_begin]
+???: 這麼趕啊？也好。不過，<b>夢境</b>值得慢慢體會。
+???: 沉眠者，路上有人叫住你，就停下來聽聽。<b>可別忘了。</b>
+???: 過了前面的橋，就會看見為你敞開的門。我們都想看看，你會走出怎樣的一條路。
+[title=answer2_end]

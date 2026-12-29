@@ -1,0 +1,215 @@
+동굴 대화 · 체험판
+임무 전:
+[title=Scroblin_0_begin]
+工人斯克罗布林: 응? 넌 누구야? 새로 온 광부? 흥. <b>감독 프랜</b>이 또 불쌍한 녀석 하나 잡아 왔군.
+工人斯克罗布林: 여기 서서 수다 떨지 마. 둘 다 해고당한다고. 월급까지 깎일지도 몰라.
+工人斯克罗布林: 일을 찾는 거라면 감독에게 가 봐. 아마 이 근처 어딘가를 돌아다니고 있을 거야.
+[title=Scroblin_0_end]
+[title=pickaxe_0_begin]
+你: 누군가 <color=yellow>곡괭이</color>를 놓고 간 모양이다.
+你: 바위에서 빼 보려 했지만 꽉 끼어 있다. 지금은 그냥 두자.
+[title=pickaxe_0_end]
+[title=Stegz_0_begin]
+工人斯泰格兹: 광부 하나가 저 아래로 내려갔다가 갇혀 버렸다는군.
+工人斯泰格兹: 바보 같은 놈! 헐거운 바위를 건드려서 매몰된 거겠지.
+工人斯泰格兹: 빨리 바위 잘 깨는 녀석을 찾아야겠어! 젠장, 하루도 조용할 날이 없어……
+[title=Stegz_0_end]
+[title=rockwall_0_begin]
+你: 울퉁불퉁하고 위태로워 보이는 바위 더미다. 얼마나 단단한지 몰라 일단 손대지 않았다.
+[title=rockwall_0_end]
+[title=Og_0_begin]
+监工奥格: <i>어이! 거기! </i> 근무 시간에 수다 떨지 마. 일하러 돌아가! 안 그럼 혼쭐날 줄 알아!
+监工奥格: 감독 프랜이 너희 게으름뱅이들을 감시하라더라. 난 조금도 봐줄 생각 없어!
+监工奥格: 난 30분 뒤에 점심 먹으러 갈 거야. 다들 힘내서 일하라고!
+[title=Og_0_end]
+[title=worker1_0_begin]
+工人: 11시간 내내 파기만 했어. 2분만 쉴 수 있어도 천국 같겠다.
+[title=worker1_0_end]
+[title=worker2_0_begin]
+工人: 감독이 저 섬 높은 곳에서 기묘한 유물을 봤다더라. 어차피 우리 손이 안 닿으니 내 알 바 아니지.
+[title=worker2_0_end]
+[title=worker3_0_begin]
+工人: 이 빌어먹을 일 정말 지긋지긋해. 그래도 우리 집안은 대대로 여기서 일했어. 다른 재주가 없어 이것밖에 못 해.
+[title=worker3_0_end]
+[title=Fran_0_begin]
+工头弗兰: 응? 야, 너 말이다! 내가 평생 본 놈 중 가장 게을러!  <b>당장</b> 똑바로 서. 중요한 일을 맡기겠어!
+工头弗兰: 저 화려하게 떠 있는 발판 보이지? 위에 대단해 보이는 신물이 놓여 있어.
+工头弗兰: [question=00]오늘은 기분이 좋으니 내가 널 뭘 시킬지 맞혀 봐!
+[choice]쉬어 볼까요? [newtalk start=answer0_Fran_begin break=answer0_Fran_end]
+[choice]집에 갈까요? [newtalk start=answer1_Fran_begin break=answer1_Fran_end]
+[choice]가져다 드릴까요…… [newtalk start=answer2_Fran_begin break=answer2_Fran_end]
+[title=Fran_0_end]
+[title=Fran_01_begin]
+工头弗兰: [question=01]다시 맞혀 봐, 꼬맹아!
+[choice]쉬어 볼까요? [newtalk start=answer0_Fran_begin break=answer0_Fran_end]
+[choice]집에 갈까요? [newtalk start=answer1_Fran_begin break=answer1_Fran_end]
+[choice]가져다 드릴까요…… [newtalk start=answer2_Fran_begin break=answer2_Fran_end]
+[title=Fran_01_end]
+[title=answer0_Fran_begin]
+工头弗兰: 하하! 참 <b>꿈도 야무지지!</b>  기가 막혀! 내가 줄 수 있는 '휴식'은 네 얼굴에 주먹 한 방 날려 주는 것뿐이다! [newtalk start=Fran_01_begin break=Fran_01_end]
+[title=answer0_Fran_end]
+[title=answer1_Fran_begin]
+工头弗兰: 집? 여기가 네 집이야, 은혜도 모르는 놈! 평생 여기보다 좋은 집은 없을 줄 알아. 얼른 적응해! [newtalk start=Fran_01_begin break=Fran_01_end]
+[title=answer1_Fran_end]
+[title=answer2_Fran_begin]
+工头弗兰: 정답! 하지만 조건이 있어…… 저기에 가려면 옛 방식, 동굴 마법을 써야 해.
+工头弗兰: 그런데 믿을 구석이라곤 없는 동굴 현자 <b>버나드</b>가 어디 갔는지 안 보여. 깊은 광산 어딘가에서 또 졸고 있겠지!
+工头弗兰: 그 자식 찾아서 얼른 데려와. 신물까지 다리를 놓으라고 해!
+[title=answer2_Fran_end]
+--------------------
+임무 후:
+[title=Fran_1_begin]
+工头弗兰: 아직도 멍하니 서 있어?! 얼른 나가서 동굴 현자나 찾아!
+[title=Fran_1_end]
+[title=Stegz_Pickaxe_begin]
+工人斯泰格兹: 곡괭이…… 곡괭이…… 그 망할 곡괭이가 어디 갔지……? 끊임없이 문제만 터지는군!
+[title=Stegz_Pickaxe_end]
+[title=pickaxe_1_begin]
+你: 바위에 박힌 <color=yellow>곡괭이</color>를 빼내려 한다. 좀 녹슬었지만 쓸 만할지도 모르겠다.
+你: 큰 바위에 단단히 끼어 있었지만 결국 빼내서 챙겼다.
+[title=pickaxe_1_end]
+[title=Busy_1_begin]
+工人: (모두 열심히 일하고 있다.)
+[title=Busy_1_end]
+[title=Og_1_begin]
+监工奥格: 감독이 입만 열면 떠드는 그 신비한 유물, 한 조각이라도 갖고 싶어.
+监工奥格: 난 그 여자가 일주일 할 일을 하루에 다 해. 그래도 내가 얻는 게 뭐지? 하나도 없어.
+监工奥格: [question=01]쳇, 뭐 어때. 손에 넣는 즉시 큰돈을 벌겠지. 재수 좋은 할망구 같으니. 아, 내 말은…… 잘됐다는 거야.
+[choice]당신이 훨씬 나아요.[newtalk start=answer_1_og_begin break=answer_1_og_end]
+[choice]그냥 참아요.[newtalk start=answer_2_og_begin break=answer_2_og_end]
+[title=Og_1_end]
+[title=answer_1_og_begin]
+监工奥格: <i>그래…… </i> 맞아! 네 말이 맞아! 내가 훨씬 유능하다고. 저 덩치 큰 못된 여편네도 언젠가 본때를 보겠지……
+监工奥格: 그때는 내가 감독이다! 여기 규칙을 정비하면 하루 수정 생산량이 두 배가 될 거야. 완벽해![event=9]
+[title=answer_1_og_end]
+[title=answer_2_og_begin]
+监工奥格: 뭐, 뭐라고? 네가 뭘 안다고? 이름도 없는 하찮은 놈이. 바쁘지만 않았어도 한바탕 혼내 줬을 거야!
+监工奥格: 꺼져, 꼬맹아! 요즘 다들 이래라저래라…… 숨 돌릴 틈도 없어.[event=8]
+[title=answer_2_og_end]
+[title=og_bad_begin]
+监工奥格: 저리 가, 꼬맹아! 너한테 낭비할 시간이 없다고.
+[title=og_bad_end]
+[title=og_good_begin]
+监工奥格: 제법 말귀를 알아듣는군. 기억해 두지. 내 마음이 바뀌기 전에 돌아가서 일해.
+[title=og_good_end]
+[title=Scroblin_1_begin]
+工人斯克罗布林: 후. 이따가 몰래 좀 쉬어야겠다. 이 곡괭이들 보기보다 훨씬 묵직하네.
+工人斯克罗布林: [question=00]퇴근하고 한잔 어때?
+[choice]좋죠.[newtalk start=answer_1_scroblin_begin break=answer_1_scroblin_end]
+[choice]재미없을 것 같아요.[newtalk start=answer_2_scroblin_begin break=answer_2_scroblin_end]
+[title=Scroblin_1_end]
+[title=answer_1_scroblin_begin]
+工人斯克罗布林: 바로 그거야. 매일 사람들한테 물어봤는데 네가 처음으로 좋다고 했어.
+工人斯克罗布林: 감독이 뭐라든 넌 괜찮은 녀석이야, 꼬맹아.[event=11]
+[title=answer_1_scroblin_end]
+[title=answer_2_scroblin_begin]
+工人斯克罗布林: 쳇, 잘난 척은. 그런 태도로는 여기서 오래 못 버텨.
+工人斯克罗布林: 박봉은 참겠지만 동료까지 별로면 못 견딘다고. 됐다, 이따가 다른 사람한테 물어볼게.[event=10]
+[title=answer_2_scroblin_end]
+[title=scroblin_bad_begin]
+工人斯克罗布林: !@#$ 탐욕스러운 자식……
+[title=scroblin_bad_end]
+[title=scroblin_good_begin]
+工人斯克罗布林: 그래! 몇 시간만 더 버티면 퇴근이다.
+[title=scroblin_good_end]
+[title=Stegz_1_begin]
+工人斯泰格兹: 어이, 그 곡괭이 어디서 났어? 내가 잃어버린 것 같은데. 흥. 뭐, 됐어. 이 돌더미를 파 줄 전문가를 찾으려 했지만 네가 대신해.
+工人斯泰格兹: 그래…… 저쪽 바위를 몇 번 세게 내려쳐 봐. 깨지는지 보자고. 난 뒤에 있을게……
+[title=Stegz_1_end]
+[title=rockwall_1_begin]
+你: 묵직한 곡괭이를 어깨 위로 들어 올려 내리칠 자세를 잡는다. 보기보다 훨씬 무겁다.[event=2]
+你: ……그리고 <i>힘껏 내려쳤다!</i>
+你: 돌벽은 힘없이 무너졌다. 역시나 녹슨 곡괭이도 두 동강이 났다. 참 잘됐군.
+你: 뭐 어때. 이제 광산 수레를 타고 깊은 갱도로 내려갈 수 있다.
+[title=rockwall_1_end]
+[title=Stegz_2_begin]
+工人斯泰格兹: 음, 그저 그렇군. 좀 더 잘게 부술 수도 있었을 텐데. 감독에게 보고하지.
+工人斯泰格兹: 광산 깊숙한 데서 어슬렁거리지 마. 그 아래 누가 있든 찾아갈 가치 없어.
+[title=Stegz_2_end]
+[title=minecart_go_begin]
+矿车: [question=1]낡은 광산 수레 한 대가 서 있다. 타고 갱도 아래로 내려갈까?
+[choice]재미있어 보인다. [newtalk start=answer_yes_minecart_0_begin break=answer_yes_minecart_0_end]
+[choice]제정신이 아니군. [newtalk start=answer_no_minecart_begin break=answer_no_minecart_end]
+[title=minecart_go_end]
+[title=answer_yes_minecart_0_begin]
+矿车: 낡고 흔들거리는 바퀴가 돌아가기 시작한다. 꽉 잡아![event=0]
+[title=answer_yes_minecart_0_end]
+[title=minecart_back_begin]
+矿车: [question=1]수레를 타고 돌아갈까?
+[choice]물론. [newtalk start=answer_yes_minecart_1_begin break=answer_yes_minecart_1_end]
+[choice]그만두자. [newtalk start=answer_no_minecart_begin break=answer_no_minecart_end]
+[title=minecart_back_end]
+[title=answer_yes_minecart_1_begin]
+矿车: 수레가 삐걱거리며 움직인다. 금방이라도 부서질 듯한 소리다…… [event=1]
+[title=answer_yes_minecart_1_end]
+[title=answer_no_minecart_begin]
+矿车: 수레에 손대지 않았다.
+[title=answer_no_minecart_end]
+[title=minecart_broken_begin]
+矿车: 녹슬고 낡은 녀석은 이제 더 움직이지 않는다. 고생했다, 충실한 수레야.
+[title=minecart_broken_end]
+[title=Bernard_1_begin]
+贤者伯纳德: 오, 반갑구나! 이 수정에서 나오는 빛이 참 아름답지 않니? 난 하염없이 바라보곤 한단다.
+贤者伯纳德: [question=2]그런데 어쩐 일이냐? 너도 그 미친 감독을 피해 내려온 거니?
+[choice]돌 구경하러 왔어요.[newtalk start=answer_sage_1_begin break=answer_sage_1_end]
+[choice]마법이 필요해요![newtalk start=answer_sage_0_begin break=answer_sage_0_end]
+[title=Bernard_1_end]
+[title=answer_sage_1_begin]
+贤者伯纳德: 그렇지, 해마다 이맘때면 유난히 반짝인다니까. 위에 있는 기묘한 유물만큼은 아니지만 참 보기 좋아.
+贤者伯纳德: 이리 와 같이 구경하렴. 근심이 곧 녹아 없어질 게다. 바로 옆에 용암이 있잖니. 녹지 않을 수가 없지.[event=4]
+[title=answer_sage_1_end]
+[title=Bernard_repeat_begin]
+贤者伯纳德: [question=3]응? 다른 볼일도 있니? 감독 얘기라면 사양하마.
+[choice]돌이 참 예뻐요![newtalk start=answer_sage_1_begin break=answer_sage_1_end]
+[choice]감독님이……[newtalk start=answer_sage_0_begin break=answer_sage_0_end]
+[title=Bernard_repeat_end]
+[title=answer_sage_0_begin]
+贤者伯纳德: 에휴. 프랜 감독이 올라오라더냐? 사람 홀리는 그 조각 때문이겠지.
+贤者伯纳德: 장담하마. 그걸 감독에게 주면 재앙만 일어날 게야. 나도 명색이 현자다. 그 조각은 화근이야.
+贤者伯纳德: [question=4]나도 나이 먹어서 이제 지쳤어. 저 덩치 큰 미치광이를 더는 도울 마음이 없단다. 다만……
+[choice]다만 뭐요? [newtalk start=answer_sage_yes_begin break=answer_sage_yes_end]
+[choice]마음대로 하세요. [newtalk start=answer_sage_no_begin break=answer_sage_no_end]
+[title=answer_sage_0_end]
+[title=answer_sage_0_repeat_begin]
+贤者伯纳德: [question=4]나도 나이 먹어서 이제 지쳤어. 저 덩치 큰 미치광이를 더는 도울 마음이 없단다. 다만……
+[choice]다만 뭐요? [newtalk start=answer_sage_yes_begin break=answer_sage_yes_end]
+[choice]마음대로 하세요. [newtalk start=answer_sage_no_begin break=answer_sage_no_end]
+[title=answer_sage_0_repeat_end]
+[title=answer_sage_yes_begin]
+贤者伯纳德: 다만…… 그 여자보다 먼저 네가 조각을 가져가는 거라면! 그걸 갖고 이 망할 동굴을 떠나라. 다시는 돌아오지 말고.
+贤者伯纳德: 약속이네? 좋아! 프랜한테 본때를 보여 주지. 눈에 든다고 전부 자기 게 되는 건 아니니까.
+贤者伯纳德: 좋아, 그렇게 하자꾸나! 위에서 만나자. 돌아갈 땐 저 뜨거운 것들을 조심하고. 알았지? 
+贤者伯纳德: 용암 웅덩이 곳곳이 날마다 더 뜨거워진다는 소문이 있단다……[event=3]
+[title=answer_sage_yes_end]
+[title=answer_sage_no_begin]
+贤者伯纳德: 고맙구나, 고마워…… 바라던 바야! 아래에서 곡괭이 소리가 안 나니 꽤 조용하구나.[event=5]
+[title=answer_sage_no_end]
+--------------------
+최종 임무: (광부들과 현자가 프랜 감독 주위에 모여 있다. 게으름뱅이 깁은 사라졌다.)
+[title=Workers_0_begin]
+工人们: (모두 초조하게 기다리고 있다.)
+[title=Workers_0_end]
+[title=Fran_2_begin]
+工头弗兰: <b>드디어 이때가 왔어! </b> 저 귀한 공중의 조각을 마침내 손에 넣는구나.
+工头弗兰: 처음 나타난 날부터 날 계속 홀려 왔어. 이제야 내 것이 되는군.
+工头弗兰: 현자! 어서 마법으로 내게 다리를 만들어!
+[title=Fran_2_end]
+[title=Bernard_2_begin]
+贤者伯纳德: (그는 정신을 집중하고 있다.)
+贤者伯纳德: 쉿, 쉿. (이 일 때문에 올라오다니, 내가 믿기지가 않는군! 이런 별난 직업은 참 피곤하다니까.)
+贤者伯纳德: (뭐, 됐다. 잘 들어. 다리가 생기면 건너뛰어서 조각을 가져가!)
+贤者伯纳德: (그걸 어디에 쓰든 상관없다. 하지만 감독에게 주는 건 정말 나쁜 생각이라는 걸 알아 두렴.)
+贤者伯纳德: (흥. 이 소동이 끝나면 은퇴하고 정착해야겠구나. 이 늙은이도 푹 쉬어야지.) [event=6]
+工头弗兰: 어서 다리를 만들어, 버나드! 기다릴 시간 없어, 이 늙은이야! [event=7]
+贤者伯纳德: 아, 크흠. 네, 네! 마법의 발판이여, 나타나라! 아라카잠!
+[title=Bernard_2_end]
+[title=Fran_03_begin]
+工头弗兰: 이봐, 야! 내 신물이야! 저놈들을 막아!  [jitter=5 angle=0]안 돼애애애!!![/jitter]
+[title=Fran_03_end]
+숨겨진 스테이지에서 돌아온 뒤
+[title=bernard_quit_begin]
+贤者伯纳德: 맙소사! 괜찮니? 용암에 뛰어드는 걸 보고 순식간에 녹아 버린 줄 알았단다!
+贤者伯纳德: 운 좋게도 무사하구나. 참 별난 녀석이야. 자, 이제 본론으로 돌아가자……
+贤者伯纳德: 프랜 감독이 아직도 저 망할 조각을 가져오라고 기다리고 있단다. 우리 약속 잊지 않았지?
+贤者伯纳德: 좋다, 그렇게 하자꾸나. 위에서 보자. 저 뜨거운 것에 또 빠지지 말고. 알았니? [event=3]
+[title=bernard_quit_end]

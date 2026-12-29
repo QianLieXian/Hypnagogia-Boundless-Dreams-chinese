@@ -1,0 +1,176 @@
+Main Hub Dialogue
+MAIN HUB 00
+HYPNO INTRO
+[title=hypno_0_intro_begin]
+???: ふむ……とんでもない夢に迷い込んできたわね。面白い。どうしてまあ……こんな偶然が。[event=1]
+???: 夢のハブへようこそ。馴染みのあるものはみんなここで交わる。もっとも……今のあなたに馴染みのあるものなんて、ほとんどないでしょうけれど。
+???: ちょっと困ったことが起きてね。事情が分かれば、あなたにも手を貸せるかもしれない。
+Hypno: あら、自己紹介がまだだったわね。私は<color=#b642f5><b>ヒプノ</b></color>。ここの<i>守護者</i>よ。
+Hypno: [question=0]何でも聞いて。聞きたいことがないなら、続きを話しましょう。
+[choice]ここはどこ？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]何が起きたの？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]もう聞くことはない。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_0_intro_end]
+HYPNO CHOICE 1 WHERE
+[title=hypno_choice_1_begin]
+Hypno: もちろん、<color=#fffc36><b>夢のハブ</b></color>よ。どうやってできたかなんて、今は気にしなくていい。これから何度も通ることになるわ。
+Hypno: [question=1]たとえば、どの世界からもトンネルが一本伸びていて、その全部が足元で交わっていると考えて。どこへ行くにも、ここが乗り換え口になるの。
+[choice]何が起きたの？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]もう聞くことはない。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_1_end]
+[title=hypno_choice_2_begin]
+Hypno: [question=2]大切な<color=#42f5e6><b>夢の結晶</b></color>に、ちょっとした事故があってね……砕けたの。かけらは意識のいたるところに散らばった。あれなしでは何もかもがめちゃくちゃよ。
+[choice]夢の……結晶？[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]ここはどこ？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]もう聞くことはない。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_end]
+HYPNO CHOICE 2-1 CRYSTAL
+[title=hypno_choice_2_1_begin]
+Hypno: ほら、私たちの頭の上に浮かんでる。<color=#42f5e6><b>夢の結晶</b></color>は、脈打つ心臓みたいなもの。あなたが想像したことも、まだ思いつきもしないことも、あの中に入っている。
+Hypno: [question=3]結晶が完全なら、意識も無意識も調和を保てる。砕けたら、何もかもが歯止めを失い、好き勝手に育つのよ。
+[choice]かけらは？[newtalk start=hypno_choice_2_2_begin break=hypno_choice_2_2_end]
+[choice]ここはどこ？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]もう聞くことはない。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_1_end]
+HYPNO CHOICE 2-2 REMNANTS
+[title=hypno_choice_2_2_begin]
+Hypno: そう……あなたの手を借りて、<color=#42f5e6><b>夢の結晶</b></color>のかけらをハブへ持ち帰れば、この世界に<i>均衡</i>が戻るわ。
+Hypno: [question=4]ポータルをくぐり、夢を巡って結晶のかけらを探してきて。これが、あなたに頼みたいことよ。
+[choice]もう一度言ってくれる？[newtalk start=hypno_choice_2_3_begin break=hypno_choice_2_3_end]
+[choice]ここはどこ？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]準備はできた。[newtalk start=hypno_choice_33_begin break=hypno_choice_33_end]
+[title=hypno_choice_2_2_end]
+HYPNO CHOICE 2-3 REPEAT
+[title=hypno_choice_2_3_begin]
+Hypno: あら？ よそ見していたの？ 繰り返してあげるけど、ここは長くはもたない。よく聞いて……
+Hypno: [question=5]大切な<color=#42f5e6><b>夢の結晶</b></color>に、ちょっとした事故があってね……砕けたの。かけらは意識のいたるところに散らばった。あれなしでは何もかもがめちゃくちゃよ。
+[choice]夢の……結晶？[newtalk start=hypno_choice_2_1_begin break=hypno_choice_2_1_end]
+[choice]ここはどこ？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]もう聞くことはない。[newtalk start=hypno_choice_3_begin break=hypno_choice_3_end]
+[title=hypno_choice_2_3_end]
+HYPNO CHOICE 3 PASS
+[title=hypno_choice_3_begin]
+Hypno: はいはい、長居したい人なんていないわね。あなたには行く場所も、会う人も……私のために取り戻すものもいろいろある。
+Hypno: もうひとつ。私が示した夢へ行くだけで十分よ。でも、光の当たらない隅には……ほかの夢も<color=#fffc36><b>隠れている</b></color>。
+Hypno: だから、<i>そう早く</i>好奇心をしまい込まないで。行きなさい、みんな見ているわ……[event=0]
+[title=hypno_choice_3_end]
+[title=hypno_choice_33_begin]
+Hypno: 時間を少しも無駄にしないのね。いいわ。覚えが早い。旅に出てからも、その調子だといいけれど……[event=2]
+Hypno: もうひとつ。私が示した夢へ行くだけで十分よ。でも、光の当たらない隅には……ほかの夢も<color=#fffc36><b>隠れている</b></color>。
+Hypno: だから、<i>そう早く</i>好奇心をしまい込まないで。行きなさい、みんな見ているわ……[event=0]
+[title=hypno_choice_33_end]
+HYPNO CHOICE 3 PASS AGAIN
+[title=hypno_choice_3_1_begin]
+Hypno: いいわ。かけらを見つけたら、すぐ戻ること。一秒遅れるごとに、この世界は弱っていく。
+[title=hypno_choice_3_1_end]
+HYPNO TALK AGAIN
+[title=hypno_0_repeat_begin]
+Hypno: [question=6]ん？ まだ質問があるの？ こっちは早く出発してほしくて仕方ないのだけど。
+[choice]ここはどこ？[newtalk start=hypno_choice_1_begin break=hypno_choice_1_end]
+[choice]何が起きたの？[newtalk start=hypno_choice_2_begin break=hypno_choice_2_end]
+[choice]もう大丈夫。[newtalk start=hypno_choice_3_1_begin break=hypno_choice_3_1_end]
+[title=hypno_0_repeat_end]
+----------------
+[title=hypno_choice_no_begin]
+Hypno: ああ、いやね、この物忘れ。年を取ると、あなたがここにいられる時間は限られてるってことも忘れてしまう。道中気をつけて……
+[title=hypno_choice_no_end]
+MAIN HUB 02
+[title=hypno_mist_begin]
+Hypno: 最初のかけらを手に入れたの？ 悪くない……上出来よ。人選は間違っていなかったようね。
+Hypno: でも、自分がいったいどこへ来たのか、まだ考えてもいないでしょう。ここにいるみんなと同じ。来たら、そのまま居着いてしまう。
+Hypno: [question=7]ところで、道中で会った連中はどうだった？
+[choice]親切だった。[newtalk start=hypno_mist_choice0_begin break=hypno_mist_choice0_end]
+[choice]うっとうしかった。[newtalk start=hypno_mist_choice1_begin break=hypno_mist_choice1_end]
+[choice]世話を焼きたがる。[newtalk start=hypno_mist_choice2_begin break=hypno_mist_choice2_end]
+[choice]そろそろ行くよ。[newtalk start=hypno_choice_no_begin break=hypno_choice_no_end]
+[title=hypno_mist_end]
+[title=hypno_mist_choice0_begin]
+Hypno: ふん、<b>親切</b>？ 単純な生き物には単純な評が似合うわ。でも当たっているかはどうかしら……
+Hypno: お人よしだと笑う人もいるでしょうね。あの連中は、よいことより悪さのほうにずっと熱心だもの。
+Hypno: かけらを取り戻す手伝いをしてくれるんだもの、あなたは親切ね。それとも……私も結論を急ぎすぎた？
+Hypno: じゃあね。道中は気を抜かないこと。見ているわよ。
+[title=hypno_mist_choice0_end]
+[title=hypno_mist_choice1_begin]
+Hypno: <b>うっとうしい？</b> あはは、言うじゃない。でも、周りに無関心で礼儀もなっていない。無理もないわね。
+Hypno: ごめんなさい、話がそれたわ。こういうことは、あなたなりに思うところがあるのでしょう。
+Hypno: 考え込んでも仕方ないわよ。まあ……私も人からそう聞いただけ。
+Hypno: じゃあね。道中は気を抜かないこと。見ているわよ。
+[title=hypno_mist_choice1_end]
+[title=hypno_mist_choice2_begin]
+Hypno: あの連中が<b>世話焼き</b>ですって？ 面白い。私から見れば、一人残らず放っておいてくれと願っているようだけど。
+Hypno: 振り向けば自分も他人に口を出さずにいられない。あなたに私が、私にあなたが。誰も静かに暮らせない。馬鹿みたいね。
+Hypno: 賢くやるなら、人のうわさに決めてもらわないことね。もっとも、私も人から教わったんだけど。
+Hypno: じゃあね。道中は気を抜かないこと。見ているわよ。
+[title=hypno_mist_choice2_end]
+MAIN HUB 03
+[title=hypno_bamboo_begin]
+Hypno: 二つ目も見つけたの？ 手際がいいのね。あそこを辛抱して切り抜けたのは、もっと立派だけど。
+Hypno: この「夢のハブ」とやらに閉じ込められていなければ、私も手伝えるのに。見てのとおり、今じゃここは抜け殻。触れれば砕けそう……
+Hypno: ハブはどんどん衰えている。私も同じ。遅れれば、ただの虚空になる。夢の中にさえ何も残らない。急いでちょうだい。
+Hypno: じゃあね。道中は気を抜かないこと。見ているわよ。
+[title=hypno_bamboo_end]
+MAIN HUB 05
+[title=hypno_space_begin]
+Hypno: もう戻ったの？ ずっと見ていたわ。半分終えた。見事ね。
+Hypno: 夢は瞬きひとつで消える。でも、一つの夢を出て次へ行くたび、あなたの一部はそこに残るものよ。それと、気をつけなきゃいけないことが……
+Hypno: [question=8]別の顔を隠している連中は多いの。信頼は、どこでも貴重なものよ。あなたは誰を信じる？
+[choice]あなた。[newtalk start=hypno_space_choice0_begin break=hypno_space_choice0_end]
+[choice]ゴギ。[newtalk start=hypno_space_choice1_begin break=hypno_space_choice1_end]
+[choice]自分自身。[newtalk start=hypno_space_choice2_begin break=hypno_space_choice2_end]
+[choice]誰も信じない。[newtalk start=hypno_space_choice3_begin break=hypno_space_choice3_end]
+[title=hypno_space_end]
+[title=hypno_space_choice0_begin]
+Hypno: <b>私？</b> ありがたいことね。でも、会ってまだどれほども経っていないのに、その命まで預けるつもり？
+Hypno: まあ、分かるわ。私、どこへ行っても人気者だもの。その場で一番歯向かいたくない相手とは、仲良くしておきたいでしょう？
+Hypno: 今日の話はここまで。気を抜かないこと。見ているわよ。
+[title=hypno_space_choice0_end]
+[title=hypno_space_choice1_begin]
+Hypno: <b>ゴギ？</b> 一番必要なときにいなくなったのよ。そんな守護者を信じられる？
+Hypno: やることが雑で、責任を負う気もない。あの子の言葉は真に受けないほうがいいわ。まあ……信じる相手はあなた次第ね。
+Hypno: 今日の話はここまで。気を抜かないこと。見ているわよ。
+[title=hypno_space_choice1_end]
+[title=hypno_space_choice2_begin]
+Hypno: <b>自分</b>だけ？ それでも行ける道は多いわね。ただ、中には踏み出したら後悔しても遅い道もある。
+Hypno: 覚えておくことね。自分で袋小路に追い込んだら、自分で出てくるしかないんだから。
+Hypno: 今日の話はここまで。気を抜かないこと。見ているわよ。
+[title=hypno_space_choice2_end]
+[title=hypno_space_choice3_begin]
+Hypno: よく見抜いたものね。ただ、誰も信じないのが本当に賢いのかしら。失望はしないでしょうけど、誰にも心を開かないでいると……
+Hypno: ……いつかひとりではどうにもならないことに出くわすわ。そのときは相手をよく見てから、背中を預けなさい。
+Hypno: 今日の話はここまで。気を抜かないこと。見ているわよ。
+[title=hypno_space_choice3_end]
+MAIN HUB 06
+[title=hypno_mansion_begin]
+Hypno: 感じる？ すごい揺らぎね……<color=#42f5e6><b>かけら</b></color>が少しずつ結晶に力を戻している。
+Hypno: [question=9]結晶が元に戻らないほど、夢は不安定になる。これから見るものは、たぶんますます恐ろしくなるわ。
+[choice]ちょっと怖い。[newtalk start=hypno_mansion_afraid_begin break=hypno_mansion_afraid_end]
+[choice]何とかなる。[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[choice]いい帽子だね。[newtalk start=hypno_mansion_hat_begin break=hypno_mansion_hat_end]
+[title=hypno_mansion_end]
+[title=hypno_mansion_afraid_begin]
+Hypno: 怖いのは当たり前。夢の奥へ行くほど怖くなるわ。最後まで行けるかどうかは、それでも一歩踏み出せるかどうかね……[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[title=hypno_mansion_afraid_end]
+[title=hypno_mansion_hat_begin]
+Hypno: ありがとう。こんなときに私の帽子が気になるの？ ……ちょうどいいわ、よそ見はしないこと。[newtalk start=hypno_mansion0_begin break=hypno_mansion0_end]
+[title=hypno_mansion_hat_end]
+[title=hypno_mansion0_begin]
+Hypno: ここから先は、勇気だけでは足りない。いつまで耐えられるか、最後まで歯を食いしばっていられるか、すぐ分かるわ。
+Hypno: もっとも、まだ手に負える場所も、夢のどこかに<color=#fffc36><b>隠れている</b></color>かもしれないけれど。
+Hypno: 幸運を祈るわ……
+[title=hypno_mansion0_end]
+MAIN HUB 08
+[title=hypno_tower_begin]
+Hypno: もうすぐよ。<color=#42f5e6><b>結晶</b></color>は元に戻り、この眠り際の幻も幕を閉じる。力が戻ってくる……みんな、あなたのおかげよ。
+Hypno: まさか、本当にここまでやり遂げるとはね。大したものよ。でも、最後のひと仕事が残っている。覚えておいて……
+Hypno: あの卑しい連中は夢を独り占めしたいだけ。あなたをだますためなら、どんな嘘でもつくでしょう。信じるほど愚かじゃないわよね。
+Hypno: いよいよそのときが来たら、自分を直視しなさい。弱さを越え、救いを受け入れ、終わりを迎えるの。
+[title=hypno_tower_end]
+[title=guide_0_begin]
+???: おっ、<b>ゲームを全部</b>クリアしたのかい？ まあ、少なくともメインはクリアしたね。ともあれ、<i>夢を選ぶハブへようこそ！</i>
+???: ここではメインの世界ならどこでも遊び直せるし、各世界の制作裏話も読めるよ！
+???: だから<color=#fffc36><b>隠しステージ</b></color>や面白いものを見逃していたら、今が探すチャンスさ。いいだろう？
+???: あっ、忘れるとこだった！ ボスに内緒で教えてもらった話だけど、ここにはものすごく奥深くに埋まってる<b>秘密</b>があるらしいよ……
+???: <i>（ぼくから聞いたことは内緒ね。）</i>
+
+楽しんでいってね！
+[title=guide_0_end]

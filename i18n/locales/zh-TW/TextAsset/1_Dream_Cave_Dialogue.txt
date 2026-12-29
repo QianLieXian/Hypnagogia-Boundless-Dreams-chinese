@@ -1,0 +1,263 @@
+洞穴對話 主線
+戈吉
+[title=Gogi_0_begin]
+???: 嘿嘿，你好呀！再見到你真是<i>太</i>開心啦！你不記得我了？我是你的老朋友，<color=#fcbe2b><b>戈吉</b>！</color>
+"戈吉": 真是好久不見啊！話說回來，看來我們兩個都掉進這個又潮又臭的破洞裡了！
+"戈吉": 不過這些水晶還很好看的！但我好像看到前面還有一塊<color=#03cffc><b>更亮</b></color>的！
+"戈吉": 你該過去看看！帶回去當個小紀念品肯定不錯！
+"戈吉": 那祝你玩[jitter=5 angle=0]得開心！[/jitter]
+[title=Gogi_0_end]
+路標
+[title=signpost_0_begin]
+地上插著一塊搖搖欲墜的路標，上面潦草地寫著一行字。
+<b><color=#ff0000>危險！</color>前方礦道已崩塌，隨時可能再次坍塌。小心落石！</b>
+[title=signpost_0_end]
+前置任務：
+[title=Scroblin_0_begin]
+工人斯科罗布林: 嗯？你是誰？新來的工人？哼。看來<color=#fcbe2b><b>工頭弗蘭</b></color>又抓了個倒黴蛋來。
+工人斯科罗布林: 快別聊了。讓她逮著，我們兩個都得捲鋪蓋走人，說不定連工錢都得扣一截。
+工人斯科罗布林: 要是你想找點活幹，就去找工頭。她應該就在這附近晃來晃去。
+[title=Scroblin_0_end]
+[title=pickaxe_0_begin]
+這裡放著一把舊<color=yellow><b>鎬</b></color>，金屬表面刻著「吉布」的名字。
+不是自己的東西最好別拿，你把它留在了原地。
+[title=pickaxe_0_end]
+[title=pickaxe_00_begin]
+看樣子是吉布的<color=yellow>鎬</color>，說不定能派上些用場。
+你要是去問問他，說不定他願意借給你。
+[title=pickaxe_00_end]
+[title=Stegz_0_begin]
+工人斯泰格兹: 聽說我們有個賢者下去之後被困在裡面了。
+工人斯泰格兹: 真是個蠢貨！估計是碰鬆了石頭，把自己埋裡面了。
+工人斯泰格兹: 我得趕緊找個鑿石好手來！該死，<color=#fcbe2b>吉布</color>跑哪裡去了？！
+[title=Stegz_0_end]
+[title=rockwall_0_begin]
+一大堆凹凸不平、搖搖欲墜的巨石。你不清楚它們有多不穩，暫時沒去碰。
+[title=rockwall_0_end]
+[title=Og_0_begin]
+监工奥格: <i>喂！喂！</i>上班時間不許閒聊。都回去幹活，不然別怪我不客氣！
+监工奥格: 工頭弗蘭讓我盯著你們這幫懶鬼，我可半點都不會鬆口！
+监工奥格: 我半小時後就要去吃午飯了，都給我賣力點！要是讓我發現誰敢摸魚……
+[title=Og_0_end]
+[title=worker0_0_begin]
+工人: 沒看見我忙著嗎？找別人煩去！
+[title=worker0_0_end]
+[title=worker1_0_begin]
+工人: 我已經連續鑿了11個小時了。哪怕歇兩分鐘都跟天堂一樣。
+[title=worker1_0_end]
+[title=worker2_0_begin]
+工人: 工頭說她在那座高臺上面發現了個奇怪的<color=#03cffc><b>遺物</b></color>，但我們夠不著，管它呢。
+[title=worker2_0_end]
+[title=worker3_0_begin]
+工人: 這工作爛透了，可我們家代代都在這裡討生活。我又不會別的，只能繼續挖。
+[title=worker3_0_end]
+[title=Gibb_0_begin]
+懒鬼吉布: 嗯……啊？有人嗎？
+懒鬼吉布: 行行行，我醒了。你想幹嘛？
+[title=Gibb_0_end]
+[title=Gibb_1_begin]
+懒鬼吉布: 天啊，你是來催我回去幹活的？連打個盹都不讓人安生。
+懒鬼吉布: 有什麼大不了的？我一天最多也只幹15分鐘正經活。
+懒鬼吉布: 不是我懶……就是我根本不在乎！隨便你怎麼想吧。
+懒鬼吉布: 自從那塊<color=#03cffc><b>遺物</b></color>出現後，那該死的工頭就一門心思撲在上面。現在連水晶產量都不管了。
+懒鬼吉布: 你要是想找她，她就在前面的山脊上。祝你好運，希望她心情不錯，朋友。
+[title=Gibb_1_end]
+[title=Gibb_11_begin]
+懒鬼吉布: 你還在這裡閒晃？算了吧，我還以為我才是出了名的懶鬼呢。
+懒鬼吉布: 那你還等什麼？上去找<color=#fcbe2b><b>工頭</b></color>啊！
+[title=Gibb_11_end]
+[title=Fran_0_begin]
+工头弗兰: 嗯？喂，說你呢。對，就是<b>你</b>！
+工头弗兰: 你是我見過最懶的廢物！肯定是剛從沒用的工人流水線上下來的吧！
+工头弗兰: 我就不跟你客套了，直接說正事。小矮子聽好了，我有件重要的活交給你。
+工头弗兰: 看見那邊那個漂亮的浮空平台了嗎？上面那塊閃閃發亮的<color=#03cffc><b>碎片</b></color>？
+工头弗兰: 那東西是<b>我的</b>，我先發現的。從現在起，它歸我了，就這麼定了！
+工头弗兰: [question=00]至於你——我今天心情不錯，猜猜我要叫你做什麼？
+[choice]休息一下？[newtalk start=answer0_Fran_begin break=answer0_Fran_end]
+[choice]回家？[newtalk start=answer1_Fran_begin break=answer1_Fran_end]
+[choice]幫你拿來……[newtalk start=answer2_Fran_begin break=answer2_Fran_end]
+[title=Fran_0_end]
+[title=Fran_01_begin]
+工头弗兰: [question=01]再猜，小子！
+[choice]休息一下？[newtalk start=answer0_Fran_begin break=answer0_Fran_end]
+[choice]回家？[newtalk start=answer1_Fran_begin break=answer1_Fran_end]
+[choice]幫你拿來……[newtalk start=answer2_Fran_begin break=answer2_Fran_end]
+[title=Fran_01_end]
+[title=answer0_Fran_begin]
+工头弗兰: 哈哈！真<b>好笑</b>！太好笑了！想休息？我能讓你腫著臉躺一下！[newtalk start=Fran_01_begin break=Fran_01_end]
+[title=answer0_Fran_end]
+[title=answer1_Fran_begin]
+工头弗兰: 家？這裡就是你的家，忘恩負義的東西！這就是你能擁有的最好的家，好好適應吧！[newtalk start=Fran_01_begin break=Fran_01_end]
+[title=answer1_Fran_end]
+[title=answer2_Fran_begin]
+工头弗兰: 答對了！不過有個問題……唯一過去的辦法，就是靠古老的洞穴魔法。
+工头弗兰: 但我那不可靠的洞穴賢者<color=#fcbe2b><b>伯納德</b></color>找不到人影。估計又跟往常一樣，在礦井深處打盹呢。
+工头弗兰: 去找他，讓他趕緊過來，搭座橋到<color=#03cffc><b>遺物</b></color>那裡去！
+工头弗兰: 還愣著幹嘛——<b>快去！</b>
+[title=answer2_Fran_end]
+--------------------
+任務後：
+[title=Fran_1_begin]
+工头弗兰: 你還在這裡幹嘛？！出去找那個洞穴賢者啊！
+工头弗兰: 你還指望我給你好處？說不定其他<b>懶</b>工人知道點什麼！
+[title=Fran_1_end]
+[title=Gibb_2_begin]
+懒鬼吉布: 她讓你去幹嘛？啊，還真是工頭弗蘭的作風，最沒意義的工作全丟給手下。
+懒鬼吉布: 聽我說，人生苦短，沒必要天天低聲下氣跑腿。不過你想怎麼樣都行。
+懒鬼吉布: 至於我，我可丟不起這個人，不想在這裡待了。我打算徹底不幹挖礦這行了。
+懒鬼吉布: 你要是鐵了心要聽工頭的話，我的鎬你儘管拿去。我就丟在……這附近哪裡了。
+懒鬼吉布: 祝你好運，倒黴蛋。
+[title=Gibb_2_end]
+[title=Stegz_Pickaxe_begin]
+工人斯泰格兹: 該死的，<color=#fcbe2b><b>吉布</b></color>！他本該來這裡清理碎石的。那懶鬼跑哪裡去了？！
+[title=Stegz_Pickaxe_end]
+[title=pickaxe_1_begin]
+這肯定是吉布的<color=yellow><b>鎬</b></color>，不過他應該用不上了。
+雖然被巨石卡得很緊，你還是把它拔了出來帶在身上。希望這破鏽傢伙還能用……
+[title=pickaxe_1_end]
+[title=Busy_1_begin]
+（他們正在賣力幹活）
+[title=Busy_1_end]
+[title=Og_1_begin]
+监工奥格: 要是能分到工頭天天唸叨的那塊神秘<color=#03cffc><b>遺物</b></color>，我幹什麼都願意。
+监工奥格: 我一天做的活比她一週都多。結果呢？什麼好處也沒有。
+监工奥格: [question=01]切，隨便吧。等她拿到手肯定馬上變現。走了狗屎運的婆娘。我是說……她可真厲害。
+[choice]你比她強。[newtalk start=answer_1_og_begin break=answer_1_og_end]
+[choice]忍著吧。[newtalk start=answer_2_og_begin break=answer_2_og_end]
+[title=Og_1_end]
+[title=answer_1_og_begin]
+监工奥格: <i>說得對……</i>沒錯！你說得對！我本來就比她強。那個肥婆娘遲早有她好受的……
+监工奥格: 到時候我就上位！我肯定能整頓好這裡，把水晶產量拉起來。我全都想好了！[event=9]
+[title=answer_1_og_end]
+[title=answer_2_og_begin]
+监工奥格: 你、你說什麼？你懂個屁。你就是個無名小卒。要不是我忙得脫不開身，非得好好教訓你一頓！
+监工奥格: 滾遠點，小子！現在人人都愛指手畫腳……連喘口氣都不行。[event=8]
+[title=answer_2_og_end]
+[title=og_bad_begin]
+监工奥格: 一邊去，小子！我沒空跟你廢話。
+[title=og_bad_end]
+[title=og_good_begin]
+监工奥格: 你小子還不錯。下次我記著你。趁我沒反悔，趕緊回去幹活。
+[title=og_good_end]
+[title=Scroblin_1_begin]
+工人斯科罗布林: 呼。等等得偷溜去休息一下。這些鎬比看著沉多了。
+工人斯科罗布林: [question=00]下班之後去要不要喝一杯？
+[choice]聽起來不錯。[newtalk start=answer_1_scroblin_begin break=answer_1_scroblin_end]
+[choice]聽起來沒勁。[newtalk start=answer_2_scroblin_begin break=answer_2_scroblin_end]
+[title=Scroblin_1_end]
+[title=answer_1_scroblin_begin]
+工人斯科罗布林: 這話我愛聽。我天天跟人說這話，你是第一個答應的。
+工人斯科罗布林: 不管工頭怎麼說你，我覺得你人不錯，小子。[event=11]
+[title=answer_1_scroblin_end]
+[title=answer_2_scroblin_begin]
+工人斯科罗布林: 切，講話不用這麼跩吧。就你這態度，在這裡幹不長。
+工人斯科罗布林: 薪水低我忍了，同事要是差勁可太難受了。算了，我找別人去。[event=10]
+[title=answer_2_scroblin_end]
+[title=scroblin_bad_begin]
+工人斯科罗布林: !@#$%&' 貪得無厭的混蛋……
+[title=scroblin_bad_end]
+[title=scroblin_good_begin]
+工人斯科罗布林: 好啦！再熬幾個小時就能下班了。
+[title=scroblin_good_end]
+[title=Stegz_1_begin]
+工人斯泰格兹: 喂，你這鎬哪裡來的？看著跟吉布的挺像。本來該他來挖這些碎石，不過你來也行。
+工人斯泰格兹: 行吧……去給那邊那堆石頭狠狠來一下，看看能不能砸開。我就在後面等……
+[title=Stegz_1_end]
+[title=rockwall_1_begin]
+你把沉重的鎬舉過肩頭，擺好揮擊的姿勢。這東西比看上去沉多了。[event=2]
+……然後狠狠一<i>揮！</i>
+石牆不堪一擊。但不出所料，你那把鏽鎬也跟著報廢了。真棒……
+算了。至少現在你能坐礦車下礦井了。
+[title=rockwall_1_end]
+[title=Stegz_2_begin]
+工人斯泰格兹: 嗯，也就那樣吧。好歹砸得碎一點啊。行吧，我去跟工頭說一聲。
+工人斯泰格兹: 別在深礦井裡亂逛。下面那人不值得你費心思。
+[title=Stegz_2_end]
+[title=minecart_go_begin]
+[question=1]一輛老舊的礦車停在這裡。要坐它下礦井嗎？
+[choice]看著挺有意思。[newtalk start=answer_yes_minecart_0_begin break=answer_yes_minecart_0_end]
+[choice]太瘋了吧。[newtalk start=answer_no_minecart_begin break=answer_no_minecart_end]
+[title=minecart_go_end]
+[title=answer_yes_minecart_0_begin]
+礦車破舊搖晃的輪子開始轉動。抓好了！[event=0]
+[title=answer_yes_minecart_0_end]
+[title=minecart_back_begin]
+[question=1]坐礦車回去嗎？
+[choice]當然。[newtalk start=answer_yes_minecart_1_begin break=answer_yes_minecart_1_end]
+[choice]算了吧。[newtalk start=answer_no_minecart_begin break=answer_no_minecart_end]
+[title=minecart_back_end]
+[title=answer_yes_minecart_1_begin]
+礦車吱呀作響地開動了，聽著隨時要散架……[event=1]
+[title=answer_yes_minecart_1_end]
+[title=answer_no_minecart_begin]
+你沒去碰那輛礦車。
+[title=answer_no_minecart_end]
+[title=minecart_broken_begin]
+這輛破破爛爛的鏽礦車再也動不了了。辛苦了，老朋友。
+[title=minecart_broken_end]
+[title=Bernard_1_begin]
+贤者伯纳德: 哦，你好呀！這些水晶散發的光芒是不是特別迷人？我有時候就盯著它們出神。
+贤者伯纳德: [question=2]你下來幹嘛？也是為了躲開那個瘋瘋癲癲的工頭嗎？
+[choice]來欣賞石頭。[newtalk start=answer_sage_1_begin break=answer_sage_1_end]
+[choice]需要你的魔法！[newtalk start=answer_sage_0_begin break=answer_sage_0_end]
+[title=Bernard_1_end]
+[title=answer_sage_1_begin]
+贤者伯纳德: 是啊，每年這個時候它們都格外閃亮，對吧？雖然比不上上面那塊奇怪的<color=#03cffc><b>遺物</b></color>，但也很不錯了。
+贤者伯纳德: 陪我一起看看吧，煩惱都會煙消雲散的。畢竟有岩漿嘛，懂的都懂。[event=4]
+[title=answer_sage_1_end]
+[title=Bernard_repeat_begin]
+贤者伯纳德: [question=3]嗯？還有別的事嗎？當然，工頭的事免談。
+[choice]石頭真好看！[newtalk start=answer_sage_1_begin break=answer_sage_1_end]
+[choice]工頭她……[newtalk start=answer_sage_0_begin break=answer_sage_0_end]
+[title=Bernard_repeat_end]
+[title=answer_sage_0_begin]
+贤者伯纳德: 唉。工頭弗蘭讓我上去，對吧？八成又是為了那塊迷人的碎片。
+贤者伯纳德: 我敢保證，把那東西交給工頭只會招來災難。我這賢者不是白當的，那塊碎片是個禍根。
+贤者伯纳德: [question=4]我一把年紀了，早就累了。我可不想再替那個粗魯的瘋子賣命。除非……
+[choice]除非什麼？[newtalk start=answer_sage_yes_begin break=answer_sage_yes_end]
+[choice]隨你便。[newtalk start=answer_sage_no_begin break=answer_sage_no_end]
+[title=answer_sage_0_end]
+[title=answer_sage_0_repeat_begin]
+贤者伯纳德: [question=4]我一把年紀了，早就累了。我可不想再替那個粗魯的瘋子賣命。除非……
+[choice]除非什麼？[newtalk start=answer_sage_yes_begin break=answer_sage_yes_end]
+[choice]隨你便。[newtalk start=answer_sage_no_begin break=answer_sage_no_end]
+[title=answer_sage_0_repeat_end]
+[title=answer_sage_yes_begin]
+贤者伯纳德: 除非……你趕在她前面把碎片拿走！帶著它離開這個又潮又噁心的洞穴，再也別回來。
+贤者伯纳德: 就這麼說定了？好！我要給弗蘭一個教訓。不能什麼東西都被她看上就歸她。
+贤者伯纳德: 我活了這麼久，悟出一個道理：想要什麼，得靠自己去爭取！
+贤者伯纳德: 弗蘭那副什麼都理所當然的樣子，我早就看煩了。正好治治她。
+贤者伯纳德: 行了！就這麼定了。我們上面見。回去的時候小心我身後那堆燙人的東西，聽見沒？[event=3]
+[title=answer_sage_yes_end]
+[title=answer_sage_no_begin]
+贤者伯纳德: 太好了，太好了……正合我意！沒有鎬子叮叮噹噹地響，下面可清靜多了。[event=5]
+[title=answer_sage_no_end]
+--------------------
+最終任務：（所有工人和賢者都圍在工頭弗蘭身邊。懶鬼吉布已經不見了）
+[title=Workers_0_begin]
+（他們都在不耐煩地等著。）
+[title=Workers_0_end]
+[title=Fran_2_begin]
+工头弗兰: <b>終於！</b>我能拿到那塊珍貴的浮空<color=#03cffc><b>碎片</b></color>了。
+工头弗兰: 自從它出現後，就一直像有魔力一樣吸引著我。現在它是我的了。
+工头弗兰: 賢者！快用你的魔法給我搭座橋！
+[title=Fran_2_end]
+[title=Bernard_2_begin]
+（賢者似乎正在凝神施法。）
+贤者伯纳德: <i>噓，噓</i>（真不敢相信我居然為了這事爬上來！幹這偏門職業真是遭罪。）
+贤者伯纳德:（聽著，橋一出現你就跳過去，把<color=#03cffc><b>碎片</b></color>拿走！）
+贤者伯纳德:（你拿它幹嘛都行。但記住，交給工頭絕對是個餿主意。）
+贤者伯纳德:（哼。等這堆破事結束，我也該退休養老了。我這把老骨頭該好好歇歇了。）[event=6]
+工头弗兰: 趕緊施法搭橋，伯納德！我可沒一整天的時間等你，老傢伙！[event=7]
+贤者伯纳德: 啊、咳咳，是、是！魔法平台，現身吧！<b>阿拉卡扎姆</b>！
+[title=Bernard_2_end]
+[title=Fran_03_begin]
+工头弗兰: 喂、站住！那是我的<color=#03cffc><b>神器</b></color>！擋住他們！[jitter=5 angle=0]不————！！！[/jitter]
+[title=Fran_03_end]
+退出並從隱藏關卡返回
+[title=bernard_quit_begin]
+贤者伯纳德: 天啊，你沒事吧？我看見你跳進岩漿裡了，還以為你瞬間就化了！
+贤者伯纳德: 沒想到你居然奇蹟般沒事。你可真是個怪人。算了……回到正題……
+贤者伯纳德: 工頭弗蘭還等著我上去把那塊破<color=#03cffc><b>遺物</b></color>弄下來呢。還記得我們的約定吧？
+贤者伯纳德: 行，那就這麼定了。我們上面見。可別再掉進岩漿裡了，聽見沒？[event=3]
+[title=bernard_quit_end]

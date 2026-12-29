@@ -54,3 +54,6 @@
 - ZIP 中的 Interface.tsv 保存界面译文，以制表符分隔匹配键和译文。
 - [历史版本 v0.3](https://github.com/QianLieXian/Hypnagogia-Boundless-Dreams-chinese/releases/tag/Chinese-v0.3) 使用不同的资源包方案。旧版曾使用 [小赖字体](https://github.com/lxgw/kose-font)，感谢 lxgw。tools 里的 v0.2 重建脚本仅供维护旧版。
 
+
+
+![多语言字体字形测试，非游戏实机截图](i18n/font-qa.png)

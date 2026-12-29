@@ -1,0 +1,365 @@
+3_Dream_Bamboo Dialogue
+NOTES:
+- En una pirámide en ruinas aparece una reliquia (un fragmento de sueño vacío, sin poder).
+- El anciano te encarga buscar el fragmento y devolverle la magia.
+- El anciano también menciona a un aventurero perdido en la pirámide. Puedes hablarle dentro (al final muere) e informar al anciano. Solo añade ramas al diálogo.
+- Tras aceptar el encargo de la pirámide, habla con Pecas, el jardinero junto a la cabaña, para conseguir un machete con el que cortar el bambú.
+- Solo puedes entrar en la pirámide si resuelves la adivinanza de la puerta. Para saber la respuesta, habla con el consejero del anciano después de aceptar el encargo.
+- Ya con el fragmento inactivo, vuelve con el anciano. Él le devolverá la magia. Fin del encargo.
+GOGI INTRO
+[title=Gogi_0_begin]
+"戈吉": ¡Hala, qué espeso está el bambú! ¡No veo ni el otro lado del claro!
+"戈吉": ¡Con unas tijeras gigantes lo cortaba todo en un momento!
+"戈吉": Mmm… Igual hay <color=#03cffc><b>algo bueno</b></color> escondido en lo más hondo de este bosque de colores. ¡Tráeme un recuerdo!
+"戈吉": ¡Bueno! No te pierdas entre la maleza. ¡Que te [jitter=5 angle=0]diviertas![/jitter]
+[title=Gogi_0_end]
+ROUND 1 PREQUEST
+MUSHROOM Gardener Freckle
+[title=gardener_0_begin]
+园丁雀斑: [jitter=5 angle=0]¡Aaah![/jitter] ¡Por todos los champiñones!
+园丁雀斑: ¡Cielos, no te acerques así a hurtadillas! ¡Vas a asustar las flores y las acabo de plantar!
+园丁雀斑: Procuro hacerles compañía todo el día. ¡Hay que cuidar bien de estas pequeñinas!
+园丁雀斑: Con el día tan bueno que hace, voy a guardar los <color=#fcf403><b>trastos grandes</b></color> y a dedicarme al jardín.
+[title=gardener_0_end]
+MUSHROOM GUY
+[title=villager_0_begin]
+村民加布: En días así me quedo horas mirando por la ventana y tomando el sol. Qué calorcito. Me entra sueño solo de pensarlo…
+村民加布: Eh, siempre vas a toda prisa. ¿Por qué no descansas un poco?
+[title=villager_0_end]
+MUSHROOM WIFE
+[title=wife_0_begin]
+多蒂: ¿Has visto a mi marido, <color=#fcf403><b>Niles</b></color>? Salió esta mañana «de exploración» sin decir adónde.
+多蒂: Ay… Hace ya horas. Espero que esté bien. Pasar el día sola se me hace cuesta arriba.
+多蒂: Si vas por allí… ¿podrías traerlo de vuelta a casa?
+[title=wife_0_end]
+Toadstool Tommy
+[title=kid_0_begin]
+毒伞汤米: ¡Eh, colega! ¿Quieres jugar conmigo? ¡Hace un día estupendo!
+[title=kid_0_end]
+MUSHROOM ADVISOR
+[title=advisor_0_begin]
+顾问芒格: ¡Vaya, vaya! Bienvenido, apuesto desconocido. Soy Munger, asistente, contable y consejero del <color=#5efc03><b>alcalde</b></color>, a su servicio.
+顾问芒格: Esta es la casa del alcalde, amigo. Ahora no está y no sé dónde anda. Siempre se escapa a descansar a escondidas.
+顾问芒格: Si vas a buscarlo, da una vuelta por el pueblo. Yo estaré aquí colocando sus libros.
+[title=advisor_0_end]
+ROUND 2
+Toadstool Tommy
+[title=kid_1_begin]
+毒伞汤米: ¡Por aquí, por aquí! ¡Detrás de la casa! ¡Vamos de aventura!
+[title=kid_1_end]
+[title=kid_2_begin]
+毒伞汤米: ¡Hala! ¡Un manantial escondido! Parece muy fresquito.
+[title=kid_2_end]
+MUSHROOM MAYOR
+[title=mayor_0_begin]
+???: Alguien ha encontrado al fin mi escondite favorito. ¡No se puede dejar a un viejo en paz!
+莫雷尔镇长: [question=0]En fin, no hay secreto que dure para siempre. Soy el alcalde, como habrás adivinado, el <color=#5efc03><b>alcalde Morel</b></color>. ¿Qué querías?
+[choice]¿Un fragmento de sueño?[newtalk start=answer_mayor_0_begin break=answer_mayor_0_end]
+[choice]Qué bien crecen las setas.[newtalk start=answer_mayor_mushroom_begin break=answer_mayor_mushroom_end]
+[title=mayor_0_end]
+[title=answer_mayor_mushroom_begin]
+莫雷尔镇长: ¿Las setas? Qué peculiar eres. No te ofendas, es que me lo has soltado de repente…
+莫雷尔镇长: Pero tienes razón. ¡Crecen estupendamente! Cada día más altas, con un sombrero comodísimo para sentarse.
+莫雷尔镇长: [question=01]¿Algo más, joven? No quiero ser descortés, pero me estás cortando el descanso.
+[choice]¿Un fragmento de sueño?[newtalk start=answer_mayor_0_begin break=answer_mayor_0_end]
+[choice]Qué bien crecen las setas.[newtalk start=answer_mayor_mushroom_begin break=answer_mayor_mushroom_end]
+[title=answer_mayor_mushroom_end]
+[title=answer_mayor_0_begin]
+莫雷尔镇长: ¿Un <color=#03cffc><b>fragmento de sueño</b></color>? Mmm… No me suena. Aunque, ahora que lo dices…
+莫雷尔镇长: Me han dicho que ha aparecido un <color=#fcba03><b>edificio antiguo y en ruinas</b></color> en el bosque. ¡Igual hay un tesoro dentro!
+莫雷尔镇长: Uno de nuestros vecinos fue a investigar y no ha vuelto. Queda mucha selva por recorrer. No tiene buena pinta.
+莫雷尔镇长: Pero pareces valiente, así que quizá puedas ayudarme. Busca el edificio en el bosque e intenta traer al aventurero de vuelta.
+莫雷尔镇长: ¡Y de paso a lo mejor te haces con el famoso tesoro! Vamos, joven, ¡en marcha! Aquí te espero.
+[title=answer_mayor_0_end]
+ROUND 3 - MID QUEST
+MUSHROOM MAYOR
+[title=mayor_1_begin]
+莫雷尔镇长: ¿Sigues dando vueltas? ¿Y si hablas con los vecinos? Seguro que tienen más cosas que contarte que yo.
+[title=mayor_1_end]
+Toadstool Tommy
+[title=kid_3_begin]
+毒伞汤米: ¿Te vas de aventura? ¡Yo también quiero!
+[title=kid_3_end]
+MUSHROOM GUY
+[title=villager_1_begin]
+村民加布: Zzz… Zzz… Zzz…
+(¿Se ha dormido? Mejor no molestarlo).
+[title=villager_1_end]
+[title=villager_01_begin]
+园丁雀斑: ¡Uf, qué cansancio! Llevo todo el día dándole vida a este paisaje con mis manos. Agota, pero merece la pena.
+园丁雀斑: No te preocupes por el machete, estaba para tirarlo. De todos modos pensaba cortar ese bambú desmadrado más tarde.
+园丁雀斑: Que te vaya bien. Igual algún día llegas a ser tan buen jardinero como yo. ¡Nos vemos!
+[title=villager_01_end]
+MUSHROOM WIFE
+[title=wife_1_begin]
+多蒂: Estoy muy preocupada por mi marido. Ojalá vuelva pronto de su aventura en el bosque.
+[title=wife_1_end]
+MUSHROOM ADVISOR
+[title=advisor_1_begin]
+顾问芒格: ¡Nos volvemos a ver, amigo! La biblioteca del alcalde es mucho más interesante de lo que pensaba.
+顾问芒格: ¡Hasta tiene libros de <i>adivinanzas clásicas</i> y chistes! Quién iba a decir que tenía tanto <b>salero</b>.
+顾问芒格: …Ejem… Disculpa. Je, je.
+顾问芒格: A lo que iba: he oído que vas de aventura al bosque. Hemos ido cartografiándolo a tientas. Casi todo sigue siendo un misterio.
+顾问芒格: Quizá me acerque cuando tenga un rato. A lo mejor nos cruzamos. ¡Suerte!
+[title=advisor_1_end]
+BAMBOO WALL WITH NO MACHETE
+[title=bamboo_00_begin]
+Otro cañaveral de bambú, todo apretado, un tallo contra otro.
+[title=bamboo_00_end]
+[title=bamboo_0_begin]
+De cerca algo distingue a este bambú. Se nota un hilo de brisa entre los tallos.
+Pero está demasiado tupido para apartar los tallos y pasar. Si tuvieras <color=#fcf403><b>algo afilado</b></color>…
+[title=bamboo_0_end]
+MUSHROOM Gardener Freckle
+[title=gardener_question_1_begin]
+园丁雀斑: [jitter=5 angle=0]¡A-aaah![/jitter]
+园丁雀斑: ¡Cielos! ¿Siempre te acercas a la gente sin hacer ruido? ¡Qué manía!
+园丁雀斑: [question=1]En fin, toca guardar las herramientas y acabar por hoy. ¿Querías algo antes?
+[choice]¿Lo dejamos para otro día?[newtalk start=answer_gardener_no_0_begin break=answer_gardener_no_0_end]
+[choice]Tienes un jardín precioso.[newtalk start=answer_gardener_garden_begin break=answer_gardener_garden_end]
+[title=gardener_question_1_end]
+MUSHROOM Gardener Freckle NO
+[title=answer_gardener_no_0_begin]
+园丁雀斑: ¡Vale! Voy a mi cabaña a echarme un rato. Si cambias de idea, habla antes de que me duerma.
+[title=answer_gardener_no_0_end]
+[title=answer_gardener_garden_begin]
+园丁雀斑: Eh, gracias, amigo. ¡Qué bien hablas! Solo quería un poco de variedad entre tanto bambú.
+[title=answer_gardener_garden_end]
+[title=gardener_question_1_repeat_begin]
+园丁雀斑: [jitter=5 angle=0]¡A-aaah![/jitter]
+园丁雀斑: ¡Cielos! ¿Siempre te acercas a la gente sin hacer ruido?
+园丁雀斑: [question=2]¿Necesitas algo o solo estás dando vueltas por aquí?
+[choice]Nada, de momento.[newtalk start=answer_gardener_no_0_begin break=answer_gardener_no_0_end]
+[choice]¿Tienes algo para cortar?[newtalk start=answer_gardener_yes_0_begin break=answer_gardener_yes_0_end]
+[title=gardener_question_1_repeat_end]
+MUSHROOM Gardener Freckle YES
+[title=answer_gardener_yes_0_begin]
+园丁雀斑: ¿Algo para cortar? Solo tengo un <color=#fcba03><b>machete</b></color> viejo. Está para tirarlo. Anda, llévatelo.[event=0]
+[title=answer_gardener_yes_0_end]
+BAMBOO WALL WITH MACHETE
+[title=bamboo_1_begin]
+Sacas el <color=#fcba03><b>machete</b></color> que te ha dado Pecas. Levantas la hoja y…[event=3]
+¡El muro de bambú se hace astillas! El machete también se ha roto. Gracias por todo, compañero.
+[title=bamboo_1_end]
+PYRAMID EYE
+[title=pyramid_0_begin]
+怪门: Buaaah… ¿Eh? Oh, visita. Vale. ¿Qué quieres? ¡Estaba durmiendo!
+怪门: A ver si adivino… Quieres entrar en mi templo como si fuera tuyo y saquearlo entero.
+怪门: Ni hablar. ¡Sobre todo desde que aquel tipo entró a la fuerza! Las puertas también tenemos sentimientos.[event=4]
+怪门: Aunque… tienes tu encanto. Podría hacer una excepción. ¡Si aciertas mi adivinanza!
+怪门: Sí, soy una losa antigua y misteriosa con un ojo consciente. ¿A que no sorprende que ponga adivinanzas?[event=5][newtalk start=answer_pyramid_question_0_begin break=answer_pyramid_question_0_end]
+[title=pyramid_0_end]
+[title=answer_pyramid_question_0_begin]
+怪门: Ejem… Bueno, ¿vas a contestar en serio de una vez? Escucha.
+怪门: [question=3]Hay ciudades sin casas, montañas sin árboles y ríos sin peces. <b>¿Qué soy?</b>
+[choice]¿Un jardín?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]¿Una persona?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]¿Un sueño?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]No lo sé.[newtalk start=answer_pyramid_leave_0_begin break=answer_pyramid_leave_0_end]
+[choice]A mí me pareces adorable.[newtalk start=answer_pyramid_leave_00_begin break=answer_pyramid_leave_00_end]
+[title=answer_pyramid_question_0_end]
+[title=answer_pyramid_leave_0_begin]
+怪门: Ya me lo imaginaba. ¿Por qué no le preguntas a alguien que sepa de adivinanzas?
+怪门: ¡Hasta luego, bichito raro![event=8]
+[title=answer_pyramid_leave_0_end]
+[title=answer_pyramid_leave_flirt_begin]
+怪门: Ya me lo imaginaba. ¿Por qué no le preguntas a alguien que sepa de adivinanzas?
+怪门: ¡Hasta luego, bichito raro![event=9]
+[title=answer_pyramid_leave_flirt_end]
+PYRAMID FLIRT OPTIONS
+[title=answer_pyramid_leave_00_begin]
+怪门: Em… ¿Eh? ¡¿Qué?! [event=4]
+怪门: ¡N-no! ¡Me tengo que ir![event=6]
+[title=answer_pyramid_leave_00_end]
+[title=answer_pyramid_leave_01_begin]
+怪门: ¡Eso, sí! Largo, bichito raro.
+[title=answer_pyramid_leave_01_end]
+[title=answer_pyramid_leave_02_begin]
+怪门: N-no puedo con esto. Lo nuestro va muy rápido. ¡Me estoy mareando![event=11]
+怪门: La verdad… no eres tú, soy yo. Creo que necesitamos darnos un tiempo.[event=7]
+[title=answer_pyramid_leave_02_end]
+[title=answer_pyramid_flirt_0_begin]
+怪门: Otra vez tú… ¿Vienes a probar la adivinanza o a seguir tonteando conmigo?
+怪门: Ejem… Vale. Repito la adivinanza. Presta atención.
+怪门: [question=03]Hay ciudades sin casas, montañas sin árboles y ríos sin peces. <b>¿Qué soy?</b>
+[choice]¿Adorable?[newtalk start=answer_flirt_00_begin break=answer_flirt_00_end]
+[choice](Seguir flirteando).[newtalk start=answer_flirt_01_begin break=answer_flirt_01_end]
+[choice]No lo sé.[newtalk start=answer_pyramid_leave_flirt_begin break=answer_pyramid_leave_flirt_end]
+[title=answer_pyramid_flirt_0_end]
+[title=answer_flirt_00_begin]
+怪门: ¿L-lo dices en serio? Me está tirando los tejos un gnomo lleno de purpurina.
+怪门: No pensaba prestarme a esto… En fin, te seguiré el juego.[event=4]
+怪门: [question=06]¿Qué te parece tan «adorable» de mí? Venga ya.
+[choice]Tus ojos.[newtalk start=answer_flirt_02_begin break=answer_flirt_02_end]
+[choice]Tu textura.[newtalk start=answer_flirt_03_begin break=answer_flirt_03_end]
+[choice]Tu aspecto.[newtalk start=answer_flirt_04_begin break=answer_flirt_04_end]
+[choice]Tu personalidad.[newtalk start=flirt_win_begin break=flirt_win_end]
+[title=answer_flirt_00_end]
+[title=answer_flirt_02_begin]
+怪门: ¿Mis <b>ojos</b>? Bah. Sí, son impresionantes. Ocupan un treinta por ciento de mi cuerpo.[event=5]
+怪门: No me has dicho nada nuevo. Hasta aburre. Tss, no eres mi tipo. Lo siento.
+[title=answer_flirt_02_end]
+[title=answer_flirt_03_begin]
+怪门: ¿Mi <b>textura</b>? ¡Eh, no me toques! Tengo que estar bien limpia para los aventureros. ¡Atrás![event=5]
+怪门: ¿Nunca te han enseñado que, con las manos sucias, no se tocan paredes ni puertas con relieve? Largo.
+[title=answer_flirt_03_end]
+[title=answer_flirt_04_begin]
+怪门: ¿Mi <b>aspecto</b>? Ah, claro. Solo te importa la <i>fachada</i>. Qué superficial, colega.[event=5]
+怪门: Soy algo más que una fachada bonita y un cuerpo bien cuadrado. Pero con ese gusto no lo vas ni a notar, ¿verdad? ¡Fuera!
+[title=answer_flirt_04_end]
+[title=flirt_win_begin]
+怪门: ¿Mi <b>personalidad</b>? Eso sí que no me lo habían dicho. A casi nadie le va mi rollo de puerta misteriosa.[event=5]
+怪门: Aunque… da gusto oírlo. Y eso que nos acabamos de conocer. Un momento, ¿qué estoy diciendo? ¡No puedes liarme así![event=4]
+怪门: ¿Qué es esto? ¿Un simulador de citas de saldo? ¡Eres el gnomito más raro, más absurdo y más… adorable que he conocido!
+怪门: Ay… ¡Me has sacado los colores! ¡M-me tengo que ir a tomar el aire! ¡Hasta luego![event=10]
+[title=flirt_win_end]
+[title=answer_flirt_01_begin]
+怪门: ¡N-no sigas! No, no… qué vergüenza. ¡Ni siquiera puedo irme! Estoy encajada en esta piedra tan recargada.
+怪门: [question=04]¡¿Por qué haces esto?! ¡¿No puedes responder como haría un aventurero normal?!
+[choice](Seguir flirteando).[newtalk start=answer_pyramid_leave_02_begin break=answer_pyramid_leave_02_end]
+[choice]¿La adivinanza?[newtalk start=answer_pyramid_question_0_begin break=answer_pyramid_question_0_end]
+[choice]Hasta luego.[newtalk start=answer_pyramid_leave_01_begin break=answer_pyramid_leave_01_end]
+[title=answer_flirt_01_end]
+---
+PYRAMID EYE ANSWER WRONG
+[title=answer_pyramid_wrong_0_begin]
+怪门: ¡Correcto! Pff… Que no, te he engañado. Perdona, no me he podido contener. ¡Has fallado, colega!
+怪门: ¡Vuelve cuando hayas practicado más adivinanzas o pregúntale a alguien que sepa![event=8]
+[title=answer_pyramid_wrong_0_end]
+MUSHROOM ADVISOR
+[title=advisor_2_begin]
+顾问芒格: ¡Vaya! Sabía que nos encontraríamos, amigo. Quedaba mucho camino, así que he parado a descansar y a leer un rato.
+顾问芒格: Últimamente estoy enganchadísimo al <i>libro de adivinanzas</i> del alcalde. No puedo soltarlo. ¡Es estupendo!
+顾问芒格: Anda, escucha esta…
+顾问芒格: «Hay ciudades sin casas, montañas sin árboles y ríos sin peces. \n¿Qué soy?»
+顾问芒格: ¿Lo has adivinado? <b>¡Un mapa!</b> Extiendes uno y ahí están las montañas, los ríos y las ciudades. Si quieres más adivinanzas, ven a verme.
+[title=advisor_2_end]
+[title=advisor_22_begin]
+顾问芒格: ¡Vaya! Aquí estás otra vez, viejo amigo. ¿Cómo va la aventura? ¿Has visto algo raro?
+顾问芒格: Yo ya estoy un poco sin aliento. Me voy al pueblo en cuanto acabe estas páginas.
+顾问芒格: Te cuento otra. Seguro que te gusta…
+顾问芒格: Adivina la palabra inglesa: empieza por T, acaba por T y por dentro está llena de T. ¿Qué es?
+顾问芒格: ¡Una <b>tetera</b>, «teapot»! Dentro hay té, «tea», que suena igual que la letra T en inglés. Ay, ahora me ha entrado sed.
+[title=advisor_22_end]
+[title=advisor_23_begin]
+顾问芒格: ¿Otra adivinanza? Escucha, amigo. Esta te va a hacer reír…
+顾问芒格: ¿Qué da la vuelta al mundo sin moverse de una esquina?
+顾问芒格: ¡Un <b>sello de correos</b>! Es buenísimo, ¡y totalmente cierto!
+[title=advisor_23_end]
+[title=advisor_24_begin]
+顾问芒格: ¿Otra adivinanza? Escucha, amigo. Esta tiene su gracia…
+顾问芒格: ¿Qué palabra inglesa contiene «room», una habitación, pero no tiene puertas ni ventanas?
+顾问芒格: ¡Una <b>seta</b>, «mushroom»! Nos viene al pelo. Nuestras casas de seta tampoco tienen ni puertas ni ventanas.
+[title=advisor_24_end]
+[title=advisor_25_begin]
+顾问芒格: ¿Otra adivinanza? Escucha, amigo. Esta te va a encantar…
+顾问芒格: Dos son compañía, tres son multitud, ¿y cuatro más cinco?
+顾问芒格: ¡<b>Nueve</b>, claro! Si juntas las cuentas y un chiste malo, sale una maravilla.
+顾问芒格: Me encanta ver las reacciones. ¡O se ríen o ponen los ojos en blanco!
+[title=advisor_25_end]
+[title=advisor_26_begin]
+顾问芒格: ¿Otra más? Parece que te gustan tanto como a mí. Vale, la última.
+顾问芒格: ¿Cuándo se convierte «a door» (una puerta) en «a jar» (un tarro)? ¡Piénsalo bien!
+顾问芒格: ¡Cuando está <b>entreabierta</b>! En inglés se dice «ajar» y suena como «a jar». No te veo la cara, pero seguro que te estás aguantando la risa.
+顾问芒格: Me quedo un rato más. Si te apetece charlar, ven cuando quieras. ¡Nos vemos!
+[title=advisor_26_end]
+PYRAMID EYE (question after knowledge)
+[title=answer_pyramid_question_1_begin]
+怪门: Tss, ¿ya estás aquí? Qué insistente. Si quieres entrar, las reglas son las mismas: acierta la adivinanza.
+怪门: [question=4]Escucha. Hay ciudades sin casas, montañas sin árboles y ríos sin peces. ¿Qué soy?
+[choice]¿Un jardín?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]¿Una persona?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]¿Un sueño?[newtalk start=answer_pyramid_wrong_0_begin break=answer_pyramid_wrong_0_end]
+[choice]¡Un mapa![newtalk start=answer_pyramid_correct_0_begin break=answer_pyramid_correct_0_end]
+[title=answer_pyramid_question_1_end]
+PYRAMID EYE ANSWER RIGHT
+[title=answer_pyramid_correct_0_begin]
+怪门: ¿Q-qué? ¿L-la has acertado? ¡¿Cómo lo sabías?! ¡Seguro que has mirado la respuesta!
+怪门: Maldita sea… Era una de mis adivinanzas más difíciles. Tendré que subir el nivel para el próximo.
+怪门: En fin, pasa. Pero acuérdate… No te quito el ojo de encima.[event=1]
+[title=answer_pyramid_correct_0_end]
+MUSHROOM EXPLORER
+[title=explorer_0_begin]
+???: Em… Oye, ¿me ayudas? Bajé esta mañana y, no sé cómo, me he quedado encerrado.
+探险家奈尔斯: Soy <color=#fcf403><b>Niles</b></color>, explorador del pueblo. Está visto que esta vez me he pasado de valiente.
+探险家奈尔斯: La entrada estaba bien cerrada. Hice palanca, entré, ¡y se cerró de golpe a mi espalda!
+探险家奈尔斯: [question=5]¿Alguna novedad ahí fuera? ¡Estoy deseando volver con mi mujer!
+[choice]¡La puerta está abierta![newtalk start=answer_explorer_0_begin break=answer_explorer_0_end]
+[choice]No. ¡Suerte![newtalk start=answer_explorer_1_begin break=answer_explorer_1_end]
+[title=explorer_0_end]
+[title=answer_explorer_0_begin]
+探险家奈尔斯: Ah, ¿d-de verdad? ¡Muchas gracias! Me vuelvo ahora mismo. ¡Suerte, que yo no doy más subiendo esas plataformas!
+[title=answer_explorer_0_end]
+[title=answer_explorer_1_begin]
+探险家奈尔斯: ¡¿En serio?! ¿Y por dónde has entrado tú, graciosillo? ¡No voy a rendirme!
+探险家奈尔斯: Tengo que encontrar la forma de volver al pueblo. Gracias por no ayudarme nada, cabrón…
+[title=answer_explorer_1_end]
+DREAM SHARD
+[title=shard_0_begin]
+Hay un fragmento de <color=#03cffc><b>un cristal extraño</b></color>. Parece parte de una pieza mayor.
+No parece tener magia, pero… como tesoro no está mal. Te lo guardas.
+[title=shard_0_end]
+POST QUEST
+MUSHROOM ADVISOR
+[title=advisor_3_begin]
+顾问芒格: ¡Has vuelto del bosque de una pieza! Buen trabajo, amigo aventurero.
+顾问芒格: Encontraste el tesoro perdido y trajiste a nuestro vecino de vuelta. ¡Eso sí que es hacer las cosas bien!
+顾问芒格: Al alcalde le encantará que se lo cuentes. Andará en su sitio de siempre.
+[title=advisor_3_end]
+MUSHROOM FAMILY (WIFE AND EXPLORER)
+[title=family_0_begin]
+多蒂: ¡Gracias al cielo que has vuelto! Estaba loca de preocupación. No paraba de pensar que te había pasado algo.
+探险家奈尔斯: Sí, menos mal que salí con vida. ¡Por poco me quedo en esas ruinas para siempre!
+[title=family_0_end]
+MUSHROOM GUY
+[title=villager_2_begin]
+村民加布: Zzz… Zzz… ¿Eh? Ah… Qué… Zzz…
+(Sigue echándose la siesta. Mejor no molestarlo).
+[title=villager_2_end]
+Toadstool Tommy
+[title=kid_4_begin]
+毒伞汤米: ¡Eres el mejor explorador! ¡El mejor del mundo! ¡De mayor quiero ser como tú!
+[title=kid_4_end]
+MUSHROOM MAYOR
+[title=mayor_2_begin]
+莫雷尔镇长: ¡Anda, has vuelto con vida! Bien hecho, joven. Nunca dudé de ti. Vamos a hablar de esa aventura.
+莫雷尔镇长: Se te ve cansado, así que no te entretendré. Dime, ¿has encontrado lo que buscabas?
+莫雷尔镇长: [question=6]¡Ajá! Sabía que volverías con algo interesante. ¡Conque sí había un tesoro en la pirámide!
+[choice]¿Puedes repararlo?[newtalk start=answer_mayor_1_begin break=answer_mayor_1_end]
+[choice]¿Qué es?[newtalk start=answer_mayor_11_begin break=answer_mayor_11_end]
+[title=mayor_2_end]
+[title=answer_mayor_11_begin]
+莫雷尔镇长: Parece un pedazo de algo. Algo enorme, ¡y seguramente muy importante!
+莫雷尔镇长: Yo diría que forma parte del <color=#03cffc><b>fragmento de sueño</b></color> por el que me preguntaste. Apostaría por ello.
+莫雷尔镇长: En fin, con algo de esfuerzo quizá pueda hacer que brille otra vez.[newtalk start=mayor_22_begin break=mayor_22_end]
+[title=answer_mayor_11_end]
+[title=mayor_22_begin]
+莫雷尔镇长: [question=7]Sea lo que sea, algo me dice que no pertenece aquí. Debe ir contigo.
+[choice]¿Puedes repararlo?[newtalk start=answer_mayor_1_begin break=answer_mayor_1_end]
+[choice]¿Qué es?[newtalk start=answer_mayor_11_begin break=answer_mayor_11_end]
+[title=mayor_22_end]
+[title=answer_mayor_1_begin]
+莫雷尔镇长: Ah, no sabría decirte. Ha pasado por mucho. Es una reliquia remota, quizá anterior al propio tiempo.[event=2]
+莫雷尔镇长: ¡Pero lo puedo intentar! Quién lo iba a decir, todo ese tiempo ahí fuera, al lado de nuestra aldea.
+莫雷尔镇长: Dame un minuto… Estoy algo oxidado con la magia de reparación. Espero poder devolverle un poco de vida.
+莫雷尔镇长: Listo, como nuevo. ¿Lo ves? Hasta el objeto más roto y olvidado puede volver a la vida con un poco de cariño. Guárdalo bien.
+莫雷尔镇长: Cuida del fragmento durante el resto del viaje. Pero, ante todo, cuídate tú.
+莫雷尔镇长: ¡Hasta la vista, joven!
+[title=answer_mayor_1_end]
+[title=kidrun_0_begin]
+毒伞汤米: ¡Por aquí, por aquí! ¡Detrás de la casa! ¡Vamos de aventura!
+[title=kidrun_0_end]
+[title=mountain_begin]
+Al borde del precipicio, respiras hondo y miras el horizonte dorado.
+El aire fresco y cortante de la montaña te llena los pulmones. Estás en calma. En paz. A gusto.
+Podrías quedarte para siempre, pero te acuerdas de lo que tienes que hacer y sigues tu viaje.
+[title=mountain_end]
+[title=door_close_begin]
+怪门: Je, je, je… ¡No vuelvas! \n<i>(Ay, no vuelvo a abrirles a estos bichos raros…)</i>
+[title=door_close_end]
+[title=secret_0_begin]
+(Está tan entretenido moviéndose al ritmo de la música que no se da cuenta de que estás ahí).
+[title=secret_0_end]
+[title=gardener_scared_begin]
+园丁雀斑: [jitter=5 angle=0]¡A-aaah![/jitter] ¡Por todos los champiñones! ¡No me asustes! ¡Sabes que me sobresalto enseguida! ¿No tienes nada mejor que hacer?
+[title=gardener_scared_end]

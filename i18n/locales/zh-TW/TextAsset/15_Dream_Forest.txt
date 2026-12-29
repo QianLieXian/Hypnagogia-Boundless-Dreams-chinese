@@ -1,0 +1,585 @@
+15_Dream_Forest Dialogue
+NOTES
+- 飄浮的骷髏頭，名叫沙拉姆？ 可擔任嚮導？ 也可以設定為野性的小哥布林生物。 或許是頂著燃燒骷髏頭的野性小哥布林。
+- 詭異的門是一尊擬人化石魔像。 設定名字為塞拉(Thera)
+- 每間挑戰房間都有專屬門扉NPC? 贊登，阿維登，昂登，魯登
+- 全程對話精簡，僅設定少量NPC臺詞與謎題提示
+- 整体剧情设定: 這裡是詭異門扉魔像的夢境，你闖入了其中。 她希望你幫她完成某件事
+- 詭異門扉魔像被樹根困住，擋住了主庭院傳送門。 每完成一間挑戰房間可清除一條樹根，她的對話會同步更新
+- 每間挑戰房間末尾會出現一顆符文光球，你必須將其帶回主庭院
+- 每間挑戰房間均包含平台跳躍挑戰，陷阱門，會以某種方式用到解謎球，並設有1道專屬謎題
+- 挑战房间1: 基礎平台跳躍與移動平台
+
+PICKUPS
+[title=pickup_hookshot_begin]
+寶箱之中，你找到了<color=#fcba03><b>抓鉤</b></color>!
+按下X鍵或RB鍵，可鉤住部分牆面上的特殊節點。
+[title=pickup_hookshot_end]
+
+[title=pickup_map_begin]
+寶箱之中，你找到了<color=#fcba03><b>迷宮地圖</b></color>!
+按下F鍵或返回鍵即可切換地圖顯示。 這下你再也不會迷路了！
+[title=pickup_map_end]
+
+[title=pickup_ring0_begin]
+一隻華麗的大型寶箱靜置在此，與之前的箱子截然不同。
+[question=50]你要試著打開它嗎？
+[choice]要。[newtalk start=ring0_yes_begin break=ring0_yes_end]
+[choice]不要。[newtalk start=ring0_no_begin break=ring0_no_end]
+[title=pickup_ring0_end]
+
+[title=ring0_yes_begin]
+你試著打開寶箱。[event=9]
+[title=ring0_yes_end]
+
+[title=ring0_no_begin]
+你沒有碰這隻寶箱。[event=10]
+[title=ring0_no_end]
+
+[title=pickup_ring1_begin]
+箱內放著<color=#00b3ff><b>稜彩聖器</b></color>.
+一枚由斑斕礦石打造的精美指環，散發著令人目眩的能量光暈。
+它尺寸太大，沒辦法戴在手指上，但你還是把它收了起來。
+[title=pickup_ring1_end]
+
+[title=pickup_bomb_begin]
+寶箱之中，你找到了<color=#fcba03><b>櫻桃炸彈</b></color>!
+按下R鍵或左搖桿投擲炸彈，炸彈將在4秒後爆炸。 \n<color=#ff0000><b>警告</b></color> - 請勿食用。
+[title=pickup_bomb_end]
+
+[title=pickup_vinebomb_begin]
+寶箱之中，你找到了<color=#42f563><b>鴨鴨炸彈</b></color>! 威力強勁！
+按下R鍵或左搖桿投擲集束炸彈，炸彈將在4秒後爆炸。 \n<color=#fcba03><b>備註</b></color> - 不是真鴨子。
+[title=pickup_vinebomb_end]
+
+[title=pickup_key_white_begin]
+寶箱之中，你找到了一把<color=#81aee6><b>白銀鑰匙</b></color>!
+拾取這把鑰匙後，可開啟任意<b>一扇</b>白銀鎖。
+[title=pickup_key_white_end]
+
+[title=pickup_key_gallery_begin]
+寶箱之中，你找到了一把<color=#ff00d0><b>神秘鑰匙</b></color>!
+你不禁好奇，這把鑰匙能打開什麼？
+[title=pickup_key_gallery_end]
+
+ROUND 1
+GALLERY DOOR
+[title=door_gallery_begin]
+這扇搖搖欲墜的柵欄門上，鎖著一把特殊的鎖具。
+[title=door_gallery_end]
+
+MID-ROOM
+[title=golem_0_begin]
+???: 呃，我要怎麼進去啊？ 要是有個比我個子小的人來幫忙就好了……
+[title=golem_0_end]
+
+[title=golem_1_begin]
+???: 嗯？ 誰在那裡？[event=11]
+???: 什，什麼？ 你…… 森林裡遇到的那個人！ 你怎麼會在這裡?!
+???: 先是跑來跟我搭訕，現在又闖進我的<b>夢境</b>裡？ 你瘋了吧！[event=12]
+???: 哦，我懂了。 就是對我念念不忘是吧？ 不得不說，你這操作也太怪了。 <i>怪得離譜</i>. 行吧，我就在這裡，如假包換。
+???: 嘖，沒人教過你什麼叫邊界感嗎？ 算了，我沒空跟你扯，我還有事要做。
+???: [question=0]不過…… 話說回來，你來得倒巧，也許正好能幫我解決個小麻煩……
+[choice]幫什麼？[newtalk start=golem_yes0_begin break=golem_yes0_end]
+[choice]不用了謝謝。[newtalk start=golem_no0_begin break=golem_no0_end]
+[title=golem_1_end]
+
+[title=golem_yes0_begin]
+???: 哈！ 我就知道你會感興趣。 我就說你闖到這裡來，總不會只是為了想吸引我注意吧。[newtalk start=golem_2_begin break=golem_2_end]
+[title=golem_yes0_end]
+
+[title=golem_no0_begin]
+???: 切。 聽著- 你跟我一樣困在這裡了，除了往前走別無選擇。 所以好歹<i>裝裝樣子</i>做點事行不行？[newtalk start=golem_2_begin break=golem_2_end]
+[title=golem_no0_end]
+
+[title=golem_2_begin]
+???: 算了，既然都困在這裡了，不如先認識一下。 \n我叫<color=#ed2d1f><b>塞拉</b></color>.
+塞拉: [question=1]...你呢？
+[choice]嗯、呃，那個……[newtalk start=golem_answer0_begin break=golem_answer0_end]
+[choice]無名之輩。[newtalk start=golem_answer1_begin break=golem_answer1_end]
+[choice]（繼續搭訕）[newtalk start=golem_answer2_begin break=golem_answer2_end]
+[title=golem_2_end]
+
+[title=golem_answer0_begin]
+塞拉: 怎麼，緊張得說不出話了？ 沒想到我會讓你這麼侷促啊。 你這幅樣子，可是會讓我越來越膨脹的哦。[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer0_end]
+
+[title=golem_answer1_begin]
+塞拉: 哦喲，可太<i>神秘</i>了，真是個未解之謎啊。 行了別裝了，你這套騙不了人的。[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer1_end]
+
+[title=golem_answer2_begin]
+塞拉: 你這點套路我都摸透了。 省省吧，老掉牙了。 我們成熟點行嗎？[newtalk start=golem_3_begin break=golem_3_end]
+[title=golem_answer2_end]
+
+[title=golem_3_begin]
+塞拉: 行吧，隨便你。 反正我也沒必要知道你是誰。 就按我之前對你的稱呼好了- <i>怪人</i>.
+塞拉: 聽著- 這座神聖神殿被某種力量擾亂了，而我正在尋找一件…… <color=#00b3ff><b>珍貴聖器</b></color>.
+塞拉: 可惜這些該死的門道都太窄了，我這偉岸的身軀鑽不過去。 但你就不一樣了，尺寸剛剛好。 所以就得麻煩你跑一趟了。
+塞拉: 很簡單- 我們得趕到前方的主庭院，但路上擋著一堆蠢得離譜的謎題。 懂我意思了吧？
+塞拉: ...看你一臉懵。 唉，你就想辦法把這扇門打開，然後回這裡來找我。 你肯定能搞定的。
+[title=golem_3_end]
+
+[title=golem_repeat0_begin]
+塞拉: 不是吧？ 這才剛開局你就迷路了？ 沒試著去那邊的房間看看嗎？
+塞拉: <i>（我已經預感到接下來會有多煎熬了.）</i>
+[title=golem_repeat0_end]
+
+MID-ROOM -------- LEFT ROOM
+MID-ROOM -------- RIGHT ROOM
+
+ROUND 2
+[title=golem_4_begin]
+塞拉: 哦，哦……! 沒想到你這麼快就找到鑰匙了…… 行啊，還不賴，還不賴。[event=12]
+塞拉: 對了，聽著- 我有種預感，主庭院離這裡不遠了。 我能感覺到。
+塞拉: 這道門太窄了我鑽不過去，得另找條路繞過去。
+塞拉: 行了，你先往前走吧。 趕緊的，免得我們兩個都在這裡無聊到發黴。
+[title=golem_4_end]
+
+[title=golem_4_repeat_begin]
+塞拉: 對了，我剛想起來…… 剛才你瞎晃來晃去的時候，我撿到了一張<color=#fcba03><b>地圖</b></color>.
+塞拉: [question=02]你應該用得上。 要不要？
+[choice]給我。[newtalk start=golem_map0_yes_begin break=golem_map0_yes_end]
+[choice]不用了謝謝。[newtalk start=golem_map0_no_begin break=golem_map0_no_end]
+[title=golem_4_repeat_end]
+
+[title=golem_map0_no_begin]
+塞拉: 哼。 還覺得自己用不著是吧？ 我才不在乎呢……
+塞拉: ...才怪。
+塞拉: 切，隨便你，吃虧的是你。 改變主意了就說一聲。
+[title=golem_map0_no_end]
+
+[title=golem_map0_yes_begin]
+塞拉: 哎哎哎- 別急啊，急性子。 先答我一道小謎語再說。
+塞拉: 你要是猜對了，我馬上就給你。可要是猜錯了……
+塞拉: ……這東西可就歸我了！[newtalk start=golem_map1_begin break=golem_map1_end]
+[title=golem_map0_yes_end]
+
+[title=golem_map1_begin]
+塞拉: 聽好了。這題應該難不倒你吧？
+塞拉: [question=03]如果<b>POST</b>對應1234... \n...<b>FLIRT</b>對應56784... \n...那<b>FROST</b>對應什麼？
+[choice]58243[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[choice]58234[newtalk start=map_answer_correct_begin break=map_answer_correct_end]
+[choice]52384[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[choice]43285[newtalk start=map_answer_wrong_begin break=map_answer_wrong_end]
+[title=golem_map1_end]
+
+[title=map_answer_wrong_begin]
+塞拉: 嗯……[event=8]
+塞拉: 不對。 勇氣可嘉！ 我還以為你解這種簡單謎語很拿手呢。
+塞拉: 可惜咯…… 看來這小東西歸我了！ 嘿嘿嘿。[event=5]
+[title=map_answer_wrong_end]
+
+[title=map_answer_correct_begin]
+塞拉: 嗯……[event=7]
+塞拉: 哇，你還真猜對了！嘖，看來我真不會出謎語。
+塞拉: 算你厲害。我說話算話，拿去吧。
+塞拉: 東西就在那邊的大寶箱裡。 加油哦，怪人。[event=6]
+[title=map_answer_correct_end]
+
+[title=golem_map_wrong_begin]
+塞拉: 迷路了？ 哼。 要是剛才謎語答對了，哪至於這樣。
+塞拉: 算了，錯過就錯過吧，人生嘛。 你先往前走，我去找別的路。
+[title=golem_map_wrong_end]
+
+[title=golem_map_correct_begin]
+塞拉: 好了好了知道了。 不就答對個破謎語嗎，有什麼好顯擺的。
+塞拉: 趕緊往前走吧，我們待會見。
+[title=golem_map_correct_end]
+
+ROUND 3
+SHADOW ROOM
+[title=shadowroom_0_begin]
+這裡立著一塊飽經風霜的古老銘牌。 \n上面刻著……
+"命運之路，將由昨日<color=#ebc934><b>十枚埋藏的殘片</b></color>鋪就."
+[title=shadowroom_0_end]
+
+BOULDER
+[title=boulder_0_begin]
+一塊巨石顯然是從上方的巖壁墜落下來，堵在了這裡。
+看起來沒有別的路能繞過去……[event=0]
+[title=boulder_0_end]
+
+[title=golem_boulder0_begin]
+塞拉: 喂，怪人！
+塞拉: 哈哈！ 不會吧，一塊破石頭就把你難住了？ 唉，你可真沒用！[event=0]
+塞拉: 讓開！ 看我的……
+[title=golem_boulder0_end]
+
+[title=golem_boulder1_begin]
+塞拉: 看到了沒？全靠腿出力。算你走運，有我幫你做粗活，對吧？[event=0]
+塞拉: 才，才不是我樂意幫你呢……
+塞拉: 趕緊…… 繼續走吧，庭院就在前面了。[event=1]
+[title=golem_boulder1_end]
+
+COURTYARD
+[title=golem_5_begin]
+塞拉: 糟糕……
+[title=golem_5_end]
+
+[title=golem_6_begin]
+塞拉: 這棵樹…… 這是<color=#fcba03><b>生命之樹</b></color>, 在夢境世界裡有著舉足輕重的地位。
+塞拉: 近來的變故褪去了它的色彩，讓它停止了生長。 可憐的小不點……[event=0][newtalk start=golem_6_1_begin break=golem_6_1_end]
+[title=golem_6_end]
+
+[title=golem_6_1_begin]
+塞拉: [question=2]我們得想辦法治好它。 可我…… 它需要我守在身邊。 我一個人辦不到。
+[choice]我來幫你。[newtalk start=golem_6_yes_begin break=golem_6_yes_end]
+[choice]不關我的事。[newtalk start=golem_6_no_begin break=golem_6_no_end]
+[title=golem_6_1_end]
+
+[title=golem_6_no_begin]
+塞拉: 哇，你能不能再<i>冷血</i>一點？ 對一個無辜受苦的生靈見死不救，也太殘忍了。
+塞拉: 你這樣可討不到我的好感。 反正我們哪裡也去不了，你最好再想想。[event=1]
+[title=golem_6_no_end]
+
+[title=golem_6_yes_begin]
+塞拉: 你願意幫忙？ 還演起英勇騎士了是吧？ 行吧，確實有點出乎我意料。
+塞拉: [question=3]不過你能走到這裡，也不算奇怪。 你身上有種真正冒險者的特質。
+[choice]呃，這個嘛……[newtalk start=golem_7_0_begin break=golem_7_0_end]
+[choice]那當然。[newtalk start=golem_7_1_begin break=golem_7_1_end]
+[title=golem_6_yes_end]
+
+[title=golem_7_0_begin]
+塞拉: 哎呀，別這麼謙虛嘛！ 你平時都這麼不愛聽誇獎的？[newtalk start=golem_7_begin break=golem_7_end]
+[title=golem_7_0_end]
+
+[title=golem_7_1_begin]
+塞拉: 行了別裝了，太自負遲早會栽跟頭的。[newtalk start=golem_7_begin break=golem_7_end]
+[title=golem_7_1_end]
+
+[title=golem_7_begin]
+塞拉: 好了好了，聽我說。 這件事對我很重要。 我必須找到那件<color=#00b3ff><b>聖器</b></color>, 而治癒<color=#fcba03><b>生命之樹</b></color>是第一步。
+塞拉: 接下來又要考驗你的冒險本領了。 去神殿四周找找線索吧。
+塞拉: 我就留在這裡，守在<color=#fcba03><b>生命之樹</b></color>旁邊。[event=2]
+[title=golem_7_end]
+
+REPEAT
+[title=golem_6_1_repeat_begin]
+塞拉: 嘖，又是你。 想通了嗎？ <color=#fcba03><b>生命之樹</b></color>還等著救治呢。
+塞拉: [question=22]我們得想辦法治好它。 可我…… 它需要我守在身邊。 我一個人辦不到。
+[choice]我來幫你。[newtalk start=golem_6_yes1_begin break=golem_6_yes1_end]
+[choice]不關我的事。[newtalk start=golem_6_no1_begin break=golem_6_no1_end]
+[title=golem_6_1_repeat_end]
+
+[title=golem_6_no1_begin]
+塞拉: 你這樣可討不到我的好感。 反正我們哪裡也去不了，你最好再想想。
+[title=golem_6_no1_end]
+
+[title=golem_6_yes1_begin]
+塞拉: 你願意幫忙？ 還演起英勇騎士了是吧？ 行吧，確實有點出乎我意料。
+塞拉: [question=33]不過你能走到這裡，也不算奇怪。 你身上有種真正冒險者的氣質。
+[choice]呃，這個嘛……[newtalk start=golem_7_0_begin break=golem_7_0_end]
+[choice]那當然。[newtalk start=golem_7_1_begin break=golem_7_1_end]
+[title=golem_6_yes1_end]
+
+[title=golem_7_2_begin]
+塞拉: 哎呀，別這麼謙虛嘛。 偶爾接受下誇獎怎麼了？ 真是的。[newtalk start=golem_77_begin break=golem_77_end]
+[title=golem_7_2_end]
+
+[title=golem_7_3_begin]
+塞拉: 行了別裝了，太自負遲早會栽跟頭的。[newtalk start=golem_77_begin break=golem_77_end]
+[title=golem_7_3_end]
+
+[title=golem_77_begin]
+塞拉: 好了好了，聽我說。 這件事對我很重要。 我必須找到那件<color=#00b3ff><b>聖器</b></color>, 而治癒<color=#fcba03><b>生命之樹</b></color>是第一步。
+塞拉: 接下來又要考驗你的冒險本領了。 去神殿四周找找線索吧。
+塞拉: 我就留在這裡，守在<color=#fcba03><b>生命之樹</b></color>旁。[event=1]
+[title=golem_77_end]
+
+[title=golem_7_repeat_begin]
+塞拉: 又迷路了？ 別放棄啊，我們馬上就能解開謎團了，一起加油。
+[title=golem_7_repeat_end]
+
+ROUND 4 BALL 1
+[title=plaque_redroom_begin]
+這裡立著一塊飽經風霜的古老銘牌。 \n上面刻著……
+"三色三形, <color=#ebc934><b>錯位排布</b></color>. 聖物歸位，重現迷途."
+[title=plaque_redroom_end]
+
+TALKHOLDER
+[title=golem_8_0_begin]
+塞拉: 快看快看！ 你做的事見效了！ <color=#fcba03><b>生命之樹</b></color>正在恢復色彩！
+塞拉: 繼續加油，小怪人！
+[title=golem_8_0_end]
+
+TALKTRIGGER
+[title=golem_8_0_repeat_begin]
+塞拉: 找回第一顆光球后，養分似乎又開始流向<color=#fcba03><b>生命之樹</b></color>的根系中。
+塞拉: 但它還很虛弱，去找剩下的幾顆吧。 快點！
+[title=golem_8_0_repeat_end]
+
+ROUND 5 BALL 2
+[title=plaque_greenroom_begin]
+這裡立著一塊飽經風霜的古老銘牌。 \n上面刻著……
+"<color=#ebc934><b>三座沉埋基座</b></color>, 喚醒黏液深淵深處的沉眠之石."
+[title=plaque_greenroom_end]
+
+TALKHOLDER
+[title=golem_8_1_begin]
+塞拉: <color=#fcba03><b>生命之樹</b></color>正在慢慢恢復生機！ 已經完成一半了。
+塞拉: 別放棄，我相信你可以的！
+[title=golem_8_1_end]
+
+TALKTRIGGER
+[title=golem_8_1_repeat_begin]
+塞拉: 從我記事起，就一直夢到這座神殿，卻始終找不到我遺失的那件<color=#00b3ff><b>聖器</b></color>.
+塞拉: 它對我而言無比珍貴。 如果能在這裡找到它，我終於就能放下過去了。
+[title=golem_8_1_repeat_end]
+
+ROUND 6 BALL 3
+[title=plaque_yellowroom_begin]
+這裡立著一塊飽經風霜的古老銘牌。 \n上面刻著……
+"思維敏捷, <color=#ebc934><b>步履如風</b></color>. 與山競速，步入幽谷."
+[title=plaque_yellowroom_end]
+
+TALKHOLDER
+[title=golem_8_2_begin]
+塞拉: <color=#fcba03><b>生命之樹</b></color>的枝幹幾乎已經恢復活力了！
+塞拉: 我都能感覺到空氣變得愈發澄澈明亮了。
+[title=golem_8_2_end]
+
+TALKTRIGGER
+[title=golem_8_2_repeat_begin]
+塞拉: 庭院裡的陰霾正在一點點消散。 你太厲害了！
+塞拉: 但還沒結束…… <color=#fcba03><b>生命之樹</b></color>還需要最後一步。
+[title=golem_8_2_repeat_end]
+
+ROUND 7 ALL BALLS COLLECTED, CATHEDRAL
+[title=plaque_blueroom_begin]
+這裡立著一塊飽經風霜的古老銘牌。 \n上面刻著……
+"隱現符文，昭示重聚之鑰。 冰封摯友, <color=#ebc934><b>鋪就通途</b></color>."
+[title=plaque_blueroom_end]
+
+TALKHOLDER (TRIGGER CUTSCENE AFTER THIS)
+[title=golem_8_3_begin]
+塞拉: 你做到了！ 快看, <color=#fcba03><b>生命之樹</b></color>的枝葉重新繁茂起來了！[event=0]
+[title=golem_8_3_end]
+
+ROUND 8 --- CUTSCENE DIALOGUE
+[title=golem_cutscene0_begin]
+<color=#fcba03><b>生命之樹</b></color>的盛景已然完全復甦。
+[title=golem_cutscene0_end]
+
+[title=golem_cutscene1_begin]
+我…… 想跟你說句心裡話。 一開始我其實沒抱什麼希望。
+[title=golem_cutscene1_end]
+
+[title=golem_cutscene2_begin]
+你做到了我一個人永遠做不到的事。 看來你…… 也沒那麼怪嘛。
+[title=golem_cutscene2_end]
+
+[title=golem_cutscene22_begin]
+唉，我不太會說這些。 我想說的是-
+[title=golem_cutscene22_end]
+
+[title=golem_cutscene23_begin]
+從來沒有人這樣幫過我。 所以…… 謝謝你。
+[title=golem_cutscene23_end]
+
+[title=golem_cutscene3_begin]
+說也奇怪，你給我一種很熟悉的感覺。 就好像我們認識了一輩子。
+[title=golem_cutscene3_end]
+
+[title=golem_cutscene4_begin]
+好了，接下來只剩最後一段路了。
+[title=golem_cutscene4_end]
+
+[title=golem_cutscene5_begin]
+等等- 這樹怎麼回事？ 它的門還被纏著。
+[title=golem_cutscene5_end]
+
+[title=golem_cutscene6_begin]
+它還缺一樣東西…… 那件<color=#00b3ff><b>聖器</b></color>. 對了！
+[title=golem_cutscene6_end]
+
+[title=golem_cutscene7_begin]
+好，就差最後一步了！ 放置那些光球肯定觸發了什麼變化。
+[title=golem_cutscene7_end]
+
+[title=golem_cutscene8_begin]
+聖器一定就在神殿裡的某個地方。 這件事就交給你了！
+[title=golem_cutscene8_end]
+
+TALKTRIGGER (GOLEM WAITING IN FRONT OF TREE DOOR)
+[title=golem_wait_repeat_begin]
+塞拉: 找到那件<color=#00b3ff><b>聖器</b></color>了嗎？ 它肯定就在神殿裡面的某處。
+塞拉: 我也想跟你一起去，可是…… <color=#fcba03><b>生命之樹</b></color>仍在指引我守在這裡。
+塞拉: 我就在這裡等你回來。
+[title=golem_wait_repeat_end]
+
+RETURN TO TREE WITH RING
+[title=lifetree_0_begin]
+...
+<color=#fcba03><b>生命之樹</b></color>發出舒緩的低鳴，一股暖意湧上你的心頭。
+在生命之樹的感召下, <color=#00b3ff><b>稜彩聖器</b></color>泛起淡淡的微光。
+[title=lifetree_0_end]
+
+LOST WOODS
+[title=plaque_lostwoods_begin]
+這裡立著一塊飽經風霜的古老銘牌。 \n上面刻著……
+"唯有追隨<color=#ebc934><b>森林樂章</b></color>之人，方能窺見真正的命運."
+[title=plaque_lostwoods_end]
+
+FAIRY FOUNTAIN
+[title=fairy_0_begin]
+???: 你好呀！ 來了個疲憊的小不點，看起來迷路了呢！
+???: [question=00]喂，你迷路了嗎？ 是不是呀？
+[choice]對，迷路了。[newtalk start=fairy_yes0_begin break=fairy_yes0_end]
+[choice]不是。[newtalk start=fairy_no0_begin break=fairy_no0_end]
+[title=fairy_0_end]
+
+[title=fairy_no0_begin]
+???: 哼，小騙子！ 小騙子！ 走開啦！
+[title=fairy_no0_end]
+
+[title=fairy_yes0_begin]
+???: 哦，真的迷路啦？ 我們一點也不意外，看你樣子就經常迷路。
+???: [question=01]那我再問你一個小問題。 來，靠近一點……
+[choice]湊近。[newtalk start=fairy_yes1_begin break=fairy_yes1_end]
+[choice]後退。[newtalk start=fairy_no1_begin break=fairy_no1_end]
+[title=fairy_yes0_end]
+
+[title=fairy_no1_begin]
+???: 哼，真沒意思！ 沒意思！
+[title=fairy_no1_end]
+
+[title=fairy_yes1_begin]
+???: [question=02]<i>psst psst</i>... 再靠近點……
+[choice]再湊近點。[newtalk start=fairy_yes2_begin break=fairy_yes2_end]
+[choice]後退。[newtalk start=fairy_no1_begin break=fairy_no1_end]
+[title=fairy_yes1_end]
+
+[title=fairy_yes2_begin]
+???: <i>psst psst</i> ... [event=3]
+???: [question=03]...你是不是丟東西了?!!
+[choice]是，是的……[newtalk start=fairy_liar_begin break=fairy_liar_end]
+[choice]沒，沒有……[newtalk start=fairy_true_begin break=fairy_true_end]
+[title=fairy_yes2_end]
+
+[title=fairy_liar_begin]
+???: 哼！ 你撒謊也太爛了！ 我最討厭騙子了！
+[title=fairy_liar_end]
+
+[title=fairy_true_begin]
+???: 嘿嘿，我們知道你沒丟。 就是想看看你有多誠實嘛！
+???: 你這麼誠實，該給你點獎勵，那邊寶箱裡的東西就歸你啦！
+???: 你看起來累壞了，好好休息一下吧。[event=4]
+小精靈輕輕吻了你一下。 你獲得了<color=#7deb34><b>+15點魔法靈力</b></color>, 至少感覺是這樣。
+[title=fairy_true_end]
+
+/////// NEED TO COMPLETE
+GOLEM CHAPEL FINAL DIALOGUE
+[title=golem_final0_begin]
+塞拉: 你終於來了…… 走到終點了。 一切都回歸了它本該有的樣子。
+塞拉: 我就知道你闖入這裡絕非偶然。 一路披荊斬棘走過神殿的長廊…… 你真的很了不起。
+塞拉: 找到了我遺失了那麼久的<color=#00b3ff><b>指環</b></color>... 真的謝謝你，為我費了這麼多功夫。
+塞拉: 雖然我們只在竹林裡有過短暫的交談，卻好像已經認識了一輩子。
+塞拉: 你身上有種難以言喻的特質，總能激勵我成為更好的自己。
+塞拉: 從一開始我就覺得，你和別人不一樣。 沒錯，我覺得你或許就是那個人……
+塞拉: 所以…… 我想知道…… 我想問你-
+塞拉: [question=04]-你願意成為那個帶給我幸福的人嗎？
+[choice]我願意。[newtalk start=golem_good0_begin break=golem_good0_end]
+[choice]對不起。[newtalk start=golem_bad0_begin break=golem_bad0_end]
+[title=golem_final0_end]
+
+GOOD END
+[title=golem_good0_begin]
+你取出了那件<color=#00b3ff><b>聖器</b></color>.[event=0]
+塞拉: 這枚<color=#00b3ff><b>稜彩之戒</b></color>... 我在夢裡尋覓了它太久太久，久到無法用言語形容。[event=5]
+塞拉: 一直等著…… 等著有人幫我找到它。 現在，那個人終於出現了。
+塞拉: 雖然有點怪怪的，但沒關係，我們每個人都有古怪的一面。
+塞拉: 你還有很多重要的事要去完成，還有很多人等著你去救贖。[event=4]
+塞拉: 我只想讓你知道，你改變了我的人生。
+塞拉: 你讓我感到無比……
+塞拉: 幸福。[event=1]
+[title=golem_good0_end]
+
+BAD END
+[title=golem_bad0_begin]
+塞拉: 我……[event=2]
+塞拉: 沒關係，別道歉。
+塞拉: 該說對不起的人…… 是我。
+塞拉: 我真傻，居然會以為…… 以為這種事有可能發生。
+塞拉: 我現在明白了，平白無故把這種負擔丟給你，太不公平了……
+塞拉: 或許是我在你身上看到了些許微光，以為你能帶給我幸福，讓我變得完整。
+塞拉: 人生啊……
+塞拉: 總是這麼可笑。
+塞拉: 直到現在我還想騙自己…… 你只是一場夢而已。
+塞拉: 可我心裡清楚-
+塞拉: -我們所有人，都不過是一場夢。[event=3]
+[title=golem_bad0_end]
+
+GOOD ENDING AFTER SCENE
+[title=gardener_begin]
+不用管我。 小路盡頭的小樹林裡，有人在等你。
+請別踩到花兒。
+[title=gardener_end]
+
+[title=elder_good0_begin]
+???: 哦喲！ 瞧瞧這是誰回來了。[event=0]
+莫雷尔镇长: 年輕人，我們還以為你回不來了呢！ 你走之後，這裡發生了不少變化啊。
+莫雷尔镇长: 沒想到山上那片老灌木叢裡，居然藏著一座特別的花園。 太讓人意外了！
+莫雷尔镇长: 你在裡面的經歷，想必十分難得吧。 太好了，真是太好了。
+莫雷尔镇长: 啊對了！ 順便說一句- 我們另一位探險者帶回來一塊破碎的<color=#03cffc><b>碎片</b></color>, 不知道是什麼東西。
+莫雷尔镇长: 看著挺重要的，我們覺得可能是你的。 走的時候記得帶上。
+莫雷尔镇长: [question=97]好了！ 怎麼樣，年輕人？ 準備好繼續你的旅程了嗎？
+[choice]出發！[newtalk start=elder_good0_yes_begin break=elder_good0_yes_end]
+[choice]稍等一下。[newtalk start=elder_good0_no_begin break=elder_good0_no_end]
+[title=elder_good0_end]
+
+[title=elder_good0_yes_begin]
+莫雷尔镇长: 哈，好樣的！ 真羨慕你們年輕人有這麼旺盛的精力。 昂首挺胸，大步向前吧！ 你一定能抵達想去的地方。
+莫雷尔镇长: 對了- 那塊碎片我會幫你修整好。 放在你手裡，肯定不會有事的。
+莫雷尔镇长: 希望我們後會有期。 再會！[event=2]
+[title=elder_good0_yes_end]
+
+[title=elder_good0_no_begin]
+莫雷尔镇长: 當然當然，不急，你慢慢來。[event=1]
+[title=elder_good0_no_end]
+
+[title=elder_good0_repeat_begin]
+莫雷尔镇长: 清風，林木，暖陽…… 只要我們好好照顧自己，一切都會變得更美好，更明亮，不是嗎？
+莫雷尔镇长: [question=97]好了！ 怎麼樣，年輕人？ 準備好繼續旅程了嗎？
+[choice]出發！[newtalk start=elder_good0_yes_begin break=elder_good0_yes_end]
+[choice]稍等一下。[newtalk start=elder_good0_no_begin break=elder_good0_no_end]
+[title=elder_good0_repeat_end]
+
+BAD ENDING AFTER SCENE
+[title=statue_bad0_begin]
+這裡立著一塊飽經風霜的古老銘牌，字跡早已模糊難辨-
+"彼之殘片，遺失久矣。 歲月之殤，無可彌合。
+無人尋覓，無人相助，無人憐愛。 以其<color=#03cffc><b>心</b></color>, 換永世安寧."[newtalk start=elder0_begin break=elder0_end]
+[title=statue_bad0_end]
+
+[title=elder0_begin]
+???: 啊，我記得你…… 年輕人。[event=0]
+???: 你回到了當初出發的地方，雖說我也說不清過去了多久。
+???: 我記得…… 你走進了那片灌木叢，之後肯定迷失了很長一段時間。
+???: 但看看周圍的一切，似乎迷失的不只是你一個人。
+???: 嗯。 或許對有些人來說，有些事就是還沒到面對的時候。 那些重大的，足以改變人生的抉擇。
+???: 不過沒關係，你的路還很長。 每個人都會往前走，都會面臨新的選擇。
+???: 問題在於，什麼樣的決定才能真正改變一切？ 你又怎麼知道哪些才是真正重要的？[event=1]
+???: [question=99]重要的是，做出選擇，然後繼續往前走。 你覺得呢？
+[choice]獻上祭品。[newtalk start=elder0_yes_begin break=elder0_yes_end]
+[choice]什麼都不做。[newtalk start=elder0_no_begin break=elder0_no_end]
+[title=elder0_end]
+
+[title=elder0_yes_begin]
+你將<color=#00b3ff><b>稜彩聖器</b></color>放在了基座上。[event=2]
+[title=elder0_yes_end]
+
+[title=elder0_no_begin]
+你決定再四處逛逛。 可事到如今，還有什麼可做的呢？[event=3]
+[title=elder0_no_end]
+
+[title=elder0_repeat_begin]
+???: 我們記憶中那片生機勃勃的森林，早已枯萎凋零。 這裡已經沒什麼剩下的了。[event=1]
+???: [question=98]你得往前走了。 所以，你覺得呢？
+[choice]獻上祭品。[newtalk start=elder0_yes_begin break=elder0_yes_end]
+[choice]再留一下。[newtalk start=elder0_no_begin break=elder0_no_end]
+[title=elder0_repeat_end]
+
+[title=elder0_exit_begin]
+再見了，年輕人……
+[title=elder0_exit_end]
