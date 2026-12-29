@@ -42,7 +42,7 @@ def main(pwsh, archive):
 
         # The test-only generated installer and stubs never leave this temporary directory.
         manifest_path=package/'Manifest.json'
-        man=json.loads(manifest_path.read_text())
+        man=json.loads(manifest_path.read_text(encoding='utf-8-sig'))
         inst=package/'Runtime/Install.ps1'
         code=inst.read_text('utf-8-sig').replace('BDBEBB27DC1A4E1DBC7BF083B05FB26E1CB68CF03E85D06EEF14AB6B6B451BCD',h(managed/'Assembly-CSharp.dll')).replace('B8B6D9857FD2A7DF30796594ED36F20104493E4A77ED187B4BDB3D92556C0747',h(managed/'Unity.TextMeshPro.dll'))
         inst.write_text(code,encoding='utf-8-sig')
@@ -73,7 +73,7 @@ foreach($extra in 'Overlay.tsv','Locale.ttf'){if(Test-Path -LiteralPath $extra){
             locale.mkdir(parents=True,exist_ok=True)
             shutil.copytree(package/'Base/TextAsset',locale/'TextAsset',dirs_exist_ok=True)
             (locale/'Interface.tsv').write_bytes((package/'Base/Interface.tsv').read_bytes()+bytes([13,10])+b'fixture'+bytes([9])+b'localization')
-            (locale/'Overlay.tsv').write_text(''.join(k+chr(9)+'fixture'+chr(10) for k in sorted(_OVERLAY)))
+            (locale/'Overlay.tsv').write_text(''.join(k+chr(9)+'fixture'+chr(10) for k in sorted(_OVERLAY)),encoding='utf-8')
             locales=[{'id':'zh-TW','label':'Fixture locale','font':'base','files':{p.relative_to(locale).as_posix():h(p) for p in locale.rglob('*') if p.is_file()}}]
             man['locales']=locales
         manifest_path.write_text(json.dumps(man,ensure_ascii=False),encoding='utf-8')
